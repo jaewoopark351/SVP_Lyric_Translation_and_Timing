@@ -1,0 +1,503 @@
+{
+  "lines": [
+    1,
+    4
+  ],
+  "crop_start": 0.4525,
+  "crop_end": 24.1425,
+  "language": "Korean",
+  "units": [
+    {
+      "word": 0,
+      "line": 1,
+      "part": 0,
+      "text": "하",
+      "start": 1.4125,
+      "end": 1.5725,
+      "valid": true
+    },
+    {
+      "word": 0,
+      "line": 1,
+      "part": 1,
+      "text": "얀",
+      "start": 1.5725,
+      "end": 1.9725,
+      "valid": true
+    },
+    {
+      "word": 1,
+      "line": 1,
+      "part": 0,
+      "text": "눈",
+      "start": 1.9725,
+      "end": 1.9725,
+      "valid": false
+    },
+    {
+      "word": 1,
+      "line": 1,
+      "part": 1,
+      "text": "이",
+      "start": 1.9725,
+      "end": 2.0525,
+      "valid": true
+    },
+    {
+      "word": 2,
+      "line": 1,
+      "part": 0,
+      "text": "내",
+      "start": 2.0525,
+      "end": 2.0525,
+      "valid": false
+    },
+    {
+      "word": 2,
+      "line": 1,
+      "part": 1,
+      "text": "려",
+      "start": 2.0525,
+      "end": 5.0925,
+      "valid": true
+    },
+    {
+      "word": 2,
+      "line": 1,
+      "part": 2,
+      "text": "올",
+      "start": 5.0925,
+      "end": 5.0925,
+      "valid": false
+    },
+    {
+      "word": 3,
+      "line": 1,
+      "part": 0,
+      "text": "때",
+      "start": 5.2525,
+      "end": 5.2525,
+      "valid": false
+    },
+    {
+      "word": 3,
+      "line": 1,
+      "part": 1,
+      "text": "면",
+      "start": 5.2525,
+      "end": 5.2525,
+      "valid": false
+    },
+    {
+      "word": 4,
+      "line": 2,
+      "part": 0,
+      "text": "온",
+      "start": 5.8125,
+      "end": 5.9725,
+      "valid": true
+    },
+    {
+      "word": 5,
+      "line": 2,
+      "part": 0,
+      "text": "세",
+      "start": 5.9725,
+      "end": 6.2125,
+      "valid": true
+    },
+    {
+      "word": 5,
+      "line": 2,
+      "part": 1,
+      "text": "상",
+      "start": 6.2125,
+      "end": 6.3725,
+      "valid": true
+    },
+    {
+      "word": 5,
+      "line": 2,
+      "part": 2,
+      "text": "이",
+      "start": 8.5325,
+      "end": 8.5325,
+      "valid": false
+    },
+    {
+      "word": 6,
+      "line": 2,
+      "part": 0,
+      "text": "물",
+      "start": 8.5325,
+      "end": 8.5325,
+      "valid": false
+    },
+    {
+      "word": 6,
+      "line": 2,
+      "part": 1,
+      "text": "들",
+      "start": 8.5325,
+      "end": 8.6925,
+      "valid": true
+    },
+    {
+      "word": 6,
+      "line": 2,
+      "part": 2,
+      "text": "을",
+      "start": 8.6925,
+      "end": 8.6925,
+      "valid": false
+    },
+    {
+      "word": 7,
+      "line": 2,
+      "part": 0,
+      "text": "때",
+      "start": 8.7725,
+      "end": 8.7725,
+      "valid": false
+    },
+    {
+      "word": 7,
+      "line": 2,
+      "part": 1,
+      "text": "면",
+      "start": 8.7725,
+      "end": 9.8925,
+      "valid": true
+    },
+    {
+      "word": 8,
+      "line": 3,
+      "part": 0,
+      "text": "눈",
+      "start": 10.3725,
+      "end": 10.6125,
+      "valid": true
+    },
+    {
+      "word": 8,
+      "line": 3,
+      "part": 1,
+      "text": "꽃",
+      "start": 10.6925,
+      "end": 10.8525,
+      "valid": true
+    },
+    {
+      "word": 8,
+      "line": 3,
+      "part": 2,
+      "text": "이",
+      "start": 11.0125,
+      "end": 11.0925,
+      "valid": true
+    },
+    {
+      "word": 9,
+      "line": 3,
+      "part": 0,
+      "text": "피",
+      "start": 11.0925,
+      "end": 11.1725,
+      "valid": true
+    },
+    {
+      "word": 9,
+      "line": 3,
+      "part": 1,
+      "text": "어",
+      "start": 11.1725,
+      "end": 11.1725,
+      "valid": false
+    },
+    {
+      "word": 9,
+      "line": 3,
+      "part": 2,
+      "text": "나",
+      "start": 12.2925,
+      "end": 12.6125,
+      "valid": true
+    },
+    {
+      "word": 10,
+      "line": 3,
+      "part": 0,
+      "text": "또",
+      "start": 12.8525,
+      "end": 13.0925,
+      "valid": true
+    },
+    {
+      "word": 11,
+      "line": 3,
+      "part": 0,
+      "text": "빛",
+      "start": 13.0925,
+      "end": 13.2525,
+      "valid": true
+    },
+    {
+      "word": 11,
+      "line": 3,
+      "part": 1,
+      "text": "이",
+      "start": 14.0525,
+      "end": 15.0925,
+      "valid": true
+    },
+    {
+      "word": 12,
+      "line": 3,
+      "part": 0,
+      "text": "나",
+      "start": 15.0925,
+      "end": 15.3325,
+      "valid": true
+    },
+    {
+      "word": 13,
+      "line": 4,
+      "part": 0,
+      "text": "눈",
+      "start": 15.3325,
+      "end": 15.4125,
+      "valid": true
+    },
+    {
+      "word": 13,
+      "line": 4,
+      "part": 1,
+      "text": "이",
+      "start": 15.4125,
+      "end": 15.4125,
+      "valid": false
+    },
+    {
+      "word": 14,
+      "line": 4,
+      "part": 0,
+      "text": "부",
+      "start": 15.6525,
+      "end": 15.6525,
+      "valid": false
+    },
+    {
+      "word": 14,
+      "line": 4,
+      "part": 1,
+      "text": "신",
+      "start": 23.7325,
+      "end": 23.8925,
+      "valid": true
+    },
+    {
+      "word": 15,
+      "line": 4,
+      "part": 0,
+      "text": "너",
+      "start": 23.8925,
+      "end": 23.8925,
+      "valid": false
+    },
+    {
+      "word": 15,
+      "line": 4,
+      "part": 1,
+      "text": "처",
+      "start": 23.8925,
+      "end": 23.8925,
+      "valid": false
+    },
+    {
+      "word": 15,
+      "line": 4,
+      "part": 2,
+      "text": "럼",
+      "start": 23.8925,
+      "end": 23.9725,
+      "valid": true
+    }
+  ],
+  "raw": [
+    {
+      "text": "하",
+      "start": 1.4125,
+      "end": 1.5725
+    },
+    {
+      "text": "얀",
+      "start": 1.5725,
+      "end": 1.9725
+    },
+    {
+      "text": "눈",
+      "start": 1.9725,
+      "end": 1.9725
+    },
+    {
+      "text": "이",
+      "start": 1.9725,
+      "end": 2.0525
+    },
+    {
+      "text": "내",
+      "start": 2.0525,
+      "end": 2.0525
+    },
+    {
+      "text": "려",
+      "start": 2.0525,
+      "end": 5.0925
+    },
+    {
+      "text": "올",
+      "start": 5.0925,
+      "end": 5.0925
+    },
+    {
+      "text": "때",
+      "start": 5.2525,
+      "end": 5.2525
+    },
+    {
+      "text": "면",
+      "start": 5.2525,
+      "end": 5.2525
+    },
+    {
+      "text": "온",
+      "start": 5.8125,
+      "end": 5.9725
+    },
+    {
+      "text": "세",
+      "start": 5.9725,
+      "end": 6.2125
+    },
+    {
+      "text": "상",
+      "start": 6.2125,
+      "end": 6.3725
+    },
+    {
+      "text": "이",
+      "start": 8.5325,
+      "end": 8.5325
+    },
+    {
+      "text": "물",
+      "start": 8.5325,
+      "end": 8.5325
+    },
+    {
+      "text": "들",
+      "start": 8.5325,
+      "end": 8.6925
+    },
+    {
+      "text": "을",
+      "start": 8.6925,
+      "end": 8.6925
+    },
+    {
+      "text": "때",
+      "start": 8.7725,
+      "end": 8.7725
+    },
+    {
+      "text": "면",
+      "start": 8.7725,
+      "end": 9.8925
+    },
+    {
+      "text": "눈",
+      "start": 10.3725,
+      "end": 10.6125
+    },
+    {
+      "text": "꽃",
+      "start": 10.6925,
+      "end": 10.8525
+    },
+    {
+      "text": "이",
+      "start": 11.0125,
+      "end": 11.0925
+    },
+    {
+      "text": "피",
+      "start": 11.0925,
+      "end": 11.1725
+    },
+    {
+      "text": "어",
+      "start": 11.1725,
+      "end": 11.1725
+    },
+    {
+      "text": "나",
+      "start": 12.2925,
+      "end": 12.6125
+    },
+    {
+      "text": "또",
+      "start": 12.8525,
+      "end": 13.0925
+    },
+    {
+      "text": "빛",
+      "start": 13.0925,
+      "end": 13.2525
+    },
+    {
+      "text": "이",
+      "start": 14.0525,
+      "end": 15.0925
+    },
+    {
+      "text": "나",
+      "start": 15.0925,
+      "end": 15.3325
+    },
+    {
+      "text": "눈",
+      "start": 15.3325,
+      "end": 15.4125
+    },
+    {
+      "text": "이",
+      "start": 15.4125,
+      "end": 15.4125
+    },
+    {
+      "text": "부",
+      "start": 15.6525,
+      "end": 15.6525
+    },
+    {
+      "text": "신",
+      "start": 23.7325,
+      "end": 23.8925
+    },
+    {
+      "text": "너",
+      "start": 23.8925,
+      "end": 23.8925
+    },
+    {
+      "text": "처",
+      "start": 23.8925,
+      "end": 23.8925
+    },
+    {
+      "text": "럼",
+      "start": 23.8925,
+      "end": 23.9725
+    }
+  ]
+}

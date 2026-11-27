@@ -1,0 +1,503 @@
+{
+  "lines": [
+    16,
+    19
+  ],
+  "crop_start": 51.3125,
+  "crop_end": 68.3725,
+  "language": "Korean",
+  "units": [
+    {
+      "word": 74,
+      "line": 16,
+      "part": 0,
+      "text": "you",
+      "start": 51.3125,
+      "end": 52.9925,
+      "valid": true
+    },
+    {
+      "word": 75,
+      "line": 16,
+      "part": 0,
+      "text": "아",
+      "start": 54.2725,
+      "end": 54.4325,
+      "valid": true
+    },
+    {
+      "word": 75,
+      "line": 16,
+      "part": 1,
+      "text": "직",
+      "start": 54.4325,
+      "end": 54.6725,
+      "valid": true
+    },
+    {
+      "word": 76,
+      "line": 16,
+      "part": 0,
+      "text": "꿈",
+      "start": 54.7525,
+      "end": 55.1525,
+      "valid": true
+    },
+    {
+      "word": 76,
+      "line": 16,
+      "part": 1,
+      "text": "만",
+      "start": 55.1525,
+      "end": 55.3925,
+      "valid": true
+    },
+    {
+      "word": 77,
+      "line": 16,
+      "part": 0,
+      "text": "같",
+      "start": 55.3925,
+      "end": 55.6325,
+      "valid": true
+    },
+    {
+      "word": 77,
+      "line": 16,
+      "part": 1,
+      "text": "아",
+      "start": 55.7125,
+      "end": 55.7125,
+      "valid": false
+    },
+    {
+      "word": 78,
+      "line": 17,
+      "part": 0,
+      "text": "and",
+      "start": 55.7925,
+      "end": 55.7925,
+      "valid": false
+    },
+    {
+      "word": 79,
+      "line": 17,
+      "part": 0,
+      "text": "you",
+      "start": 56.8325,
+      "end": 57.0725,
+      "valid": true
+    },
+    {
+      "word": 80,
+      "line": 17,
+      "part": 0,
+      "text": "마",
+      "start": 57.9525,
+      "end": 58.0325,
+      "valid": true
+    },
+    {
+      "word": 80,
+      "line": 17,
+      "part": 1,
+      "text": "치",
+      "start": 58.1925,
+      "end": 58.3525,
+      "valid": true
+    },
+    {
+      "word": 81,
+      "line": 17,
+      "part": 0,
+      "text": "선",
+      "start": 58.3525,
+      "end": 58.9125,
+      "valid": true
+    },
+    {
+      "word": 81,
+      "line": 17,
+      "part": 1,
+      "text": "물",
+      "start": 58.9125,
+      "end": 59.1525,
+      "valid": true
+    },
+    {
+      "word": 82,
+      "line": 17,
+      "part": 0,
+      "text": "같",
+      "start": 59.1525,
+      "end": 59.3925,
+      "valid": true
+    },
+    {
+      "word": 82,
+      "line": 17,
+      "part": 1,
+      "text": "아",
+      "start": 59.4725,
+      "end": 60.1125,
+      "valid": true
+    },
+    {
+      "word": 83,
+      "line": 18,
+      "part": 0,
+      "text": "for",
+      "start": 60.2725,
+      "end": 60.4325,
+      "valid": true
+    },
+    {
+      "word": 84,
+      "line": 18,
+      "part": 0,
+      "text": "you",
+      "start": 60.4325,
+      "end": 60.7525,
+      "valid": true
+    },
+    {
+      "word": 85,
+      "line": 18,
+      "part": 0,
+      "text": "네",
+      "start": 61.7925,
+      "end": 61.8725,
+      "valid": true
+    },
+    {
+      "word": 86,
+      "line": 18,
+      "part": 0,
+      "text": "품",
+      "start": 61.8725,
+      "end": 62.2725,
+      "valid": true
+    },
+    {
+      "word": 86,
+      "line": 18,
+      "part": 1,
+      "text": "에",
+      "start": 62.2725,
+      "end": 62.6725,
+      "valid": true
+    },
+    {
+      "word": 87,
+      "line": 18,
+      "part": 0,
+      "text": "안",
+      "start": 62.6725,
+      "end": 62.9125,
+      "valid": true
+    },
+    {
+      "word": 87,
+      "line": 18,
+      "part": 1,
+      "text": "겨",
+      "start": 62.9125,
+      "end": 63.1525,
+      "valid": true
+    },
+    {
+      "word": 87,
+      "line": 18,
+      "part": 2,
+      "text": "도",
+      "start": 63.1525,
+      "end": 63.7925,
+      "valid": true
+    },
+    {
+      "word": 88,
+      "line": 19,
+      "part": 0,
+      "text": "늘",
+      "start": 64.1125,
+      "end": 64.2725,
+      "valid": true
+    },
+    {
+      "word": 89,
+      "line": 19,
+      "part": 0,
+      "text": "불",
+      "start": 64.3525,
+      "end": 64.5925,
+      "valid": true
+    },
+    {
+      "word": 89,
+      "line": 19,
+      "part": 1,
+      "text": "안",
+      "start": 64.5925,
+      "end": 64.7525,
+      "valid": true
+    },
+    {
+      "word": 89,
+      "line": 19,
+      "part": 2,
+      "text": "불",
+      "start": 64.8325,
+      "end": 65.0725,
+      "valid": true
+    },
+    {
+      "word": 89,
+      "line": 19,
+      "part": 3,
+      "text": "안",
+      "start": 65.0725,
+      "end": 65.2325,
+      "valid": true
+    },
+    {
+      "word": 90,
+      "line": 19,
+      "part": 0,
+      "text": "해",
+      "start": 65.2325,
+      "end": 65.5525,
+      "valid": true
+    },
+    {
+      "word": 91,
+      "line": 19,
+      "part": 0,
+      "text": "꿈",
+      "start": 65.9525,
+      "end": 66.1125,
+      "valid": true
+    },
+    {
+      "word": 91,
+      "line": 19,
+      "part": 1,
+      "text": "처",
+      "start": 66.1925,
+      "end": 66.3525,
+      "valid": true
+    },
+    {
+      "word": 91,
+      "line": 19,
+      "part": 2,
+      "text": "럼",
+      "start": 66.6725,
+      "end": 67.1525,
+      "valid": true
+    },
+    {
+      "word": 92,
+      "line": 19,
+      "part": 0,
+      "text": "깰",
+      "start": 67.1525,
+      "end": 67.3125,
+      "valid": true
+    },
+    {
+      "word": 92,
+      "line": 19,
+      "part": 1,
+      "text": "까",
+      "start": 67.3125,
+      "end": 67.6325,
+      "valid": true
+    },
+    {
+      "word": 92,
+      "line": 19,
+      "part": 2,
+      "text": "봐",
+      "start": 67.6325,
+      "end": 68.1125,
+      "valid": true
+    }
+  ],
+  "raw": [
+    {
+      "text": "you",
+      "start": 51.3125,
+      "end": 52.9925
+    },
+    {
+      "text": "아",
+      "start": 54.2725,
+      "end": 54.4325
+    },
+    {
+      "text": "직",
+      "start": 54.4325,
+      "end": 54.6725
+    },
+    {
+      "text": "꿈",
+      "start": 54.7525,
+      "end": 55.1525
+    },
+    {
+      "text": "만",
+      "start": 55.1525,
+      "end": 55.3925
+    },
+    {
+      "text": "같",
+      "start": 55.3925,
+      "end": 55.6325
+    },
+    {
+      "text": "아",
+      "start": 55.7125,
+      "end": 55.7125
+    },
+    {
+      "text": "and",
+      "start": 55.7925,
+      "end": 55.7925
+    },
+    {
+      "text": "you",
+      "start": 56.8325,
+      "end": 57.0725
+    },
+    {
+      "text": "마",
+      "start": 57.9525,
+      "end": 58.0325
+    },
+    {
+      "text": "치",
+      "start": 58.1925,
+      "end": 58.3525
+    },
+    {
+      "text": "선",
+      "start": 58.3525,
+      "end": 58.9125
+    },
+    {
+      "text": "물",
+      "start": 58.9125,
+      "end": 59.1525
+    },
+    {
+      "text": "같",
+      "start": 59.1525,
+      "end": 59.3925
+    },
+    {
+      "text": "아",
+      "start": 59.4725,
+      "end": 60.1125
+    },
+    {
+      "text": "for",
+      "start": 60.2725,
+      "end": 60.4325
+    },
+    {
+      "text": "you",
+      "start": 60.4325,
+      "end": 60.7525
+    },
+    {
+      "text": "네",
+      "start": 61.7925,
+      "end": 61.8725
+    },
+    {
+      "text": "품",
+      "start": 61.8725,
+      "end": 62.2725
+    },
+    {
+      "text": "에",
+      "start": 62.2725,
+      "end": 62.6725
+    },
+    {
+      "text": "안",
+      "start": 62.6725,
+      "end": 62.9125
+    },
+    {
+      "text": "겨",
+      "start": 62.9125,
+      "end": 63.1525
+    },
+    {
+      "text": "도",
+      "start": 63.1525,
+      "end": 63.7925
+    },
+    {
+      "text": "늘",
+      "start": 64.1125,
+      "end": 64.2725
+    },
+    {
+      "text": "불",
+      "start": 64.3525,
+      "end": 64.5925
+    },
+    {
+      "text": "안",
+      "start": 64.5925,
+      "end": 64.7525
+    },
+    {
+      "text": "불",
+      "start": 64.8325,
+      "end": 65.0725
+    },
+    {
+      "text": "안",
+      "start": 65.0725,
+      "end": 65.2325
+    },
+    {
+      "text": "해",
+      "start": 65.2325,
+      "end": 65.5525
+    },
+    {
+      "text": "꿈",
+      "start": 65.9525,
+      "end": 66.1125
+    },
+    {
+      "text": "처",
+      "start": 66.1925,
+      "end": 66.3525
+    },
+    {
+      "text": "럼",
+      "start": 66.6725,
+      "end": 67.1525
+    },
+    {
+      "text": "깰",
+      "start": 67.1525,
+      "end": 67.3125
+    },
+    {
+      "text": "까",
+      "start": 67.3125,
+      "end": 67.6325
+    },
+    {
+      "text": "봐",
+      "start": 67.6325,
+      "end": 68.1125
+    }
+  ]
+}

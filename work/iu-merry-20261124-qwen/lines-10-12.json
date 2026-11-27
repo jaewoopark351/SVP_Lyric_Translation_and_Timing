@@ -1,0 +1,405 @@
+{
+  "lines": [
+    10,
+    12
+  ],
+  "crop_start": 37.8925,
+  "crop_end": 45.7325,
+  "language": "Korean",
+  "units": [
+    {
+      "word": 42,
+      "line": 10,
+      "part": 0,
+      "text": "쿵",
+      "start": 38.0525,
+      "end": 38.5325,
+      "valid": true
+    },
+    {
+      "word": 42,
+      "line": 10,
+      "part": 1,
+      "text": "쿵",
+      "start": 38.5325,
+      "end": 38.9325,
+      "valid": true
+    },
+    {
+      "word": 43,
+      "line": 10,
+      "part": 0,
+      "text": "가",
+      "start": 38.9325,
+      "end": 39.1725,
+      "valid": true
+    },
+    {
+      "word": 43,
+      "line": 10,
+      "part": 1,
+      "text": "슴",
+      "start": 39.1725,
+      "end": 39.4925,
+      "valid": true
+    },
+    {
+      "word": 43,
+      "line": 10,
+      "part": 2,
+      "text": "이",
+      "start": 39.4925,
+      "end": 39.7325,
+      "valid": true
+    },
+    {
+      "word": 44,
+      "line": 11,
+      "part": 0,
+      "text": "왜",
+      "start": 39.9725,
+      "end": 39.9725,
+      "valid": false
+    },
+    {
+      "word": 45,
+      "line": 11,
+      "part": 0,
+      "text": "이",
+      "start": 40.1325,
+      "end": 40.3725,
+      "valid": true
+    },
+    {
+      "word": 45,
+      "line": 11,
+      "part": 1,
+      "text": "렇",
+      "start": 40.3725,
+      "end": 40.6125,
+      "valid": true
+    },
+    {
+      "word": 45,
+      "line": 11,
+      "part": 2,
+      "text": "게",
+      "start": 40.6125,
+      "end": 40.7725,
+      "valid": true
+    },
+    {
+      "word": 46,
+      "line": 11,
+      "part": 0,
+      "text": "가",
+      "start": 40.7725,
+      "end": 41.0925,
+      "valid": true
+    },
+    {
+      "word": 46,
+      "line": 11,
+      "part": 1,
+      "text": "쁘",
+      "start": 41.0925,
+      "end": 41.2525,
+      "valid": true
+    },
+    {
+      "word": 46,
+      "line": 11,
+      "part": 2,
+      "text": "니",
+      "start": 41.2525,
+      "end": 41.5725,
+      "valid": true
+    },
+    {
+      "word": 47,
+      "line": 11,
+      "part": 0,
+      "text": "yeah",
+      "start": 41.5725,
+      "end": 41.7325,
+      "valid": true
+    },
+    {
+      "word": 48,
+      "line": 12,
+      "part": 0,
+      "text": "꾹",
+      "start": 41.8125,
+      "end": 42.2925,
+      "valid": true
+    },
+    {
+      "word": 48,
+      "line": 12,
+      "part": 1,
+      "text": "꾹",
+      "start": 42.2925,
+      "end": 42.6125,
+      "valid": true
+    },
+    {
+      "word": 49,
+      "line": 12,
+      "part": 0,
+      "text": "참",
+      "start": 42.6925,
+      "end": 43.0125,
+      "valid": true
+    },
+    {
+      "word": 49,
+      "line": 12,
+      "part": 1,
+      "text": "아",
+      "start": 43.0125,
+      "end": 43.1725,
+      "valid": true
+    },
+    {
+      "word": 49,
+      "line": 12,
+      "part": 2,
+      "text": "도",
+      "start": 43.1725,
+      "end": 43.4125,
+      "valid": true
+    },
+    {
+      "word": 50,
+      "line": 12,
+      "part": 0,
+      "text": "자",
+      "start": 43.4125,
+      "end": 43.6525,
+      "valid": true
+    },
+    {
+      "word": 50,
+      "line": 12,
+      "part": 1,
+      "text": "꾸",
+      "start": 43.6525,
+      "end": 43.9725,
+      "valid": true
+    },
+    {
+      "word": 51,
+      "line": 12,
+      "part": 0,
+      "text": "네",
+      "start": 44.1325,
+      "end": 44.2925,
+      "valid": true
+    },
+    {
+      "word": 52,
+      "line": 12,
+      "part": 0,
+      "text": "생",
+      "start": 44.2925,
+      "end": 44.4525,
+      "valid": true
+    },
+    {
+      "word": 52,
+      "line": 12,
+      "part": 1,
+      "text": "각",
+      "start": 44.4525,
+      "end": 44.5325,
+      "valid": true
+    },
+    {
+      "word": 52,
+      "line": 12,
+      "part": 2,
+      "text": "이",
+      "start": 44.5325,
+      "end": 44.6125,
+      "valid": true
+    },
+    {
+      "word": 53,
+      "line": 12,
+      "part": 0,
+      "text": "나",
+      "start": 44.6125,
+      "end": 44.8525,
+      "valid": true
+    },
+    {
+      "word": 53,
+      "line": 12,
+      "part": 1,
+      "text": "잖",
+      "start": 44.8525,
+      "end": 45.0925,
+      "valid": true
+    },
+    {
+      "word": 53,
+      "line": 12,
+      "part": 2,
+      "text": "아",
+      "start": 45.0925,
+      "end": 45.2525,
+      "valid": true
+    },
+    {
+      "word": 54,
+      "line": 12,
+      "part": 0,
+      "text": "oh",
+      "start": 45.3325,
+      "end": 45.4925,
+      "valid": true
+    }
+  ],
+  "raw": [
+    {
+      "text": "쿵",
+      "start": 38.0525,
+      "end": 38.5325
+    },
+    {
+      "text": "쿵",
+      "start": 38.5325,
+      "end": 38.9325
+    },
+    {
+      "text": "가",
+      "start": 38.9325,
+      "end": 39.1725
+    },
+    {
+      "text": "슴",
+      "start": 39.1725,
+      "end": 39.4925
+    },
+    {
+      "text": "이",
+      "start": 39.4925,
+      "end": 39.7325
+    },
+    {
+      "text": "왜",
+      "start": 39.9725,
+      "end": 39.9725
+    },
+    {
+      "text": "이",
+      "start": 40.1325,
+      "end": 40.3725
+    },
+    {
+      "text": "렇",
+      "start": 40.3725,
+      "end": 40.6125
+    },
+    {
+      "text": "게",
+      "start": 40.6125,
+      "end": 40.7725
+    },
+    {
+      "text": "가",
+      "start": 40.7725,
+      "end": 41.0925
+    },
+    {
+      "text": "쁘",
+      "start": 41.0925,
+      "end": 41.2525
+    },
+    {
+      "text": "니",
+      "start": 41.2525,
+      "end": 41.5725
+    },
+    {
+      "text": "yeah",
+      "start": 41.5725,
+      "end": 41.7325
+    },
+    {
+      "text": "꾹",
+      "start": 41.8125,
+      "end": 42.2925
+    },
+    {
+      "text": "꾹",
+      "start": 42.2925,
+      "end": 42.6125
+    },
+    {
+      "text": "참",
+      "start": 42.6925,
+      "end": 43.0125
+    },
+    {
+      "text": "아",
+      "start": 43.0125,
+      "end": 43.1725
+    },
+    {
+      "text": "도",
+      "start": 43.1725,
+      "end": 43.4125
+    },
+    {
+      "text": "자",
+      "start": 43.4125,
+      "end": 43.6525
+    },
+    {
+      "text": "꾸",
+      "start": 43.6525,
+      "end": 43.9725
+    },
+    {
+      "text": "네",
+      "start": 44.1325,
+      "end": 44.2925
+    },
+    {
+      "text": "생",
+      "start": 44.2925,
+      "end": 44.4525
+    },
+    {
+      "text": "각",
+      "start": 44.4525,
+      "end": 44.5325
+    },
+    {
+      "text": "이",
+      "start": 44.5325,
+      "end": 44.6125
+    },
+    {
+      "text": "나",
+      "start": 44.6125,
+      "end": 44.8525
+    },
+    {
+      "text": "잖",
+      "start": 44.8525,
+      "end": 45.0925
+    },
+    {
+      "text": "아",
+      "start": 45.0925,
+      "end": 45.2525
+    },
+    {
+      "text": "oh",
+      "start": 45.3325,
+      "end": 45.4925
+    }
+  ]
+}

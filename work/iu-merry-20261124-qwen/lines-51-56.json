@@ -1,0 +1,727 @@
+{
+  "lines": [
+    51,
+    56
+  ],
+  "crop_start": 193.1625,
+  "crop_end": 207.3725,
+  "language": "Korean",
+  "units": [
+    {
+      "word": 240,
+      "line": 51,
+      "part": 0,
+      "text": "나",
+      "start": 193.2425,
+      "end": 193.6425,
+      "valid": true
+    },
+    {
+      "word": 240,
+      "line": 51,
+      "part": 1,
+      "text": "도",
+      "start": 193.6425,
+      "end": 194.1225,
+      "valid": true
+    },
+    {
+      "word": 241,
+      "line": 51,
+      "part": 0,
+      "text": "믿",
+      "start": 194.1225,
+      "end": 194.3625,
+      "valid": true
+    },
+    {
+      "word": 241,
+      "line": 51,
+      "part": 1,
+      "text": "기",
+      "start": 194.3625,
+      "end": 194.5225,
+      "valid": true
+    },
+    {
+      "word": 241,
+      "line": 51,
+      "part": 2,
+      "text": "지",
+      "start": 194.5225,
+      "end": 194.6825,
+      "valid": true
+    },
+    {
+      "word": 242,
+      "line": 51,
+      "part": 0,
+      "text": "않",
+      "start": 194.6825,
+      "end": 194.9225,
+      "valid": true
+    },
+    {
+      "word": 242,
+      "line": 51,
+      "part": 1,
+      "text": "아",
+      "start": 194.9225,
+      "end": 195.0025,
+      "valid": true
+    },
+    {
+      "word": 243,
+      "line": 52,
+      "part": 0,
+      "text": "지",
+      "start": 195.0025,
+      "end": 195.3225,
+      "valid": true
+    },
+    {
+      "word": 243,
+      "line": 52,
+      "part": 1,
+      "text": "금",
+      "start": 195.3225,
+      "end": 195.5625,
+      "valid": true
+    },
+    {
+      "word": 244,
+      "line": 52,
+      "part": 0,
+      "text": "네",
+      "start": 195.5625,
+      "end": 195.8025,
+      "valid": true
+    },
+    {
+      "word": 244,
+      "line": 52,
+      "part": 1,
+      "text": "가",
+      "start": 195.8025,
+      "end": 195.9625,
+      "valid": true
+    },
+    {
+      "word": 245,
+      "line": 52,
+      "part": 0,
+      "text": "내",
+      "start": 195.9625,
+      "end": 196.2825,
+      "valid": true
+    },
+    {
+      "word": 246,
+      "line": 52,
+      "part": 0,
+      "text": "옆",
+      "start": 196.3625,
+      "end": 196.5225,
+      "valid": true
+    },
+    {
+      "word": 246,
+      "line": 52,
+      "part": 1,
+      "text": "에",
+      "start": 196.6025,
+      "end": 197.0025,
+      "valid": true
+    },
+    {
+      "word": 247,
+      "line": 53,
+      "part": 0,
+      "text": "이",
+      "start": 197.2425,
+      "end": 197.4025,
+      "valid": true
+    },
+    {
+      "word": 247,
+      "line": 53,
+      "part": 1,
+      "text": "렇",
+      "start": 197.4025,
+      "end": 197.6425,
+      "valid": true
+    },
+    {
+      "word": 247,
+      "line": 53,
+      "part": 2,
+      "text": "게",
+      "start": 197.6425,
+      "end": 197.8025,
+      "valid": true
+    },
+    {
+      "word": 248,
+      "line": 53,
+      "part": 0,
+      "text": "손",
+      "start": 197.8025,
+      "end": 198.1225,
+      "valid": true
+    },
+    {
+      "word": 249,
+      "line": 53,
+      "part": 0,
+      "text": "꼭",
+      "start": 198.1225,
+      "end": 198.3625,
+      "valid": true
+    },
+    {
+      "word": 250,
+      "line": 53,
+      "part": 0,
+      "text": "잡",
+      "start": 198.3625,
+      "end": 198.6825,
+      "valid": true
+    },
+    {
+      "word": 250,
+      "line": 53,
+      "part": 1,
+      "text": "은",
+      "start": 198.6825,
+      "end": 198.8425,
+      "valid": true
+    },
+    {
+      "word": 251,
+      "line": 53,
+      "part": 0,
+      "text": "채",
+      "start": 198.8425,
+      "end": 199.2425,
+      "valid": true
+    },
+    {
+      "word": 252,
+      "line": 53,
+      "part": 0,
+      "text": "걷",
+      "start": 199.3225,
+      "end": 199.5625,
+      "valid": true
+    },
+    {
+      "word": 252,
+      "line": 53,
+      "part": 1,
+      "text": "는",
+      "start": 199.5625,
+      "end": 199.8025,
+      "valid": true
+    },
+    {
+      "word": 252,
+      "line": 53,
+      "part": 2,
+      "text": "다",
+      "start": 199.8025,
+      "end": 200.0425,
+      "valid": true
+    },
+    {
+      "word": 252,
+      "line": 53,
+      "part": 3,
+      "text": "는",
+      "start": 200.0425,
+      "end": 200.2025,
+      "valid": true
+    },
+    {
+      "word": 252,
+      "line": 53,
+      "part": 4,
+      "text": "게",
+      "start": 200.2825,
+      "end": 200.7625,
+      "valid": true
+    },
+    {
+      "word": 253,
+      "line": 54,
+      "part": 0,
+      "text": "하",
+      "start": 201.0025,
+      "end": 201.1625,
+      "valid": true
+    },
+    {
+      "word": 253,
+      "line": 54,
+      "part": 1,
+      "text": "얀",
+      "start": 201.1625,
+      "end": 201.6425,
+      "valid": true
+    },
+    {
+      "word": 254,
+      "line": 54,
+      "part": 0,
+      "text": "눈",
+      "start": 201.6425,
+      "end": 201.8825,
+      "valid": true
+    },
+    {
+      "word": 254,
+      "line": 54,
+      "part": 1,
+      "text": "보",
+      "start": 201.8825,
+      "end": 201.9625,
+      "valid": true
+    },
+    {
+      "word": 254,
+      "line": 54,
+      "part": 2,
+      "text": "다",
+      "start": 201.9625,
+      "end": 202.1225,
+      "valid": true
+    },
+    {
+      "word": 255,
+      "line": 54,
+      "part": 0,
+      "text": "더",
+      "start": 202.1225,
+      "end": 202.2825,
+      "valid": true
+    },
+    {
+      "word": 256,
+      "line": 54,
+      "part": 0,
+      "text": "뽀",
+      "start": 202.2825,
+      "end": 202.5225,
+      "valid": true
+    },
+    {
+      "word": 256,
+      "line": 54,
+      "part": 1,
+      "text": "얀",
+      "start": 202.5225,
+      "end": 202.8425,
+      "valid": true
+    },
+    {
+      "word": 257,
+      "line": 55,
+      "part": 0,
+      "text": "네",
+      "start": 202.8425,
+      "end": 202.9225,
+      "valid": true
+    },
+    {
+      "word": 258,
+      "line": 55,
+      "part": 0,
+      "text": "볼",
+      "start": 202.9225,
+      "end": 203.3225,
+      "valid": true
+    },
+    {
+      "word": 258,
+      "line": 55,
+      "part": 1,
+      "text": "에",
+      "start": 203.3225,
+      "end": 203.4025,
+      "valid": true
+    },
+    {
+      "word": 259,
+      "line": 55,
+      "part": 0,
+      "text": "키",
+      "start": 203.4825,
+      "end": 203.6425,
+      "valid": true
+    },
+    {
+      "word": 259,
+      "line": 55,
+      "part": 1,
+      "text": "스",
+      "start": 203.6425,
+      "end": 203.8825,
+      "valid": true
+    },
+    {
+      "word": 259,
+      "line": 55,
+      "part": 2,
+      "text": "해",
+      "start": 203.8825,
+      "end": 203.8825,
+      "valid": false
+    },
+    {
+      "word": 259,
+      "line": 55,
+      "part": 3,
+      "text": "줄",
+      "start": 203.8825,
+      "end": 204.2025,
+      "valid": true
+    },
+    {
+      "word": 259,
+      "line": 55,
+      "part": 4,
+      "text": "게",
+      "start": 204.2025,
+      "end": 204.3625,
+      "valid": true
+    },
+    {
+      "word": 260,
+      "line": 55,
+      "part": 0,
+      "text": "baby",
+      "start": 204.3625,
+      "end": 205.1625,
+      "valid": true
+    },
+    {
+      "word": 261,
+      "line": 56,
+      "part": 0,
+      "text": "빨",
+      "start": 205.1625,
+      "end": 205.3225,
+      "valid": true
+    },
+    {
+      "word": 261,
+      "line": 56,
+      "part": 1,
+      "text": "갛",
+      "start": 205.3225,
+      "end": 205.3225,
+      "valid": false
+    },
+    {
+      "word": 261,
+      "line": 56,
+      "part": 2,
+      "text": "게",
+      "start": 205.5625,
+      "end": 205.8025,
+      "valid": true
+    },
+    {
+      "word": 262,
+      "line": 56,
+      "part": 0,
+      "text": "물",
+      "start": 205.8025,
+      "end": 206.1225,
+      "valid": true
+    },
+    {
+      "word": 262,
+      "line": 56,
+      "part": 1,
+      "text": "들",
+      "start": 206.1225,
+      "end": 206.2025,
+      "valid": true
+    },
+    {
+      "word": 262,
+      "line": 56,
+      "part": 2,
+      "text": "게",
+      "start": 206.2025,
+      "end": 206.2825,
+      "valid": true
+    },
+    {
+      "word": 263,
+      "line": 56,
+      "part": 0,
+      "text": "baby",
+      "start": 206.2825,
+      "end": 206.6825,
+      "valid": true
+    }
+  ],
+  "raw": [
+    {
+      "text": "나",
+      "start": 193.2425,
+      "end": 193.6425
+    },
+    {
+      "text": "도",
+      "start": 193.6425,
+      "end": 194.1225
+    },
+    {
+      "text": "믿",
+      "start": 194.1225,
+      "end": 194.3625
+    },
+    {
+      "text": "기",
+      "start": 194.3625,
+      "end": 194.5225
+    },
+    {
+      "text": "지",
+      "start": 194.5225,
+      "end": 194.6825
+    },
+    {
+      "text": "않",
+      "start": 194.6825,
+      "end": 194.9225
+    },
+    {
+      "text": "아",
+      "start": 194.9225,
+      "end": 195.0025
+    },
+    {
+      "text": "지",
+      "start": 195.0025,
+      "end": 195.3225
+    },
+    {
+      "text": "금",
+      "start": 195.3225,
+      "end": 195.5625
+    },
+    {
+      "text": "네",
+      "start": 195.5625,
+      "end": 195.8025
+    },
+    {
+      "text": "가",
+      "start": 195.8025,
+      "end": 195.9625
+    },
+    {
+      "text": "내",
+      "start": 195.9625,
+      "end": 196.2825
+    },
+    {
+      "text": "옆",
+      "start": 196.3625,
+      "end": 196.5225
+    },
+    {
+      "text": "에",
+      "start": 196.6025,
+      "end": 197.0025
+    },
+    {
+      "text": "이",
+      "start": 197.2425,
+      "end": 197.4025
+    },
+    {
+      "text": "렇",
+      "start": 197.4025,
+      "end": 197.6425
+    },
+    {
+      "text": "게",
+      "start": 197.6425,
+      "end": 197.8025
+    },
+    {
+      "text": "손",
+      "start": 197.8025,
+      "end": 198.1225
+    },
+    {
+      "text": "꼭",
+      "start": 198.1225,
+      "end": 198.3625
+    },
+    {
+      "text": "잡",
+      "start": 198.3625,
+      "end": 198.6825
+    },
+    {
+      "text": "은",
+      "start": 198.6825,
+      "end": 198.8425
+    },
+    {
+      "text": "채",
+      "start": 198.8425,
+      "end": 199.2425
+    },
+    {
+      "text": "걷",
+      "start": 199.3225,
+      "end": 199.5625
+    },
+    {
+      "text": "는",
+      "start": 199.5625,
+      "end": 199.8025
+    },
+    {
+      "text": "다",
+      "start": 199.8025,
+      "end": 200.0425
+    },
+    {
+      "text": "는",
+      "start": 200.0425,
+      "end": 200.2025
+    },
+    {
+      "text": "게",
+      "start": 200.2825,
+      "end": 200.7625
+    },
+    {
+      "text": "하",
+      "start": 201.0025,
+      "end": 201.1625
+    },
+    {
+      "text": "얀",
+      "start": 201.1625,
+      "end": 201.6425
+    },
+    {
+      "text": "눈",
+      "start": 201.6425,
+      "end": 201.8825
+    },
+    {
+      "text": "보",
+      "start": 201.8825,
+      "end": 201.9625
+    },
+    {
+      "text": "다",
+      "start": 201.9625,
+      "end": 202.1225
+    },
+    {
+      "text": "더",
+      "start": 202.1225,
+      "end": 202.2825
+    },
+    {
+      "text": "뽀",
+      "start": 202.2825,
+      "end": 202.5225
+    },
+    {
+      "text": "얀",
+      "start": 202.5225,
+      "end": 202.8425
+    },
+    {
+      "text": "네",
+      "start": 202.8425,
+      "end": 202.9225
+    },
+    {
+      "text": "볼",
+      "start": 202.9225,
+      "end": 203.3225
+    },
+    {
+      "text": "에",
+      "start": 203.3225,
+      "end": 203.4025
+    },
+    {
+      "text": "키",
+      "start": 203.4825,
+      "end": 203.6425
+    },
+    {
+      "text": "스",
+      "start": 203.6425,
+      "end": 203.8825
+    },
+    {
+      "text": "해",
+      "start": 203.8825,
+      "end": 203.8825
+    },
+    {
+      "text": "줄",
+      "start": 203.8825,
+      "end": 204.2025
+    },
+    {
+      "text": "게",
+      "start": 204.2025,
+      "end": 204.3625
+    },
+    {
+      "text": "baby",
+      "start": 204.3625,
+      "end": 205.1625
+    },
+    {
+      "text": "빨",
+      "start": 205.1625,
+      "end": 205.3225
+    },
+    {
+      "text": "갛",
+      "start": 205.3225,
+      "end": 205.3225
+    },
+    {
+      "text": "게",
+      "start": 205.5625,
+      "end": 205.8025
+    },
+    {
+      "text": "물",
+      "start": 205.8025,
+      "end": 206.1225
+    },
+    {
+      "text": "들",
+      "start": 206.1225,
+      "end": 206.2025
+    },
+    {
+      "text": "게",
+      "start": 206.2025,
+      "end": 206.2825
+    },
+    {
+      "text": "baby",
+      "start": 206.2825,
+      "end": 206.6825
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "lines": [
+    13,
+    15
+  ],
+  "crop_start": 45.3725,
+  "crop_end": 51.6725,
+  "language": "Korean",
+  "units": [
+    {
+      "word": 55,
+      "line": 13,
+      "part": 0,
+      "text": "you",
+      "start": 45.5325,
+      "end": 46.0125,
+      "valid": true
+    },
+    {
+      "word": 56,
+      "line": 13,
+      "part": 0,
+      "text": "you",
+      "start": 46.0125,
+      "end": 46.4925,
+      "valid": true
+    },
+    {
+      "word": 57,
+      "line": 13,
+      "part": 0,
+      "text": "i",
+      "start": 46.5725,
+      "end": 46.7325,
+      "valid": true
+    },
+    {
+      "word": 58,
+      "line": 13,
+      "part": 0,
+      "text": "love",
+      "start": 46.7325,
+      "end": 47.0525,
+      "valid": true
+    },
+    {
+      "word": 59,
+      "line": 13,
+      "part": 0,
+      "text": "you",
+      "start": 47.0525,
+      "end": 47.3725,
+      "valid": true
+    },
+    {
+      "word": 60,
+      "line": 13,
+      "part": 0,
+      "text": "and",
+      "start": 47.5325,
+      "end": 47.6925,
+      "valid": true
+    },
+    {
+      "word": 61,
+      "line": 14,
+      "part": 0,
+      "text": "i",
+      "start": 47.6925,
+      "end": 47.8525,
+      "valid": true
+    },
+    {
+      "word": 62,
+      "line": 14,
+      "part": 0,
+      "text": "know",
+      "start": 47.8525,
+      "end": 48.0925,
+      "valid": true
+    },
+    {
+      "word": 63,
+      "line": 14,
+      "part": 0,
+      "text": "you",
+      "start": 48.0925,
+      "end": 48.2525,
+      "valid": true
+    },
+    {
+      "word": 64,
+      "line": 14,
+      "part": 0,
+      "text": "love",
+      "start": 48.2525,
+      "end": 48.5725,
+      "valid": true
+    },
+    {
+      "word": 65,
+      "line": 14,
+      "part": 0,
+      "text": "me",
+      "start": 48.5725,
+      "end": 48.8125,
+      "valid": true
+    },
+    {
+      "word": 66,
+      "line": 14,
+      "part": 0,
+      "text": "too",
+      "start": 48.8125,
+      "end": 49.0525,
+      "valid": true
+    },
+    {
+      "word": 67,
+      "line": 15,
+      "part": 0,
+      "text": "네",
+      "start": 49.0525,
+      "end": 49.2125,
+      "valid": true
+    },
+    {
+      "word": 67,
+      "line": 15,
+      "part": 1,
+      "text": "가",
+      "start": 49.2125,
+      "end": 49.2925,
+      "valid": true
+    },
+    {
+      "word": 68,
+      "line": 15,
+      "part": 0,
+      "text": "내",
+      "start": 49.2925,
+      "end": 49.3725,
+      "valid": true
+    },
+    {
+      "word": 68,
+      "line": 15,
+      "part": 1,
+      "text": "게",
+      "start": 49.3725,
+      "end": 49.5325,
+      "valid": true
+    },
+    {
+      "word": 69,
+      "line": 15,
+      "part": 0,
+      "text": "불",
+      "start": 49.5325,
+      "end": 49.8525,
+      "valid": true
+    },
+    {
+      "word": 69,
+      "line": 15,
+      "part": 1,
+      "text": "러",
+      "start": 49.8525,
+      "end": 50.0125,
+      "valid": true
+    },
+    {
+      "word": 70,
+      "line": 15,
+      "part": 0,
+      "text": "준",
+      "start": 50.0125,
+      "end": 50.2525,
+      "valid": true
+    },
+    {
+      "word": 71,
+      "line": 15,
+      "part": 0,
+      "text": "you're",
+      "start": 50.2525,
+      "end": 50.6525,
+      "valid": true
+    },
+    {
+      "word": 72,
+      "line": 15,
+      "part": 0,
+      "text": "my",
+      "start": 50.6525,
+      "end": 51.1325,
+      "valid": true
+    },
+    {
+      "word": 73,
+      "line": 15,
+      "part": 0,
+      "text": "boo",
+      "start": 51.2125,
+      "end": 51.2925,
+      "valid": true
+    }
+  ],
+  "raw": [
+    {
+      "text": "you",
+      "start": 45.5325,
+      "end": 46.0125
+    },
+    {
+      "text": "you",
+      "start": 46.0125,
+      "end": 46.4925
+    },
+    {
+      "text": "i",
+      "start": 46.5725,
+      "end": 46.7325
+    },
+    {
+      "text": "love",
+      "start": 46.7325,
+      "end": 47.0525
+    },
+    {
+      "text": "you",
+      "start": 47.0525,
+      "end": 47.3725
+    },
+    {
+      "text": "and",
+      "start": 47.5325,
+      "end": 47.6925
+    },
+    {
+      "text": "i",
+      "start": 47.6925,
+      "end": 47.8525
+    },
+    {
+      "text": "know",
+      "start": 47.8525,
+      "end": 48.0925
+    },
+    {
+      "text": "you",
+      "start": 48.0925,
+      "end": 48.2525
+    },
+    {
+      "text": "love",
+      "start": 48.2525,
+      "end": 48.5725
+    },
+    {
+      "text": "me",
+      "start": 48.5725,
+      "end": 48.8125
+    },
+    {
+      "text": "too",
+      "start": 48.8125,
+      "end": 49.0525
+    },
+    {
+      "text": "네",
+      "start": 49.0525,
+      "end": 49.2125
+    },
+    {
+      "text": "가",
+      "start": 49.2125,
+      "end": 49.2925
+    },
+    {
+      "text": "내",
+      "start": 49.2925,
+      "end": 49.3725
+    },
+    {
+      "text": "게",
+      "start": 49.3725,
+      "end": 49.5325
+    },
+    {
+      "text": "불",
+      "start": 49.5325,
+      "end": 49.8525
+    },
+    {
+      "text": "러",
+      "start": 49.8525,
+      "end": 50.0125
+    },
+    {
+      "text": "준",
+      "start": 50.0125,
+      "end": 50.2525
+    },
+    {
+      "text": "you're",
+      "start": 50.2525,
+      "end": 50.6525
+    },
+    {
+      "text": "my",
+      "start": 50.6525,
+      "end": 51.1325
+    },
+    {
+      "text": "boo",
+      "start": 51.2125,
+      "end": 51.2925
+    }
+  ]
+}

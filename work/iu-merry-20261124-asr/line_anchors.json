@@ -1,0 +1,691 @@
+{
+  "unit": "seconds from WAV sample 0",
+  "interpretation": "Independent lyric/content/section cues. Word intervals from Whisper cross-attention may include preceding silence or end near the start of a sustained note and are not exact note boundaries. Excerpts can be internal words of each line.",
+  "evidence": [
+    {
+      "line": 1,
+      "txt": "하얀 눈이 내려올 때면",
+      "source": "whisper.json",
+      "excerpt": "하얀",
+      "asr_interval_s": [
+        0.0,
+        1.84
+      ]
+    },
+    {
+      "line": 2,
+      "txt": "온 세상이 물들을 때면",
+      "source": "whisper.json",
+      "excerpt": "온",
+      "asr_interval_s": [
+        4.56,
+        5.76
+      ]
+    },
+    {
+      "line": 3,
+      "txt": "눈꽃이 피어나 또 빛이 나",
+      "source": "whisper.json",
+      "excerpt": "눈꽃이",
+      "asr_interval_s": [
+        10.06,
+        11.08
+      ]
+    },
+    {
+      "line": 4,
+      "txt": "눈이 부신 너처럼",
+      "source": "whisper.json",
+      "excerpt": "눈이",
+      "asr_interval_s": [
+        14.32,
+        15.44
+      ]
+    },
+    {
+      "line": 5,
+      "txt": "Yeah girl, you should know that",
+      "source": "whisper.json",
+      "excerpt": "girl",
+      "asr_interval_s": [
+        23.76,
+        24.42
+      ]
+    },
+    {
+      "line": 6,
+      "txt": "That my heartbeats like",
+      "source": "whisper-section.json@29.2",
+      "excerpt": "heart",
+      "asr_interval_s": [
+        29.54,
+        29.72
+      ]
+    },
+    {
+      "line": 7,
+      "txt": "Huh huh huh huh",
+      "source": "WAV_10MS_RMS",
+      "active_windows_s": [
+        [
+          31.31,
+          31.43
+        ],
+        [
+          31.78,
+          31.9
+        ],
+        [
+          33.18,
+          33.3
+        ],
+        [
+          33.66,
+          33.77
+        ]
+      ],
+      "notes_in_windows": 0,
+      "lexical_recognition": "UNKNOWN"
+    },
+    {
+      "line": 8,
+      "txt": "From the bottom of my heart",
+      "source": "whisper-section.json@29.2",
+      "excerpt": "bottom",
+      "asr_interval_s": [
+        35.0,
+        35.28
+      ]
+    },
+    {
+      "line": 9,
+      "txt": "I thank God I found you",
+      "source": "whisper-section.json@29.2",
+      "excerpt": "found",
+      "asr_interval_s": [
+        37.02,
+        37.34
+      ]
+    },
+    {
+      "line": 10,
+      "txt": "쿵쿵 가슴이",
+      "source": "whisper.json",
+      "excerpt": "쿵쿵",
+      "asr_interval_s": [
+        38.0,
+        38.7
+      ]
+    },
+    {
+      "line": 11,
+      "txt": "왜 이렇게 가쁘니 yeah",
+      "source": "whisper.json",
+      "excerpt": "이렇게",
+      "asr_interval_s": [
+        40.0,
+        40.52
+      ]
+    },
+    {
+      "line": 12,
+      "txt": "꾹꾹 참아도 자꾸 네 생각이 나잖아 oh",
+      "source": "whisper.json",
+      "excerpt": "참아도",
+      "asr_interval_s": [
+        42.46,
+        43.2
+      ]
+    },
+    {
+      "line": 13,
+      "txt": "You you I love you and",
+      "source": "whisper.json",
+      "excerpt": "love",
+      "asr_interval_s": [
+        46.6,
+        46.86
+      ]
+    },
+    {
+      "line": 14,
+      "txt": "I know you love me, too",
+      "source": "whisper.json",
+      "excerpt": "know",
+      "asr_interval_s": [
+        47.72,
+        47.96
+      ]
+    },
+    {
+      "line": 15,
+      "txt": "네가 내게 불러 준 you're my boo",
+      "source": "whisper.json",
+      "excerpt": "네가",
+      "asr_interval_s": [
+        49.04,
+        49.16
+      ]
+    },
+    {
+      "line": 16,
+      "txt": "You 아직 꿈만 같아",
+      "source": "whisper.json",
+      "excerpt": "아직",
+      "asr_interval_s": [
+        52.98,
+        54.26
+      ]
+    },
+    {
+      "line": 17,
+      "txt": "And you 마치 선물 같아",
+      "source": "whisper.json",
+      "excerpt": "선물",
+      "asr_interval_s": [
+        58.16,
+        58.72
+      ]
+    },
+    {
+      "line": 18,
+      "txt": "For you 네 품에 안겨도",
+      "source": "whisper.json",
+      "excerpt": "품에",
+      "asr_interval_s": [
+        61.74,
+        62.44
+      ]
+    },
+    {
+      "line": 19,
+      "txt": "늘 불안불안 해 꿈처럼 깰까봐",
+      "source": "whisper.json",
+      "excerpt": "불안불안해",
+      "asr_interval_s": [
+        64.1,
+        65.36
+      ]
+    },
+    {
+      "line": 20,
+      "txt": "You 꼭 안아 줘야만 해",
+      "source": "whisper.json",
+      "excerpt": "꼭",
+      "asr_interval_s": [
+        68.96,
+        69.26
+      ]
+    },
+    {
+      "line": 21,
+      "txt": "And you 아껴 줘야만 해",
+      "source": "whisper.json",
+      "excerpt": "아껴줘야만",
+      "asr_interval_s": [
+        72.7,
+        74.3
+      ]
+    },
+    {
+      "line": 22,
+      "txt": "For you 큰 맘 먹고",
+      "source": "whisper.json",
+      "excerpt": "맘",
+      "asr_interval_s": [
+        76.72,
+        77.12
+      ]
+    },
+    {
+      "line": 23,
+      "txt": "네꺼 되준 걸 하늘에게 감사해",
+      "source": "whisper.json",
+      "excerpt": "하늘에게",
+      "asr_interval_s": [
+        78.94,
+        79.98
+      ]
+    },
+    {
+      "line": 24,
+      "txt": "하얀 눈이 내려올 때면",
+      "source": "whisper.json",
+      "excerpt": "하얀",
+      "asr_interval_s": [
+        81.8,
+        82.48
+      ]
+    },
+    {
+      "line": 25,
+      "txt": "온 세상이 물들을 때면",
+      "source": "whisper.json",
+      "excerpt": "세상이",
+      "asr_interval_s": [
+        85.88,
+        86.7
+      ]
+    },
+    {
+      "line": 26,
+      "txt": "눈꽃이 피어나 또 빛이 나",
+      "source": "whisper.json",
+      "excerpt": "피어나",
+      "asr_interval_s": [
+        90.42,
+        91.32
+      ]
+    },
+    {
+      "line": 27,
+      "txt": "눈이 부신 너처럼",
+      "source": "whisper.json",
+      "excerpt": "부신",
+      "asr_interval_s": [
+        93.94,
+        94.84
+      ]
+    },
+    {
+      "line": 28,
+      "txt": "사랑할 수 밖에 없어서",
+      "source": "whisper.json",
+      "excerpt": "사랑할",
+      "asr_interval_s": [
+        96.8,
+        97.66
+      ]
+    },
+    {
+      "line": 29,
+      "txt": "사랑한 네 손 잡고서",
+      "source": "whisper.json",
+      "excerpt": "사랑한",
+      "asr_interval_s": [
+        100.06,
+        101.72
+      ]
+    },
+    {
+      "line": 30,
+      "txt": "첫 눈 위를 걸어 발자국을 새겨",
+      "source": "whisper.json",
+      "excerpt": "위를",
+      "asr_interval_s": [
+        105.12,
+        105.9
+      ]
+    },
+    {
+      "line": 31,
+      "txt": "이 길 끝까지 걸어 갈거야 with you",
+      "source": "whisper.json",
+      "excerpt": "끝까지",
+      "asr_interval_s": [
+        108.96,
+        109.88
+      ]
+    },
+    {
+      "line": 32,
+      "txt": "You 혹시 알고 있니",
+      "source": "whisper.json",
+      "excerpt": "혹시",
+      "asr_interval_s": [
+        117.76,
+        118.12
+      ]
+    },
+    {
+      "line": 33,
+      "txt": "And you 느낄 수가 있니",
+      "source": "whisper.json",
+      "excerpt": "느낄",
+      "asr_interval_s": [
+        121.44,
+        122.04
+      ]
+    },
+    {
+      "line": 34,
+      "txt": "For you 늘 자랑하고픈",
+      "source": "whisper.json",
+      "excerpt": "늘",
+      "asr_interval_s": [
+        125.24,
+        125.52
+      ]
+    },
+    {
+      "line": 35,
+      "txt": "네 여자친구가 되고만 싶은 걸",
+      "source": "whisper.json",
+      "excerpt": "여자친구가",
+      "asr_interval_s": [
+        127.86,
+        128.88
+      ]
+    },
+    {
+      "line": 36,
+      "txt": "You 전부 다 주고 싶어",
+      "source": "whisper.json",
+      "excerpt": "전부",
+      "asr_interval_s": [
+        132.68,
+        133.26
+      ]
+    },
+    {
+      "line": 37,
+      "txt": "And you 잘 해주고 싶어",
+      "source": "whisper.json",
+      "excerpt": "잘해주고",
+      "asr_interval_s": [
+        135.16,
+        137.62
+      ]
+    },
+    {
+      "line": 38,
+      "txt": "For you 다음 그 다음 해",
+      "source": "whisper.json",
+      "excerpt": "다음",
+      "asr_interval_s": [
+        140.18,
+        140.64
+      ]
+    },
+    {
+      "line": 39,
+      "txt": "겨울도 너의 곁에 있을게",
+      "source": "whisper.json",
+      "excerpt": "겨울도",
+      "asr_interval_s": [
+        142.0,
+        142.64
+      ]
+    },
+    {
+      "line": 40,
+      "txt": "하얀 눈이 내려올 때면",
+      "source": "whisper.json",
+      "excerpt": "하얀",
+      "asr_interval_s": [
+        145.54,
+        146.2
+      ]
+    },
+    {
+      "line": 41,
+      "txt": "온 세상이 물들을 때면",
+      "source": "whisper.json",
+      "excerpt": "세상이",
+      "asr_interval_s": [
+        149.58,
+        150.44
+      ]
+    },
+    {
+      "line": 42,
+      "txt": "눈꽃이 피어나 또 빛이 나",
+      "source": "whisper.json",
+      "excerpt": "피어나",
+      "asr_interval_s": [
+        154.14,
+        155.1
+      ]
+    },
+    {
+      "line": 43,
+      "txt": "눈이 부신 너처럼",
+      "source": "whisper.json",
+      "excerpt": "부신",
+      "asr_interval_s": [
+        157.66,
+        158.58
+      ]
+    },
+    {
+      "line": 44,
+      "txt": "사랑할 수 밖에 없어서",
+      "source": "whisper.json",
+      "excerpt": "사랑할",
+      "asr_interval_s": [
+        160.5,
+        161.4
+      ]
+    },
+    {
+      "line": 45,
+      "txt": "사랑한 네 손 잡고서",
+      "source": "whisper.json",
+      "excerpt": "사랑한",
+      "asr_interval_s": [
+        164.64,
+        165.42
+      ]
+    },
+    {
+      "line": 46,
+      "txt": "첫 눈 위를 걸어 발자국을 새겨",
+      "source": "whisper.json",
+      "excerpt": "위를",
+      "asr_interval_s": [
+        168.86,
+        169.6
+      ]
+    },
+    {
+      "line": 47,
+      "txt": "이 길 끝까지 걸어 갈거야 with you",
+      "source": "whisper-section.json@170",
+      "excerpt": "끝까지",
+      "asr_interval_s": [
+        172.68,
+        173.6
+      ]
+    },
+    {
+      "line": 48,
+      "txt": "매일 매일 너 때문에 행복해 (행복해)",
+      "source": "whisper-section.json@170",
+      "excerpt": "매일",
+      "asr_interval_s": [
+        177.22,
+        177.56
+      ]
+    },
+    {
+      "line": 49,
+      "txt": "다른 누구 아닌 나를",
+      "source": "whisper-section.json@170",
+      "excerpt": "다른",
+      "asr_interval_s": [
+        182.9,
+        183.82
+      ]
+    },
+    {
+      "line": 50,
+      "txt": "모두 가질 너만이 my love",
+      "source": "whisper-section.json@170",
+      "excerpt": "모두",
+      "asr_interval_s": [
+        185.8,
+        186.16
+      ]
+    },
+    {
+      "line": 51,
+      "txt": "나도 믿기지 않아",
+      "source": "whisper-section.json@192",
+      "excerpt": "믿기지",
+      "asr_interval_s": [
+        193.56,
+        194.56
+      ]
+    },
+    {
+      "line": 52,
+      "txt": "지금 네가 내 옆에",
+      "source": "whisper-section.json@192",
+      "excerpt": "지금",
+      "asr_interval_s": [
+        194.86,
+        195.32
+      ]
+    },
+    {
+      "line": 53,
+      "txt": "이렇게 손 꼭 잡은 채 걷는다는게",
+      "source": "whisper-section.json@192",
+      "excerpt": "이렇게",
+      "asr_interval_s": [
+        196.96,
+        197.46
+      ]
+    },
+    {
+      "line": 54,
+      "txt": "하얀 눈보다 더 뽀얀",
+      "source": "whisper-section.json@192",
+      "excerpt": "하얀",
+      "asr_interval_s": [
+        200.66,
+        201.34
+      ]
+    },
+    {
+      "line": 55,
+      "txt": "네 볼에 키스해줄게 baby",
+      "source": "whisper-section.json@192",
+      "excerpt": "볼에",
+      "asr_interval_s": [
+        202.9,
+        203.34
+      ]
+    },
+    {
+      "line": 56,
+      "txt": "빨갛게 물들게 baby",
+      "source": "whisper-section.json@192",
+      "excerpt": "빨갛게",
+      "asr_interval_s": [
+        204.94,
+        205.7
+      ]
+    },
+    {
+      "line": 57,
+      "txt": "다가오는 크리스마스에는",
+      "source": "whisper.json",
+      "excerpt": "다가오는",
+      "asr_interval_s": [
+        207.36,
+        208.52
+      ]
+    },
+    {
+      "line": 58,
+      "txt": "기다리는 그 날만큼은",
+      "source": "whisper.json",
+      "excerpt": "기다리는",
+      "asr_interval_s": [
+        210.72,
+        212.22
+      ]
+    },
+    {
+      "line": 59,
+      "txt": "네 곁에 있을래",
+      "source": "whisper.json",
+      "excerpt": "곁에",
+      "asr_interval_s": [
+        215.5,
+        215.96
+      ]
+    },
+    {
+      "line": 60,
+      "txt": "하루 종일 미리 미리 약속해",
+      "source": "whisper.json",
+      "excerpt": "하루",
+      "asr_interval_s": [
+        217.18,
+        217.7
+      ]
+    },
+    {
+      "line": 61,
+      "txt": "사랑할 수 밖에 없어서",
+      "source": "whisper.json",
+      "excerpt": "사랑할",
+      "asr_interval_s": [
+        222.42,
+        223.26
+      ]
+    },
+    {
+      "line": 62,
+      "txt": "사랑한 네 손 잡고서",
+      "source": "whisper.json",
+      "excerpt": "사랑한",
+      "asr_interval_s": [
+        225.76,
+        227.3
+      ]
+    },
+    {
+      "line": 63,
+      "txt": "첫 눈 위를 걸어 발자국을 새겨",
+      "source": "whisper.json",
+      "excerpt": "위를",
+      "asr_interval_s": [
+        230.72,
+        231.46
+      ]
+    },
+    {
+      "line": 64,
+      "txt": "이 길 끝까지 걸어 갈거야 with you",
+      "source": "whisper.json",
+      "excerpt": "끝까지",
+      "asr_interval_s": [
+        234.56,
+        235.36
+      ]
+    },
+    {
+      "line": 65,
+      "txt": "Girl you know",
+      "source": "whisper-section.json@237.8",
+      "excerpt": "Girl,",
+      "asr_interval_s": [
+        239.52,
+        240.06
+      ]
+    },
+    {
+      "line": 66,
+      "txt": "I can't even think without you in my life",
+      "source": "whisper-section.json@237.8",
+      "excerpt": "even",
+      "asr_interval_s": [
+        242.84,
+        242.98
+      ]
+    },
+    {
+      "line": 67,
+      "txt": "Yeah yeah I know that you know that's my baby",
+      "source": "whisper-section.json@237.8",
+      "excerpt": "Yeah...",
+      "asr_interval_s": [
+        247.04,
+        247.8
+      ]
+    }
+  ]
+}

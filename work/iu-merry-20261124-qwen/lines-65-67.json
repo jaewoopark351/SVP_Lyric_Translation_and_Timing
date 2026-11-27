@@ -1,0 +1,321 @@
+{
+  "lines": [
+    65,
+    67
+  ],
+  "crop_start": 239.6525,
+  "crop_end": 255.0,
+  "language": "English",
+  "units": [
+    {
+      "word": 298,
+      "line": 65,
+      "part": 0,
+      "text": "girl",
+      "start": 239.8125,
+      "end": 240.0525,
+      "valid": true
+    },
+    {
+      "word": 299,
+      "line": 65,
+      "part": 0,
+      "text": "you",
+      "start": 240.0525,
+      "end": 240.1325,
+      "valid": true
+    },
+    {
+      "word": 300,
+      "line": 65,
+      "part": 0,
+      "text": "know",
+      "start": 240.1325,
+      "end": 240.6125,
+      "valid": true
+    },
+    {
+      "word": 301,
+      "line": 66,
+      "part": 0,
+      "text": "i",
+      "start": 242.5325,
+      "end": 242.6125,
+      "valid": true
+    },
+    {
+      "word": 302,
+      "line": 66,
+      "part": 0,
+      "text": "can't",
+      "start": 242.6125,
+      "end": 242.8525,
+      "valid": true
+    },
+    {
+      "word": 303,
+      "line": 66,
+      "part": 0,
+      "text": "even",
+      "start": 242.8525,
+      "end": 243.0925,
+      "valid": true
+    },
+    {
+      "word": 304,
+      "line": 66,
+      "part": 0,
+      "text": "think",
+      "start": 243.0925,
+      "end": 243.3325,
+      "valid": true
+    },
+    {
+      "word": 305,
+      "line": 66,
+      "part": 0,
+      "text": "without",
+      "start": 243.3325,
+      "end": 243.8125,
+      "valid": true
+    },
+    {
+      "word": 306,
+      "line": 66,
+      "part": 0,
+      "text": "you",
+      "start": 243.8125,
+      "end": 243.8925,
+      "valid": true
+    },
+    {
+      "word": 307,
+      "line": 66,
+      "part": 0,
+      "text": "in",
+      "start": 243.8925,
+      "end": 243.9725,
+      "valid": true
+    },
+    {
+      "word": 308,
+      "line": 66,
+      "part": 0,
+      "text": "my",
+      "start": 243.9725,
+      "end": 244.0525,
+      "valid": true
+    },
+    {
+      "word": 309,
+      "line": 66,
+      "part": 0,
+      "text": "life",
+      "start": 244.0525,
+      "end": 244.5325,
+      "valid": true
+    },
+    {
+      "word": 310,
+      "line": 67,
+      "part": 0,
+      "text": "yeah",
+      "start": 247.4125,
+      "end": 247.8125,
+      "valid": true
+    },
+    {
+      "word": 311,
+      "line": 67,
+      "part": 0,
+      "text": "yeah",
+      "start": 249.2525,
+      "end": 249.5725,
+      "valid": true
+    },
+    {
+      "word": 312,
+      "line": 67,
+      "part": 0,
+      "text": "i",
+      "start": 249.5725,
+      "end": 249.5725,
+      "valid": false
+    },
+    {
+      "word": 313,
+      "line": 67,
+      "part": 0,
+      "text": "know",
+      "start": 249.5725,
+      "end": 249.7325,
+      "valid": true
+    },
+    {
+      "word": 314,
+      "line": 67,
+      "part": 0,
+      "text": "that",
+      "start": 249.7325,
+      "end": 249.9725,
+      "valid": true
+    },
+    {
+      "word": 315,
+      "line": 67,
+      "part": 0,
+      "text": "you",
+      "start": 249.9725,
+      "end": 250.0525,
+      "valid": true
+    },
+    {
+      "word": 316,
+      "line": 67,
+      "part": 0,
+      "text": "know",
+      "start": 250.0525,
+      "end": 250.3725,
+      "valid": true
+    },
+    {
+      "word": 317,
+      "line": 67,
+      "part": 0,
+      "text": "that's",
+      "start": 252.7725,
+      "end": 253.0125,
+      "valid": true
+    },
+    {
+      "word": 318,
+      "line": 67,
+      "part": 0,
+      "text": "my",
+      "start": 253.0125,
+      "end": 253.0925,
+      "valid": true
+    },
+    {
+      "word": 319,
+      "line": 67,
+      "part": 0,
+      "text": "baby",
+      "start": 253.0925,
+      "end": 253.5725,
+      "valid": true
+    }
+  ],
+  "raw": [
+    {
+      "text": "girl",
+      "start": 239.8125,
+      "end": 240.0525
+    },
+    {
+      "text": "you",
+      "start": 240.0525,
+      "end": 240.1325
+    },
+    {
+      "text": "know",
+      "start": 240.1325,
+      "end": 240.6125
+    },
+    {
+      "text": "i",
+      "start": 242.5325,
+      "end": 242.6125
+    },
+    {
+      "text": "can't",
+      "start": 242.6125,
+      "end": 242.8525
+    },
+    {
+      "text": "even",
+      "start": 242.8525,
+      "end": 243.0925
+    },
+    {
+      "text": "think",
+      "start": 243.0925,
+      "end": 243.3325
+    },
+    {
+      "text": "without",
+      "start": 243.3325,
+      "end": 243.8125
+    },
+    {
+      "text": "you",
+      "start": 243.8125,
+      "end": 243.8925
+    },
+    {
+      "text": "in",
+      "start": 243.8925,
+      "end": 243.9725
+    },
+    {
+      "text": "my",
+      "start": 243.9725,
+      "end": 244.0525
+    },
+    {
+      "text": "life",
+      "start": 244.0525,
+      "end": 244.5325
+    },
+    {
+      "text": "yeah",
+      "start": 247.4125,
+      "end": 247.8125
+    },
+    {
+      "text": "yeah",
+      "start": 249.2525,
+      "end": 249.5725
+    },
+    {
+      "text": "i",
+      "start": 249.5725,
+      "end": 249.5725
+    },
+    {
+      "text": "know",
+      "start": 249.5725,
+      "end": 249.7325
+    },
+    {
+      "text": "that",
+      "start": 249.7325,
+      "end": 249.9725
+    },
+    {
+      "text": "you",
+      "start": 249.9725,
+      "end": 250.0525
+    },
+    {
+      "text": "know",
+      "start": 250.0525,
+      "end": 250.3725
+    },
+    {
+      "text": "that's",
+      "start": 252.7725,
+      "end": 253.0125
+    },
+    {
+      "text": "my",
+      "start": 253.0125,
+      "end": 253.0925
+    },
+    {
+      "text": "baby",
+      "start": 253.0925,
+      "end": 253.5725
+    }
+  ]
+}

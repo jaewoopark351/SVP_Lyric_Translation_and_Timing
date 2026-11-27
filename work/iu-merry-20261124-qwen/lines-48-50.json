@@ -1,0 +1,447 @@
+{
+  "lines": [
+    48,
+    50
+  ],
+  "crop_start": 176.78,
+  "crop_end": 193.5225,
+  "language": "Korean",
+  "units": [
+    {
+      "word": 225,
+      "line": 48,
+      "part": 0,
+      "text": "매",
+      "start": 176.78,
+      "end": 176.78,
+      "valid": false
+    },
+    {
+      "word": 225,
+      "line": 48,
+      "part": 1,
+      "text": "일",
+      "start": 176.78,
+      "end": 176.78,
+      "valid": false
+    },
+    {
+      "word": 226,
+      "line": 48,
+      "part": 0,
+      "text": "매",
+      "start": 176.78,
+      "end": 176.78,
+      "valid": false
+    },
+    {
+      "word": 226,
+      "line": 48,
+      "part": 1,
+      "text": "일",
+      "start": 179.48,
+      "end": 182.18,
+      "valid": true
+    },
+    {
+      "word": 227,
+      "line": 48,
+      "part": 0,
+      "text": "너",
+      "start": 184.88,
+      "end": 187.58,
+      "valid": true
+    },
+    {
+      "word": 228,
+      "line": 48,
+      "part": 0,
+      "text": "때",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 228,
+      "line": 48,
+      "part": 1,
+      "text": "문",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 228,
+      "line": 48,
+      "part": 2,
+      "text": "에",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 229,
+      "line": 48,
+      "part": 0,
+      "text": "행",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 229,
+      "line": 48,
+      "part": 1,
+      "text": "복",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 229,
+      "line": 48,
+      "part": 2,
+      "text": "해",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 230,
+      "line": 48,
+      "part": 0,
+      "text": "행",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 230,
+      "line": 48,
+      "part": 1,
+      "text": "복",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 230,
+      "line": 48,
+      "part": 2,
+      "text": "해",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 231,
+      "line": 49,
+      "part": 0,
+      "text": "다",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 231,
+      "line": 49,
+      "part": 1,
+      "text": "른",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 232,
+      "line": 49,
+      "part": 0,
+      "text": "누",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 232,
+      "line": 49,
+      "part": 1,
+      "text": "구",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 233,
+      "line": 49,
+      "part": 0,
+      "text": "아",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 233,
+      "line": 49,
+      "part": 1,
+      "text": "닌",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 234,
+      "line": 49,
+      "part": 0,
+      "text": "나",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 234,
+      "line": 49,
+      "part": 1,
+      "text": "를",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 235,
+      "line": 50,
+      "part": 0,
+      "text": "모",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 235,
+      "line": 50,
+      "part": 1,
+      "text": "두",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 236,
+      "line": 50,
+      "part": 0,
+      "text": "가",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 236,
+      "line": 50,
+      "part": 1,
+      "text": "질",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 237,
+      "line": 50,
+      "part": 0,
+      "text": "너",
+      "start": 187.58,
+      "end": 187.58,
+      "valid": false
+    },
+    {
+      "word": 237,
+      "line": 50,
+      "part": 1,
+      "text": "만",
+      "start": 187.58,
+      "end": 187.82,
+      "valid": true
+    },
+    {
+      "word": 237,
+      "line": 50,
+      "part": 2,
+      "text": "이",
+      "start": 187.9,
+      "end": 189.02,
+      "valid": true
+    },
+    {
+      "word": 238,
+      "line": 50,
+      "part": 0,
+      "text": "my",
+      "start": 193.26,
+      "end": 193.26,
+      "valid": false
+    },
+    {
+      "word": 239,
+      "line": 50,
+      "part": 0,
+      "text": "love",
+      "start": 193.26,
+      "end": 193.26,
+      "valid": false
+    }
+  ],
+  "raw": [
+    {
+      "text": "매",
+      "start": 176.78,
+      "end": 176.78
+    },
+    {
+      "text": "일",
+      "start": 176.78,
+      "end": 176.78
+    },
+    {
+      "text": "매",
+      "start": 176.78,
+      "end": 176.78
+    },
+    {
+      "text": "일",
+      "start": 179.48,
+      "end": 182.18
+    },
+    {
+      "text": "너",
+      "start": 184.88,
+      "end": 187.58
+    },
+    {
+      "text": "때",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "문",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "에",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "행",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "복",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "해",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "행",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "복",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "해",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "다",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "른",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "누",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "구",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "아",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "닌",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "나",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "를",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "모",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "두",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "가",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "질",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "너",
+      "start": 187.58,
+      "end": 187.58
+    },
+    {
+      "text": "만",
+      "start": 187.58,
+      "end": 187.82
+    },
+    {
+      "text": "이",
+      "start": 187.9,
+      "end": 189.02
+    },
+    {
+      "text": "my",
+      "start": 193.26,
+      "end": 193.26
+    },
+    {
+      "text": "love",
+      "start": 193.26,
+      "end": 193.26
+    }
+  ]
+}
