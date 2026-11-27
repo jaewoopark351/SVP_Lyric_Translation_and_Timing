@@ -1,0 +1,321 @@
+{
+  "description": "Immutable excerpt of the supplied Buzz score and failed whole-TXT MMS observations; proves score/evidence contradictions, not heard phonetic truth.",
+  "source_context": "work/gradio/1790a62b-7fcf-40e6-9a27-9ad49c9e5d9c/draft/review-context.json",
+  "source_context_sha256": "ba4bb976a1c740132a12399ef2d6af1087f3c5ca86da5f1288e77170c773c013",
+  "input_hashes": [
+    "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+    "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+    "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+  ],
+  "cases": [
+    {
+      "name": "internal_syllable_outside_owned_note",
+      "notes": [
+        {
+          "start_s": 197.87999999929139,
+          "end_s": 200.04999999929137,
+          "original_note_index": 379,
+          "pitch": 59,
+          "lyrics": "la"
+        }
+      ],
+      "alignment": {
+        "syllables": [
+          {
+            "word": 92,
+            "line": 31,
+            "column": 1,
+            "source": "끝이",
+            "part": 0,
+            "spelling": "끝",
+            "onset": 195.9775,
+            "end": 201.9175,
+            "p": 0.306164,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "끝",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 195.9775,
+            "word_end": 203.0975
+          },
+          {
+            "word": 92,
+            "line": 31,
+            "column": 1,
+            "source": "끝이",
+            "part": 1,
+            "spelling": "이",
+            "onset": 203.0775,
+            "end": 203.0975,
+            "p": 0.998806,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "이",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 195.9775,
+            "word_end": 203.0975
+          }
+        ],
+        "assignments": {
+          "0": [
+            1
+          ]
+        },
+        "continuations": {},
+        "note_actions": {
+          "0": {
+            "action": "TEXT_FRAGMENT",
+            "review_status": "NEEDS_REVIEW"
+          }
+        }
+      },
+      "expected_code": "SYLLABLE_OUTSIDE_NOTE",
+      "expected_gap_s": 3.0275
+    },
+    {
+      "name": "unplaced_heads_in_instrumental_rest",
+      "notes": [
+        {
+          "start_s": 155.22499999929138,
+          "end_s": 156.6599999992914,
+          "original_note_index": 359,
+          "pitch": 65,
+          "lyrics": "la"
+        },
+        {
+          "start_s": 189.50999999929138,
+          "end_s": 190.00999999929138,
+          "original_note_index": 360,
+          "pitch": 54,
+          "lyrics": "la"
+        }
+      ],
+      "alignment": {
+        "syllables": [
+          {
+            "word": 84,
+            "line": 28,
+            "column": 9,
+            "source": "테니",
+            "part": 0,
+            "spelling": "테",
+            "onset": 178.73749999999998,
+            "end": 178.8575,
+            "p": 0.163098,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "테",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 178.73749999999998,
+            "word_end": 179.27749999999997
+          },
+          {
+            "word": 84,
+            "line": 28,
+            "column": 9,
+            "source": "테니",
+            "part": 1,
+            "spelling": "니",
+            "onset": 178.9775,
+            "end": 179.27749999999997,
+            "p": 0.218246,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "니",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 178.73749999999998,
+            "word_end": 179.27749999999997
+          },
+          {
+            "word": 85,
+            "line": 29,
+            "column": 1,
+            "source": "누군가",
+            "part": 0,
+            "spelling": "누",
+            "onset": 179.4175,
+            "end": 179.5375,
+            "p": 0.044166,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "누",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 179.4175,
+            "word_end": 180.05749999999998
+          },
+          {
+            "word": 85,
+            "line": 29,
+            "column": 1,
+            "source": "누군가",
+            "part": 1,
+            "spelling": "군",
+            "onset": 179.73749999999998,
+            "end": 179.9775,
+            "p": 0.200488,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "군",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 179.4175,
+            "word_end": 180.05749999999998
+          },
+          {
+            "word": 85,
+            "line": 29,
+            "column": 1,
+            "source": "누군가",
+            "part": 2,
+            "spelling": "가",
+            "onset": 179.9775,
+            "end": 180.05749999999998,
+            "p": 0.098707,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "가",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 179.4175,
+            "word_end": 180.05749999999998
+          },
+          {
+            "word": 86,
+            "line": 29,
+            "column": 5,
+            "source": "앞서",
+            "part": 0,
+            "spelling": "앞",
+            "onset": 180.9375,
+            "end": 181.1975,
+            "p": 0.287598,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "앞",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 180.9375,
+            "word_end": 181.83749999999998
+          },
+          {
+            "word": 86,
+            "line": 29,
+            "column": 5,
+            "source": "앞서",
+            "part": 1,
+            "spelling": "서",
+            "onset": 181.51749999999998,
+            "end": 181.83749999999998,
+            "p": 0.085034,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "서",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 180.9375,
+            "word_end": 181.83749999999998
+          },
+          {
+            "word": 87,
+            "line": 29,
+            "column": 8,
+            "source": "달린",
+            "part": 0,
+            "spelling": "달",
+            "onset": 181.9175,
+            "end": 189.6975,
+            "p": 0.087598,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "달",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 181.9175,
+            "word_end": 190.9175
+          },
+          {
+            "word": 87,
+            "line": 29,
+            "column": 8,
+            "source": "달린",
+            "part": 1,
+            "spelling": "린",
+            "onset": 190.01749999999998,
+            "end": 190.9175,
+            "p": 0.664773,
+            "observation_method": "CTC",
+            "alignment_unit": "syllable",
+            "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "린",
+            "basis": "HANGUL_SYLLABLE_BLOCKS",
+            "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+            "word_start": 181.9175,
+            "word_end": 190.9175
+          }
+        ],
+        "assignments": {},
+        "continuations": {},
+        "note_actions": {
+          "0": {
+            "action": "UNASSIGNED_ORIGINAL",
+            "review_status": "NEEDS_REVIEW"
+          },
+          "1": {
+            "action": "UNASSIGNED_ORIGINAL",
+            "review_status": "NEEDS_REVIEW"
+          }
+        },
+        "unplaced": {
+          "84": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "85": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "86": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "87": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+        }
+      },
+      "expected_code": "WORD_HEADS_IN_SCORE_REST",
+      "expected_word_indices": [
+        84,
+        85,
+        86,
+        87
+      ]
+    }
+  ]
+}

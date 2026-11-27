@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "scope": "Portable, version-scoped case history and focused regression evidence. No whole-song audio gold labels or automatic learning. Historical publication status does not define current review-draft policy.",
+  "cases": [
+    {
+      "id": "buzz-original-109",
+      "song_id": "buzz-hwalju",
+      "input_revision": "original-txt-109",
+      "evidence_kind": "HISTORICAL_APP_RUN",
+      "source_hashes": [
+        "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+        "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+        "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+      ],
+      "portable_evidence": {
+        "path": "buzz_saved_runs.json",
+        "sha256": "47a2f4697d3ebc5478b0e7f67f837f7d624dde224597a8fb8efd3e995e7b00a2",
+        "selector": "/runs/original_109"
+      },
+      "expected": {
+        "historical_status": "REVIEW_READY",
+        "word_count": 109,
+        "observation": "BLOCKING",
+        "placement_complete": false,
+        "listening": "NOT_RUN",
+        "studio": "NOT_RUN",
+        "synthesis": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "buzz-complemented-188",
+      "song_id": "buzz-hwalju",
+      "input_revision": "complemented-txt-188",
+      "evidence_kind": "HISTORICAL_APP_RUN",
+      "source_hashes": [
+        "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+        "27914cf1e44cd3f1e453742e557d86a02f52ee8c835c172b9288ac561d10012b",
+        "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+      ],
+      "relations": {
+        "complements": "buzz-original-109"
+      },
+      "portable_evidence": {
+        "path": "buzz_saved_runs.json",
+        "sha256": "47a2f4697d3ebc5478b0e7f67f837f7d624dde224597a8fb8efd3e995e7b00a2",
+        "selector": "/runs/complemented_188"
+      },
+      "expected": {
+        "historical_status": "COMPLETED",
+        "word_count": 188,
+        "observation": "PASS",
+        "placement_complete": true,
+        "publication": "PASS",
+        "listening": "NOT_RUN",
+        "studio": "NOT_RUN",
+        "synthesis": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "buzz-individual-initial",
+      "song_id": "buzz-hwalju",
+      "input_revision": "original-inputs-plus-individual-completion",
+      "evidence_kind": "INDIVIDUAL_CORRECTION",
+      "source_hashes": [
+        "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+        "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+        "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+      ],
+      "portable_evidence": {
+        "path": "buzz_manual_versions.json",
+        "sha256": "dc63f1a0d79e194dfcbcef03eeb377cb4480c992e55b84595346029fd8ead601",
+        "selector": "/versions/initial_generated"
+      },
+      "expected": {
+        "parse": "PASS",
+        "preservation": "PASS",
+        "studio": "PASS",
+        "synthesis": "NOT_RUN",
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED",
+        "user_report": "USER_REPORTED"
+      }
+    },
+    {
+      "id": "buzz-user-edited",
+      "song_id": "buzz-hwalju",
+      "input_revision": "user-edited-artifact",
+      "evidence_kind": "USER_EDITED_ARTIFACT",
+      "source_hashes": [
+        "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+        "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+        "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+      ],
+      "relations": {
+        "edited_from": "buzz-individual-initial"
+      },
+      "portable_evidence": {
+        "path": "buzz_manual_versions.json",
+        "sha256": "dc63f1a0d79e194dfcbcef03eeb377cb4480c992e55b84595346029fd8ead601",
+        "selector": "/versions/user_edited"
+      },
+      "expected": {
+        "parse": "NOT_RUN",
+        "preservation": "NOT_VERIFIED",
+        "studio": "NOT_RUN",
+        "synthesis": "NOT_RUN",
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      }
+    },
+    {
+      "id": "run-boy-run-focused",
+      "song_id": "run-boy-run",
+      "input_revision": "historical-original-focused",
+      "evidence_kind": "CACHED_OBSERVATION_FIXTURE",
+      "source_hashes": [
+        "8c0979dada09b9250ae70da770061f82a7fdc643008d038a2dc53bcf5dded7df",
+        "98153cca2b1e8d60b9e22046cdc7e264306d22a04ae8ab39b74eefc1466e9391",
+        "51262559e13ea04f9be31afc1de0022130cfdbb94389f057d0c77e98949a8677"
+      ],
+      "portable_evidence": {
+        "path": "../lyrics_placement_run_boy_run.json",
+        "sha256": "5567b6772733fb08b4319b04d850626fbf75db39cf8be25005ecc9b10ede3abd",
+        "selector": "/cases"
+      },
+      "expected": {
+        "observation": "REPLAY_ONLY",
+        "publication": "NOT_RUN",
+        "studio": "NOT_RUN",
+        "synthesis": "NOT_RUN",
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      },
+      "limitations": "Only documented note 33 la-to-minus and compressed victory/behind are historical lyric corrections. No external manual SVP copied; no manual pitch/timing/deletion used."
+    },
+    {
+      "id": "dna-focused",
+      "song_id": "bts-dna",
+      "input_revision": "mms-original-focused",
+      "evidence_kind": "CACHED_OBSERVATION_FIXTURE",
+      "source_hashes": [
+        "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+        "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+        "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+      ],
+      "portable_evidence": {
+        "path": "../korean_word_boundary_dna.json",
+        "sha256": "7957563ede55f52aa0a44cfec84fa7c7259db068b77cdbe361314e0dbd00dd2f",
+        "selector": "/"
+      },
+      "expected": {
+        "observation": "REPLAY_ONLY",
+        "publication": "NOT_RUN",
+        "studio": "NOT_RUN",
+        "synthesis": "NOT_RUN",
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      },
+      "limitations": "Saved MMS syllable observations versus original score boundaries; a placement regression, not a listening-verified phonetic timing label."
+    }
+  ]
+}

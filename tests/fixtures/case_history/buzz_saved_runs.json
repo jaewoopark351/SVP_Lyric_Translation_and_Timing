@@ -1,0 +1,500 @@
+{
+  "schema": 1,
+  "scope": "Historical saved-report projections; no inference replay, audio listening or current policy success is implied. Grouped rows preserve quality counts, not note ownership mappings.",
+  "runs": {
+    "original_109": {
+      "job_id": "73ce7998-de46-4bac-8467-5f09480d035f",
+      "historical_status": "REVIEW_READY",
+      "input_hashes": [
+        "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+        "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+        "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+      ],
+      "source_word_count": 109,
+      "source_line_count": 27,
+      "summary": {
+        "note_count": 477,
+        "word_count": 109,
+        "unknown_notes": 477,
+        "unknown_words": 109,
+        "unplaced_words": 9,
+        "parse": "PASS",
+        "preservation": "PASS",
+        "operation": "lyrics_only",
+        "timing": "UNCHANGED",
+        "placement_policy": "word_note_groups_v1",
+        "quality_known": true,
+        "unresolved_notes": 100,
+        "review_required_notes": 377,
+        "confirmed_notes": 0,
+        "symbol_risks": 0,
+        "placement_complete": false,
+        "listening": "NOT_RUN",
+        "studio": "NOT_RUN",
+        "synthesis": "NOT_RUN",
+        "overall": "NOT_VERIFIED",
+        "export_blocked": true,
+        "observation_consistency": {
+          "policy": "observed-note-consistency-v1",
+          "status": "BLOCKING",
+          "blocking_issues": [
+            {
+              "code": "WORD_HEADS_IN_SCORE_REST",
+              "word_indices": [
+                84,
+                85,
+                86,
+                87
+              ],
+              "sources": [
+                "테니",
+                "누군가",
+                "앞서",
+                "달린"
+              ],
+              "onsets_s": [
+                178.73749999999998,
+                179.4175,
+                180.9375,
+                181.9175
+              ],
+              "interval_start_s": 156.6599999992914,
+              "interval_end_s": 189.50999999929138,
+              "score_rest_duration_s": 32.85,
+              "note_before_index": 359,
+              "note_after_index": 360,
+              "margin_s": 0.55
+            }
+          ],
+          "diagnostics": {
+            "assessed_syllables": 223,
+            "outside_note_count": 0,
+            "unconfirmed_outside_note_count": 0,
+            "confirmed_outside_note_count": 0,
+            "max_outside_note_gap_s": 0.5125,
+            "assessed_word_heads": 109,
+            "word_heads_inside_rests": 4,
+            "interior_rest_run_count": 1
+          }
+        }
+      },
+      "provenance": {
+        "method": "CTC_FORCED_ALIGNMENT",
+        "model_id": "MMS_FA",
+        "cache_reused": false,
+        "observed_syllable_count": 247,
+        "request_signature": "d42f4d3bcb0fe7647b3c55e645b74bcb9f2616dc4b5bf23ceb728718e8ff5b04",
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      },
+      "score_recovery": {
+        "status": "NOT_NEEDED_OR_INELIGIBLE",
+        "accepted_count": 0,
+        "local_fresh_inference_completed": false,
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      },
+      "artifact_hashes": {
+        "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp": "4a395b7230b5134041edde62799a1323b5cf0e414f2285f0f2b7f4b4f372c837",
+        "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv": "493ef2b4a30306e4c1e5535bd13c11dd55270f8cd5eaeddec56b18ea0adcf885",
+        "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv": "98c47ff1312623ea86adc680a1ffc4f12fb7cb8f1c4b5ca4b05e95256e8dbfe3",
+        "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Verification.md": "63afc651aca9618410fab3edc67a619f66ab317edc06e19708836a1da8eee4d6"
+      },
+      "sources": [
+        {
+          "origin_path": "work/gradio/73ce7998-de46-4bac-8467-5f09480d035f/manifest.json",
+          "sha256": "12167971138f259441e9205b2bbf13da41126e4095e6a048a6cc995583497c8b",
+          "selectors": [
+            "/job_id",
+            "/status",
+            "/input_summary/input_hashes",
+            "/input_summary/word_count",
+            "/input_summary/line_count",
+            "/summary",
+            "/artifact_hashes"
+          ],
+          "required_at_test_runtime": false
+        },
+        {
+          "origin_path": "work/gradio/73ce7998-de46-4bac-8467-5f09480d035f/draft/버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv",
+          "sha256": "493ef2b4a30306e4c1e5535bd13c11dd55270f8cd5eaeddec56b18ea0adcf885",
+          "selectors": [
+            "CSV columns: placement_policy, placement_action, review_status, symbol_risk; grouped identical row projections"
+          ],
+          "required_at_test_runtime": false
+        },
+        {
+          "origin_path": "work/gradio/73ce7998-de46-4bac-8467-5f09480d035f/draft/버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv",
+          "sha256": "98c47ff1312623ea86adc680a1ffc4f12fb7cb8f1c4b5ca4b05e95256e8dbfe3",
+          "selectors": [
+            "CSV columns: note_numbers (non-empty count), status (frequency)"
+          ],
+          "required_at_test_runtime": false
+        }
+      ],
+      "quality_row_groups": [
+        {
+          "count": 154,
+          "row": {
+            "placement_policy": "word_note_groups_v1",
+            "placement_action": "CONTINUE",
+            "review_status": "NEEDS_REVIEW",
+            "symbol_risk": "False"
+          }
+        },
+        {
+          "count": 123,
+          "row": {
+            "placement_policy": "word_note_groups_v1",
+            "placement_action": "TEXT_FRAGMENT",
+            "review_status": "NEEDS_REVIEW",
+            "symbol_risk": "False"
+          }
+        },
+        {
+          "count": 100,
+          "row": {
+            "placement_policy": "word_note_groups_v1",
+            "placement_action": "UNASSIGNED_ORIGINAL",
+            "review_status": "NEEDS_REVIEW",
+            "symbol_risk": "False"
+          }
+        },
+        {
+          "count": 100,
+          "row": {
+            "placement_policy": "word_note_groups_v1",
+            "placement_action": "WORD_START",
+            "review_status": "NEEDS_REVIEW",
+            "symbol_risk": "False"
+          }
+        }
+      ],
+      "word_report_counts": {
+        "total": 109,
+        "with_owned_notes": 100,
+        "status_counts": {
+          "UNKNOWN": 109
+        }
+      },
+      "rest_excerpt": {
+        "notes": [
+          {
+            "start_s": 155.22499999929138,
+            "end_s": 156.6599999992914,
+            "original_note_index": 359,
+            "pitch": 65,
+            "lyrics": "la"
+          },
+          {
+            "start_s": 189.50999999929138,
+            "end_s": 190.00999999929138,
+            "original_note_index": 360,
+            "pitch": 54,
+            "lyrics": "la"
+          }
+        ],
+        "alignment": {
+          "syllables": [
+            {
+              "word": 84,
+              "line": 28,
+              "column": 9,
+              "source": "테니",
+              "part": 0,
+              "spelling": "테",
+              "onset": 178.73749999999998,
+              "end": 178.8575,
+              "p": 0.163098,
+              "observation_method": "CTC",
+              "alignment_unit": "syllable",
+              "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+              "source_start": 0,
+              "source_end": 1,
+              "source_text": "테",
+              "basis": "HANGUL_SYLLABLE_BLOCKS",
+              "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+              "word_start": 178.73749999999998,
+              "word_end": 179.27749999999997
+            },
+            {
+              "word": 85,
+              "line": 29,
+              "column": 1,
+              "source": "누군가",
+              "part": 0,
+              "spelling": "누",
+              "onset": 179.4175,
+              "end": 179.5375,
+              "p": 0.044166,
+              "observation_method": "CTC",
+              "alignment_unit": "syllable",
+              "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+              "source_start": 0,
+              "source_end": 1,
+              "source_text": "누",
+              "basis": "HANGUL_SYLLABLE_BLOCKS",
+              "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+              "word_start": 179.4175,
+              "word_end": 180.05749999999998
+            },
+            {
+              "word": 86,
+              "line": 29,
+              "column": 5,
+              "source": "앞서",
+              "part": 0,
+              "spelling": "앞",
+              "onset": 180.9375,
+              "end": 181.1975,
+              "p": 0.287598,
+              "observation_method": "CTC",
+              "alignment_unit": "syllable",
+              "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+              "source_start": 0,
+              "source_end": 1,
+              "source_text": "앞",
+              "basis": "HANGUL_SYLLABLE_BLOCKS",
+              "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+              "word_start": 180.9375,
+              "word_end": 181.83749999999998
+            },
+            {
+              "word": 87,
+              "line": 29,
+              "column": 8,
+              "source": "달린",
+              "part": 0,
+              "spelling": "달",
+              "onset": 181.9175,
+              "end": 189.6975,
+              "p": 0.087598,
+              "observation_method": "CTC",
+              "alignment_unit": "syllable",
+              "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+              "source_start": 0,
+              "source_end": 1,
+              "source_text": "달",
+              "basis": "HANGUL_SYLLABLE_BLOCKS",
+              "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+              "word_start": 181.9175,
+              "word_end": 190.9175
+            }
+          ],
+          "assignments": {}
+        },
+        "expected_word_indices": [
+          84,
+          85,
+          86,
+          87
+        ],
+        "sources": [
+          {
+            "origin_path": "work/gradio/73ce7998-de46-4bac-8467-5f09480d035f/draft/review-context.json",
+            "sha256": "f2cef29a58b4ef51a0ce7003dea22d153349bd559ec813511fa6ff0a81278c39",
+            "selectors": [
+              "/alignment/syllables where word in [84,85,86,87] and part=0"
+            ],
+            "required_at_test_runtime": false
+          },
+          {
+            "origin_path": "tests/fixtures/buzz_observation_consistency.json",
+            "sha256": "179aa1d5a1ded83afcc5a3840648c23776522920210ee81bd7d1ac0f5d1b6df7",
+            "selectors": [
+              "/cases[name=unplaced_heads_in_instrumental_rest]/notes"
+            ],
+            "required_at_test_runtime": false
+          }
+        ]
+      }
+    },
+    "complemented_188": {
+      "job_id": "23bfc8fc-e79a-4de8-b3ac-772494cedf72",
+      "historical_status": "COMPLETED",
+      "input_hashes": [
+        "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+        "27914cf1e44cd3f1e453742e557d86a02f52ee8c835c172b9288ac561d10012b",
+        "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+      ],
+      "source_word_count": 188,
+      "source_line_count": 48,
+      "summary": {
+        "note_count": 477,
+        "word_count": 188,
+        "unknown_notes": 477,
+        "unknown_words": 188,
+        "unplaced_words": 0,
+        "parse": "PASS",
+        "preservation": "PASS",
+        "operation": "lyrics_only",
+        "timing": "UNCHANGED",
+        "placement_policy": "word_note_groups_v1",
+        "quality_known": true,
+        "unresolved_notes": 0,
+        "review_required_notes": 477,
+        "confirmed_notes": 0,
+        "symbol_risks": 0,
+        "placement_complete": true,
+        "listening": "NOT_RUN",
+        "studio": "NOT_RUN",
+        "synthesis": "NOT_RUN",
+        "overall": "NOT_VERIFIED",
+        "export_blocked": false,
+        "observation_consistency": {
+          "policy": "observed-note-consistency-v1",
+          "status": "PASS",
+          "blocking_issues": [],
+          "diagnostics": {
+            "assessed_syllables": 424,
+            "outside_note_count": 0,
+            "unconfirmed_outside_note_count": 0,
+            "confirmed_outside_note_count": 0,
+            "max_outside_note_gap_s": 0.3725,
+            "assessed_word_heads": 188,
+            "word_heads_inside_rests": 0,
+            "interior_rest_run_count": 0
+          }
+        }
+      },
+      "provenance": {
+        "method": "CTC_FORCED_ALIGNMENT",
+        "model_id": "MMS_FA",
+        "cache_reused": false,
+        "observed_syllable_count": 424,
+        "request_signature": "1d4ec25dbb79039cf59ca60207daa2b975e6a37969c16246ff115a8a7006b2bc",
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      },
+      "score_recovery": {
+        "status": "REFINED",
+        "accepted_count": 2,
+        "local_fresh_inference_completed": true,
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      },
+      "artifact_hashes": {
+        "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp": "05c5280ccd337e77656ca2b116ad2adfc1bc2bdbc92d7288e833948756fb405d",
+        "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv": "9a3f8429e5dabc9e000164beb343aebc78e8e9dd8e41f77b047ff7f800645ae6",
+        "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv": "1e823b11c1d1858c0384df9582725ccb5227386cd34c6b85ed253cfce0b02366",
+        "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Verification.md": "d479005e1c1ba32333917032c02205d2430266b0e8749db8c9ecdc0db739a35d"
+      },
+      "sources": [
+        {
+          "origin_path": "work/gradio/23bfc8fc-e79a-4de8-b3ac-772494cedf72/manifest.json",
+          "sha256": "2756a79721e35afea59b6dcb9abf043e9f1400d1d40e21fd6f5ede011498e56d",
+          "selectors": [
+            "/job_id",
+            "/status",
+            "/input_summary/input_hashes",
+            "/input_summary/word_count",
+            "/input_summary/line_count",
+            "/summary",
+            "/artifact_hashes"
+          ],
+          "required_at_test_runtime": false
+        },
+        {
+          "origin_path": "work/gradio/23bfc8fc-e79a-4de8-b3ac-772494cedf72/draft/버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv",
+          "sha256": "9a3f8429e5dabc9e000164beb343aebc78e8e9dd8e41f77b047ff7f800645ae6",
+          "selectors": [
+            "CSV columns: placement_policy, placement_action, review_status, symbol_risk; grouped identical row projections"
+          ],
+          "required_at_test_runtime": false
+        },
+        {
+          "origin_path": "work/gradio/23bfc8fc-e79a-4de8-b3ac-772494cedf72/draft/버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv",
+          "sha256": "1e823b11c1d1858c0384df9582725ccb5227386cd34c6b85ed253cfce0b02366",
+          "selectors": [
+            "CSV columns: note_numbers (non-empty count), status (frequency)"
+          ],
+          "required_at_test_runtime": false
+        }
+      ],
+      "quality_row_groups": [
+        {
+          "count": 57,
+          "row": {
+            "placement_policy": "word_note_groups_v1",
+            "placement_action": "CONTINUE",
+            "review_status": "NEEDS_REVIEW",
+            "symbol_risk": "False"
+          }
+        },
+        {
+          "count": 232,
+          "row": {
+            "placement_policy": "word_note_groups_v1",
+            "placement_action": "TEXT_FRAGMENT",
+            "review_status": "NEEDS_REVIEW",
+            "symbol_risk": "False"
+          }
+        },
+        {
+          "count": 188,
+          "row": {
+            "placement_policy": "word_note_groups_v1",
+            "placement_action": "WORD_START",
+            "review_status": "NEEDS_REVIEW",
+            "symbol_risk": "False"
+          }
+        }
+      ],
+      "word_report_counts": {
+        "total": 188,
+        "with_owned_notes": 188,
+        "status_counts": {
+          "UNKNOWN": 188
+        }
+      },
+      "download": {
+        "job_id": "23bfc8fc-e79a-4de8-b3ac-772494cedf72",
+        "status": "PASS",
+        "completed_recovery_callback": "PASS",
+        "normal_gradio_file_output": "PASS",
+        "live_http_downloads": [
+          {
+            "filename": "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp",
+            "status": 200,
+            "bytes": 356986,
+            "sha256": "05c5280ccd337e77656ca2b116ad2adfc1bc2bdbc92d7288e833948756fb405d"
+          },
+          {
+            "filename": "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv",
+            "status": 200,
+            "bytes": 298125,
+            "sha256": "9a3f8429e5dabc9e000164beb343aebc78e8e9dd8e41f77b047ff7f800645ae6"
+          },
+          {
+            "filename": "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv",
+            "status": 200,
+            "bytes": 158179,
+            "sha256": "1e823b11c1d1858c0384df9582725ccb5227386cd34c6b85ed253cfce0b02366"
+          },
+          {
+            "filename": "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Verification.md",
+            "status": 200,
+            "bytes": 161143,
+            "sha256": "d479005e1c1ba32333917032c02205d2430266b0e8749db8c9ecdc0db739a35d"
+          }
+        ],
+        "overall": "NOT_VERIFIED",
+        "sources": [
+          {
+            "origin_path": "work/buzz-code-fix-20261124/download-verification.json",
+            "sha256": "98eea998a9adbc158ab9e0058894f2899c26672317220802e44f5dbcff799b24",
+            "selectors": [
+              "/job_id",
+              "/status",
+              "/completed_recovery_callback",
+              "/normal_gradio_file_output",
+              "/live_http_downloads/*/{filename,status,bytes,sha256}",
+              "/overall"
+            ],
+            "required_at_test_runtime": false
+          }
+        ]
+      }
+    }
+  }
+}

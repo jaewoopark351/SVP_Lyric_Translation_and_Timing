@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "scope": "Version-scoped facts; validation of the initial artifact is not inherited by later edits. No SVP copied.",
+  "versions": {
+    "initial_generated": {
+      "artifact_sha256": "687e3f483511719d25d7e1fc06a2c615ee7f297f8b70e8d06b84f32f31de0ee0",
+      "evidence_kind": "INDIVIDUAL_CORRECTION",
+      "validation": {
+        "parse": "PASS",
+        "preservation": "PASS",
+        "studio": "PASS",
+        "synthesis": "NOT_RUN",
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      },
+      "user_report": "USER_REPORTED",
+      "report_excerpt_lines": [
+        "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 — 수정 및 검증 보고",
+        "작업일: 2026-11-24 (Asia/Seoul)",
+        "",
+        "결과: 원본 477음표에 전곡 48행·424음절을 배치했다. 변경은 lyrics 453개뿐이다.",
+        "원본의 onset, duration, pitch, detune, UUID, 배열 순서, 그룹 참조, 오프셋, 템포, 박자, 트랙·오디오·음성 설정과 다른 모든 필드는 동일하다.",
+        "파일 검증: PASS. Synthesizer V Studio 2 Pro 실제 열기: PASS.",
+        "가창·합성 청취 검증: NOT_VERIFIED. 원본에 가수가 지정돼 있지 않아 음성 합성과 실제 청취는 NOT_RUN이다.",
+        ""
+      ],
+      "sources": [
+        {
+          "origin_path": "outputs/buzz-hwalju-20261124/검증_보고서.txt",
+          "sha256": "571678a810402b55b54666dbd2e1abc3a196763df6f6373012dd1b8947dceeb0",
+          "selectors": [
+            "opening result and verification paragraphs",
+            "output SVP SHA-256"
+          ],
+          "required_at_test_runtime": false
+        },
+        {
+          "origin_path": "docs/lyrics-placement-improvement-plan.md",
+          "sha256": "b14e9abb3b6cf27fd6b143307305cb8a27d465225fe025323cd54fc442036e10",
+          "selectors": [
+            "section 9.2: initial hash and USER_REPORTED evidence"
+          ],
+          "required_at_test_runtime": false
+        }
+      ]
+    },
+    "user_edited": {
+      "artifact_sha256": "7be2d76a229511c2fd02cee9c30ff750e699de29667f8e95d24a8ce6a025e704",
+      "parent_artifact_sha256": "687e3f483511719d25d7e1fc06a2c615ee7f297f8b70e8d06b84f32f31de0ee0",
+      "evidence_kind": "USER_EDITED_ARTIFACT",
+      "validation": {
+        "parse": "NOT_RUN",
+        "preservation": "NOT_VERIFIED",
+        "studio": "NOT_RUN",
+        "synthesis": "NOT_RUN",
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED"
+      },
+      "validation_scope": "Current bytes identified by hash only; do not inherit initial artifact validation.",
+      "sources": [
+        {
+          "origin_path": "outputs/buzz-hwalju-20261124/버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_FIXED.svp",
+          "sha256": "7be2d76a229511c2fd02cee9c30ff750e699de29667f8e95d24a8ce6a025e704",
+          "required_at_test_runtime": false
+        },
+        {
+          "origin_path": "docs/lyrics-placement-improvement-plan.md",
+          "sha256": "b14e9abb3b6cf27fd6b143307305cb8a27d465225fe025323cd54fc442036e10",
+          "selectors": [
+            "section 9.2: subsequent edited hash is a distinct version"
+          ],
+          "required_at_test_runtime": false
+        }
+      ]
+    }
+  }
+}
