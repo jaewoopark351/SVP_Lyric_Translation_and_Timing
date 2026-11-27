@@ -16,7 +16,8 @@ from filelock import FileLock, Timeout
 
 from .inference import CHUNK_FRAMES, CONTEXT_FRAMES
 from .models import MODEL_CACHE, ROOT, cached_model, checked_cache, digest_file, get_model_status, model_digest
-from .model_catalog import QWEN_MODEL, HEAVY_MODEL, WORD_OBSERVATION_MODELS
+from .model_catalog import ENGLISH_MODELS, QWEN_MODEL, HEAVY_MODEL, WORD_OBSERVATION_MODELS
+from ..alignment.performed_lyrics import REPEAT_POLICY, performed_words
 from .mms_normalization import MMS_KOREAN_UNITS
 from .observation_window import OBSERVATION_WINDOW_POLICY, canonical_window, validate_window_result
 from .transcript import QWEN_KOREAN_UNITS, copy_words, normalize_words, select_model
@@ -188,8 +189,25 @@ def _validate_heavy_evidence(result, folder):
         raise ValueError('음성 인식 원시 자료가 저장한 해시와 다릅니다.')
 
 
+def _performed_result(result, normalized, signature, model_id, repeat_text):
+    """Validate the optional second decode against the same original TXT and acoustic request."""
+    provenance = result['provenance']
+    plan = provenance.get('stanza_repeats')
+    if plan is None and 'performed_words' not in result:
+        return result['words']
+    if repeat_text is None or plan is None or 'performed_words' not in result:
+        raise ValueError('영어 후렴 반복 요청과 저장된 관측이 다릅니다.')
+    expected = performed_words(normalized, plan, provenance['audio']['duration'])
+    observed = result['performed_words']
+    _validate_result(dict(result, words=observed), signature, expected, model_id)
+    if any(any(word.get(key) != source.get(key) for key in ('line', 'column', 'txt_word_index'))
+           for word, source in zip(observed, expected)):
+        raise ValueError('후렴 반복의 원본 단어 위치가 다릅니다.')
+    return observed
+
+
 def align_words(wav_path, words, workspace, progress=None, cancelled=None, language='auto', model_choice='auto',
-                observation_window=None):
+                observation_window=None, repeat_text=None):
     """Return (original-order word/character candidates, input/model provenance).
 
     A separate process owns model tensors and CUDA memory. A cross-process lock
@@ -224,6 +242,12 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
     base = {'wav_sha256': wav_hash, 'text_sha256': text_hash, 'words': normalized,
             'model_id': model_id, 'model_choice': model_choice, 'language': language,
             'settings': settings, 'versions': versions}
+    if repeat_text is not None:
+        from ..alignment.source_lyrics import parse_words
+        if (model_id not in ENGLISH_MODELS or requested_window or not isinstance(repeat_text, str)
+                or parse_words(repeat_text) != originals):
+            raise ValueError('후렴 반복 검사에 사용한 원본 TXT와 영어 정렬 입력이 다릅니다.')
+        base.update(repeat_text=repeat_text, repeat_policy=REPEAT_POLICY, repeat_decode_version=3)
     if components is not None:
         base['model_components'] = components
     if requested_window is not None:
@@ -235,6 +259,7 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
     if cache.is_file() and not cache.is_symlink() and weights_hash:
         try:
             result = _validate_result(json.loads(cache.read_text(encoding='utf-8')), signature, normalized, model_id)
+            observed = _performed_result(result, normalized, signature, model_id, repeat_text)
             validate_window_result(result, requested_window)
             if model_id == HEAVY_MODEL:
                 _validate_heavy_evidence(result, folder)
@@ -245,7 +270,7 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
                 provenance = {**result['provenance'], 'cache_reused': True}
                 if progress is not None:
                     progress('동일 작업의 입력·모델 해시가 같은 음성 관측 자료 재사용', 1.0)
-                return deepcopy(result['words']), provenance
+                return deepcopy(observed), provenance
         except (ValueError, KeyError, TypeError, OSError):
             # Unusable job-local cache is never treated as current evidence.
             pass
@@ -299,6 +324,7 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
             raise RuntimeError('음성 정렬을 완료하지 못했습니다: ' + str(detail))
         result = _validate_result(json.loads((attempt / 'result.json').read_text(encoding='utf-8')),
                                   signature, normalized, model_id)
+        observed = _performed_result(result, normalized, signature, model_id, repeat_text)
         validate_window_result(result, requested_window)
         if model_id == HEAVY_MODEL:
             _validate_heavy_evidence(result, folder)
@@ -313,7 +339,7 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
             scratch.replace(cache)
         finally:
             scratch.unlink(missing_ok=True)
-        return deepcopy(result['words']), deepcopy(result['provenance'])
+        return deepcopy(observed), deepcopy(result['provenance'])
     finally:
         if worker is not None:
             _terminate(worker)

@@ -7,7 +7,7 @@ _ACTIONS = _ATTACKS | {'CONTINUE', 'UNASSIGNED_ORIGINAL'}
 _REVIEWS = frozenset({'AUTO_CANDIDATE', 'NEEDS_REVIEW', 'USER_CONFIRMED'})
 
 
-def _policy_actions(words, alignment, notes):
+def _policy_actions(words, alignment, notes, contexts):
     """Reject broken semantic chains in the actual serialized lyric fields."""
     actions = alignment.get('note_actions', {})
     if set(actions) != set(range(len(notes))):
@@ -23,12 +23,17 @@ def _policy_actions(words, alignment, notes):
     if set(spans) != placed:
         raise ValueError('단어 구간과 배치·미배치 원문 계수가 일치하지 않습니다.')
     for word_index, indices in spans.items():
-        if not indices or indices != list(range(indices[0], indices[-1] + 1)):
-            raise ValueError('단어가 사용하는 음표 구간은 비어 있지 않은 연속 구간이어야 합니다.')
+        if not indices or any(index not in actions for index in indices):
+            raise ValueError('단어에 유효한 음표 구간이 없습니다.')
+        physical = [i for i in range(indices[0], indices[-1] + 1)
+                    if contexts[i] == contexts[indices[0]]]
+        if indices != physical:
+            raise ValueError('단어가 사용하는 음표는 같은 트랙·그룹 참조의 연속 구간이어야 합니다.')
         if any(index not in actions or actions[index].get('word_index') != word_index for index in indices):
             raise ValueError('단어 구간과 음표 행동의 원문 소유자가 다릅니다.')
-    heads, last_attack, ordinary_owner, seen_spans = {}, None, None, {}
+    heads, previous_attacks, ordinary_owners, seen_spans = {}, {}, {}, {}
     for index, note in enumerate(notes):
+        context = contexts[index]
         action = actions[index]
         kind = action.get('action')
         if kind not in _ACTIONS or action.get('review_status') not in _REVIEWS:
@@ -45,7 +50,8 @@ def _policy_actions(words, alignment, notes):
                 raise ValueError('미대응 원문 유지 행동에 배치 소유자 또는 누락된 사유가 있습니다.')
             # An unassigned original may look like a valid token or a symbol;
             # neither is evidence of ownership in the new correspondence.
-            ordinary_owner, last_attack = None, None
+            ordinary_owners.pop(context, None)
+            previous_attacks.pop(context, None)
             continue
         if (not isinstance(word_index, int) or isinstance(word_index, bool)
                 or word_index not in placed or not ids
@@ -61,10 +67,10 @@ def _policy_actions(words, alignment, notes):
         owner = action.get('owner_note')
         if kind == 'CONTINUE':
             if (text != '-' or index not in continuations or owner != continuations[index]
-                    or owner != last_attack or owner is None
+                    or owner != previous_attacks.get(context) or owner is None
                     or actions[owner].get('word_index') != word_index
                     or ids != [actions[owner]['syllable_ids'][-1]]
-                    or ordinary_owner != word_index):
+                    or ordinary_owners.get(context) != word_index):
                 raise ValueError('지속음 -의 앞 음절·원문 연결이 최종 가사 문맥과 다릅니다.')
             continue
         if assignments.get(index) != ids:
@@ -73,15 +79,15 @@ def _policy_actions(words, alignment, notes):
             if word_index in heads or owner != index:
                 raise ValueError('원문 단어 시작이 중복됐거나 시작 음표 소유자가 다릅니다.')
             heads[word_index] = index
-            ordinary_owner = word_index
+            ordinary_owners[context] = word_index
         elif kind == 'NEXT_SYLLABLE':
             if (text != '+' or heads.get(word_index) != owner
-                    or ordinary_owner != word_index):
+                    or ordinary_owners.get(context) != word_index):
                 raise ValueError('다음 음절 +가 다른 일반 가사 또는 단어에 연결됩니다.')
         elif kind == 'TEXT_FRAGMENT':
             if word_index not in heads or owner != index:
                 raise ValueError('분할 가사에 원문 시작 또는 발음 시작 소유자가 없습니다.')
-            ordinary_owner = word_index
+            ordinary_owners[context] = word_index
         if kind != 'NEXT_SYLLABLE' and text in ('+', '-'):
             raise ValueError('원문 가사 시작이 기호로 직렬화됐습니다.')
         first, stop = action.get('source_start'), action.get('source_end')
@@ -90,7 +96,7 @@ def _policy_actions(words, alignment, notes):
                 or not 0 <= first < stop <= len(words[word_index]['source'])
                 or action.get('source_text') != words[word_index]['source'][first:stop]):
             raise ValueError('분할 가사와 원문 문자열 위치가 일치하지 않습니다.')
-        last_attack = index
+        previous_attacks[context] = index
     if seen_spans != spans or set(heads) != placed:
         raise ValueError('원문 단어 구간이 중복되거나 시작 음표가 누락됐습니다.')
     for word_index, indices in spans.items():
@@ -118,7 +124,7 @@ def _policy_actions(words, alignment, notes):
     return True
 
 
-def verify_placement(words, alignment, notes):
+def verify_placement(words, alignment, notes, *, contexts=None):
     expected_fields = alignment['lyric_fields']
     note_indices = list(expected_fields) + list(alignment['assignments']) + list(alignment['continuations'])
     if any(not isinstance(index, int) or isinstance(index, bool) or not 0 <= index < len(notes)
@@ -136,7 +142,18 @@ def verify_placement(words, alignment, notes):
     if any(not isinstance(index, int) or isinstance(index, bool) or not 0 <= index < len(syllables)
            for index in ids):
         raise ValueError('가사 배치의 음절 인덱스가 유효하지 않습니다.')
-    if ids != sorted(set(ids)):
+    if contexts is None:
+        contexts = [None] * len(notes)
+    if len(contexts) != len(notes):
+        raise ValueError('물리 트랙·그룹 참조와 음표 개수가 다릅니다.')
+    previous = {}
+    for index, attack_ids in sorted(alignment['assignments'].items()):
+        context = contexts[index]
+        if attack_ids and attack_ids[0] <= previous.get(context, -1):
+            raise ValueError('같은 트랙·그룹 참조의 음절 순서가 바뀌었습니다.')
+        if attack_ids:
+            previous[context] = attack_ids[-1]
+    if len(ids) != len(set(ids)):
         raise ValueError('배치한 음절의 순서가 바뀌었거나 중복됐습니다.')
     reconstructed = [syllables[index]['word'] for index in ids if syllables[index]['part'] == 0]
     expected_words = [index for index in range(len(words)) if index not in alignment['unplaced']]
@@ -151,7 +168,7 @@ def verify_placement(words, alignment, notes):
     if policy:
         if policy != PLACEMENT_POLICY:
             raise ValueError('지원하지 않는 가사 배치 정책입니다.')
-        _policy_actions(words, alignment, notes)
+        _policy_actions(words, alignment, notes, contexts)
     return dict(placed_words=len(reconstructed), unplaced_words=len(alignment['unplaced']),
                 source_order='PASS', pronunciation='NOT_VERIFIED',
                 placement_policy=policy or '', symbol_chains='PASS' if policy else 'NOT_VERIFIED',

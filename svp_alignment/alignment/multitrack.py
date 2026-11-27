@@ -3,6 +3,8 @@
 from copy import deepcopy
 
 from .general_matching import match_words_to_notes
+from .lyric_symbols import unassigned_note
+from .sequence_overlap import resolve_sequence_overlap
 
 
 MULTITRACK_POLICY = 'multi_track_flows_v1'
@@ -12,13 +14,6 @@ def note_context(note):
     """Symbols are local to one track and one resolved group occurrence."""
     return (note['track_index'], tuple(note['reference_path']),
             tuple(note['locator'][:-2]))
-
-
-def _unassigned(note, reason):
-    return dict(action='UNASSIGNED_ORIGINAL', word_index=None, syllable_ids=[],
-                owner_note=None, representation='ORIGINAL', source_start=None,
-                source_end=None, source_text='', text=str(note.get('lyrics', '')),
-                reason=reason, review_status='NEEDS_REVIEW')
 
 
 def _isolate_contexts(alignment, notes):
@@ -34,7 +29,7 @@ def _isolate_contexts(alignment, notes):
         for index in indices:
             for name in ('assignments', 'continuations', 'lyric_fields'):
                 alignment[name].pop(index, None)
-            alignment['note_actions'][index] = _unassigned(notes[index], reason)
+            alignment['note_actions'][index] = unassigned_note(notes[index], reason)
             alignment['unknown'][index] = reason
 
 
@@ -118,6 +113,8 @@ def match_tracks(words, aligned_words, notes, selection):
         if not indices:
             raise ValueError('선택한 보컬 성부에 음표가 없습니다.')
         source_indices = contract['source_word_indices']
+        if contract['mode'] in ('sequence', 'parallel') and source_indices != list(range(len(words))):
+            raise ValueError('공통 가사 성부의 원문 범위에 전체 가창 단어가 포함되어야 합니다.')
         if (not source_indices or source_indices != sorted(set(source_indices))
                 or any(not isinstance(index, int) or isinstance(index, bool)
                        or not 0 <= index < len(words) for index in source_indices)):
@@ -128,6 +125,10 @@ def match_tracks(words, aligned_words, notes, selection):
         local_notes = [notes[index] for index in indices]
         alignment = match_words_to_notes(local_words, local_spans, local_notes,
                                          audio_offset=contract['audio_offset'])
+        if contract['mode'] == 'sequence' and len(contract['track_indices']) > 1:
+            alignment = resolve_sequence_overlap(local_words, local_spans, local_notes,
+                                                 [note_context(note) for note in local_notes],
+                                                 alignment, contract['audio_offset'])
         _isolate_contexts(alignment, local_notes)
         _shared_observation_review(alignment, contract['mode'])
         lanes.append(dict(lane_id=contract['lane_id'], flow_id=contract['flow_id'],

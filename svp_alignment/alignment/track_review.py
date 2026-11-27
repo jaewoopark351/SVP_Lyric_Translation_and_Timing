@@ -81,10 +81,13 @@ def apply_track_review(bundle, notes, *, note_number, action, word_index=None,
             raise ValueError('선택한 TXT 단어가 해당 독립 성부의 원문 범위 밖입니다.')
         local_word = lane['source_word_indices'].index(global_word)
     local_notes = [notes[position] for position in indices]
+    context = note_context(local_notes[local_index])
+    physical_indices = [i for i, note in enumerate(local_notes) if note_context(note) == context]
     alignment = apply_review_edit(lane['alignment'], local_notes,
                                   note_number=local_index + 1, action=action,
                                   word_index=local_word, syllable_index=syllable_index,
-                                  confirmed=confirmed, end_note_number=local_end)
+                                  confirmed=confirmed, end_note_number=local_end,
+                                  physical_indices=physical_indices)
     for span in alignment['word_spans'].values():
         if len({note_context(local_notes[position]) for position in span}) != 1:
             raise ValueError('가사 교정 범위가 다른 트랙 또는 그룹 참조를 넘습니다. 성부별로 교정하세요.')

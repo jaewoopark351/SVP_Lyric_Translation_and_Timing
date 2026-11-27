@@ -138,3 +138,15 @@ def normalize_selection(document, words, selection=None, *, audio_offset=0.0,
     if saved and _canonical_json(raw) != _canonical_json(result):
         raise ValueError('보컬 트랙 선택의 입력·참조·가사 범위 또는 서명이 다릅니다. 입력을 다시 검사하세요.')
     return result
+
+
+def performance_selection(document, summary, words, repeat_plan):
+    """Keep the inspected source contract and derive a lane for its sung occurrences."""
+    selection = summary['selection']
+    if repeat_plan is None:
+        return selection
+    if selection['mode'] != 'sequence' or summary.get('lyrics_review'):
+        raise ValueError('확정 가사 또는 별도 성부 범위에 후렴 반복을 추가할 수 없습니다.')
+    return normalize_selection(
+        document, words, dict(mode='sequence', track_indices=selection['track_indices']),
+        audio_offset=summary['audio_offset'], input_hashes=summary['input_hashes'])

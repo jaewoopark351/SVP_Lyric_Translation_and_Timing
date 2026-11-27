@@ -92,6 +92,8 @@ def verify_tracks(words, bundle, notes, selection):
             raise ValueError('선택한 성부의 음표가 누락·중복됐거나 순서가 바뀌었습니다.')
         seen_notes.update(indices)
         sources = lane['source_word_indices']
+        if contract['mode'] in ('sequence', 'parallel') and sources != list(range(len(words))):
+            raise ValueError('공통 가사 성부의 원문 범위에 전체 가창 단어가 포함되어야 합니다.')
         if (not sources or any(not isinstance(index, int) or isinstance(index, bool)
                                or not 0 <= index < len(words) for index in sources)
                 or sources != sorted(set(sources))):
@@ -102,7 +104,8 @@ def verify_tracks(words, bundle, notes, selection):
             raise ValueError('성부의 대응 원문과 실제 TXT의 위치·반복이 다릅니다.')
         _source_syllables(local_words, alignment.get('syllables'))
         local_notes = [notes[index] for index in indices]
-        checked = verify_placement(local_words, alignment, local_notes)
+        checked = verify_placement(local_words, alignment, local_notes,
+                                   contexts=[note_context(note) for note in local_notes])
         for span in alignment.get('word_spans', {}).values():
             if len({note_context(local_notes[index]) for index in span}) != 1:
                 raise ValueError('한 단어의 가사·기호 연결이 다른 트랙 또는 그룹 참조를 넘습니다.')

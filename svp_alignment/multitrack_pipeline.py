@@ -3,9 +3,10 @@
 from copy import deepcopy
 
 from .alignment.general_lyrics import read_words
+from .alignment.performed_lyrics import performed_words
 from .alignment.multitrack import MULTITRACK_POLICY
 from .alignment.track_review import apply_track_review, restore_tracks
-from .alignment.track_selection import normalize_selection
+from .alignment.track_selection import normalize_selection, performance_selection
 from .general_prepared import GeneralPrepared
 from .project import read_project
 from .verification.lyrics_only import verify_lyrics_only
@@ -21,9 +22,10 @@ def _proposed_notes(notes, alignment):
 
 
 def finish_tracks(document, summary, alignment, provenance, edits=()):
-    selection = summary['selection']
+    repeats = provenance.get('stanza_repeats')
+    words = performed_words(read_words(summary['paths'][1]), repeats, summary['duration'])
+    selection = performance_selection(document, summary, words, repeats)
     before = document.target_notes(track_indices=selection['track_indices'])
-    words = read_words(summary['paths'][1])
     # Validate ownership and all physical targets before proposing any write.
     verify_tracks(words, alignment, _proposed_notes(before, alignment), selection)
     changes = {before[index]['locator']: {'lyrics': text}
@@ -41,7 +43,7 @@ def finish_tracks(document, summary, alignment, provenance, edits=()):
     rows, lyrics, report = build_track_report(before, after, alignment, summary, provenance)
     context = dict(schema=2, input_hashes=list(summary['input_hashes']),
                    model_id=summary['model_id'], placement_policy=MULTITRACK_POLICY,
-                   selection=deepcopy(selection), alignment=deepcopy(alignment),
+                   selection=deepcopy(summary['selection']), alignment=deepcopy(alignment),
                    note_locators=[list(note['locator']) for note in before],
                    note_references=[list(note['reference_path']) for note in before],
                    provenance=provenance, edits=deepcopy(list(edits)))
@@ -63,9 +65,11 @@ def restore_selected_song(paths, summary, context, edit=None):
         raise ValueError('교정 전에 입력 파일이 변경됐습니다.')
     document = read_project(paths[0], uploaded=True)
     words = read_words(paths[1])
-    selection = normalize_selection(document, words, summary['selection'],
-                                    audio_offset=summary.get('audio_offset', 0.0),
-                                    input_hashes=hashes)
+    normalize_selection(document, words, summary['selection'], audio_offset=summary.get('audio_offset', 0.0),
+                        input_hashes=hashes)
+    repeats = context['provenance'].get('stanza_repeats')
+    words = performed_words(words, repeats, summary['duration'])
+    selection = performance_selection(document, summary, words, repeats)
     notes = document.target_notes(track_indices=selection['track_indices'])
     if (context.get('note_locators') != [list(note['locator']) for note in notes]
             or context.get('note_references') != [list(note['reference_path']) for note in notes]):

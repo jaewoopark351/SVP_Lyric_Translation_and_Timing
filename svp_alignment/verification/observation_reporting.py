@@ -53,6 +53,15 @@ def recovery_message(provenance):
     return ' '.join(parts)
 
 
+def repeat_message(provenance):
+    copies = (provenance.get('stanza_repeats') or {}).get('insertions', [])
+    if not copies:
+        return ''
+    ranges = ', '.join(f"TXT {item['first_line']}–{item['last_line']}행 ({item['start_s']:.2f}초)"
+                       for item in copies)
+    return f'WAV에서 후렴 반복 {len(copies)}회를 추가로 찾아 배치했습니다. {ranges}.'
+
+
 def recovery_markdown_lines(provenance):
     recovery = provenance.get('score_recovery')
     if not recovery:

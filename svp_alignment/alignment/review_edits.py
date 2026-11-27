@@ -57,7 +57,8 @@ def _clear_word(alignment, notes, word_index, reason):
 
 
 def apply_review_edit(alignment, notes, *, note_number, action, word_index=None,
-                      syllable_index=None, confirmed=False, end_note_number=None):
+                      syllable_index=None, confirmed=False, end_note_number=None,
+                      physical_indices=None):
     """Return a new alignment; caller validates the full result before committing."""
     result = restore_alignment(alignment)
     previous_actions = deepcopy(result['note_actions'])
@@ -65,6 +66,7 @@ def apply_review_edit(alignment, notes, *, note_number, action, word_index=None,
     index = _integer(note_number, '음표 번호') - 1
     if not 0 <= index < len(notes):
         raise ValueError('교정할 음표 번호가 범위를 벗어났습니다.')
+    positions = range(len(notes)) if physical_indices is None else physical_indices
     if action not in ('WORD_START', 'NEXT_SYLLABLE', 'SUSTAIN', 'CONFIRM'):
         raise ValueError('지원하는 가사 교정 방법을 선택하세요.')
     if not isinstance(confirmed, bool):
@@ -82,8 +84,9 @@ def apply_review_edit(alignment, notes, *, note_number, action, word_index=None,
     if word_index is None:
         current = result['note_actions'][index]
         word_index = current.get('word_index')
-        if word_index is None and index:
-            word_index = result['note_actions'][index - 1].get('word_index')
+        position = positions.index(index)
+        if word_index is None and position:
+            word_index = result['note_actions'][positions[position - 1]].get('word_index')
     word_index = _integer(word_index, 'TXT 단어 순번')
     if not 0 <= word_index < len(result['words']):
         raise ValueError('TXT 단어 순번이 범위를 벗어났습니다.')
@@ -96,7 +99,9 @@ def apply_review_edit(alignment, notes, *, note_number, action, word_index=None,
         end = index if end_note_number is None else _integer(end_note_number, '끝 음표 번호') - 1
         if not index <= end < len(notes):
             raise ValueError('끝 음표 번호는 시작 이상이며 기존 음표 범위 안이어야 합니다.')
-        indices = list(range(index, end + 1))
+        if end not in positions:
+            raise ValueError('가사 교정 범위가 다른 트랙 또는 그룹 참조를 넘습니다.')
+        indices = [i for i in positions if index <= i <= end]
         others = {result['note_actions'][i].get('word_index') for i in indices} - {None, word_index}
         for other in others:
             if not set(result['word_spans'][other]).issubset(indices):
@@ -113,7 +118,7 @@ def apply_review_edit(alignment, notes, *, note_number, action, word_index=None,
         if current_word not in (None, word_index):
             raise ValueError('다른 단어를 지속음으로 덮을 수 없습니다. 단어 범위를 다시 지정하세요.')
         indices = sorted(set(indices) | {index})
-        if indices != list(range(indices[0], indices[-1] + 1)):
+        if indices != [i for i in positions if indices[0] <= i <= indices[-1]]:
             raise ValueError('해당 단어에 인접한 음표만 연결할 수 있습니다.')
         head = indices[0]
         if index == head:
@@ -133,7 +138,8 @@ def apply_review_edit(alignment, notes, *, note_number, action, word_index=None,
                    for pos, note in enumerate(ordered)}
         _clear_word(result, notes, word_index, '사용자가 단어 안의 음절 연결을 다시 지정했습니다.')
     rendered = render_word_group(result['words'], result['syllables'], word_index,
-                                 indices, attacks, review_status=review, reason=reason)
+                                 indices, attacks, review_status=review, reason=reason,
+                                 physical_indices=positions)
     if action != 'WORD_START':
         identity = ('action', 'word_index', 'syllable_ids', 'owner_note', 'text',
                     'source_start', 'source_end', 'representation')

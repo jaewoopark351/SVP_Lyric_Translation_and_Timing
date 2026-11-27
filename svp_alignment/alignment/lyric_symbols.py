@@ -3,11 +3,22 @@
 import unicodedata
 
 
+def unassigned_note(note, reason):
+    return dict(action='UNASSIGNED_ORIGINAL', word_index=None, syllable_ids=[],
+                owner_note=None, representation='ORIGINAL', source_start=None,
+                source_end=None, source_text='', text=str(note.get('lyrics', '')),
+                reason=reason, review_status='NEEDS_REVIEW')
+
+
 def render_word_group(words, syllables, word_index, note_indices, attacks,
-                      review_status='AUTO_CANDIDATE', reason='', reasons=None):
+                      review_status='AUTO_CANDIDATE', reason='', reasons=None,
+                      physical_indices=None):
     """Share exact symbol/source ownership between automatic and user layouts."""
     group = list(note_indices)
-    if (not group or group != list(range(group[0], group[-1] + 1))
+    if not group:
+        raise ValueError('단어의 음표 구간이 비어 있습니다.')
+    candidates = range(group[0], group[-1] + 1) if physical_indices is None else physical_indices
+    if (group != [i for i in candidates if group[0] <= i <= group[-1]]
             or group[0] not in attacks or not set(attacks).issubset(group)):
         raise ValueError('단어가 소유하는 음표는 첫 발음부터 시작하는 연속 구간이어야 합니다.')
     expected = [index for index, item in enumerate(syllables) if item['word'] == word_index]

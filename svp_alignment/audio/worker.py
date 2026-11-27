@@ -41,6 +41,7 @@ def main(request_path):
         if request.get('model_sha256') and model_hash != request['model_sha256']:
             raise ValueError('검사한 모델 가중치가 변경됐습니다.')
         recognition = None
+        repeat_plan, performed = None, None
         if request['model_id'] == HEAVY_MODEL:
             from .asr_inference import align_asr
             words, device, recognition = align_asr(
@@ -57,6 +58,11 @@ def main(request_path):
             progress('관측된 음성과 가사 문자 정렬', 0.9)
             observed_duration = window_metadata['duration_s'] if window_metadata else metadata['duration']
             words = decode_words(posterior, labels, request['words'], request['model_id'], observed_duration)
+            if 'repeat_text' in request:
+                from .repeated_stanzas import decode_repeated_stanzas
+                progress('WAV에서 원본 가사의 후렴 반복 대조', 0.92)
+                repeat_plan, performed = decode_repeated_stanzas(
+                    request, audio, posterior, labels, words, observed_duration)
             if window_metadata:
                 words = rebase_ctc_observations(words, window_metadata, metadata['duration'])
         if model_digest(model_path) != model_hash:
@@ -101,6 +107,9 @@ def main(request_path):
                                            if any(word.get('normalization_units') for word in words) else None),
                               observed_syllable_count=sum(len(word.get('observed_units', [])) for word in words))
         result = {'signature': request['signature'], 'words': words, 'provenance': provenance}
+        if repeat_plan is not None:
+            result['performed_words'] = performed
+            provenance.update(stanza_repeats=repeat_plan, performed_word_count=len(performed))
         with (folder / 'result.json').open('x', encoding='utf-8', newline='\n') as output:
             json.dump(result, output, ensure_ascii=False, allow_nan=False, indent=2)
         progress('새 음성 정렬 관측 완료 · 자동 후보 검토 필요', 1.0)

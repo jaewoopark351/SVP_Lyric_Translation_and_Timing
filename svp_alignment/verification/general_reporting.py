@@ -99,6 +99,9 @@ def note_rows(before, after, alignment, evidence):
             placement_policy=alignment.get('placement_policy', ''),
             symbol_risk=False if action and alignment.get('placement_policy') else '',
         ))
+        if alignment.get('words') and 'txt_word_index' in alignment['words'][0]:
+            word = action.get('word_index')
+            result[-1]['source_word_index'] = alignment['words'][word]['txt_word_index'] if word is not None else ''
     return result
 
 
@@ -168,6 +171,8 @@ def lyric_rows(words, alignment, notes, model_id=None):
             review_status=review_status,
             symbol_risk=False if alignment.get('placement_policy') else '',
         ))
+        if 'txt_word_index' in word:
+            result[-1]['source_word_index'] = word['txt_word_index']
     return result
 
 
@@ -203,7 +208,7 @@ def _lyrics_review_lines(review):
 
 
 def markdown(rows, lyrics, input_summary, provenance):
-    from .observation_reporting import markdown_lines, recovery_markdown_lines
+    from .observation_reporting import markdown_lines, recovery_markdown_lines, repeat_message
     lyrics_only = input_summary.get('operation') == 'lyrics_only'
     cached = input_summary.get('mode') == 'counting_stars'
     reused = bool(provenance.get('cache_reused')) and not cached
@@ -248,7 +253,9 @@ def markdown(rows, lyrics, input_summary, provenance):
            '악보 범위는 발음 시각의 증명이 아니며, 제외 구간의 발음 유무·전체 청취는 `NOT_RUN`입니다.']
           if provenance.get('observation_window') else []),
         f'- 음표 {len(rows)}개, UNKNOWN 음표 {len(unknown_notes)}개. '
-        + (f"TXT 원문 {input_summary['word_count']}단어의 성부별 대응 {len(lyrics)}건 중 "
+        + (f"TXT 원문 {input_summary['word_count']}단어를 WAV 반복에 맞춘 {len(lyrics)}건 중 "
+           if provenance.get('stanza_repeats') else
+           f"TXT 원문 {input_summary['word_count']}단어의 성부별 대응 {len(lyrics)}건 중 "
            if 'selection' in input_summary else f'TXT {len(lyrics)}단어 중 ')
         +
         f'{len(lyrics) - len(missing)}단어 배치, {len(missing)}단어 미배치, UNKNOWN 단어 {len(unknown_words)}개.',
@@ -286,6 +293,8 @@ def markdown(rows, lyrics, input_summary, provenance):
          if quality['quality_known'] else
          '- 배치 품질: 이전 정책 자료로 세부 행동·기호 연결을 복원할 수 없어 미상입니다. 확인 완료로 승격하지 않습니다.'),
         *markdown_lines(provenance.get('observation_consistency')),
+        *(['', '## WAV에서 추가로 관측한 후렴', '', repeat_message(provenance), '']
+          if provenance.get('stanza_repeats') else []),
         *recovery_markdown_lines(provenance),
         *_lyrics_review_lines(input_summary.get('lyrics_review')),
         '', '## 입력 및 새 분석 이력', '',

@@ -8,6 +8,9 @@ from .jobs.song_inputs import inspect_song
 from .project import read_project
 from .alignment.general_lyrics import read_words
 from .alignment.general_matching import match_words_to_notes
+from .alignment.performed_lyrics import performed_words
+from .alignment.track_selection import performance_selection
+from .audio.repeated_stanzas import repeat_request
 from .alignment.score_window import score_observation_window
 from .alignment.review_edits import restore_alignment, apply_review_edit, PLACEMENT_POLICY
 from .audio.model_catalog import MULTILINGUAL_MODEL, korean_lyrics
@@ -69,7 +72,7 @@ def prepare_song(paths, summary, workspace, progress=None, cancelled=None):
     before = (document.target_notes(track_indices=summary['selection']['track_indices'])
               if 'selection' in summary else document.target_notes())
     words = read_words(paths[1])
-    observation_options = {}
+    observation_options = repeat_request(summary)
     if current['model_id'] == MULTILINGUAL_MODEL and korean_lyrics(words):
         window = score_observation_window(current.get('target_groups'),
                                           current.get('audio_offset'), current.get('duration'))
@@ -82,13 +85,16 @@ def prepare_song(paths, summary, workspace, progress=None, cancelled=None):
         model_choice=summary['model_choice'], **observation_options)
     if provenance.get('model_id') != summary['model_id']:
         raise ValueError('실행된 AI 모델이 검사한 선택 모델과 다릅니다.')
+    repeats = provenance.get('stanza_repeats')
+    words = performed_words(words, repeats, summary['duration'])
     checkpoint('발음 관측과 연속된 기존 음표 대응', 0.78)
     local_alignment = None
     local_offset = float(summary.get('audio_offset', 0.0))
     if 'selection' in summary:
         from .alignment.multitrack import match_tracks
         from .multitrack_pipeline import finish_tracks
-        alignment = match_tracks(words, aligned, before, summary['selection'])
+        selection = performance_selection(document, summary, words, repeats)
+        alignment = match_tracks(words, aligned, before, selection)
         lanes = alignment['lanes']
         if (len(lanes) == 1 and len(lanes[0]['track_indices']) == 1
                 and lanes[0]['source_word_indices'] == list(range(len(words)))
@@ -134,7 +140,8 @@ def restore_song(paths, summary, context, edit=None):
         raise ValueError('교정 전에 입력 파일이 변경됐습니다.')
     document = read_project(paths[0], uploaded=True)
     alignment = restore_alignment(context['alignment'])
-    words = read_words(paths[1])
+    words = performed_words(read_words(paths[1]), context['provenance'].get('stanza_repeats'),
+                            summary['duration'])
     if alignment['words'] != words:
         raise ValueError('교정 근거와 TXT 원문 토큰이 다릅니다.')
     evidence = context.get('evidence')

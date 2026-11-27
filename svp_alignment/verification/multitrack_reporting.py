@@ -20,7 +20,8 @@ def build_track_report(before, after, bundle, summary, provenance):
                        track_name=names.get(track, ''), flow_id=lane['flow_id'], lane_id=lane['lane_id'],
                        lane_note_number=local + 1, lane_word_index=local_word,
                        word_index=sources[local_word] if local_word != '' else '',
-                       source_word_index=sources[local_word] if local_word != '' else '',
+                       source_word_index=alignment['words'][local_word].get('txt_word_index', sources[local_word])
+                       if local_word != '' else '',
                        placement_policy=bundle['placement_policy'])
             owner = row['owner_note_number']
             if owner != '':
@@ -32,7 +33,8 @@ def build_track_report(before, after, bundle, summary, provenance):
             tracks = sorted({local_before[index]['track_index'] for index in owned})
             if not tracks:
                 tracks = sorted({note['track_index'] for note in local_before})
-            row.update(word_index=sources[local_word], source_word_index=sources[local_word],
+            row.update(word_index=sources[local_word],
+                       source_word_index=alignment['words'][local_word].get('txt_word_index', sources[local_word]),
                        lane_word_index=local_word, flow_id=lane['flow_id'], lane_id=lane['lane_id'],
                        track_index=' / '.join(map(str, tracks)),
                        track_number=' / '.join(str(track + 1) for track in tracks),

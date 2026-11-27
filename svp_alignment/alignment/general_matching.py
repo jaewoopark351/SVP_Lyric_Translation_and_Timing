@@ -5,7 +5,7 @@ from array import array
 from statistics import median
 
 from .general_lyrics import syllable_evidence
-from .lyric_symbols import render_word_group
+from .lyric_symbols import render_word_group, unassigned_note
 
 
 PLACEMENT_POLICY = 'word_note_groups_v1'
@@ -294,7 +294,7 @@ def _review_reason(item, note, compressed=False):
     return ' '.join(dict.fromkeys(reasons))
 
 
-def match_words_to_notes(words, aligned_words, notes, audio_offset=0.0):
+def match_words_to_notes(words, aligned_words, notes, audio_offset=0.0, *, repeated_heads=None):
     """Return lyrics-only proposals with explicit token and syllable ownership."""
     if not notes:
         raise ValueError('선택한 보컬 그룹에 음표가 없습니다.')
@@ -309,7 +309,14 @@ def match_words_to_notes(words, aligned_words, notes, audio_offset=0.0):
     by_word = [[] for _ in words]
     for index, item in enumerate(syllables):
         by_word[item['word']].append(index)
-    heads = _word_heads(by_word, syllables, notes)
+    if repeated_heads is None:
+        heads = _word_heads(by_word, syllables, notes)
+    else:
+        if (len(repeated_heads) != len(words) or list(repeated_heads) != sorted(set(repeated_heads))
+                or any(type(note) is not int or not 0 <= note < len(notes) for note in repeated_heads)):
+            raise ValueError('반복 구절의 단어 시작과 실제 음표 순서가 다릅니다.')
+        heads = {word: note for word, note in enumerate(repeated_heads)
+                 if math.isfinite(_head_cost(syllables[by_word[word][0]], notes[note]))}
     groups, rejected = _word_groups(by_word, syllables, notes, heads)
     layouts, infeasible = {}, {}
     for word, group in list(groups.items()):
@@ -371,10 +378,7 @@ def match_words_to_notes(words, aligned_words, notes, audio_offset=0.0):
             continue
         reason = rejected.get(index, 'TXT와 안전하게 대응하지 못해 원래 가사·시각을 유지합니다.')
         unknown[index] = reason
-        actions[index] = dict(action='UNASSIGNED_ORIGINAL', word_index=None, syllable_ids=[],
-                              owner_note=None, representation='ORIGINAL', source_start=None,
-                              source_end=None, source_text='', text=str(note.get('lyrics', '')),
-                              reason=reason, review_status='NEEDS_REVIEW')
+        actions[index] = unassigned_note(note, reason)
     return dict(words=words, syllables=syllables, assignments=dict(sorted(assignments.items())),
                 continuations=dict(sorted(continuations.items())), unknown=unknown, unplaced=unplaced,
                 lyric_fields=lyric_fields, placement_policy=PLACEMENT_POLICY,

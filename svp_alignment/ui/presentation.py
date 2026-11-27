@@ -286,6 +286,9 @@ def review_text(snapshot: dict) -> str:
         f"TXT {len(lyrics)}단어 · UNKNOWN 단어 {unknown_words}개 · 미배치 {missing}단어\n\n"
     )
     provenance = summary.get("provenance") or {}
+    if not multiple_tracks and provenance.get('stanza_repeats'):
+        word_counts = (f"TXT 원문 {source_words}단어 · 반복 포함 {len(lyrics)}단어 · "
+                       f"UNKNOWN 단어 {unknown_words}개 · 미배치 {missing}단어\n\n")
     model_id = (snapshot.get("input_summary", {}).get("model_id")
                 or provenance.get("model_id"))
     general = snapshot.get("input_summary", {}).get("mode") == "general"
@@ -329,7 +332,10 @@ def review_text(snapshot: dict) -> str:
             "기존 악보의 보컬 구간을 발음 후보의 검색 범위로 사용했습니다. "
             "구간 밖의 발음 유무와 실제 가창은 청취 확인이 필요합니다. "
         )
-    from ..verification.observation_reporting import recovery_message
+    from ..verification.observation_reporting import recovery_message, repeat_message
+    repeats = repeat_message(provenance)
+    if repeats:
+        analysis += f"**{repeats}** "
     recovered = recovery_message(provenance)
     if recovered:
         analysis += recovered + ' '

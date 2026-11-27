@@ -68,6 +68,8 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
                           file_count="single", type="filepath", elem_id="txt-upload")
             wav = gr.File(label="원본 보컬 WAV · 드래그하거나 클릭", file_types=[".wav"],
                           file_count="single", type="filepath", elem_id="wav-upload")
+            gr.Markdown('영어 기본 모델의 순차 분할에서는 WAV에서 더 부른 후렴을 찾아 '
+                        '같은 TXT 구절을 반복 배치합니다. 반영된 행과 시각은 결과 검토에 표시됩니다.')
             with gr.Accordion('가사가 빠졌거나 반복이 다를 때 · 전곡 가사 검토', open=False):
                 gr.Markdown('음원에서 전곡 가사 후보를 만들 수 있습니다. 인식 오류·누락·반복을 수정하고 '
                             '확정하면 그 가사로 배치합니다. 원본 TXT는 보존됩니다. '
