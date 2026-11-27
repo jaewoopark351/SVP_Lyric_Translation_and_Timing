@@ -147,6 +147,8 @@ Whisper 코드는 `cuda:0`, FP16 및 사용자 홈의 특정 `whisper-large-v3` 
 
 Run Boy Run에서 확인한 `la` 잔존·단어 미배치·`+` 연결 위험에 대응해 연속 음표 구간 기반 배치, 원문·최종 기호 연결 검증, 초안 교정과 품질 분류를 구현했습니다. `COMPLETED`는 기술적 저장 상태이며 부분 초안·자동 배치 완료 후보·가창 미검증을 별도로 표시합니다. 근거·정책·검증과 남은 한계는 [가사 배치 개선 분석 및 구현 기록](docs/lyrics-placement-improvement-plan.md)을 참고합니다.
 
+가사 한두 단어를 고칠 때는 **전곡 가사 검토 → 원본 TXT 불러와 수정 → 검토한 전곡 가사 확정**을 사용합니다. 확정한 뒤 **입력 검사**부터 다시 진행하면 기본 정렬 모델로 배치합니다. Train의 *Shake Up Christmas* 예제에는 1분 39초 전후의 음표별 기대 가사와 실파일 Python 테스트 실행법이 있습니다. [Train 가사 교정과 GUI 검증 기준](docs/train-gui-lyrics-validation.md)
+
 ## 폴더
 
 | 경로 | 용도 |
