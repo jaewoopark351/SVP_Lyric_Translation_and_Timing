@@ -169,7 +169,7 @@ class ArtifactStore:
         hashes = {name: digest_file(folder / name) for name in names}
         return rows, lyrics, report, hashes
 
-    def validate_bundle(self, job, completed=False, prepared=None):
+    def validate_bundle(self, job, completed=False, prepared=None, *, for_publication=False):
         folder = (self.result_folder(job.job_id) if completed else
                   self.draft_folder(job))
         names = self.names(job)
@@ -193,12 +193,21 @@ class ArtifactStore:
                     or digest_file(path) != job.review_context_hash):
                 raise ValueError('결과의 교정 근거 파일이 없거나 변경됐습니다.')
             persisted = json.loads(path.read_text(encoding='utf-8'))
-            if context is not None and persisted != json.loads(json.dumps(context)):
-                raise ValueError('교정 근거 파일이 이 작업의 계산 결과와 다릅니다.')
+            if context is not None:
+                expected = json.loads(json.dumps(context))
+                actual = json.loads(json.dumps(persisted))
+                # Rebuilding an older draft may add this derived assessment.
+                # All source observations, edits and identity remain exact;
+                # publication recomputes the assessment from persisted evidence.
+                for candidate in (actual, expected):
+                    candidate.get('provenance', {}).pop('observation_consistency', None)
+                if actual != expected:
+                    raise ValueError('교정 근거 파일이 이 작업의 계산 결과와 다릅니다.')
             context = persisted
         validate_job_result(job.input_summary, project, suffix, prepared=prepared,
                             context=context, result_path=folder / names[0],
-                            result_policy=job.summary.get('placement_policy'))
+                            result_policy=job.summary.get('placement_policy'),
+                            for_publication=for_publication)
         return folder
 
     def read_review(self, job, completed=False):
@@ -212,7 +221,7 @@ class ArtifactStore:
 
     def publish(self, job, prepared):
         """Commit an entire validated folder by same-volume rename."""
-        draft = self.validate_bundle(job, prepared=prepared)
+        draft = self.validate_bundle(job, prepared=prepared, for_publication=True)
         names = self.names(job)
         target = self.result_folder(job.job_id)
         if target.exists():

@@ -42,6 +42,7 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
     def render(snapshot, signature, unknown_only=False, large_only=False, threshold=100, restore_paths=False, quality_filter="all"):
         state = snapshot.get("status")
         reviewed = state in REVIEW_STATES
+        export_blocked = bool(snapshot.get("summary", {}).get("export_blocked"))
         # A recovered job owns its saved inputs. Never return original external
         # paths through File outputs, which would expose/cache the full inputs.
         path_values = (None,) * 3 if restore_paths else (gr.skip(),) * 3
@@ -53,7 +54,9 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
             report_text(snapshot) if reviewed else "",
             snapshot.get("files", []) if state == "COMPLETED" else None,
             gr.update(interactive=state == "READY" and lyrics_only(snapshot) and selected_model(snapshot) and current_placement_policy(snapshot)),
-            gr.update(interactive=state == "REVIEW_READY" and lyrics_only(snapshot) and selected_model(snapshot) and current_placement_policy(snapshot)),
+            gr.update(value="저장 보류 · 가사·음원 대응 확인 필요" if export_blocked else "새 결과 저장 · 다운로드 준비",
+                      interactive=state == "REVIEW_READY" and lyrics_only(snapshot) and selected_model(snapshot) and current_placement_policy(snapshot)
+                      and not export_blocked),
             gr.update(interactive=state in {"READY", "RUNNING", "CANCEL_REQUESTED"}),
             None,
             *path_values,
@@ -64,7 +67,7 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
     def clear(message="입력이 변경됐습니다. 입력 검사를 다시 실행하세요."):
         return (None, None, "", message, "입력 검사 대기", "결과 생성 대기",
                 table_data([]), table_data([], LYRIC_COLUMNS), "", None,
-                gr.update(interactive=False), gr.update(interactive=False),
+                gr.update(interactive=False), gr.update(value="새 결과 저장 · 다운로드 준비", interactive=False),
                 gr.update(interactive=False), None, gr.skip(), gr.skip(), gr.skip(), gr.skip(), gr.skip())
 
     def error(message):

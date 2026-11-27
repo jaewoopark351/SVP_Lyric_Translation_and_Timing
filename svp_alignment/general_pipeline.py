@@ -15,6 +15,7 @@ from .verification.general_reporting import note_rows, lyric_rows, markdown, pla
 from .verification.general_lyrics import verify_placement
 from .verification.lyrics_only import verify_lyrics_only
 from .verification.preservation import file_hash
+from .verification.observation_consistency import assessment
 
 
 def _finish(document, summary, alignment, provenance, edits=()):
@@ -29,6 +30,7 @@ def _finish(document, summary, alignment, provenance, edits=()):
     provenance = {**deepcopy(provenance), 'placement_policy': alignment['placement_policy'],
                   'symbol_chains': verification['symbol_chains'],
                   'source_accounting': verification['source_accounting'],
+                  'observation_consistency': assessment(alignment, before),
                   'review_edit_count': len(edits), 'overall': 'NOT_VERIFIED'}
     rows = note_rows(before, after, alignment, evidence)
     lyrics = lyric_rows(alignment['words'], alignment, after, model_id=provenance['model_id'])
@@ -81,14 +83,36 @@ def prepare_song(paths, summary, workspace, progress=None, cancelled=None):
     if provenance.get('model_id') != summary['model_id']:
         raise ValueError('실행된 AI 모델이 검사한 선택 모델과 다릅니다.')
     checkpoint('발음 관측과 연속된 기존 음표 대응', 0.78)
+    local_alignment = None
+    local_offset = float(summary.get('audio_offset', 0.0))
     if 'selection' in summary:
         from .alignment.multitrack import match_tracks
         from .multitrack_pipeline import finish_tracks
         alignment = match_tracks(words, aligned, before, summary['selection'])
+        lanes = alignment['lanes']
+        if (len(lanes) == 1 and len(lanes[0]['track_indices']) == 1
+                and lanes[0]['source_word_indices'] == list(range(len(words)))
+                and lanes[0]['global_note_indices'] == list(range(len(before)))):
+            local_alignment = lanes[0]['alignment']
+            local_offset = float(summary['selection']['lanes'][0]['audio_offset'])
+    else:
+        alignment = match_words_to_notes(words, aligned, before, audio_offset=local_offset)
+        local_alignment = alignment
+    if current['model_id'] == MULTILINGUAL_MODEL and local_alignment is not None:
+        from .audio.score_recovery import recover_score_observations
+        refined, provenance = recover_score_observations(
+            paths[2], words, aligned, local_alignment, before, provenance, workspace,
+            audio_offset=local_offset, language=summary.get('language', 'auto'),
+            model_choice=summary['model_choice'],
+            progress=lambda label, fraction: checkpoint(label, 0.78 + 0.18 * fraction),
+            cancelled=cancelled)
+        if refined != aligned:
+            alignment = (match_tracks(words, refined, before, summary['selection'])
+                         if 'selection' in summary else
+                         match_words_to_notes(words, refined, before, audio_offset=local_offset))
+    if 'selection' in summary:
         prepared = finish_tracks(document, summary, alignment, provenance)
     else:
-        alignment = match_words_to_notes(words, aligned, before,
-                                         audio_offset=float(summary.get('audio_offset', 0.0)))
         prepared = _finish(document, summary, alignment, provenance)
     checkpoint('가사 연결·원본 음표 전체 보존 확인', 1.0)
     if summary['input_hashes'] != [file_hash(value) for value in paths]:

@@ -176,6 +176,7 @@ def _cell(value):
 
 
 def markdown(rows, lyrics, input_summary, provenance):
+    from .observation_reporting import markdown_lines, recovery_markdown_lines
     lyrics_only = input_summary.get('operation') == 'lyrics_only'
     cached = input_summary.get('mode') == 'counting_stars'
     reused = bool(provenance.get('cache_reused')) and not cached
@@ -256,6 +257,8 @@ def markdown(rows, lyrics, input_summary, provenance):
          + f"기호 연결 이상 {quality['symbol_risks']}곳. 기술적 파일 저장과 가창 확인은 별도입니다."
          if quality['quality_known'] else
          '- 배치 품질: 이전 정책 자료로 세부 행동·기호 연결을 복원할 수 없어 미상입니다. 확인 완료로 승격하지 않습니다.'),
+        *markdown_lines(provenance.get('observation_consistency')),
+        *recovery_markdown_lines(provenance),
         '', '## 입력 및 새 분석 이력', '',
         '```json', json.dumps(dict(inputs=input_summary, analysis=provenance), ensure_ascii=False,
                               indent=2, default=str).replace('```', "'''"), '```',

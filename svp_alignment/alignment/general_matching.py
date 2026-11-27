@@ -9,6 +9,8 @@ from .lyric_symbols import render_word_group
 
 
 PLACEMENT_POLICY = 'word_note_groups_v1'
+OBSERVED_ATTACK_TOLERANCE_SECONDS = .55
+PACKED_ATTACK_MARGIN_SECONDS = .18
 
 
 def _head_cost(item, note):
@@ -18,7 +20,7 @@ def _head_cost(item, note):
     distance = abs(float(note['start_s']) - start)
     gap = max(0., float(note['start_s']) - end, start - float(note['end_s']))
     # This is a search/uncertainty bound, never a correction to observed time.
-    if distance > .55 or gap > .35:
+    if distance > OBSERVED_ATTACK_TOLERANCE_SECONDS or gap > .35:
         return math.inf
     return distance / .18 + gap / .18
 
@@ -37,6 +39,8 @@ def _word_heads(by_word, syllables, notes):
     def finish(word, lead, stop, consecutive):
         group, _ = _word_group(word, lead, stop, by_word, syllables, notes, consecutive)
         layout, cost = _syllable_layout(by_word[word], group, syllables, notes)
+        if not layout or not math.isfinite(cost):
+            return group[-1] + 1, math.inf
         # Continuation fees only break ties inside a chosen word layout. They
         # are not evidence against observing the word and must not make an
         # admissible head more expensive than skipping its whole source token.
@@ -83,7 +87,7 @@ def _word_heads(by_word, syllables, notes):
     while path is not None:
         word, lead, path = path
         heads[word] = lead
-    return dict(sorted(heads.items()))
+    return _extend_phrase_heads(by_word, syllables, notes, dict(sorted(heads.items())))
 
 
 def _score_rest(notes, index):
@@ -161,11 +165,71 @@ def _word_groups(by_word, syllables, notes, heads):
     return groups, rejected
 
 
-def _attack_cost(item, note, part, count, position, note_count):
+def _extend_phrase_heads(by_word, syllables, notes, heads):
+    """Recover one unowned phrase note containing a measured line-first onset.
+
+    This only selects ownership. Source observations and note dictionaries are
+    read-only; existing costs, other word heads and groups remain unchanged.
+    """
+    heads = dict(heads)
+    groups, _ = _word_groups(by_word, syllables, notes, heads)
+    for word in sorted(heads):
+        lead = heads[word]
+        previous = lead - 1
+        if previous <= 0 or word not in groups:
+            continue
+        item = syllables[by_word[word][0]]
+        if (item.get('column') != 1 or item.get('alignment_unit') == 'word'
+                or item.get('boundary_basis') not in
+                ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION')):
+            continue
+        if previous in heads.values() or any(previous in group for group in groups.values()):
+            continue
+        earlier, current = notes[previous], notes[lead]
+        onset = item['word_start']
+        if (onset is None or not math.isfinite(onset)
+                or not float(earlier['start_s']) <= onset < float(earlier['end_s'])
+                or not _score_rest(notes, previous)
+                or _note_context(earlier) != _note_context(current)
+                or float(earlier['end_s']) > float(current['start_s']) + 1e-9):
+            continue
+        candidate = dict(heads)
+        candidate[word] = previous
+        changed_groups, _ = _word_groups(by_word, syllables, notes, candidate)
+        if (changed_groups[word] != [previous] + groups[word]
+                or any(changed_groups[other] != group for other, group in groups.items()
+                       if other != word)):
+            continue
+        old_layout, _ = _syllable_layout(by_word[word], groups[word], syllables, notes)
+        layout, cost = _syllable_layout(by_word[word], changed_groups[word], syllables, notes)
+        if old_layout and layout and math.isfinite(cost):
+            heads, groups = candidate, changed_groups
+    return heads
+
+
+def _attack_cost(item, note, part, count, position, note_count, *, packed=False,
+                 packed_position=0, packed_count=1):
+    if item.get('boundary_basis') in ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION'):
+        start, end = float(note['start_s']), float(note['end_s'])
+        if packed:
+            # A measured later syllable may share a pitched note. Test its
+            # actual note interval. Evenly spaced positions are a layout cost
+            # prior only; they never replace measured onsets or note fields.
+            gap = max(0., start - item['onset'], item['onset'] - end)
+            tolerance = (OBSERVED_ATTACK_TOLERANCE_SECONDS if part == 0
+                         else PACKED_ATTACK_MARGIN_SECONDS)
+            if gap > tolerance:
+                return math.inf
+            candidate = start + (end - start) * packed_position / packed_count
+            distance = abs(candidate - item['onset'])
+        else:
+            distance = abs(start - item['onset'])
+            tolerance = OBSERVED_ATTACK_TOLERANCE_SECONDS
+        if not packed and distance > tolerance:
+            return math.inf
+        return 0. if part == 0 else distance / .18
     if part == 0:
         return 0.
-    if item.get('boundary_basis') in ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION'):
-        return min(4., abs(float(note['start_s']) - item['onset']) / .18)
     # Without character boundaries, use score order only as a candidate prior.
     # No estimated timestamp or probability is manufactured or returned.
     rank = part * note_count / count
@@ -196,7 +260,9 @@ def _syllable_layout(ids, group, syllables, notes):
                 # boundary disagreements. Word-only windows remain one shared
                 # constraint and never become invented internal timestamps.
                 attack = sum(_attack_cost(syllables[syllable], notes[note_index],
-                                          consumed + offset, count, position, len(group))
+                                          consumed + offset, count, position, len(group),
+                                          packed=amount > 1, packed_position=offset,
+                                          packed_count=amount)
                              for offset, syllable in enumerate(selection)
                              if offset == 0 or syllables[syllable].get('boundary_basis') in
                              ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION'))
@@ -245,6 +311,16 @@ def match_words_to_notes(words, aligned_words, notes, audio_offset=0.0):
         by_word[item['word']].append(index)
     heads = _word_heads(by_word, syllables, notes)
     groups, rejected = _word_groups(by_word, syllables, notes, heads)
+    layouts, infeasible = {}, {}
+    for word, group in list(groups.items()):
+        layout, cost = _syllable_layout(by_word[word], group, syllables, notes)
+        if not layout or not math.isfinite(cost):
+            reason = '관측된 내부 음절을 기존 음표 구간에 안전하게 배치할 수 없어 단어 전체를 보류합니다.'
+            infeasible[word] = reason
+            groups.pop(word)
+            rejected.update({index: reason for index in group})
+        else:
+            layouts[word] = layout
     assignments, continuations, unknown, unplaced, lyric_fields, actions = {}, {}, {}, {}, {}, {}
     for word, ids in enumerate(by_word):
         if word in groups:
@@ -253,11 +329,14 @@ def match_words_to_notes(words, aligned_words, notes, audio_offset=0.0):
         if item['word_start'] is not None and (item['word_start'] > notes[-1]['end_s'] + .55
                                               or item['word_end'] < notes[0]['start_s'] - .55):
             reason = '모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다.'
+        elif item['word_start'] is not None:
+            reason = infeasible.get(word, '단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.')
+            reason = ' '.join(value for value in (item['reason'], reason) if value)
         else:
             reason = item['reason'] or '단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.'
         unplaced[word] = reason
     for word, group in groups.items():
-        layout, _ = _syllable_layout(by_word[word], group, syllables, notes)
+        layout = layouts[word]
         compressed = any(len(selection) > 1 for selection in layout)
         attacks = {note: list(selection) for note, selection in zip(group, layout) if selection}
         reasons = {note: _review_reason(syllables[ids[0]], notes[note], compressed)

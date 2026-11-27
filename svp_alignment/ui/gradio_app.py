@@ -171,8 +171,13 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
         gr.Markdown(
             "검토한 가사 전용 작업을 프로젝트 outputs/<작업 ID>/에 "
             "<원본 이름>_LYRICS_FILLED.svp와 검증 자료로 저장합니다. 기존 파일은 덮어쓰지 않습니다.")
-        gr.Markdown("미해결 항목이 남아 있어도 부분 초안으로 저장할 수 있습니다. 파일 저장은 가창 확인 완료를 뜻하지 않습니다.")
         export_button = gr.Button("새 결과 저장 · 다운로드 준비", variant="primary", interactive=False, elem_id="export")
+        gr.Markdown(
+            "미해결 항목만 남은 결과는 부분 초안으로 저장할 수 있습니다. "
+            "**가사와 음원·악보의 대응에 큰 불일치가 있으면 저장을 보류합니다.** "
+            "저장이 보류되면 상단 안내에 표시된 단어와 시간 구간을 확인하세요. "
+            "가사가 빠졌다면 **1번에서 전곡 가사가 담긴 TXT로 교체한 뒤 입력 검사를 다시 실행**하세요. "
+            "파일 저장은 가창 확인 완료를 뜻하지 않습니다.", elem_id="export-guidance")
         downloads = gr.File(label="새 SVP · 음표 비교 CSV · 가사 검증 CSV · Markdown 보고서",
                             file_count="multiple", type="filepath", interactive=False, elem_id="downloads")
 

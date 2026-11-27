@@ -4,6 +4,7 @@ from ..alignment.general_lyrics import read_words
 from ..alignment.multitrack import MULTITRACK_POLICY
 from ..alignment.track_review import restore_tracks
 from ..alignment.track_selection import normalize_selection
+from ..alignment.review_edits import restore_alignment
 from ..project import read_project
 from ..profiles.counting_stars import UNPLACED
 from .general_lyrics import verify_placement
@@ -11,10 +12,36 @@ from .lyrics import verify_lyrics
 from .lyrics_only import verify_lyrics_only
 from .multitrack import verify_tracks
 from .preservation import file_hash, verify_svp
+from .observation_consistency import assessment
+from .observation_reporting import blocking_message
+
+
+def result_observation_assessment(summary, context):
+    """Recompute review/publication policy from persisted source and note evidence."""
+    if (summary.get('mode') != 'general' or summary.get('operation') != 'lyrics_only'
+            or context is None):
+        return dict(status='NOT_ASSESSED', blocking_issues=[], diagnostics={})
+    paths, hashes = summary.get('paths', []), summary.get('input_hashes', [])
+    if len(paths) != 3 or len(hashes) != 3 or [file_hash(path) for path in paths] != hashes:
+        raise ValueError('발음 관측 검사에 연결된 원본 SVP·TXT·WAV가 변경됐습니다.')
+    if (context.get('input_hashes') != hashes
+            or context.get('model_id') != summary.get('model_id')):
+        raise ValueError('발음 관측 검사의 입력·모델과 저장된 교정 근거가 다릅니다.')
+    document = read_project(paths[0], uploaded=True)
+    selection = summary.get('selection')
+    if selection is not None:
+        alignment = restore_tracks(context['alignment'])
+        notes = document.target_notes(track_indices=selection['track_indices'])
+    else:
+        alignment = restore_alignment(context['alignment'])
+        if alignment['words'] != read_words(paths[1]):
+            raise ValueError('발음 관측 검사의 원문이 현재 TXT와 다릅니다.')
+        notes = document.target_notes()
+    return assessment(alignment, notes)
 
 
 def validate_job_result(summary, project, suffix, *, prepared=None, context=None,
-                        result_path=None, result_policy=None):
+                        result_path=None, result_policy=None, for_publication=False):
     selection = summary.get('selection')
     multi = (selection is not None or summary.get('placement_policy') == MULTITRACK_POLICY
              or result_policy == MULTITRACK_POLICY
@@ -57,6 +84,13 @@ def validate_job_result(summary, project, suffix, *, prepared=None, context=None
                 if new.get('lyrics', '') != alignment['lyric_fields'].get(index, old.get('lyrics', '')):
                     raise ValueError('다중 트랙 결과의 원문 유지 또는 가사 변경 기록과 저장된 음표가 다릅니다.')
             verify_tracks(words, alignment, after, selection)
+    if for_publication:
+        if (summary.get('mode') == 'general' and summary.get('operation') == 'lyrics_only'
+                and context is None):
+            raise ValueError('저장 전 발음 관측을 다시 검사할 교정 근거가 없습니다. 입력을 다시 검사하세요.')
+        result = result_observation_assessment(summary, context)
+        if result.get('status') == 'BLOCKING':
+            raise ValueError(blocking_message(result))
     if prepared is None:
         return True
     if getattr(prepared, 'mode', None) == 'general':

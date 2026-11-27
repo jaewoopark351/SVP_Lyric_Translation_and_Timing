@@ -12,6 +12,7 @@ from .verification.lyrics_only import verify_lyrics_only
 from .verification.multitrack import verify_tracks
 from .verification.multitrack_reporting import build_track_report
 from .verification.preservation import file_hash
+from .verification.observation_consistency import assessment
 
 
 def _proposed_notes(notes, alignment):
@@ -35,6 +36,7 @@ def finish_tracks(document, summary, alignment, provenance, edits=()):
                   'selection_signature': selection['signature'],
                   'symbol_chains': verified.get('symbol_chains', 'PASS'),
                   'source_accounting': verified.get('source_accounting', 'PASS'),
+                  'observation_consistency': assessment(alignment, before),
                   'review_edit_count': len(edits), 'overall': 'NOT_VERIFIED'}
     rows, lyrics, report = build_track_report(before, after, alignment, summary, provenance)
     context = dict(schema=2, input_hashes=list(summary['input_hashes']),

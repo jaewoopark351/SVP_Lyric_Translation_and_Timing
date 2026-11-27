@@ -17,6 +17,8 @@ from svp_alignment.audio.model_catalog import MODEL_CHOICES, saved_model_choice
 from svp_alignment.alignment.general_matching import PLACEMENT_POLICY
 from svp_alignment.alignment.multitrack import MULTITRACK_POLICY
 from .review_summary import summarize_review
+from svp_alignment.verification.job_result import result_observation_assessment
+from svp_alignment.verification.observation_reporting import blocking_message
 
 
 REVIEW_STATUSES = frozenset({'REVIEW_READY', 'EXPORTING', 'COMPLETED'})
@@ -125,6 +127,13 @@ class JobManager:
     def _review_summary(job, prepared, rows, lyrics):
         return summarize_review(job, prepared, rows, lyrics)
 
+    def _refresh_observation_summary(self, job):
+        context = self.store.read_context(job) if job.review_context_hash else None
+        result = result_observation_assessment(job.input_summary, context)
+        job.summary['observation_consistency'] = result
+        job.summary['export_blocked'] = result.get('status') == 'BLOCKING'
+        return result
+
     def _require_current_revision(self, job):
         persisted = JobState.from_manifest(self.store.load_manifest(job.job_id))
         if any(getattr(persisted, key) != getattr(job, key) for key in
@@ -193,7 +202,9 @@ class JobManager:
                 job.review_context_hash = (self.store.context_hash(job)
                                            if getattr(prepared, 'review_context', None) is not None else '')
                 job.summary = self._review_summary(job, prepared, rows, lyrics)
-                self._save(job, status='REVIEW_READY', stage='검토 준비 완료 · UNKNOWN 확인 필요', progress=1.0)
+                stage = ('가사·음원 대응 확인 필요 · 저장 보류' if job.summary.get('export_blocked')
+                         else '검토 준비 완료 · UNKNOWN 확인 필요')
+                self._save(job, status='REVIEW_READY', stage=stage, progress=1.0)
         except Exception as error:
             self._failure(job, error)
         return self.snapshot(job_id)
@@ -247,6 +258,11 @@ class JobManager:
                                            progress=self._progress(job, None),
                                            cancelled=job.cancel_event.is_set)
             self.store.validate_bundle(job, prepared=prepared)
+            result = self._refresh_observation_summary(job)
+            if result.get('status') == 'BLOCKING':
+                self._save(job, status='REVIEW_READY', stage='가사·음원 대응 확인 필요 · 저장 보류',
+                           progress=1.0, error=blocking_message(result))
+                return self.snapshot(job_id)
             self._revalidate(job)
             # Cancel owns this same lock. A request arriving after commit sees
             # COMPLETED and cannot relabel a published result as CANCELLED.
@@ -256,7 +272,8 @@ class JobManager:
                 job.prepared = prepared
                 partial = job.summary.get('placement_complete') is False
                 self._save(job, status='COMPLETED',
-                           stage='부분 초안 저장 완료' if partial else '새 결과 폴더 저장 완료', progress=1.0)
+                           stage='부분 초안 저장 완료' if partial else '새 결과 폴더 저장 완료',
+                           progress=1.0, error='')
         except Exception as error:
             # A manifest write failure after commit still must not pretend a
             # cancellation removed the published directory. Recovery is strict.
@@ -299,7 +316,9 @@ class JobManager:
             candidate.artifact_hashes = hashes
             candidate.review_context_hash = self.store.context_hash(candidate)
             candidate.summary = self._review_summary(candidate, prepared, rows, lyrics)
-            candidate.stage, candidate.progress, candidate.error = '가사 교정 초안 검증 완료', 1.0, ''
+            candidate.stage = ('가사·음원 대응 확인 필요 · 저장 보류'
+                               if candidate.summary.get('export_blocked') else '가사 교정 초안 검증 완료')
+            candidate.progress, candidate.error = 1.0, ''
             self.store.validate_bundle(candidate, prepared=prepared)
             self._revalidate(job)
             self._cancelled(job)
@@ -319,6 +338,8 @@ class JobManager:
             if job.status in REVIEW_STATUSES:
                 try:
                     self.store.validate_bundle(job, completed=job.status == 'COMPLETED')
+                    if job.status == 'REVIEW_READY':
+                        self._refresh_observation_summary(job)
                 except Exception as error:
                     self._failure(job, error)
             paths = job.input_summary.get('paths', [])

@@ -81,7 +81,7 @@ class ScoreWindowTests(unittest.TestCase):
                        return_value=([], dict(model_id=summary['model_id']))) as acoustic, \
                  patch('svp_alignment.general_pipeline.match_words_to_notes', return_value={}), \
                  patch('svp_alignment.general_pipeline._finish', return_value=marker), \
-                 patch('svp_alignment.alignment.multitrack.match_tracks', return_value={}), \
+                 patch('svp_alignment.alignment.multitrack.match_tracks', return_value={'lanes': []}), \
                  patch('svp_alignment.multitrack_pipeline.finish_tracks', return_value=marker):
                 self.assertIs(marker, prepare_song(paths, summary, folder))
             self.assertEqual(original, [path.read_bytes() for path in paths])

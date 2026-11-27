@@ -133,6 +133,8 @@ def status_text(snapshot: dict) -> str:
     status = snapshot.get("status", "CREATED")
     label = STATUS_LABELS.get(status, status)
     quality = snapshot.get("summary", {})
+    if status == "REVIEW_READY" and quality.get("export_blocked"):
+        label = "가사·음원 대응 확인 필요 · 저장 보류"
     if status == "COMPLETED":
         if not quality.get("quality_known"):
             label = "이전 결과 저장 완료 · 가사 완성도 확인 불가"
@@ -156,7 +158,10 @@ def status_text(snapshot: dict) -> str:
         text += "\n\n**이전 타이밍 수정 작업**입니다. 가사 전용 결과를 만들려면 입력 검사를 다시 실행하세요."
     if snapshot.get("input_summary", {}).get("filename_mismatches"):
         text += "\n\n선택한 파일명이 AGENTS.md 계약과 다릅니다. 내용은 고정 프로필 해시와 일치하며, 원래 파일명을 보존합니다. 검사 상세를 확인하세요."
-    if snapshot.get("error"):
+    if quality.get("export_blocked"):
+        from ..verification.observation_reporting import blocking_message
+        text += "\n\n" + fenced(blocking_message(quality.get("observation_consistency", {})))
+    elif snapshot.get("error"):
         text += "\n\n오류 사유:\n\n" + fenced(snapshot["error"])
     return text
 
@@ -246,6 +251,11 @@ def review_text(snapshot: dict) -> str:
     unknown_words = sum(row.get("status") == "UNKNOWN" for row in lyrics)
     missing = sum(not str(row.get("note_numbers", "")).strip() for row in lyrics)
     summary = snapshot.get("summary", {})
+    if summary.get("export_blocked"):
+        from ..verification.observation_reporting import blocking_message
+        hold = "**저장 보류**\n\n" + fenced(blocking_message(summary.get("observation_consistency", {}))) + "\n\n"
+    else:
+        hold = ""
     information = snapshot.get("input_summary", {})
     multiple_tracks = bool(information.get("selection"))
     source_words = summary.get("source_word_count", information.get("word_count", len(lyrics)))
@@ -299,6 +309,10 @@ def review_text(snapshot: dict) -> str:
             "기존 악보의 보컬 구간을 발음 후보의 검색 범위로 사용했습니다. "
             "구간 밖의 발음 유무와 실제 가창은 청취 확인이 필요합니다. "
         )
+    from ..verification.observation_reporting import recovery_message
+    recovered = recovery_message(provenance)
+    if recovered:
+        analysis += recovered + ' '
     operation = (
         "**가사 전용 작업 · 원본 음표 시간 고정**\n\n"
         "음표 시작·길이·음높이·개수·순서와 프로젝트 설정을 유지하고 가사만 변경했습니다.\n\n"
@@ -320,7 +334,7 @@ def review_text(snapshot: dict) -> str:
             f"사용자 확인 {summary.get('confirmed_notes', 0)}개\n\n"
         )
     return (
-        operation + quality_text + "**가사 대응 전체 판정: NOT_VERIFIED**\n\n"
+        hold + operation + quality_text + "**가사 대응 전체 판정: NOT_VERIFIED**\n\n"
         f"음표 {len(notes)}개 · UNKNOWN 음표 {unknown}개 · "
         + word_counts
         + model_text(snapshot) + "\n\n" + analysis +
