@@ -88,6 +88,21 @@ class InputSelectionRegistry:
                 paths.append(selection['stored_path'])
             return tuple(paths)
 
+    def resolve_one(self, session_id, kind, source):
+        """Resolve one current ready upload for read-only SVP track discovery."""
+        session_id, kind = self._session(session_id), self._kind(kind)
+        source = self._source(source)
+        with self._lock:
+            selection = self._sessions.get(session_id, {}).get(kind)
+            label = _LABELS[kind]
+            if source is None or selection is None or selection['source'] is None:
+                raise ValueError(f'{label} 파일을 업로드하세요.')
+            if selection['source'] != source:
+                raise ValueError(f'{label} 파일 선택이 변경됐습니다. 업로드 완료 후 다시 실행하세요.')
+            if selection['stored_path'] is None:
+                raise ValueError(f'{label} 파일을 저장하고 있습니다. 업로드 완료 후 다시 실행하세요.')
+            return selection['stored_path']
+
     def clear(self, session_id, kind):
         """Invalidate only one input and all unfinished saves for that input."""
         session_id, kind = self._session(session_id), self._kind(kind)

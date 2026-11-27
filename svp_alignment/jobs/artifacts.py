@@ -10,18 +10,12 @@ from pathlib import Path
 
 from filelock import FileLock
 
-from svp_alignment.profiles.counting_stars import TARGET, NOTES, LYRICS, REPORT, UNPLACED
-from svp_alignment.svp import read_svp, write_svp
-from svp_alignment.verification.lyrics import verify_lyrics
-from svp_alignment.verification.preservation import verify_svp
-from svp_alignment.project import read_project
+from svp_alignment.profiles.counting_stars import TARGET, REPORT
+from svp_alignment.svp import read_svp
 from svp_alignment.verification.lyrics_only import verify_lyrics_only
-from svp_alignment.verification.reporting import (
-    gui_markdown, lyric_rows, markdown, note_rows, write_csv,
-)
-
-
-NAMES = (TARGET, NOTES, LYRICS, REPORT)
+from svp_alignment.verification.reporting import gui_markdown, write_csv
+from svp_alignment.verification.job_result import validate_job_result
+from .legacy_bundle import NAMES, write_bundle
 
 
 def digest_file(path):
@@ -30,32 +24,6 @@ def digest_file(path):
         for block in iter(lambda: stream.read(1024 * 1024), b''):
             digest.update(block)
     return digest.hexdigest()
-
-
-def write_bundle(prepared, folder, studio_status='검증 대기.'):
-    """Write one new legacy-compatible bundle; caller owns publication."""
-    folder = Path(folder)
-    for name in NAMES:
-        if (folder / name).exists():
-            raise FileExistsError(folder / name)
-    folder.mkdir(parents=True, exist_ok=True)
-    write_svp(folder / TARGET, prepared.updated, prepared.suffix)
-    before, after = verify_svp(
-        prepared.original, prepared.suffix, folder / TARGET, prepared.duration)
-    placed = verify_lyrics(after, prepared.assignments, prepared.continuations,
-                           prepared.syllables, prepared.words, UNPLACED)
-    if placed != 515:
-        raise ValueError('Counting Stars 가사 배치 수가 기존 프로필과 다릅니다.')
-    rows = note_rows(before, after, prepared.assignments, prepared.continuations,
-                     prepared.syllables, prepared.evidence, prepared.unknown)
-    lyrics = lyric_rows(prepared.words, prepared.syllables, prepared.assignments,
-                        after, prepared.unknown, UNPLACED)
-    write_csv(folder / NOTES, rows)
-    write_csv(folder / LYRICS, lyrics)
-    report = markdown(rows, lyrics, prepared.inputs[-1], prepared.audio, UNPLACED, studio_status)
-    with (folder / REPORT).open('x', encoding='utf-8') as stream:
-        stream.write(report)
-    return rows, lyrics, report
 
 
 class ArtifactStore:
@@ -174,11 +142,13 @@ class ArtifactStore:
         if getattr(prepared, 'mode', None) == 'general':
             if names != prepared.names:
                 raise ValueError('작업과 계산 결과의 파일 이름이 다릅니다.')
+            selection = job.input_summary.get('selection')
+            options = {'track_indices': selection['track_indices']} if selection is not None else {}
             if lyrics_only:
-                verify_lyrics_only(prepared.document, prepared.updated)
-            prepared.document.write(folder / names[0], prepared.updated)
+                verify_lyrics_only(prepared.document, prepared.updated, **options)
+            prepared.document.write(folder / names[0], prepared.updated, **options)
             if lyrics_only:
-                verify_lyrics_only(prepared.document, read_svp(folder / names[0])[0])
+                verify_lyrics_only(prepared.document, read_svp(folder / names[0])[0], **options)
             rows, lyrics, report = prepared.comparison_rows, prepared.lyric_rows, prepared.report
             write_csv(folder / names[1], rows)
             write_csv(folder / names[2], lyrics)
@@ -215,33 +185,20 @@ class ArtifactStore:
             if self.context_hash(job) != job.review_context_hash:
                 raise ValueError('교정 근거 파일이 변경됐습니다.')
         project, suffix = read_svp(folder / names[0])
-        if job.input_summary.get('operation') == 'lyrics_only':
-            paths = job.input_summary.get('paths', [])
-            hashes = job.input_summary.get('input_hashes', [])
-            if len(paths) != 3 or len(hashes) != 3 or digest_file(paths[0]) != hashes[0]:
-                raise ValueError('가사 전용 결과의 원본 SVP 기록 또는 해시가 다릅니다.')
-            document = read_project(paths[0], uploaded=True)
-            if suffix != document.suffix:
-                raise ValueError('가사 전용 결과의 SVP 접미 데이터가 원본과 다릅니다.')
-            verify_lyrics_only(document, project)
-        if prepared is not None:
-            if getattr(prepared, 'mode', None) == 'general':
-                project, suffix = read_svp(folder / names[0])
-                if (project, suffix) != (prepared.updated, prepared.document.suffix):
-                    raise ValueError('저장된 SVP가 이 작업의 계산 결과와 다릅니다.')
-                prepared.document.verify(project)
-                context = getattr(prepared, 'review_context', None)
-                if context is not None:
-                    from svp_alignment.verification.general_lyrics import verify_placement
-                    verify_placement(context['alignment']['words'], context['alignment'],
-                                     prepared.document.target_notes(project=project))
-            else:
-                if read_svp(folder / TARGET) != (prepared.updated, prepared.suffix):
-                    raise ValueError('저장된 SVP가 이 작업의 계산 결과와 다릅니다.')
-                _, after = verify_svp(prepared.original, prepared.suffix,
-                                      folder / TARGET, prepared.duration)
-                verify_lyrics(after, prepared.assignments, prepared.continuations,
-                              prepared.syllables, prepared.words, UNPLACED)
+        context = getattr(prepared, 'review_context', None) if prepared is not None else None
+        if job.review_context_hash or job.input_summary.get('selection') is not None:
+            path = self._within_root(self.draft_folder(job) / 'review-context.json')
+            if (not job.review_context_hash or not path.is_file()
+                    or path.stat().st_size > 16 * 1024 * 1024
+                    or digest_file(path) != job.review_context_hash):
+                raise ValueError('결과의 교정 근거 파일이 없거나 변경됐습니다.')
+            persisted = json.loads(path.read_text(encoding='utf-8'))
+            if context is not None and persisted != json.loads(json.dumps(context)):
+                raise ValueError('교정 근거 파일이 이 작업의 계산 결과와 다릅니다.')
+            context = persisted
+        validate_job_result(job.input_summary, project, suffix, prepared=prepared,
+                            context=context, result_path=folder / names[0],
+                            result_policy=job.summary.get('placement_policy'))
         return folder
 
     def read_review(self, job, completed=False):

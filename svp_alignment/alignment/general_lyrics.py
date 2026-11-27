@@ -64,6 +64,12 @@ def _source_cuts(source, parts):
     return cuts + [len(source)]
 
 
+def source_syllable_parts(source, original_count=None):
+    """Return canonical spelling candidates and their exact source boundaries."""
+    parts, basis = _parts(source, original_count)
+    return parts, _source_cuts(source, parts), basis
+
+
 def _original_count(source, span, notes, offset):
     start, end = span.get('start'), span.get('end')
     if start is None or end is None:
@@ -74,7 +80,13 @@ def _original_count(source, span, notes, offset):
         if note['end_s'] < start + offset - .15 or note['start_s'] > end + offset + .15:
             continue
         count = 1
+        context = (note.get('track_index'), tuple(note.get('reference_path', ())),
+                   tuple(note.get('locator', ())[:-2]))
         for following in notes[index + 1:]:
+            following_context = (following.get('track_index'), tuple(following.get('reference_path', ())),
+                                 tuple(following.get('locator', ())[:-2]))
+            if following_context != context:
+                break
             if following['start_s'] > end + offset + .15:
                 break
             text = str(following.get('lyrics', '')).strip()
@@ -99,8 +111,7 @@ def syllable_evidence(words, aligned_words, notes=(), audio_offset=0.0):
                  isinstance(start, (int, float)) and isinstance(end, (int, float)) and
                  math.isfinite(start) and math.isfinite(end) and 0 <= start < end)
         original_count = _original_count(word['source'], span, notes, audio_offset) if valid else None
-        parts, basis = _parts(word['source'], original_count)
-        source_cuts = _source_cuts(word['source'], parts)
+        parts, source_cuts, basis = source_syllable_parts(word['source'], original_count)
         chars = span.get('chars', [])
         # Apostrophes and other normalizer labels may be present in CTC output.
         # Only use exact Latin character correspondence for internal boundaries.

@@ -18,7 +18,7 @@ def _risk(value):
 def summarize_quality(rows, lyrics):
     """Do not infer historical ownership or confirmation from lyric strings."""
     known = bool(rows) and all(
-        row.get('placement_policy') == 'word_note_groups_v1'
+        row.get('placement_policy') in ('word_note_groups_v1', 'multi_track_flows_v1')
         and row.get('placement_action') in _ACTIONS
         and row.get('review_status') in _REVIEWS
         and _risk(row.get('symbol_risk')) is not None for row in rows)

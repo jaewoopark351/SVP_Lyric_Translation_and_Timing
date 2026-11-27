@@ -81,12 +81,13 @@ class GuiUiDisplayTests(unittest.TestCase):
         self.assertTrue(all(event.api_visibility == "private" for event in app.fns.values()))
         for name in ("inspect_inputs", "run", "cancel", "export", "filter_rows",
                      "select_note", "select_lyric", "preview", "select_correction", "apply_correction"):
-            self.assertEqual("model-choice", events[name].inputs[-1 if name == "preview" else -2].elem_id, name)
+            self.assertEqual("model-choice", events[name].inputs[-3].elem_id, name)
+            self.assertEqual("track-selection", events[name].inputs[-1].elem_id, name)
         self.assertEqual("all", components["quality-filter"].value)
         self.assertEqual(8, len(events["select_correction"].outputs))
         self.assertEqual(OUTPUT_COUNT + 8, len(events["apply_correction"].outputs))
         model_events = [event for event in app.fns.values()
-                        if event.fn.__name__ == "invalidate"
+                        if event.fn.__name__ == "change_model_selection"
                         and any(target[0] == components["model-choice"]._id for target in event.targets)]
         self.assertEqual(1, len(model_events))
         self.assertFalse(model_events[0].queue)

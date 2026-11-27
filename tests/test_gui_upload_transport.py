@@ -84,10 +84,10 @@ class GuiUploadTransportTests(unittest.TestCase):
                 for kind, payload in zip(('svp', 'txt', 'wav'), payloads):
                     client.portal.call(event, 'upload_' + kind, [payload])
                 inspected = client.portal.call(event, 'inspect_inputs',
-                                               [*payloads, False, False, 100, 'eng', 'auto', 'all'])
+                                               [*payloads, False, False, 100, 'eng', 'auto', 'all', None])
                 job_id = state[screen.fns[events['inspect_inputs']].outputs[0]._id]
                 self.assertTrue(job_id, inspected['data'][3])
-                bound = [None, None, *payloads, False, False, 100, 'eng', 'auto', 'all']
+                bound = [None, None, *payloads, False, False, 100, 'eng', 'auto', 'all', None]
                 with patch('svp_alignment.audio.alignment.align_words', side_effect=deterministic_alignment):
                     executed = client.portal.call(event, 'run', bound)
                 review = manager.snapshot(job_id)
@@ -106,7 +106,7 @@ class GuiUploadTransportTests(unittest.TestCase):
                 corrected = client.portal.call(
                     event, 'apply_correction',
                     [None, None, *payloads, False, False, 100, None, 'CONFIRM',
-                     int(row['word_index']), 1, int(row['note']), True, 'eng', 'auto', 'all'])
+                     int(row['word_index']), 1, int(row['note']), True, 'eng', 'auto', 'all', None])
                 after = manager.snapshot(job_id)
                 self.assertEqual('REVIEW_READY', after['status'], corrected['data'][-1])
                 self.assertEqual(revision + 1, after['summary']['draft_revision'])
@@ -186,7 +186,7 @@ class GuiUploadTransportTests(unittest.TestCase):
                     self.assertEqual([gr.skip()] * 3, result['data'][14:17])
                 self.assertEqual(3, len(list((workspace / 'work' / 'uploads').glob('*/manifest.json'))))
                 inspected = client.portal.call(event, 'inspect_inputs',
-                                               [*payloads, False, False, 100, 'auto', 'cached_counting_stars', 'all'])
+                                               [*payloads, False, False, 100, 'auto', 'cached_counting_stars', 'all', None])
                 inspect_event = screen.fns[events['inspect_inputs']]
                 job_id = state[inspect_event.outputs[0]._id]
                 self.assertTrue(job_id, inspected['data'][3])
@@ -212,12 +212,12 @@ class GuiUploadTransportTests(unittest.TestCase):
                 self.assertEqual('cached_counting_stars', recovered['data'][18])
                 changed = client.portal.call(
                     event, 'run', [None, None, None, None, None, False, False, 100, 'auto',
-                                   'WAV2VEC2_ASR_LARGE_LV60K_960H', 'all'])
+                                   'WAV2VEC2_ASR_LARGE_LV60K_960H', 'all', None])
                 self.assertIn('입력 검사', changed['data'][3])
                 self.assertEqual('READY', manager.snapshot(job_id)['status'])
                 recovered = client.portal.call(event, 'recover', [job_id, False, False, 100, 'all'])
                 executed = client.portal.call(
-                    event, 'run', [None, None, None, None, None, False, False, 100, 'auto', 'cached_counting_stars', 'all'])
+                    event, 'run', [None, None, None, None, None, False, False, 100, 'auto', 'cached_counting_stars', 'all', None])
                 self.assertEqual('REVIEW_READY', manager.snapshot(job_id)['status'], executed['data'][3])
                 review = manager.snapshot(job_id)
                 self.assertEqual('lyrics_only', review['input_summary']['operation'])
@@ -227,7 +227,7 @@ class GuiUploadTransportTests(unittest.TestCase):
                 self.assertIn('원본 음표 시간 고정', executed['data'][5])
                 selected = client.portal.call(
                     event, 'select_note',
-                    [None, None, None, None, None, False, False, 100, 'auto', 'cached_counting_stars', 'all'],
+                    [None, None, None, None, None, False, False, 100, 'auto', 'cached_counting_stars', 'all', None],
                     {'index': [0, 0], 'value': 1})
                 start, end = selected['data']
                 self.assertIsInstance(start, (int, float))

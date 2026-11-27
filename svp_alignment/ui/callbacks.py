@@ -8,6 +8,7 @@ import json
 import gradio as gr
 
 from ..audio.model_catalog import DEFAULT_MODEL_CHOICE, saved_model_choice
+from .track_selection import canonical_selection
 from .presentation import (
     LYRIC_COLUMNS, NOTE_COLUMNS, REVIEW_STATES, filtered_lyrics, filtered_notes,
     fenced, input_text, lyrics_only, report_text, review_text, preview_interval,
@@ -17,11 +18,13 @@ from .presentation import (
 OUTPUT_COUNT = 19
 
 
-def input_signature(svp, txt, wav, language="auto", model_choice=DEFAULT_MODEL_CHOICE) -> str:
+def input_signature(svp, txt, wav, language="auto", model_choice=DEFAULT_MODEL_CHOICE, selection=None) -> str:
     values = [str(value or "").strip() for value in (svp, txt, wav)]
     values.append(language)
     values.append(model_choice)
-    return sha256(json.dumps(values, ensure_ascii=False).encode("utf-8")).hexdigest()
+    if selection is not None:
+        values.append(canonical_selection(selection))
+    return sha256(json.dumps(values, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
 
 
 def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
@@ -70,9 +73,9 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
     def current(identity, revision, job_id):
         return manager.session_revision(identity) == revision and manager.current_session_job(identity) == job_id
 
-    def checked_job(job_id, signature, svp, txt, wav, request, language="auto", model_choice=DEFAULT_MODEL_CHOICE):
+    def checked_job(job_id, signature, svp, txt, wav, request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, selection=None):
         identity = session_id(request)
-        if not job_id or signature != input_signature(svp, txt, wav, language, model_choice):
+        if not job_id or signature != input_signature(svp, txt, wav, language, model_choice, selection):
             raise ValueError("현재 입력의 검사가 필요합니다. 입력 검사를 다시 실행하세요.")
         if manager.current_session_job(identity) != job_id:
             raise ValueError("현재 세션과 작업이 연결되지 않았습니다. 입력 검사 또는 작업 불러오기를 실행하세요.")
@@ -83,23 +86,24 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
         return clear()
 
     def inspect_inputs(svp, txt, wav, unknown_only, large_only, threshold, request: gr.Request,
-                       language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all"):
+                       language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):
         identity = session_id(request)
         manager.invalidate_session(identity)
         revision = manager.session_revision(identity)
         try:
             paths = resolve_inputs(svp, txt, wav, request) if resolve_inputs is not None else (svp, txt, wav)
-            snapshot = manager.inspect(*paths, language=language, model_choice=model_choice)
+            options = {"selection": selection} if selection is not None else {}
+            snapshot = manager.inspect(*paths, language=language, model_choice=model_choice, **options)
             if not manager.bind_session(identity, snapshot["job_id"], expected_revision=revision):
                 return skipped()
-            return render(snapshot, input_signature(svp, txt, wav, language, model_choice), unknown_only, large_only, threshold, quality_filter=quality_filter)
+            return render(snapshot, input_signature(svp, txt, wav, language, model_choice, selection), unknown_only, large_only, threshold, quality_filter=quality_filter)
         except Exception as exc:
             return error(str(exc)) if manager.session_revision(identity) == revision else skipped()
 
     def run(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
-            request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", progress=gr.Progress()):
+            request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None, progress=gr.Progress()):
         try:
-            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice)
+            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
         except ValueError as exc:
             return error(str(exc))
         try:
@@ -109,18 +113,18 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
             return error(str(exc)) if current(identity, revision, job_id) else skipped()
 
     def cancel(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
-               request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all"):
+               request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):
         try:
-            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice)
+            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
             snapshot = manager.cancel(job_id)
             return render(snapshot, signature, unknown_only, large_only, threshold, quality_filter=quality_filter) if current(identity, revision, job_id) else skipped()
         except Exception as exc:
             return error(str(exc))
 
     def export(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
-               request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all"):
+               request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):
         try:
-            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice)
+            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
         except ValueError as exc:
             return error(str(exc))
         try:
@@ -140,17 +144,18 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
             if not manager.bind_session(identity, snapshot["job_id"], expected_revision=revision):
                 return skipped()
             choice = saved_model_choice(snapshot.get("input_summary", {}), snapshot.get("summary", {}).get("provenance"))
-            signature = input_signature(None, None, None, snapshot.get("input_summary", {}).get("language", "auto"), choice)
+            signature = input_signature(None, None, None, snapshot.get("input_summary", {}).get("language", "auto"),
+                                        choice, snapshot.get("input_summary", {}).get("selection"))
             return render(snapshot, signature, unknown_only, large_only, threshold, restore_paths=True, quality_filter=quality_filter)
         except Exception as exc:
             return error(str(exc)) if manager.session_revision(identity) == revision else skipped()
 
     def filter_rows(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
-                    request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all"):
+                    request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):
         if not job_id:
             return table_data([]), table_data([], LYRIC_COLUMNS)
         try:
-            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice)
+            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
             snapshot = manager.snapshot(job_id)
             if not current(identity, revision, job_id):
                 return gr.skip(), gr.skip()
@@ -161,18 +166,18 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
             return table_data([]), table_data([], LYRIC_COLUMNS)
 
     def preview(job_id, signature, svp, txt, wav, start, end, request: gr.Request,
-                language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all"):
+                language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):
         try:
-            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice)
+            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
             clip = manager.preview(job_id, start, end)
             return (clip, "원본 보컬의 선택 구간입니다. 합성 결과가 아닙니다.") if current(identity, revision, job_id) else (gr.skip(), gr.skip())
         except Exception as exc:
             return None, "재생 구간을 만들지 못했습니다. " + fenced(exc)
 
     def select_note(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
-                    request: gr.Request, event: gr.SelectData, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all"):
+                    request: gr.Request, event: gr.SelectData, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):
         try:
-            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice)
+            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
             snapshot = manager.snapshot(job_id)
             rows = filtered_notes(snapshot, unknown_only, large_only, threshold, quality_filter)
             interval = preview_interval(rows[event.index[0]], snapshot)
@@ -182,9 +187,9 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
             return gr.skip(), gr.skip()
 
     def select_lyric(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
-                     request: gr.Request, event: gr.SelectData, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all"):
+                     request: gr.Request, event: gr.SelectData, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):
         try:
-            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice)
+            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
             snapshot = manager.snapshot(job_id)
             row = filtered_lyrics(snapshot, unknown_only, quality_filter)[event.index[0]]
             if str(row.get("unknown_start_s", "")).strip():
@@ -201,10 +206,10 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
 
     def select_correction(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
                           request: gr.Request, event: gr.SelectData, language="auto",
-                          model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all"):
+                          model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):
         """Bind a displayed note to an immutable draft revision before editing."""
         try:
-            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice)
+            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
             snapshot = manager.snapshot(job_id)
             if (snapshot.get("status") != "REVIEW_READY"
                     or not snapshot.get("summary", {}).get("quality_known")
@@ -220,6 +225,8 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
                      "note_number": int(row["note"]), "note_id": row.get("note_id", "")}
             choices = []
             for word_index, word in enumerate(snapshot.get("lyric_rows", [])):
+                if row.get("lane_id") and word.get("lane_id") != row.get("lane_id"):
+                    continue
                 actual_index = int(word.get("word_index", word_index))
                 choices.append((f"{actual_index + 1}. {word.get('txt_word', '')} · {word.get('txt_line', '?')}행", actual_index))
             word_index = row.get("word_index")
@@ -245,9 +252,9 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
     def apply_correction(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
                          correction, action, word_index, syllable_number, end_note_number, confirmed,
                          request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE,
-                         quality_filter="all"):
+                         quality_filter="all", selection=None):
         try:
-            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice)
+            identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
             if (not isinstance(correction, dict) or correction.get("job_id") != job_id
                     or correction.get("signature") != signature
                     or correction.get("session_revision") != revision):

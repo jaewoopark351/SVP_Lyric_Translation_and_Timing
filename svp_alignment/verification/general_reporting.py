@@ -152,7 +152,10 @@ def markdown(rows, lyrics, input_summary, provenance):
          if heavy else '- 새 음성 강제 정렬: `RUN` (모델·입력 해시·설정은 아래 이력 참조). ') +
         '전체 WAV 청취 검증: `NOT_RUN`. 독립적인 파형/피치 경계 검증: `NOT_RUN`.',
         '- Synthesizer V Studio Pro 실제 열기: `NOT_RUN`. 보컬 합성·발음 재생: `NOT_RUN`.',
-        f'- 음표 {len(rows)}개, UNKNOWN 음표 {len(unknown_notes)}개. TXT {len(lyrics)}단어 중 '
+        f'- 음표 {len(rows)}개, UNKNOWN 음표 {len(unknown_notes)}개. '
+        + (f"TXT 원문 {input_summary['word_count']}단어의 성부별 대응 {len(lyrics)}건 중 "
+           if 'selection' in input_summary else f'TXT {len(lyrics)}단어 중 ')
+        +
         f'{len(lyrics) - len(missing)}단어 배치, {len(missing)}단어 미배치, UNKNOWN 단어 {len(unknown_words)}개.',
         ('- 이 작업은 기존 음표의 \x60lyrics\x60만 입력합니다. 원본 \x60onset\x60·\x60duration\x60·'
          '\x60pitch\x60·\x60detune\x60, 음표 개수·배열 순서·그룹·오프셋·참조·템포·박자와 나머지 모든 '

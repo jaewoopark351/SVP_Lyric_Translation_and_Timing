@@ -12,6 +12,9 @@ from ..profiles.counting_stars import ROOT
 from .callbacks import make_callbacks
 from .presentation import LYRIC_COLUMNS, NOTE_COLUMNS, QUALITY_FILTERS, table_data
 from .upload_callbacks import make_upload_callbacks, resolve_uploaded_inputs
+from .upload_callbacks import resolve_uploaded_svp
+from .track_callbacks import empty_track_controls, make_track_callbacks, update_track_visibility
+from .track_selection import RANGE_HEADERS, TRACK_MODES
 
 
 def build_app(manager=None, upload_store=None) -> gr.Blocks:
@@ -26,7 +29,12 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
         reset_inputs=selections.reset,
     )
     upload_callbacks = make_upload_callbacks(
-        manager, upload_store, selections, callbacks["reset_view"], callbacks["skip_view"])
+        manager, upload_store, selections, callbacks["reset_view"], callbacks["skip_view"],
+        reset_tracks=empty_track_controls)
+    track_callbacks = make_track_callbacks(
+        manager,
+        lambda svp, request: resolve_uploaded_svp(upload_store, selections, svp, request),
+        callbacks["reset_view"], callbacks["skip_view"])
 
     with gr.Blocks(title="SVP 기존 음표에 가사 넣기", analytics_enabled=False) as app:
         job_state = gr.State(None)
@@ -47,6 +55,24 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
                           file_count="single", type="filepath", elem_id="txt-upload")
             wav = gr.File(label="원본 보컬 WAV · 드래그하거나 클릭", file_types=[".wav"],
                           file_count="single", type="filepath", elem_id="wav-upload")
+            discover_button = gr.Button("보컬 트랙 찾기", elem_id="discover-tracks")
+            track_info = gr.Markdown("SVP를 올린 뒤 **보컬 트랙 찾기**를 누르세요.", elem_id="track-info")
+            tracks = gr.CheckboxGroup(choices=[], value=[], label="가사를 넣을 보컬 트랙 · 여러 개 선택 가능",
+                                      elem_id="vocal-tracks")
+            track_mode = gr.Dropdown(choices=TRACK_MODES, value="sequence", label="트랙 사이의 가사 관계",
+                                     elem_id="track-mode")
+            track_ranges = gr.Dataframe(
+                value=[], headers=RANGE_HEADERS, datatype=["number", "number", "number"],
+                type="array", column_count=3, static_columns=[0],
+                interactive=True, visible=False, label="독립 성부의 가사 범위 · TXT 원본 행 번호, 양 끝 포함",
+                elem_id="track-ranges")
+            selection = gr.JSON(value=None, visible=False, elem_id="track-selection")
+            gr.Markdown(
+                "순차 분할은 앞뒤 구절을 나눈 트랙에 가사를 한 번씩 배치합니다. "
+                "화음·더블링은 같은 가사를 각 트랙에 배치합니다. "
+                "독립 성부는 트랙마다 TXT 시작·마지막 행을 입력하세요. "
+                "여러 보컬 트랙이 있으면 대상을 직접 선택해야 합니다. "
+                "트랙·관계·가사 범위를 바꾸면 입력 검사를 다시 실행하세요.")
             with gr.Row():
                 language = gr.Dropdown(
                     choices=[("자동 · ASCII 가사는 영어", "auto"), ("영어", "eng"),
@@ -66,7 +92,7 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
                 "Counting Stars 기존 관측 재사용은 새 AI 분석을 실행하지 않는 별도 선택입니다.")
             gr.Markdown(
                 "파일은 프로젝트 work/uploads/에 원래 이름으로 보관됩니다. "
-                "같은 이름의 파일도 덮어쓰지 않습니다. 파일 3개의 업로드가 끝나면 입력 검사를 누르세요.\n\n"
+                "같은 이름의 파일도 덮어쓰지 않습니다. 보컬 트랙을 선택하고 파일 3개의 업로드가 끝나면 입력 검사를 누르세요.\n\n"
                 "SVP에 연결된 오디오의 기존 경로는 유지됩니다. 연결 파일이 없으면 경고를 표시합니다. "
                 "가사 대응 후보는 UNKNOWN과 함께 검토하고 실제 보컬 재생으로 확인하세요."
             )
@@ -151,22 +177,32 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
 
         paths = [svp, txt, wav]
         filters = [unknown_only, large_only, threshold]
-        bound_inputs = [job_state, signature_state, *paths, *filters, language, model, quality_filter]
+        bound_inputs = [job_state, signature_state, *paths, *filters, language, model, quality_filter, selection]
         outputs = [job_state, signature_state, job_display, status, input_info, review_summary,
                    notes, lyrics, report, downloads, run_button, export_button, cancel_button,
                    audio, *paths, language, model]
+        track_outputs = [tracks, track_mode, track_ranges, track_info, selection]
         serial = dict(concurrency_id="svp-alignment", concurrency_limit=1, api_visibility="private")
         for kind, component in zip(("svp", "txt", "wav"), paths):
             component.upload(upload_callbacks[f"upload_{kind}"], inputs=component,
-                             outputs=outputs, queue=False, api_visibility="private",
+                             outputs=[*outputs, *track_outputs], queue=False, api_visibility="private",
                              show_progress="minimal", trigger_mode="multiple")
-            component.clear(upload_callbacks[f"clear_{kind}"], outputs=outputs,
+            component.clear(upload_callbacks[f"clear_{kind}"], outputs=[*outputs, *track_outputs],
                             queue=False, api_visibility="private", show_progress="hidden")
         language.input(callbacks["invalidate"], outputs=outputs, queue=False, api_visibility="private",
                        show_progress="hidden")
-        model.input(callbacks["invalidate"], outputs=outputs, queue=False, api_visibility="private",
-                    show_progress="hidden")
-        inspect_button.click(callbacks["inspect"], inputs=[*paths, *filters, language, model, quality_filter], outputs=outputs, **serial)
+        model.input(track_callbacks["model"], inputs=model, outputs=[*outputs, *track_outputs, discover_button],
+                    queue=False, api_visibility="private", show_progress="hidden")
+        model.change(update_track_visibility, inputs=model, outputs=[discover_button, tracks, track_mode],
+                     queue=False, api_visibility="private", show_progress="hidden")
+        discover_button.click(track_callbacks["discover"], inputs=svp, outputs=[*outputs, *track_outputs], **serial)
+        for component in (tracks, track_mode, track_ranges):
+            component.input(track_callbacks["change"], inputs=[tracks, track_mode, track_ranges],
+                            outputs=[*outputs, *track_outputs], queue=False, api_visibility="private",
+                            show_progress="hidden")
+        job_state.change(track_callbacks["restore"], inputs=job_state, outputs=track_outputs,
+                         queue=False, api_visibility="private", show_progress="hidden")
+        inspect_button.click(callbacks["inspect"], inputs=[*paths, *filters, language, model, quality_filter, selection], outputs=outputs, **serial)
         run_button.click(callbacks["run"], inputs=bound_inputs, outputs=outputs, **serial)
         cancel_button.click(callbacks["cancel"], inputs=bound_inputs, outputs=outputs,
                             queue=False, api_visibility="private", show_progress="hidden")
@@ -187,11 +223,11 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
             callbacks["apply_correction"],
             inputs=[job_state, signature_state, *paths, *filters, correction_state, correction_action,
                     correction_word, correction_syllable, correction_end, correction_confirmed,
-                    language, model, quality_filter],
+                    language, model, quality_filter, selection],
             outputs=[*outputs, *correction_outputs], **serial)
         lyrics.select(callbacks["select_lyric"], inputs=bound_inputs, outputs=[clip_start, clip_end],
                       queue=False, api_visibility="private", show_progress="hidden")
-        preview_button.click(callbacks["preview"], inputs=[job_state, signature_state, *paths, clip_start, clip_end, language, model],
+        preview_button.click(callbacks["preview"], inputs=[job_state, signature_state, *paths, clip_start, clip_end, language, model, quality_filter, selection],
                              outputs=[audio, preview_status], concurrency_id="svp-audio-preview",
                              concurrency_limit=2, api_visibility="private")
     app.queue(max_size=16, default_concurrency_limit=1)

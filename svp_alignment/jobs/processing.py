@@ -8,11 +8,13 @@ from svp_alignment.verification.preservation import file_hash
 from svp_alignment.audio.model_catalog import MODEL_CHOICES
 
 
-def inspect_job_inputs(paths, language='auto', model_choice='auto'):
+def inspect_job_inputs(paths, language='auto', model_choice='auto', selection=None):
     paths = tuple(Path(value) for value in paths)
     if model_choice not in {value for _, value in MODEL_CHOICES}:
         raise ValueError('지원하는 AI 정렬 모델을 선택하세요.')
     if model_choice == 'cached_counting_stars':
+        if selection is not None:
+            raise ValueError('Counting Stars 기존 자료는 트랙 선택을 바꾸어 사용할 수 없습니다. 새 분석 모델을 선택하세요.')
         if tuple(file_hash(value) for value in paths) != SOURCE_HASHES:
             raise ValueError('기존 Counting Stars 분석 자료는 검증된 원본 세 파일에만 사용할 수 있습니다.')
         summary = inspect_paths(*paths)
@@ -32,7 +34,8 @@ def inspect_job_inputs(paths, language='auto', model_choice='auto'):
                 "기존 발음 관측은 가사 대응에만 사용하며 음표의 시작·길이·음높이와 가사 외 모든 필드는 유지합니다.")
             return summary
     from svp_alignment.general_pipeline import inspect_song
-    return inspect_song(*paths, language=language, model_choice=model_choice)
+    options = {'selection': selection} if selection is not None else {}
+    return inspect_song(*paths, language=language, model_choice=model_choice, **options)
 
 
 def prepare_job(paths, summary, workspace, progress=None, cancelled=None):

@@ -23,9 +23,25 @@ def resolve_uploaded_inputs(store, selections, svp, txt, wav, request):
     return paths
 
 
-def make_upload_callbacks(manager, store, selections, reset_view, skip_view):
+def resolve_uploaded_svp(store, selections, svp, request):
+    """Discover tracks only from the immutable copy bound to this SVP upload."""
+    path = selections.resolve_one(browser_session(request), "svp", svp)
+    if not store.managed(path, "svp"):
+        raise ValueError("보관한 SVP가 없거나 변경됐습니다. SVP를 다시 업로드하세요.")
+    return path
+
+
+def make_upload_callbacks(manager, store, selections, reset_view, skip_view, reset_tracks=None):
     """Delegate selection generations, persistence, and job state to their owners."""
     callbacks = {}
+
+    def skipped():
+        return skip_view() + ((gr.skip(),) * 5 if reset_tracks is not None else ())
+
+    def reset(message, kind):
+        controls = (() if reset_tracks is None else reset_tracks() if kind == "svp" else (gr.skip(),) * 5)
+        return reset_view(message) + controls
+
     for kind in KINDS:
         def make_upload(selected_kind):
             def upload_file(value, request: gr.Request):
@@ -36,7 +52,7 @@ def make_upload_callbacks(manager, store, selections, reset_view, skip_view):
                 try:
                     destination = store.save(value, selected_kind)
                     if not selections.bind(identity, selected_kind, token, destination):
-                        return skip_view()
+                        return skipped()
                     message = (
                         f"**{LABELS[selected_kind]} 파일 보관 완료:** {Path(destination).name}\n\n"
                         "파일 3개를 모두 올린 뒤 입력 검사를 실행하세요. "
@@ -45,8 +61,8 @@ def make_upload_callbacks(manager, store, selections, reset_view, skip_view):
                 except Exception as exc:
                     message = f"**{LABELS[selected_kind]} 업로드 실패**\n\n{exc}"
                 if manager.session_revision(identity) != revision:
-                    return skip_view()
-                return reset_view(message)
+                    return skipped()
+                return reset(message, selected_kind)
             upload_file.__name__ = f"upload_{selected_kind}"
             return upload_file
 
@@ -55,9 +71,9 @@ def make_upload_callbacks(manager, store, selections, reset_view, skip_view):
                 identity = browser_session(request)
                 manager.invalidate_session(identity)
                 selections.clear(identity, selected_kind)
-                return reset_view(
+                return reset(
                     f"{LABELS[selected_kind]} 선택을 해제했습니다. 파일을 다시 올리고 입력 검사를 실행하세요. "
-                    "이미 보관한 파일은 유지됩니다."
+                    "이미 보관한 파일은 유지됩니다.", selected_kind
                 )
             clear_file.__name__ = f"clear_{selected_kind}"
             return clear_file

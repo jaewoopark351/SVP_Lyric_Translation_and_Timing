@@ -7,6 +7,7 @@ import math
 from typing import Any
 
 from ..audio.model_catalog import HEAVY_MODEL, MODEL_CHOICES, QWEN_MODEL, saved_model_choice
+from .track_selection import selection_text
 
 MODEL_LABELS = {value: label for label, value in MODEL_CHOICES}
 ACTION_LABELS = {
@@ -18,7 +19,8 @@ REVIEW_LABELS = {"AUTO_CANDIDATE": "자동 후보", "NEEDS_REVIEW": "검토 필�
                  "USER_CONFIRMED": "사용자 확인"}
 
 NOTE_COLUMNS = (
-    ("note", "음표"), ("txt_line", "TXT 행"), ("txt_word", "TXT 단어"),
+    ("note", "음표"), ("track_number", "트랙"), ("track_name", "트랙 이름"),
+    ("flow_id", "가사 흐름"), ("lane_id", "성부"), ("txt_line", "TXT 행"), ("txt_word", "TXT 단어"),
     ("old_lyrics", "원본 가사"), ("new_lyrics", "수정 가사"),
     ("old_start_s", "원본 시작 (초)"), ("new_start_s", "수정 시작 (초)"),
     ("old_duration_s", "원본 길이 (초)"), ("new_duration_s", "수정 길이 (초)"),
@@ -33,6 +35,7 @@ NOTE_COLUMNS = (
     ("symbol_risk", "기호 연결 위험"),
 )
 LYRIC_COLUMNS = (
+    ("track_number", "트랙"), ("track_name", "트랙 이름"), ("flow_id", "가사 흐름"), ("lane_id", "성부"),
     ("txt_line", "TXT 행"), ("txt_column", "행 내 위치"), ("txt_word", "원문 단어"),
     ("note_numbers", "음표 번호"), ("svp_lyrics", "SVP 가사"),
     ("syllables", "음절"), ("status", "상태"), ("reason", "미확정 사유"),
@@ -142,6 +145,9 @@ def status_text(snapshot: dict) -> str:
         text += f"\n\n{snapshot['stage']}"
     if snapshot.get("input_summary"):
         text += "\n\n" + model_text(snapshot)
+        tracks = selection_text(snapshot["input_summary"])
+        if tracks:
+            text += "\n\n" + tracks
         if not selected_model(snapshot) and status in {"READY", "REVIEW_READY"}:
             text += "\n\n**모델 선택 이전 작업**입니다. 실행·저장하려면 파일을 다시 올리고 입력 검사를 실행하세요."
         if not current_placement_policy(snapshot) and status in {"READY", "REVIEW_READY"}:
@@ -191,7 +197,7 @@ def lyrics_only(snapshot: dict) -> bool:
 def current_placement_policy(snapshot: dict) -> bool:
     information = snapshot.get("input_summary", {})
     return (information.get("mode") != "general"
-            or information.get("placement_policy") == "word_note_groups_v1")
+            or information.get("placement_policy") in {"word_note_groups_v1", "multi_track_flows_v1"})
 
 
 def correction_syllable_number(row: dict, snapshot: dict) -> int:
@@ -200,7 +206,9 @@ def correction_syllable_number(row: dict, snapshot: dict) -> int:
     if word is None or str(word).strip() == "":
         return 2
     related = [item for item in snapshot.get("comparison_rows", [])
-               if str(item.get("word_index")) == str(word)]
+               if str(item.get("word_index")) == str(word)
+               and (not row.get("lane_id") or item.get("lane_id") == row.get("lane_id"))
+               and (row.get("track_index") is None or item.get("track_index") == row.get("track_index"))]
     def ids(item):
         return [int(value) for value in str(item.get("syllable_ids", "")).split()]
     try:
@@ -238,6 +246,15 @@ def review_text(snapshot: dict) -> str:
     unknown_words = sum(row.get("status") == "UNKNOWN" for row in lyrics)
     missing = sum(not str(row.get("note_numbers", "")).strip() for row in lyrics)
     summary = snapshot.get("summary", {})
+    information = snapshot.get("input_summary", {})
+    multiple_tracks = bool(information.get("selection"))
+    source_words = summary.get("source_word_count", information.get("word_count", len(lyrics)))
+    word_counts = (
+        f"TXT 원문 {source_words}단어 · 성부별 대응 {len(lyrics)}건 · "
+        f"성부별 UNKNOWN {unknown_words}건 · 성부별 미배치 {missing}건\n\n"
+        if multiple_tracks else
+        f"TXT {len(lyrics)}단어 · UNKNOWN 단어 {unknown_words}개 · 미배치 {missing}단어\n\n"
+    )
     provenance = summary.get("provenance") or {}
     model_id = (snapshot.get("input_summary", {}).get("model_id")
                 or provenance.get("model_id"))
@@ -281,14 +298,14 @@ def review_text(snapshot: dict) -> str:
         quality_text = (
             f"**{completion}**\n\n"
             f"미대응 음표 {summary.get('unresolved_notes', 0)}개 · "
-            f"미배치 단어 {missing}개 · 기호 연결 위험 {summary.get('symbol_risks', 0)}개 · "
+            f"{'성부별 미배치 단어' if multiple_tracks else '미배치 단어'} {missing}개 · 기호 연결 위험 {summary.get('symbol_risks', 0)}개 · "
             f"배치 후 검토 필요 {summary.get('review_required_notes', 0)}개 · "
             f"사용자 확인 {summary.get('confirmed_notes', 0)}개\n\n"
         )
     return (
         operation + quality_text + "**가사 대응 전체 판정: NOT_VERIFIED**\n\n"
         f"음표 {len(notes)}개 · UNKNOWN 음표 {unknown}개 · "
-        f"TXT {len(lyrics)}단어 · UNKNOWN 단어 {unknown_words}개 · 미배치 {missing}단어\n\n"
+        + word_counts
         + model_text(snapshot) + "\n\n" + analysis +
         "아래 재생기는 원본 보컬의 선택 구간만 재생합니다.\n\n"
         "Synthesizer V Studio Pro 실제 열기: **NOT_RUN** · 합성 보컬 재생: **NOT_RUN**. "

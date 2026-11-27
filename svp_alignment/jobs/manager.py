@@ -15,7 +15,8 @@ from .sessions import SessionRegistry
 from .state import JobState
 from svp_alignment.audio.model_catalog import MODEL_CHOICES, saved_model_choice
 from svp_alignment.alignment.general_matching import PLACEMENT_POLICY
-from svp_alignment.verification.placement_quality import summarize_quality
+from svp_alignment.alignment.multitrack import MULTITRACK_POLICY
+from .review_summary import summarize_review
 
 
 REVIEW_STATUSES = frozenset({'REVIEW_READY', 'EXPORTING', 'COMPLETED'})
@@ -88,7 +89,7 @@ class JobManager:
         if (check_operation and bound.get('mode') == 'general'
                 and bound.get('placement_policy') != current.get('placement_policy')):
             raise ValueError('가사 배치 정책이 변경됐습니다. 파일을 다시 올리고 입력을 새로 검사하세요.')
-        keys = ('paths', 'input_hashes', 'evidence_hashes', 'group_id')
+        keys = ('paths', 'input_hashes', 'evidence_hashes', 'group_id', 'selection')
         if (any(bound.get(key) != current.get(key) for key in keys)
                 or bound.get('mode', 'counting_stars') != current.get('mode', 'counting_stars')
                 or bound.get('language', 'auto') != current.get('language', 'auto')):
@@ -98,10 +99,12 @@ class JobManager:
         paths = job.input_summary.get('paths')
         if not isinstance(paths, list) or len(paths) != 3:
             raise ValueError('원본 입력 기록이 없습니다. 다시 검사하세요.')
+        options = ({'selection': job.input_summary['selection']}
+                   if 'selection' in job.input_summary else {})
         current = inspect_job_inputs(tuple(Path(path) for path in paths),
                                      language=job.input_summary.get('language', 'auto'),
                                      model_choice=saved_model_choice(
-                                         job.input_summary, job.summary.get('provenance')))
+                                         job.input_summary, job.summary.get('provenance')), **options)
         self._same_inputs(job.input_summary, current, check_operation=not allow_legacy)
         return current
 
@@ -112,29 +115,15 @@ class JobManager:
         if 'model_choice' not in job.input_summary:
             raise ValueError('모델 선택이 기록되지 않은 이전 작업입니다. 모델을 선택하고 입력을 다시 검사하세요.')
         if (job.input_summary.get('mode') == 'general'
-                and job.input_summary.get('placement_policy') != PLACEMENT_POLICY):
+                and job.input_summary.get('placement_policy') not in (PLACEMENT_POLICY, MULTITRACK_POLICY)):
             raise ValueError('이전 가사 배치 정책의 미완료 작업입니다. 입력을 새로 검사하세요.')
+        if (job.input_summary.get('placement_policy') == MULTITRACK_POLICY
+                and not job.input_summary.get('selection')):
+            raise ValueError('보컬 트랙 선택 기록이 없습니다. 입력을 새로 검사하세요.')
 
     @staticmethod
     def _review_summary(job, prepared, rows, lyrics):
-        return {
-            'note_count': len(rows), 'word_count': len(lyrics),
-            'unknown_notes': sum(row['assignment'] == 'UNKNOWN' for row in rows),
-            'unknown_words': sum(row['status'] == 'UNKNOWN' for row in lyrics),
-            'unplaced_words': sum(not row['note_numbers'] for row in lyrics),
-            'parse': 'PASS', 'preservation': 'PASS', 'operation': 'lyrics_only',
-            'lyrics_only_preservation': 'PASS', 'timing': 'UNCHANGED',
-            'model_choice': job.input_summary['model_choice'],
-            'model_id': job.input_summary['model_id'],
-            'analysis': 'FRESH' if job.input_summary.get('mode') == 'general' else 'CACHED',
-            'fresh_analysis': 'COMPLETED' if job.input_summary.get('mode') == 'general' else 'NOT_RUN',
-            'provenance': getattr(prepared, 'provenance', {}),
-            'placement_policy': job.input_summary.get('placement_policy', ''),
-            'draft_revision': job.draft_revision,
-            **summarize_quality(rows, lyrics),
-            'listening': 'NOT_RUN', 'studio': 'NOT_RUN', 'synthesis': 'NOT_RUN',
-            'overall': 'NOT_VERIFIED',
-        }
+        return summarize_review(job, prepared, rows, lyrics)
 
     def _require_current_revision(self, job):
         persisted = JobState.from_manifest(self.store.load_manifest(job.job_id))
@@ -145,7 +134,11 @@ class JobManager:
         if persisted.input_summary != json.loads(json.dumps(job.input_summary)):
             raise ValueError('입력 기록이 변경됐습니다. 작업 ID로 최신 작업을 다시 불러오세요.')
 
-    def inspect(self, svp, txt, wav, language='auto', model_choice='auto'):
+    def discover_tracks(self, svp):
+        from .song_inputs import discover_song_tracks
+        return discover_song_tracks(self._input_path(svp))
+
+    def inspect(self, svp, txt, wav, language='auto', model_choice='auto', selection=None):
         if language not in ('auto', 'eng', 'kor', 'jpn', 'zho', 'fra', 'deu', 'spa', 'mul'):
             raise ValueError('지원하는 가사 언어를 선택하세요.')
         if model_choice not in {value for _, value in MODEL_CHOICES}:
@@ -158,7 +151,8 @@ class JobManager:
         try:
             paths = tuple(self._input_path(value) for value in (svp, txt, wav))
             job.input_summary = {'paths': [str(path) for path in paths]}
-            summary = inspect_job_inputs(paths, language=language, model_choice=model_choice)
+            options = {'selection': selection} if selection is not None else {}
+            summary = inspect_job_inputs(paths, language=language, model_choice=model_choice, **options)
             self._cancelled(job)
             with job.lock:
                 self._cancelled(job)
@@ -394,7 +388,7 @@ class JobManager:
             self._revalidate(job, allow_legacy=(job.input_summary.get('operation') != 'lyrics_only'
                                               or 'model_choice' not in job.input_summary
                                               or (job.input_summary.get('mode') == 'general'
-                                                  and job.input_summary.get('placement_policy') != PLACEMENT_POLICY)))
+                                                  and job.input_summary.get('placement_policy') not in (PLACEMENT_POLICY, MULTITRACK_POLICY))))
             return create_clip(job.input_summary['paths'][2],
                                self.store.preview_folder(job_id),
                                start, end, float(job.input_summary['duration']))

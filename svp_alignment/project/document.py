@@ -198,7 +198,7 @@ class SvpDocument:
                              group_count=count, note_count=sum(len(g['notes']) for g in groups if g['track_index'] == index))
                         for index, count in sorted(track_counts.items())]
         if len(vocal_tracks) > 1:
-            warnings.append('Multiple vocal tracks contain notes. Select an explicit track_index before editing.')
+            warnings.append('Multiple vocal tracks contain notes. Select explicit track_indices or a single track_index before editing.')
         if len(audio) == 1:
             audio_offset = audio[0]['start_s']
             warnings.append('Uploaded WAV timing is assumed to share the single linked audio reference origin; audio_offset is applied without loading that external audio.')
@@ -211,10 +211,16 @@ class SvpDocument:
                     tempo=deepcopy(self.data['time']['tempo']), meter=deepcopy(self.data['time'].get('meter', [])),
                     start_time_seconds=self.tempo.start_time_seconds, audio_offset=audio_offset, linked_audio=linked_audio, warnings=warnings)
 
-    def target_notes(self, track_index=None, project=None):
+    def target_notes(self, track_index=None, project=None, *, track_indices=None):
+        """Return selected physical notes in absolute time order with source locators.
+
+        Omitting a selection retains the single-vocal-track default. Explicit
+        multiple selection never infers which vocal tracks should be edited.
+        """
         if project is not None:
-            original_order = self.target_notes(track_index)
-            edited = SvpDocument(project, self.suffix, self.input_path, self.uploaded).target_notes(track_index)
+            original_order = self.target_notes(track_index, track_indices=track_indices)
+            edited = SvpDocument(project, self.suffix, self.input_path, self.uploaded).target_notes(
+                track_index, track_indices=track_indices)
             by_locator = {record['locator']: record for record in edited}
             if set(by_locator) != {record['locator'] for record in original_order}:
                 raise ValueError('Edited SVP target note locators differ from the original document.')
@@ -226,13 +232,28 @@ class SvpDocument:
         tracks = sorted({group['track_index'] for group in groups})
         if not tracks:
             raise ValueError('No referenced vocal notes were found in the SVP project.')
-        if track_index is None:
+        if track_indices is not None:
+            if track_index is not None:
+                raise ValueError('Select either track_index or track_indices, not both.')
+            if not isinstance(track_indices, (list, tuple)) or not track_indices:
+                raise ValueError('track_indices must be a nonempty list of distinct integer vocal track indices.')
+            if any(not isinstance(index, int) or isinstance(index, bool) for index in track_indices):
+                raise ValueError('track_indices must contain integer vocal track indices, not booleans.')
+            if len(set(track_indices)) != len(track_indices):
+                raise ValueError('track_indices must contain distinct vocal track indices.')
+            selected_tracks = set(track_indices)
+        elif track_index is None:
             if len(tracks) != 1:
                 raise ValueError(f'Multiple vocal tracks contain notes ({tracks}); select track_index explicitly.')
-            track_index = tracks[0]
-        if track_index not in tracks:
-            raise ValueError(f'The selected track has no vocal notes: {track_index}')
-        selected = [group for group in groups if group['track_index'] == track_index]
+            selected_tracks = {tracks[0]}
+        else:
+            if not isinstance(track_index, int) or isinstance(track_index, bool):
+                raise ValueError('track_index must be an integer vocal track index, not a boolean.')
+            selected_tracks = {track_index}
+        missing_tracks = selected_tracks.difference(tracks)
+        if missing_tracks:
+            raise ValueError(f'The selected track has no vocal notes: {sorted(missing_tracks)}')
+        selected = [group for group in groups if group['track_index'] in selected_tracks]
         result = []
         for group in selected:
             if group['reference_count'] != 1:
@@ -249,7 +270,7 @@ class SvpDocument:
                 locator = (*group['group_path'], 'notes', index)
                 note_id = note.get('uuid', '/'.join(map(str, locator)))
                 result.append(dict(locator=locator, noteID=note_id, note_id=note_id, note=deepcopy(note),
-                                   track_index=track_index, group_id=group['group_id'], ref_id=group['ref_id'],
+                                   track_index=group['track_index'], group_id=group['group_id'], ref_id=group['ref_id'],
                                    group_kind=group['group_kind'], original_note_index=index,
                                    reference_path=group['reference_path'], onset=onset, duration=duration,
                                    pitch=note['pitch'], detune=note.get('detune', 0), lyrics=note.get('lyrics', ''),
@@ -266,8 +287,8 @@ class SvpDocument:
     def seconds_to_local_blick(self, record, absolute_seconds):
         return round(self.tempo.seconds_to_blick(absolute_seconds)) - record['blick_offset']
 
-    def apply(self, changes, track_index=None):
-        records = self.target_notes(track_index)
+    def apply(self, changes, track_index=None, *, track_indices=None):
+        records = self.target_notes(track_index, track_indices=track_indices)
         allowed = {record['locator'] for record in records}
         if not isinstance(changes, dict):
             raise ValueError('SVP changes must map original note locators to editable fields.')
@@ -278,11 +299,11 @@ class SvpDocument:
             if not isinstance(fields, dict) or not set(fields).issubset(EDITABLE_FIELDS):
                 raise ValueError('Only onset, duration and lyrics may be changed in target notes.')
             _at(updated, locator).update(deepcopy(fields))
-        self.verify(updated, track_index)
+        self.verify(updated, track_index, track_indices=track_indices)
         return updated
 
-    def verify(self, updated, track_index=None):
-        records = self.target_notes(track_index)
+    def verify(self, updated, track_index=None, *, track_indices=None):
+        records = self.target_notes(track_index, track_indices=track_indices)
         before, after = deepcopy(self.data), deepcopy(updated)
         try:
             for record in records:
@@ -295,9 +316,13 @@ class SvpDocument:
             raise ValueError('SVP target note identity or count changed.') from error
         if before != after:
             raise ValueError('Unexpected SVP metadata, group, pitch, note identity, count or order change.')
-        new_absolute_onsets = [_at(updated, record['locator'])['onset'] + record['blick_offset'] for record in records]
-        if any(first > second for first, second in zip(new_absolute_onsets, new_absolute_onsets[1:])):
-            raise ValueError('SVP note onset order changed across the selected vocal groups.')
+        by_track = {}
+        for record in records:
+            by_track.setdefault(record['track_index'], []).append(
+                _at(updated, record['locator'])['onset'] + record['blick_offset'])
+        for new_absolute_onsets in by_track.values():
+            if any(first > second for first, second in zip(new_absolute_onsets, new_absolute_onsets[1:])):
+                raise ValueError('SVP note onset order changed across the selected vocal groups in a track.')
         by_group = {}
         for record in records:
             by_group.setdefault(record['locator'][:-2], []).append(record)
@@ -320,19 +345,19 @@ class SvpDocument:
                     raise ValueError('SVP timing changes exceed the preserved reference clip range.')
         return True
 
-    def write(self, path, updated=None, track_index=None):
+    def write(self, path, updated=None, track_index=None, *, track_indices=None):
         destination = Path(path).resolve()
         if self.input_path is not None and destination == self.input_path:
             raise ValueError('The original SVP is read-only; choose a new output path.')
         data = self.data if updated is None else updated
-        self.verify(data, track_index)
+        self.verify(data, track_index, track_indices=track_indices)
         encoded = json.dumps(data, ensure_ascii=False, allow_nan=False, indent=2).encode('utf-8')
         with destination.open('xb') as stream:
             stream.write(encoded + self.suffix)
         written = self.read(destination, uploaded=self.uploaded)
         if written.suffix != self.suffix or written.data != data:
             raise ValueError('Written SVP does not match the verified document and original suffix.')
-        self.verify(written.data, track_index)
+        self.verify(written.data, track_index, track_indices=track_indices)
         return destination
 
 

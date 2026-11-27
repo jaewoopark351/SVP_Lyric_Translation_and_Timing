@@ -4,11 +4,11 @@ from copy import deepcopy
 import json
 
 
-def verify_lyrics_only(document, updated, track_index=None):
+def verify_lyrics_only(document, updated, track_index=None, *, track_indices=None):
     """Reject every change except lyrics on the document's target notes."""
-    document.verify(updated, track_index)
+    document.verify(updated, track_index, track_indices=track_indices)
     before, after = deepcopy(document.data), deepcopy(updated)
-    for record in document.target_notes(track_index):
+    for record in document.target_notes(track_index, track_indices=track_indices):
         original_note, changed_note = before, after
         for part in record["locator"]:
             original_note = original_note[part]
