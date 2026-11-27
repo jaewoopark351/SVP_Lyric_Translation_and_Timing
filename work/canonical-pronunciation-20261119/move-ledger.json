@@ -1,0 +1,41 @@
+{
+  "status": "COMPLETE",
+  "source": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\svp_alignment\\alignment\\general_lyrics.py",
+  "destination": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\svp_alignment\\alignment\\pronunciation.py",
+  "before_responsibilities": [
+    "canonical spelling/syllable candidate policy",
+    "acoustic observation evidence and source note correspondence"
+  ],
+  "after_responsibilities": {
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\svp_alignment\\alignment\\pronunciation.py": "pure spelling/syllable candidates and exact source ranges",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\svp_alignment\\alignment\\general_lyrics.py": "acoustic observation evidence and source note correspondence; compatibility reexports"
+  },
+  "definitions": [
+    "VOWELS",
+    "_HANGUL_BLOCK",
+    "_LETTER_NAME_INITIALISMS",
+    "_latin_letters",
+    "_parts",
+    "_source_cuts",
+    "_hangul_parts",
+    "source_syllable_parts"
+  ],
+  "state_lifetime": "immutable constants and stateless functions only; no mutable state or resources",
+  "source_before_sha256": "6466f7dc039f05f8a2b1ff40cd7b46fc8374b8e60f7d752fdf32a8d02dbc5da0",
+  "moved_block_sha256": "1a3b7c37fa0268c536bcd756ab5ede1a2faef8f5460b92292d0c7f7c94382b1f",
+  "references": "Existing general_lyrics public/private imports retained as explicit aliases; transcript may consume canonical module separately after audio policy decision.",
+  "compatibility": "same function objects reexported; same signatures, values and exceptions; no SVP/model cache input changes in extraction",
+  "source_after_sha256": "fb5147017523ce0d7a5d967cee92feefb1604e7799373cce8cbe3e8eedafebdf",
+  "destination_sha256": "bf0288a7eed026df3fa13dc7bb4da7b0ed5cc069088c92654bef467a3e45e43d",
+  "compatibility_aliases": "PASS_IDENTICAL_OBJECTS",
+  "moved_policy_block": "PASS_UNCHANGED_SHA256",
+  "entrypoint_imports": "PASS",
+  "focused_test_count": 96,
+  "focused_tests": "PASS",
+  "audio_input_policy": "UNCHANGED_AFTER_NEGATIVE_REAL_MODEL_PILOT",
+  "structure": "COMPLETE",
+  "mock_reference_updates": [
+    "tests/test_multitrack_dna_compatibility.py patches pronunciation._LETTER_NAME_INITIALISMS",
+    "tests/test_multitrack_repeat_compatibility.py patches pronunciation._parts"
+  ]
+}

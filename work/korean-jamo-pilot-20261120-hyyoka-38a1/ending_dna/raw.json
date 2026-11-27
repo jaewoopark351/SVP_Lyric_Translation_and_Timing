@@ -1,0 +1,280 @@
+{
+  "name": "ending_dna",
+  "source_indices": [
+    260
+  ],
+  "requested_window": [
+    229.9,
+    234.44761904761904
+  ],
+  "sample_window": [
+    3678400,
+    3751162
+  ],
+  "actual_window": [
+    229.9,
+    234.44761904761904
+  ],
+  "frame_stride": 320,
+  "frame_center": 200,
+  "receptive_samples": 400,
+  "sample_rate": 16000,
+  "dtype": "float16 weights and compute; float32 logsoftmax/CTC alignment",
+  "target_ids": [
+    27,
+    8,
+    12,
+    45,
+    42,
+    12,
+    45,
+    12,
+    8
+  ],
+  "jamo_characters": [
+    {
+      "target_index": 0,
+      "label": "ㄷ",
+      "label_id": 27,
+      "start_frame": 23,
+      "end_frame": 24,
+      "start_s": 230.3725,
+      "end_s": 230.3925,
+      "ctc_p": 0.00755202816799283
+    },
+    {
+      "target_index": 1,
+      "label": "ㅣ",
+      "label_id": 8,
+      "start_frame": 26,
+      "end_frame": 27,
+      "start_s": 230.4325,
+      "end_s": 230.45250000000001,
+      "ctc_p": 0.4376053810119629
+    },
+    {
+      "target_index": 2,
+      "label": "ㅇ",
+      "label_id": 12,
+      "start_frame": 34,
+      "end_frame": 35,
+      "start_s": 230.5925,
+      "end_s": 230.6125,
+      "ctc_p": 0.010961227118968964
+    },
+    {
+      "target_index": 3,
+      "label": "ㅔ",
+      "label_id": 45,
+      "start_frame": 37,
+      "end_frame": 38,
+      "start_s": 230.6525,
+      "end_s": 230.6725,
+      "ctc_p": 3.7766152672702447e-05
+    },
+    {
+      "target_index": 4,
+      "label": "ㄴ",
+      "label_id": 42,
+      "start_frame": 39,
+      "end_frame": 40,
+      "start_s": 230.6925,
+      "end_s": 230.7125,
+      "ctc_p": 0.7853173017501831
+    },
+    {
+      "target_index": 5,
+      "label": "ㅇ",
+      "label_id": 12,
+      "start_frame": 47,
+      "end_frame": 48,
+      "start_s": 230.8525,
+      "end_s": 230.8725,
+      "ctc_p": 0.0023828663397580385
+    },
+    {
+      "target_index": 6,
+      "label": "ㅔ",
+      "label_id": 45,
+      "start_frame": 50,
+      "end_frame": 51,
+      "start_s": 230.9125,
+      "end_s": 230.9325,
+      "ctc_p": 0.08286158740520477
+    },
+    {
+      "target_index": 7,
+      "label": "ㅇ",
+      "label_id": 12,
+      "start_frame": 67,
+      "end_frame": 68,
+      "start_s": 231.2525,
+      "end_s": 231.2725,
+      "ctc_p": 0.06580828875303268
+    },
+    {
+      "target_index": 8,
+      "label": "ㅣ",
+      "label_id": 8,
+      "start_frame": 70,
+      "end_frame": 71,
+      "start_s": 231.3125,
+      "end_s": 231.3325,
+      "ctc_p": 0.0202312134206295
+    }
+  ],
+  "syllable_candidates": [
+    {
+      "source_word_index": 260,
+      "source_text": "DNA",
+      "source_char_start": 0,
+      "source_char_end": 1,
+      "text": "디",
+      "jamo": "ㄷㅣ",
+      "target_start": 0,
+      "target_end": 2,
+      "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+      "start_s": 230.3725,
+      "end_s": 230.45250000000001,
+      "ctc_p": 0.22257870458997786
+    },
+    {
+      "source_word_index": 260,
+      "source_text": "DNA",
+      "source_char_start": 1,
+      "source_char_end": 2,
+      "text": "엔",
+      "jamo": "ㅇㅔㄴ",
+      "target_start": 2,
+      "target_end": 5,
+      "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+      "start_s": 230.5925,
+      "end_s": 230.7125,
+      "ctc_p": 0.2654387650072749
+    },
+    {
+      "source_word_index": 260,
+      "source_text": "DNA",
+      "source_char_start": 2,
+      "source_char_end": 3,
+      "text": "에",
+      "jamo": "ㅇㅔ",
+      "target_start": 5,
+      "target_end": 7,
+      "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+      "start_s": 230.8525,
+      "end_s": 230.9325,
+      "ctc_p": 0.042622226872481406
+    },
+    {
+      "source_word_index": 260,
+      "source_text": "DNA",
+      "source_char_start": 2,
+      "source_char_end": 3,
+      "text": "이",
+      "jamo": "ㅇㅣ",
+      "target_start": 7,
+      "target_end": 9,
+      "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+      "start_s": 231.2525,
+      "end_s": 231.3325,
+      "ctc_p": 0.04301975108683109
+    }
+  ],
+  "greedy_jamo_text": "ㅏㄹㅡㄴ|ㅈㅣㄱㅜㄴㄷㅡㄴㅔ",
+  "greedy_argmax_frames": {
+    "ㄹ": 1,
+    "ㅣ": 1,
+    "ㄱ": 1,
+    "ㅈ": 1,
+    "ㅜ": 1,
+    "ㅏ": 1,
+    "ㄷ": 1,
+    "ㅡ": 2,
+    "|": 1,
+    "ㄴ": 3,
+    "ㅔ": 1,
+    "[PAD]": 213
+  },
+  "target_jamo_text": "ㄷㅣㅇㅔㄴㅇㅔㅇㅣ",
+  "greedy_target_edit_distance": 12,
+  "greedy_comparison_limit": "Exact target-label spelling diagnostic, not manually established phonetic accuracy. Wider crop can contain additional unselected speech.",
+  "comparison": [
+    {
+      "source_word_index": 260,
+      "source": "DNA",
+      "native_start_s": 230.3725,
+      "native_end_s": 231.3325,
+      "native_units": [
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "디",
+          "jamo": "ㄷㅣ",
+          "target_start": 0,
+          "target_end": 2,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 230.3725,
+          "end_s": 230.45250000000001,
+          "ctc_p": 0.22257870458997786
+        },
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 1,
+          "source_char_end": 2,
+          "text": "엔",
+          "jamo": "ㅇㅔㄴ",
+          "target_start": 2,
+          "target_end": 5,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 230.5925,
+          "end_s": 230.7125,
+          "ctc_p": 0.2654387650072749
+        },
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "에",
+          "jamo": "ㅇㅔ",
+          "target_start": 5,
+          "target_end": 7,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 230.8525,
+          "end_s": 230.9325,
+          "ctc_p": 0.042622226872481406
+        },
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "이",
+          "jamo": "ㅇㅣ",
+          "target_start": 7,
+          "target_end": 9,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 231.2525,
+          "end_s": 231.3325,
+          "ctc_p": 0.04301975108683109
+        }
+      ],
+      "mms_start_s": 229.41750000000002,
+      "mms_end_s": 229.57750000000001,
+      "mms_units": [],
+      "mms_p": 0.053091,
+      "qwen_phrase_start_s": null,
+      "qwen_phrase_end_s": null,
+      "qwen_phrase_units": [],
+      "comparison_status": "MODEL_ESTIMATES_ONLY_NO_GROUND_TRUTH"
+    }
+  ],
+  "inference_seconds": 0.04447317123413086,
+  "forced_path_limit": "Every forced target has positive span by construction; this is not accuracy or coverage.",
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

@@ -1,0 +1,2872 @@
+{
+  "source": "official-qwen-returned-items-before-project-validation",
+  "duration": 234.44761904761904,
+  "language": "Korean",
+  "items": [
+    {
+      "text": "첫",
+      "start_time": 29.6,
+      "end_time": 29.92
+    },
+    {
+      "text": "눈",
+      "start_time": 30.0,
+      "end_time": 30.32
+    },
+    {
+      "text": "에",
+      "start_time": 30.4,
+      "end_time": 30.4
+    },
+    {
+      "text": "널",
+      "start_time": 30.4,
+      "end_time": 30.4
+    },
+    {
+      "text": "알",
+      "start_time": 30.64,
+      "end_time": 31.12
+    },
+    {
+      "text": "아",
+      "start_time": 31.12,
+      "end_time": 31.12
+    },
+    {
+      "text": "보",
+      "start_time": 31.2,
+      "end_time": 31.36
+    },
+    {
+      "text": "게",
+      "start_time": 31.44,
+      "end_time": 31.52
+    },
+    {
+      "text": "됐",
+      "start_time": 31.52,
+      "end_time": 31.68
+    },
+    {
+      "text": "어",
+      "start_time": 32.08,
+      "end_time": 32.16
+    },
+    {
+      "text": "서",
+      "start_time": 32.16,
+      "end_time": 32.16
+    },
+    {
+      "text": "롤",
+      "start_time": 33.76,
+      "end_time": 33.92
+    },
+    {
+      "text": "불",
+      "start_time": 33.92,
+      "end_time": 34.24
+    },
+    {
+      "text": "러",
+      "start_time": 34.24,
+      "end_time": 34.24
+    },
+    {
+      "text": "왔",
+      "start_time": 34.24,
+      "end_time": 34.56
+    },
+    {
+      "text": "던",
+      "start_time": 34.64,
+      "end_time": 34.88
+    },
+    {
+      "text": "것",
+      "start_time": 34.88,
+      "end_time": 35.04
+    },
+    {
+      "text": "처",
+      "start_time": 35.04,
+      "end_time": 35.2
+    },
+    {
+      "text": "럼",
+      "start_time": 35.2,
+      "end_time": 35.28
+    },
+    {
+      "text": "내",
+      "start_time": 35.28,
+      "end_time": 35.653
+    },
+    {
+      "text": "혈",
+      "start_time": 36.026,
+      "end_time": 36.4
+    },
+    {
+      "text": "관",
+      "start_time": 36.773,
+      "end_time": 37.146
+    },
+    {
+      "text": "속",
+      "start_time": 37.52,
+      "end_time": 37.84
+    },
+    {
+      "text": "dna",
+      "start_time": 37.84,
+      "end_time": 38.32
+    },
+    {
+      "text": "가",
+      "start_time": 38.8,
+      "end_time": 39.28
+    },
+    {
+      "text": "말",
+      "start_time": 39.28,
+      "end_time": 39.28
+    },
+    {
+      "text": "해",
+      "start_time": 39.28,
+      "end_time": 39.28
+    },
+    {
+      "text": "줘",
+      "start_time": 39.28,
+      "end_time": 39.76
+    },
+    {
+      "text": "내",
+      "start_time": 40.24,
+      "end_time": 40.4
+    },
+    {
+      "text": "가",
+      "start_time": 40.4,
+      "end_time": 40.4
+    },
+    {
+      "text": "찾",
+      "start_time": 40.4,
+      "end_time": 40.4
+    },
+    {
+      "text": "아",
+      "start_time": 40.4,
+      "end_time": 40.4
+    },
+    {
+      "text": "헤",
+      "start_time": 40.4,
+      "end_time": 40.4
+    },
+    {
+      "text": "매",
+      "start_time": 40.4,
+      "end_time": 40.4
+    },
+    {
+      "text": "던",
+      "start_time": 40.4,
+      "end_time": 42.08
+    },
+    {
+      "text": "너",
+      "start_time": 42.08,
+      "end_time": 42.24
+    },
+    {
+      "text": "라",
+      "start_time": 42.24,
+      "end_time": 42.24
+    },
+    {
+      "text": "는",
+      "start_time": 42.48,
+      "end_time": 42.48
+    },
+    {
+      "text": "걸",
+      "start_time": 42.56,
+      "end_time": 43.2
+    },
+    {
+      "text": "우",
+      "start_time": 43.2,
+      "end_time": 44.0
+    },
+    {
+      "text": "리",
+      "start_time": 44.0,
+      "end_time": 44.08
+    },
+    {
+      "text": "만",
+      "start_time": 44.08,
+      "end_time": 44.4
+    },
+    {
+      "text": "남",
+      "start_time": 44.4,
+      "end_time": 44.56
+    },
+    {
+      "text": "은",
+      "start_time": 44.56,
+      "end_time": 44.56
+    },
+    {
+      "text": "우",
+      "start_time": 44.56,
+      "end_time": 44.56
+    },
+    {
+      "text": "리",
+      "start_time": 44.56,
+      "end_time": 44.56
+    },
+    {
+      "text": "만",
+      "start_time": 44.56,
+      "end_time": 44.56
+    },
+    {
+      "text": "남",
+      "start_time": 44.56,
+      "end_time": 44.56
+    },
+    {
+      "text": "은",
+      "start_time": 44.56,
+      "end_time": 45.52
+    },
+    {
+      "text": "수",
+      "start_time": 45.52,
+      "end_time": 46.24
+    },
+    {
+      "text": "학",
+      "start_time": 46.24,
+      "end_time": 46.24
+    },
+    {
+      "text": "의",
+      "start_time": 46.56,
+      "end_time": 46.56
+    },
+    {
+      "text": "공",
+      "start_time": 46.56,
+      "end_time": 47.2
+    },
+    {
+      "text": "식",
+      "start_time": 47.28,
+      "end_time": 47.44
+    },
+    {
+      "text": "수",
+      "start_time": 47.52,
+      "end_time": 47.6
+    },
+    {
+      "text": "학",
+      "start_time": 47.68,
+      "end_time": 47.76
+    },
+    {
+      "text": "의",
+      "start_time": 47.76,
+      "end_time": 47.76
+    },
+    {
+      "text": "공",
+      "start_time": 47.92,
+      "end_time": 48.08
+    },
+    {
+      "text": "식",
+      "start_time": 48.2,
+      "end_time": 48.32
+    },
+    {
+      "text": "종",
+      "start_time": 48.44,
+      "end_time": 48.56
+    },
+    {
+      "text": "교",
+      "start_time": 48.56,
+      "end_time": 48.56
+    },
+    {
+      "text": "의",
+      "start_time": 49.04,
+      "end_time": 49.04
+    },
+    {
+      "text": "율",
+      "start_time": 49.04,
+      "end_time": 49.04
+    },
+    {
+      "text": "법",
+      "start_time": 49.04,
+      "end_time": 49.04
+    },
+    {
+      "text": "율",
+      "start_time": 49.04,
+      "end_time": 49.04
+    },
+    {
+      "text": "법",
+      "start_time": 49.106,
+      "end_time": 49.173
+    },
+    {
+      "text": "우",
+      "start_time": 49.24,
+      "end_time": 49.306
+    },
+    {
+      "text": "주",
+      "start_time": 49.373,
+      "end_time": 49.44
+    },
+    {
+      "text": "의",
+      "start_time": 51.04,
+      "end_time": 51.04
+    },
+    {
+      "text": "섭",
+      "start_time": 52.16,
+      "end_time": 52.16
+    },
+    {
+      "text": "리",
+      "start_time": 52.16,
+      "end_time": 52.24
+    },
+    {
+      "text": "우",
+      "start_time": 52.24,
+      "end_time": 52.24
+    },
+    {
+      "text": "주",
+      "start_time": 52.24,
+      "end_time": 52.24
+    },
+    {
+      "text": "의",
+      "start_time": 52.24,
+      "end_time": 52.24
+    },
+    {
+      "text": "섭",
+      "start_time": 52.24,
+      "end_time": 52.24
+    },
+    {
+      "text": "리",
+      "start_time": 52.24,
+      "end_time": 52.24
+    },
+    {
+      "text": "내",
+      "start_time": 52.48,
+      "end_time": 52.48
+    },
+    {
+      "text": "게",
+      "start_time": 52.48,
+      "end_time": 52.48
+    },
+    {
+      "text": "주",
+      "start_time": 52.48,
+      "end_time": 52.48
+    },
+    {
+      "text": "어",
+      "start_time": 52.48,
+      "end_time": 52.48
+    },
+    {
+      "text": "진",
+      "start_time": 52.48,
+      "end_time": 52.48
+    },
+    {
+      "text": "운",
+      "start_time": 52.48,
+      "end_time": 52.48
+    },
+    {
+      "text": "명",
+      "start_time": 52.48,
+      "end_time": 52.56
+    },
+    {
+      "text": "의",
+      "start_time": 52.56,
+      "end_time": 52.656
+    },
+    {
+      "text": "증",
+      "start_time": 52.752,
+      "end_time": 52.848
+    },
+    {
+      "text": "거",
+      "start_time": 52.944,
+      "end_time": 53.04
+    },
+    {
+      "text": "yuh",
+      "start_time": 53.04,
+      "end_time": 53.04
+    },
+    {
+      "text": "너",
+      "start_time": 53.04,
+      "end_time": 53.04
+    },
+    {
+      "text": "는",
+      "start_time": 53.44,
+      "end_time": 54.16
+    },
+    {
+      "text": "내",
+      "start_time": 54.16,
+      "end_time": 54.24
+    },
+    {
+      "text": "꿈",
+      "start_time": 54.24,
+      "end_time": 54.4
+    },
+    {
+      "text": "의",
+      "start_time": 54.4,
+      "end_time": 54.48
+    },
+    {
+      "text": "출",
+      "start_time": 54.48,
+      "end_time": 54.8
+    },
+    {
+      "text": "처",
+      "start_time": 54.8,
+      "end_time": 54.96
+    },
+    {
+      "text": "처",
+      "start_time": 55.12,
+      "end_time": 55.28
+    },
+    {
+      "text": "take",
+      "start_time": 55.6,
+      "end_time": 55.92
+    },
+    {
+      "text": "it",
+      "start_time": 55.92,
+      "end_time": 55.92
+    },
+    {
+      "text": "take",
+      "start_time": 56.08,
+      "end_time": 56.4
+    },
+    {
+      "text": "it",
+      "start_time": 56.4,
+      "end_time": 56.4
+    },
+    {
+      "text": "너",
+      "start_time": 56.4,
+      "end_time": 56.48
+    },
+    {
+      "text": "에",
+      "start_time": 56.8,
+      "end_time": 56.8
+    },
+    {
+      "text": "게",
+      "start_time": 56.8,
+      "end_time": 56.96
+    },
+    {
+      "text": "내",
+      "start_time": 56.96,
+      "end_time": 57.12
+    },
+    {
+      "text": "민",
+      "start_time": 57.2,
+      "end_time": 57.36
+    },
+    {
+      "text": "내",
+      "start_time": 57.36,
+      "end_time": 57.44
+    },
+    {
+      "text": "손",
+      "start_time": 57.44,
+      "end_time": 57.68
+    },
+    {
+      "text": "은",
+      "start_time": 57.68,
+      "end_time": 57.76
+    },
+    {
+      "text": "정",
+      "start_time": 57.76,
+      "end_time": 57.92
+    },
+    {
+      "text": "해",
+      "start_time": 57.92,
+      "end_time": 58.0
+    },
+    {
+      "text": "진",
+      "start_time": 58.0,
+      "end_time": 58.0
+    },
+    {
+      "text": "숙",
+      "start_time": 58.24,
+      "end_time": 58.4
+    },
+    {
+      "text": "명",
+      "start_time": 58.4,
+      "end_time": 58.64
+    },
+    {
+      "text": "걱",
+      "start_time": 58.72,
+      "end_time": 58.8
+    },
+    {
+      "text": "정",
+      "start_time": 58.8,
+      "end_time": 58.96
+    },
+    {
+      "text": "하",
+      "start_time": 58.96,
+      "end_time": 59.04
+    },
+    {
+      "text": "지",
+      "start_time": 59.12,
+      "end_time": 59.2
+    },
+    {
+      "text": "마",
+      "start_time": 59.2,
+      "end_time": 59.28
+    },
+    {
+      "text": "love",
+      "start_time": 59.6,
+      "end_time": 59.76
+    },
+    {
+      "text": "이",
+      "start_time": 61.92,
+      "end_time": 61.92
+    },
+    {
+      "text": "모",
+      "start_time": 62.4,
+      "end_time": 62.56
+    },
+    {
+      "text": "든",
+      "start_time": 62.56,
+      "end_time": 62.8
+    },
+    {
+      "text": "건",
+      "start_time": 62.94,
+      "end_time": 63.08
+    },
+    {
+      "text": "우",
+      "start_time": 63.22,
+      "end_time": 63.36
+    },
+    {
+      "text": "연",
+      "start_time": 63.74,
+      "end_time": 64.12
+    },
+    {
+      "text": "이",
+      "start_time": 64.5,
+      "end_time": 64.88
+    },
+    {
+      "text": "아",
+      "start_time": 64.88,
+      "end_time": 64.88
+    },
+    {
+      "text": "니",
+      "start_time": 64.88,
+      "end_time": 64.88
+    },
+    {
+      "text": "니",
+      "start_time": 64.88,
+      "end_time": 64.88
+    },
+    {
+      "text": "까",
+      "start_time": 64.88,
+      "end_time": 64.88
+    },
+    {
+      "text": "우",
+      "start_time": 65.04,
+      "end_time": 65.04
+    },
+    {
+      "text": "린",
+      "start_time": 65.44,
+      "end_time": 65.44
+    },
+    {
+      "text": "완",
+      "start_time": 66.32,
+      "end_time": 66.32
+    },
+    {
+      "text": "전",
+      "start_time": 66.48,
+      "end_time": 66.72
+    },
+    {
+      "text": "달",
+      "start_time": 66.72,
+      "end_time": 66.8
+    },
+    {
+      "text": "라",
+      "start_time": 66.8,
+      "end_time": 66.88
+    },
+    {
+      "text": "baby",
+      "start_time": 66.88,
+      "end_time": 67.76
+    },
+    {
+      "text": "운",
+      "start_time": 67.76,
+      "end_time": 67.76
+    },
+    {
+      "text": "명",
+      "start_time": 67.76,
+      "end_time": 67.76
+    },
+    {
+      "text": "을",
+      "start_time": 68.32,
+      "end_time": 68.4
+    },
+    {
+      "text": "찾",
+      "start_time": 68.466,
+      "end_time": 68.533
+    },
+    {
+      "text": "아",
+      "start_time": 68.6,
+      "end_time": 68.666
+    },
+    {
+      "text": "낸",
+      "start_time": 68.733,
+      "end_time": 68.8
+    },
+    {
+      "text": "둘",
+      "start_time": 68.8,
+      "end_time": 68.8
+    },
+    {
+      "text": "이",
+      "start_time": 68.8,
+      "end_time": 68.8
+    },
+    {
+      "text": "니",
+      "start_time": 68.8,
+      "end_time": 68.8
+    },
+    {
+      "text": "까",
+      "start_time": 68.8,
+      "end_time": 68.8
+    },
+    {
+      "text": "우",
+      "start_time": 69.84,
+      "end_time": 69.84
+    },
+    {
+      "text": "주",
+      "start_time": 69.84,
+      "end_time": 69.84
+    },
+    {
+      "text": "가",
+      "start_time": 69.84,
+      "end_time": 69.84
+    },
+    {
+      "text": "생",
+      "start_time": 69.84,
+      "end_time": 70.08
+    },
+    {
+      "text": "긴",
+      "start_time": 70.32,
+      "end_time": 70.32
+    },
+    {
+      "text": "그",
+      "start_time": 70.32,
+      "end_time": 70.32
+    },
+    {
+      "text": "날",
+      "start_time": 70.32,
+      "end_time": 70.32
+    },
+    {
+      "text": "부",
+      "start_time": 70.32,
+      "end_time": 70.32
+    },
+    {
+      "text": "터",
+      "start_time": 70.32,
+      "end_time": 70.32
+    },
+    {
+      "text": "계",
+      "start_time": 70.32,
+      "end_time": 70.32
+    },
+    {
+      "text": "속",
+      "start_time": 70.32,
+      "end_time": 70.48
+    },
+    {
+      "text": "계",
+      "start_time": 70.48,
+      "end_time": 70.8
+    },
+    {
+      "text": "속",
+      "start_time": 71.12,
+      "end_time": 71.44
+    },
+    {
+      "text": "무",
+      "start_time": 71.76,
+      "end_time": 71.76
+    },
+    {
+      "text": "한",
+      "start_time": 73.2,
+      "end_time": 73.2
+    },
+    {
+      "text": "의",
+      "start_time": 73.2,
+      "end_time": 76.88
+    },
+    {
+      "text": "세",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "기",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "를",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "넘",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "어",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "서",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "계",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "속",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "계",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "속",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "계",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "속",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "ya",
+      "start_time": 76.88,
+      "end_time": 76.88
+    },
+    {
+      "text": "우",
+      "start_time": 76.88,
+      "end_time": 77.12
+    },
+    {
+      "text": "린",
+      "start_time": 77.6,
+      "end_time": 78.08
+    },
+    {
+      "text": "전",
+      "start_time": 78.56,
+      "end_time": 79.04
+    },
+    {
+      "text": "생",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "에",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "도",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "우",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "린",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "전",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "생",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "에",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "도",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "아",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "마",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "다",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "음",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "생",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "에",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "도",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "아",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "마",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "다",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "음",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "생",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "에",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "도",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "영",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "원",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "히",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "함",
+      "start_time": 79.04,
+      "end_time": 79.04
+    },
+    {
+      "text": "께",
+      "start_time": 79.04,
+      "end_time": 79.12
+    },
+    {
+      "text": "니",
+      "start_time": 79.168,
+      "end_time": 79.216
+    },
+    {
+      "text": "까",
+      "start_time": 79.264,
+      "end_time": 79.312
+    },
+    {
+      "text": "dna",
+      "start_time": 79.36,
+      "end_time": 79.44
+    },
+    {
+      "text": "이",
+      "start_time": 79.44,
+      "end_time": 79.44
+    },
+    {
+      "text": "모",
+      "start_time": 79.44,
+      "end_time": 79.44
+    },
+    {
+      "text": "든",
+      "start_time": 79.44,
+      "end_time": 79.44
+    },
+    {
+      "text": "건",
+      "start_time": 79.44,
+      "end_time": 79.44
+    },
+    {
+      "text": "우",
+      "start_time": 82.88,
+      "end_time": 82.88
+    },
+    {
+      "text": "연",
+      "start_time": 83.5,
+      "end_time": 84.12
+    },
+    {
+      "text": "이",
+      "start_time": 84.74,
+      "end_time": 85.36
+    },
+    {
+      "text": "아",
+      "start_time": 85.98,
+      "end_time": 86.6
+    },
+    {
+      "text": "니",
+      "start_time": 87.22,
+      "end_time": 87.84
+    },
+    {
+      "text": "니",
+      "start_time": 88.46,
+      "end_time": 89.08
+    },
+    {
+      "text": "까",
+      "start_time": 89.7,
+      "end_time": 90.32
+    },
+    {
+      "text": "dna",
+      "start_time": 90.94,
+      "end_time": 91.56
+    },
+    {
+      "text": "운",
+      "start_time": 92.18,
+      "end_time": 92.8
+    },
+    {
+      "text": "명",
+      "start_time": 92.8,
+      "end_time": 93.04
+    },
+    {
+      "text": "을",
+      "start_time": 93.12,
+      "end_time": 93.12
+    },
+    {
+      "text": "찾",
+      "start_time": 93.12,
+      "end_time": 93.12
+    },
+    {
+      "text": "아",
+      "start_time": 93.52,
+      "end_time": 93.68
+    },
+    {
+      "text": "낸",
+      "start_time": 94.469,
+      "end_time": 95.258
+    },
+    {
+      "text": "둘",
+      "start_time": 96.048,
+      "end_time": 96.837
+    },
+    {
+      "text": "이",
+      "start_time": 97.626,
+      "end_time": 98.416
+    },
+    {
+      "text": "니",
+      "start_time": 99.205,
+      "end_time": 99.994
+    },
+    {
+      "text": "까",
+      "start_time": 100.784,
+      "end_time": 101.573
+    },
+    {
+      "text": "dna",
+      "start_time": 102.362,
+      "end_time": 103.152
+    },
+    {
+      "text": "i",
+      "start_time": 103.941,
+      "end_time": 104.73
+    },
+    {
+      "text": "want",
+      "start_time": 105.52,
+      "end_time": 105.76
+    },
+    {
+      "text": "it",
+      "start_time": 105.76,
+      "end_time": 105.92
+    },
+    {
+      "text": "this",
+      "start_time": 105.92,
+      "end_time": 106.48
+    },
+    {
+      "text": "love",
+      "start_time": 106.48,
+      "end_time": 106.72
+    },
+    {
+      "text": "this",
+      "start_time": 106.72,
+      "end_time": 106.88
+    },
+    {
+      "text": "love",
+      "start_time": 106.96,
+      "end_time": 107.12
+    },
+    {
+      "text": "ii",
+      "start_time": 107.12,
+      "end_time": 107.12
+    },
+    {
+      "text": "want",
+      "start_time": 107.12,
+      "end_time": 107.12
+    },
+    {
+      "text": "it",
+      "start_time": 107.12,
+      "end_time": 107.12
+    },
+    {
+      "text": "real",
+      "start_time": 107.36,
+      "end_time": 107.36
+    },
+    {
+      "text": "love",
+      "start_time": 109.04,
+      "end_time": 109.04
+    },
+    {
+      "text": "real",
+      "start_time": 109.04,
+      "end_time": 109.04
+    },
+    {
+      "text": "love",
+      "start_time": 109.04,
+      "end_time": 109.04
+    },
+    {
+      "text": "난",
+      "start_time": 109.04,
+      "end_time": 109.04
+    },
+    {
+      "text": "너",
+      "start_time": 109.04,
+      "end_time": 109.04
+    },
+    {
+      "text": "에",
+      "start_time": 109.04,
+      "end_time": 109.04
+    },
+    {
+      "text": "게",
+      "start_time": 109.28,
+      "end_time": 109.44
+    },
+    {
+      "text": "만",
+      "start_time": 109.44,
+      "end_time": 109.44
+    },
+    {
+      "text": "집",
+      "start_time": 109.84,
+      "end_time": 110.0
+    },
+    {
+      "text": "중",
+      "start_time": 110.0,
+      "end_time": 110.24
+    },
+    {
+      "text": "해",
+      "start_time": 110.24,
+      "end_time": 110.24
+    },
+    {
+      "text": "좀",
+      "start_time": 110.48,
+      "end_time": 110.48
+    },
+    {
+      "text": "더",
+      "start_time": 110.8,
+      "end_time": 110.96
+    },
+    {
+      "text": "세",
+      "start_time": 110.96,
+      "end_time": 111.12
+    },
+    {
+      "text": "게",
+      "start_time": 111.12,
+      "end_time": 111.28
+    },
+    {
+      "text": "날",
+      "start_time": 111.28,
+      "end_time": 111.76
+    },
+    {
+      "text": "이",
+      "start_time": 111.76,
+      "end_time": 111.84
+    },
+    {
+      "text": "끄",
+      "start_time": 111.84,
+      "end_time": 112.0
+    },
+    {
+      "text": "네",
+      "start_time": 112.0,
+      "end_time": 112.16
+    },
+    {
+      "text": "태",
+      "start_time": 112.16,
+      "end_time": 112.32
+    },
+    {
+      "text": "초",
+      "start_time": 112.4,
+      "end_time": 112.64
+    },
+    {
+      "text": "의",
+      "start_time": 112.72,
+      "end_time": 112.8
+    },
+    {
+      "text": "dna",
+      "start_time": 112.88,
+      "end_time": 113.84
+    },
+    {
+      "text": "dna",
+      "start_time": 114.08,
+      "end_time": 114.08
+    },
+    {
+      "text": "가",
+      "start_time": 114.08,
+      "end_time": 114.32
+    },
+    {
+      "text": "널",
+      "start_time": 114.573,
+      "end_time": 114.826
+    },
+    {
+      "text": "원",
+      "start_time": 115.08,
+      "end_time": 115.333
+    },
+    {
+      "text": "하",
+      "start_time": 115.586,
+      "end_time": 115.84
+    },
+    {
+      "text": "는",
+      "start_time": 115.84,
+      "end_time": 115.84
+    },
+    {
+      "text": "데",
+      "start_time": 115.84,
+      "end_time": 115.84
+    },
+    {
+      "text": "하",
+      "start_time": 115.84,
+      "end_time": 115.84
+    },
+    {
+      "text": "는",
+      "start_time": 115.84,
+      "end_time": 115.84
+    },
+    {
+      "text": "데",
+      "start_time": 115.84,
+      "end_time": 115.84
+    },
+    {
+      "text": "이",
+      "start_time": 115.84,
+      "end_time": 115.84
+    },
+    {
+      "text": "건",
+      "start_time": 116.064,
+      "end_time": 116.288
+    },
+    {
+      "text": "필",
+      "start_time": 116.512,
+      "end_time": 116.736
+    },
+    {
+      "text": "연",
+      "start_time": 116.96,
+      "end_time": 117.184
+    },
+    {
+      "text": "이",
+      "start_time": 117.408,
+      "end_time": 117.632
+    },
+    {
+      "text": "야",
+      "start_time": 117.856,
+      "end_time": 118.08
+    },
+    {
+      "text": "i",
+      "start_time": 118.08,
+      "end_time": 118.08
+    },
+    {
+      "text": "love",
+      "start_time": 118.08,
+      "end_time": 118.08
+    },
+    {
+      "text": "us",
+      "start_time": 118.08,
+      "end_time": 118.08
+    },
+    {
+      "text": "love",
+      "start_time": 118.08,
+      "end_time": 118.16
+    },
+    {
+      "text": "us",
+      "start_time": 118.16,
+      "end_time": 118.48
+    },
+    {
+      "text": "우",
+      "start_time": 118.48,
+      "end_time": 118.64
+    },
+    {
+      "text": "리",
+      "start_time": 118.64,
+      "end_time": 118.72
+    },
+    {
+      "text": "만",
+      "start_time": 118.72,
+      "end_time": 118.88
+    },
+    {
+      "text": "이",
+      "start_time": 118.88,
+      "end_time": 140.72
+    },
+    {
+      "text": "true",
+      "start_time": 140.72,
+      "end_time": 140.72
+    },
+    {
+      "text": "lovers",
+      "start_time": 140.8,
+      "end_time": 140.8
+    },
+    {
+      "text": "lovers",
+      "start_time": 140.8,
+      "end_time": 140.8
+    },
+    {
+      "text": "그",
+      "start_time": 140.8,
+      "end_time": 140.8
+    },
+    {
+      "text": "녀",
+      "start_time": 140.8,
+      "end_time": 140.8
+    },
+    {
+      "text": "를",
+      "start_time": 140.8,
+      "end_time": 140.8
+    },
+    {
+      "text": "볼",
+      "start_time": 140.8,
+      "end_time": 140.8
+    },
+    {
+      "text": "때",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "마",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "다",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "소",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "스",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "라",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "치",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "게",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "놀",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "라",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "신",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "기",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "하",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "게",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "자",
+      "start_time": 142.64,
+      "end_time": 142.64
+    },
+    {
+      "text": "꾸",
+      "start_time": 142.64,
+      "end_time": 142.72
+    },
+    {
+      "text": "만",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "숨",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "이",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "멎",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "는",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "게",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "참",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "이",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "상",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "해",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "설",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "마",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "이",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "런",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "게",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "말",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "로",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "만",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "듣",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "던",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "사",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "랑",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "이",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "란",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "감",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "정",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "일",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "까",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "oh",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "yeah",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "애",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "초",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "부",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "터",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "내",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "심",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "장",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "은",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "널",
+      "start_time": 142.72,
+      "end_time": 142.72
+    },
+    {
+      "text": "향",
+      "start_time": 142.72,
+      "end_time": 142.88
+    },
+    {
+      "text": "해",
+      "start_time": 142.88,
+      "end_time": 142.88
+    },
+    {
+      "text": "뛰",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "니",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "까",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "걱",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "정",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "하",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "지",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "마",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "love",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "이",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "모",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "든",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "건",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "우",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "연",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "이",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "아",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "니",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "니",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "까",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "우",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "린",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "완",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "전",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "달",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "라",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "baby",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "운",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "명",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "을",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "찾",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "아",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "낸",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "둘",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "이",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "니",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "까",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "우",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "주",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "가",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "생",
+      "start_time": 143.12,
+      "end_time": 144.08
+    },
+    {
+      "text": "긴",
+      "start_time": 144.08,
+      "end_time": 144.08
+    },
+    {
+      "text": "그",
+      "start_time": 144.08,
+      "end_time": 144.08
+    },
+    {
+      "text": "날",
+      "start_time": 144.08,
+      "end_time": 144.08
+    },
+    {
+      "text": "부",
+      "start_time": 144.32,
+      "end_time": 168.8
+    },
+    {
+      "text": "터",
+      "start_time": 168.8,
+      "end_time": 168.8
+    },
+    {
+      "text": "계",
+      "start_time": 168.8,
+      "end_time": 168.8
+    },
+    {
+      "text": "속",
+      "start_time": 168.8,
+      "end_time": 168.8
+    },
+    {
+      "text": "계",
+      "start_time": 168.8,
+      "end_time": 168.8
+    },
+    {
+      "text": "속",
+      "start_time": 168.8,
+      "end_time": 168.8
+    },
+    {
+      "text": "무",
+      "start_time": 169.017,
+      "end_time": 169.234
+    },
+    {
+      "text": "한",
+      "start_time": 169.451,
+      "end_time": 169.669
+    },
+    {
+      "text": "의",
+      "start_time": 169.886,
+      "end_time": 170.103
+    },
+    {
+      "text": "세",
+      "start_time": 170.32,
+      "end_time": 170.538
+    },
+    {
+      "text": "기",
+      "start_time": 170.755,
+      "end_time": 170.972
+    },
+    {
+      "text": "를",
+      "start_time": 171.19,
+      "end_time": 171.407
+    },
+    {
+      "text": "넘",
+      "start_time": 171.624,
+      "end_time": 171.841
+    },
+    {
+      "text": "어",
+      "start_time": 172.059,
+      "end_time": 172.276
+    },
+    {
+      "text": "서",
+      "start_time": 172.493,
+      "end_time": 172.71
+    },
+    {
+      "text": "계",
+      "start_time": 172.928,
+      "end_time": 173.145
+    },
+    {
+      "text": "속",
+      "start_time": 173.362,
+      "end_time": 173.58
+    },
+    {
+      "text": "계",
+      "start_time": 173.797,
+      "end_time": 174.014
+    },
+    {
+      "text": "속",
+      "start_time": 174.231,
+      "end_time": 174.449
+    },
+    {
+      "text": "계",
+      "start_time": 174.666,
+      "end_time": 174.883
+    },
+    {
+      "text": "속",
+      "start_time": 175.1,
+      "end_time": 175.318
+    },
+    {
+      "text": "ya",
+      "start_time": 175.535,
+      "end_time": 175.752
+    },
+    {
+      "text": "우",
+      "start_time": 175.97,
+      "end_time": 176.187
+    },
+    {
+      "text": "린",
+      "start_time": 176.404,
+      "end_time": 176.621
+    },
+    {
+      "text": "전",
+      "start_time": 176.839,
+      "end_time": 177.056
+    },
+    {
+      "text": "생",
+      "start_time": 177.273,
+      "end_time": 177.49
+    },
+    {
+      "text": "에",
+      "start_time": 177.708,
+      "end_time": 177.925
+    },
+    {
+      "text": "도",
+      "start_time": 178.142,
+      "end_time": 178.36
+    },
+    {
+      "text": "우",
+      "start_time": 178.577,
+      "end_time": 178.794
+    },
+    {
+      "text": "린",
+      "start_time": 179.011,
+      "end_time": 179.229
+    },
+    {
+      "text": "전",
+      "start_time": 179.446,
+      "end_time": 179.663
+    },
+    {
+      "text": "생",
+      "start_time": 179.88,
+      "end_time": 180.098
+    },
+    {
+      "text": "에",
+      "start_time": 180.315,
+      "end_time": 180.532
+    },
+    {
+      "text": "도",
+      "start_time": 180.75,
+      "end_time": 180.967
+    },
+    {
+      "text": "아",
+      "start_time": 181.184,
+      "end_time": 181.401
+    },
+    {
+      "text": "마",
+      "start_time": 181.619,
+      "end_time": 181.836
+    },
+    {
+      "text": "다",
+      "start_time": 182.053,
+      "end_time": 182.27
+    },
+    {
+      "text": "음",
+      "start_time": 182.488,
+      "end_time": 182.705
+    },
+    {
+      "text": "생",
+      "start_time": 182.922,
+      "end_time": 183.14
+    },
+    {
+      "text": "에",
+      "start_time": 183.357,
+      "end_time": 183.574
+    },
+    {
+      "text": "도",
+      "start_time": 183.791,
+      "end_time": 184.009
+    },
+    {
+      "text": "아",
+      "start_time": 184.226,
+      "end_time": 184.443
+    },
+    {
+      "text": "마",
+      "start_time": 184.66,
+      "end_time": 184.878
+    },
+    {
+      "text": "다",
+      "start_time": 185.095,
+      "end_time": 185.312
+    },
+    {
+      "text": "음",
+      "start_time": 185.53,
+      "end_time": 185.747
+    },
+    {
+      "text": "생",
+      "start_time": 185.964,
+      "end_time": 186.181
+    },
+    {
+      "text": "에",
+      "start_time": 186.399,
+      "end_time": 186.616
+    },
+    {
+      "text": "도",
+      "start_time": 186.833,
+      "end_time": 187.05
+    },
+    {
+      "text": "영",
+      "start_time": 187.268,
+      "end_time": 187.485
+    },
+    {
+      "text": "원",
+      "start_time": 187.702,
+      "end_time": 187.92
+    },
+    {
+      "text": "히",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "함",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "께",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "니",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "까",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "dna",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "이",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "모",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "든",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "건",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "우",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "연",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "이",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "아",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "니",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "니",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "까",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "dna",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "운",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "명",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "을",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "찾",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "아",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "낸",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "둘",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "이",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "니",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "까",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "dna",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "돌",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "아",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "보",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "지",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "말",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "아",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "운",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "명",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "을",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "찾",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "아",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "낸",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "우",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "리",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "니",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "까",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "후",
+      "start_time": 187.92,
+      "end_time": 187.92
+    },
+    {
+      "text": "회",
+      "start_time": 188.255,
+      "end_time": 188.59
+    },
+    {
+      "text": "하",
+      "start_time": 188.925,
+      "end_time": 189.26
+    },
+    {
+      "text": "지",
+      "start_time": 189.595,
+      "end_time": 189.93
+    },
+    {
+      "text": "말",
+      "start_time": 190.265,
+      "end_time": 190.6
+    },
+    {
+      "text": "아",
+      "start_time": 190.935,
+      "end_time": 191.27
+    },
+    {
+      "text": "baby",
+      "start_time": 191.605,
+      "end_time": 191.94
+    },
+    {
+      "text": "영",
+      "start_time": 192.275,
+      "end_time": 192.61
+    },
+    {
+      "text": "원",
+      "start_time": 192.945,
+      "end_time": 193.28
+    },
+    {
+      "text": "히",
+      "start_time": 193.28,
+      "end_time": 193.28
+    },
+    {
+      "text": "영",
+      "start_time": 193.28,
+      "end_time": 193.28
+    },
+    {
+      "text": "원",
+      "start_time": 193.28,
+      "end_time": 193.28
+    },
+    {
+      "text": "히",
+      "start_time": 193.44,
+      "end_time": 193.6
+    },
+    {
+      "text": "영",
+      "start_time": 193.76,
+      "end_time": 193.92
+    },
+    {
+      "text": "원",
+      "start_time": 194.08,
+      "end_time": 194.24
+    },
+    {
+      "text": "히",
+      "start_time": 194.24,
+      "end_time": 194.24
+    },
+    {
+      "text": "영",
+      "start_time": 194.24,
+      "end_time": 194.24
+    },
+    {
+      "text": "원",
+      "start_time": 194.24,
+      "end_time": 194.24
+    },
+    {
+      "text": "히",
+      "start_time": 194.498,
+      "end_time": 194.756
+    },
+    {
+      "text": "함",
+      "start_time": 195.014,
+      "end_time": 195.272
+    },
+    {
+      "text": "께",
+      "start_time": 195.53,
+      "end_time": 195.789
+    },
+    {
+      "text": "니",
+      "start_time": 196.047,
+      "end_time": 196.305
+    },
+    {
+      "text": "까",
+      "start_time": 196.563,
+      "end_time": 196.821
+    },
+    {
+      "text": "걱",
+      "start_time": 197.08,
+      "end_time": 197.338
+    },
+    {
+      "text": "정",
+      "start_time": 197.596,
+      "end_time": 197.854
+    },
+    {
+      "text": "하",
+      "start_time": 198.112,
+      "end_time": 198.37
+    },
+    {
+      "text": "지",
+      "start_time": 198.629,
+      "end_time": 198.887
+    },
+    {
+      "text": "마",
+      "start_time": 199.145,
+      "end_time": 199.403
+    },
+    {
+      "text": "love",
+      "start_time": 199.661,
+      "end_time": 199.92
+    },
+    {
+      "text": "ohwhoa",
+      "start_time": 199.92,
+      "end_time": 199.92
+    },
+    {
+      "text": "이",
+      "start_time": 199.92,
+      "end_time": 199.92
+    },
+    {
+      "text": "모",
+      "start_time": 199.92,
+      "end_time": 199.92
+    },
+    {
+      "text": "든",
+      "start_time": 199.92,
+      "end_time": 199.92
+    },
+    {
+      "text": "건",
+      "start_time": 199.92,
+      "end_time": 199.92
+    },
+    {
+      "text": "우",
+      "start_time": 200.32,
+      "end_time": 200.72
+    },
+    {
+      "text": "연",
+      "start_time": 201.12,
+      "end_time": 201.52
+    },
+    {
+      "text": "이",
+      "start_time": 201.92,
+      "end_time": 202.32
+    },
+    {
+      "text": "아",
+      "start_time": 202.72,
+      "end_time": 203.12
+    },
+    {
+      "text": "니",
+      "start_time": 203.52,
+      "end_time": 203.92
+    },
+    {
+      "text": "니",
+      "start_time": 204.32,
+      "end_time": 204.72
+    },
+    {
+      "text": "까",
+      "start_time": 205.12,
+      "end_time": 205.52
+    },
+    {
+      "text": "우",
+      "start_time": 205.92,
+      "end_time": 206.32
+    },
+    {
+      "text": "린",
+      "start_time": 206.72,
+      "end_time": 207.12
+    },
+    {
+      "text": "완",
+      "start_time": 207.52,
+      "end_time": 207.92
+    },
+    {
+      "text": "전",
+      "start_time": 208.32,
+      "end_time": 208.72
+    },
+    {
+      "text": "달",
+      "start_time": 209.12,
+      "end_time": 209.52
+    },
+    {
+      "text": "라",
+      "start_time": 209.92,
+      "end_time": 210.32
+    },
+    {
+      "text": "baby",
+      "start_time": 210.72,
+      "end_time": 211.12
+    },
+    {
+      "text": "운",
+      "start_time": 211.52,
+      "end_time": 211.92
+    },
+    {
+      "text": "명",
+      "start_time": 211.92,
+      "end_time": 212.48
+    },
+    {
+      "text": "을",
+      "start_time": 212.698,
+      "end_time": 212.917
+    },
+    {
+      "text": "찾",
+      "start_time": 213.136,
+      "end_time": 213.355
+    },
+    {
+      "text": "아",
+      "start_time": 213.574,
+      "end_time": 213.793
+    },
+    {
+      "text": "낸",
+      "start_time": 214.012,
+      "end_time": 214.231
+    },
+    {
+      "text": "둘",
+      "start_time": 214.45,
+      "end_time": 214.669
+    },
+    {
+      "text": "이",
+      "start_time": 214.888,
+      "end_time": 215.107
+    },
+    {
+      "text": "니",
+      "start_time": 215.326,
+      "end_time": 215.545
+    },
+    {
+      "text": "까",
+      "start_time": 215.764,
+      "end_time": 215.983
+    },
+    {
+      "text": "dna",
+      "start_time": 216.202,
+      "end_time": 216.421
+    },
+    {
+      "text": "lalalalala",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "lalalalala",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "우",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "연",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "이",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "아",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "니",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "니",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "까",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "dna",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "lalalalala",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "lalalalala",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "우",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "연",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "이",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "아",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "니",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "니",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "까",
+      "start_time": 216.64,
+      "end_time": 216.64
+    },
+    {
+      "text": "dna",
+      "start_time": 216.64,
+      "end_time": 216.64
+    }
+  ]
+}

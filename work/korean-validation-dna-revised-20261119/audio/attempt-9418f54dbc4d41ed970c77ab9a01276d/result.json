@@ -1,0 +1,5818 @@
+{
+  "signature": "31194b81acafbe47c8ebc57a7a030594057d19b4cd93ca0871414f1736fea514",
+  "words": [
+    {
+      "column": 1,
+      "line": 1,
+      "normalized": "첫눈에",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "첫눈에",
+      "status": "UNKNOWN",
+      "word_index": 0,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 1,
+      "normalized": "널",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "널",
+      "status": "UNKNOWN",
+      "word_index": 1,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 1,
+      "normalized": "알아보게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "알아보게",
+      "status": "UNKNOWN",
+      "word_index": 2,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 12,
+      "line": 1,
+      "normalized": "됐어",
+      "reason": "",
+      "source": "됐어",
+      "status": "AUTO",
+      "word_index": 3,
+      "start": 31.52,
+      "end": 32.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "됐",
+          "start": 31.52,
+          "end": 31.68
+        },
+        {
+          "text": "어",
+          "start": 32.08,
+          "end": 32.16
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 2,
+      "normalized": "서롤",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "서롤",
+      "status": "UNKNOWN",
+      "word_index": 4,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 2,
+      "normalized": "불러왔던",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "불러왔던",
+      "status": "UNKNOWN",
+      "word_index": 5,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 2,
+      "normalized": "것처럼",
+      "reason": "",
+      "source": "것처럼",
+      "status": "AUTO",
+      "word_index": 6,
+      "start": 34.88,
+      "end": 35.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "것",
+          "start": 34.88,
+          "end": 35.04
+        },
+        {
+          "text": "처",
+          "start": 35.04,
+          "end": 35.2
+        },
+        {
+          "text": "럼",
+          "start": 35.2,
+          "end": 35.28
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 3,
+      "normalized": "내",
+      "reason": "",
+      "source": "내",
+      "status": "AUTO",
+      "word_index": 7,
+      "start": 35.28,
+      "end": 35.653,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "내",
+          "start": 35.28,
+          "end": 35.653
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "line": 3,
+      "normalized": "혈관",
+      "reason": "",
+      "source": "혈관",
+      "status": "AUTO",
+      "word_index": 8,
+      "start": 36.026,
+      "end": 37.146,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "혈",
+          "start": 36.026,
+          "end": 36.4
+        },
+        {
+          "text": "관",
+          "start": 36.773,
+          "end": 37.146
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 3,
+      "normalized": "속",
+      "reason": "",
+      "source": "속",
+      "status": "AUTO",
+      "word_index": 9,
+      "start": 37.52,
+      "end": 37.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "속",
+          "start": 37.52,
+          "end": 37.84
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 3,
+      "normalized": "dna가",
+      "reason": "",
+      "source": "DNA가",
+      "status": "AUTO",
+      "word_index": 10,
+      "start": 37.84,
+      "end": 39.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 37.84,
+          "end": 38.32
+        },
+        {
+          "text": "가",
+          "start": 38.8,
+          "end": 39.28
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 3,
+      "normalized": "말해줘",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "말해줘",
+      "status": "UNKNOWN",
+      "word_index": 11,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 4,
+      "normalized": "내가",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "내가",
+      "status": "UNKNOWN",
+      "word_index": 12,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 4,
+      "normalized": "찾아",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "찾아",
+      "status": "UNKNOWN",
+      "word_index": 13,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 4,
+      "normalized": "헤매던",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "헤매던",
+      "status": "UNKNOWN",
+      "word_index": 14,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 4,
+      "normalized": "너라는",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "너라는",
+      "status": "UNKNOWN",
+      "word_index": 15,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 15,
+      "line": 4,
+      "normalized": "걸",
+      "reason": "",
+      "source": "걸",
+      "status": "AUTO",
+      "word_index": 16,
+      "start": 42.56,
+      "end": 43.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "걸",
+          "start": 42.56,
+          "end": 43.2
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 5,
+      "normalized": "우리",
+      "reason": "",
+      "source": "우리",
+      "status": "AUTO",
+      "word_index": 17,
+      "start": 43.2,
+      "end": 44.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 43.2,
+          "end": 44.0
+        },
+        {
+          "text": "리",
+          "start": 44.0,
+          "end": 44.08
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 5,
+      "normalized": "만남은",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "만남은",
+      "status": "UNKNOWN",
+      "word_index": 18,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 5,
+      "normalized": "우리",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우리",
+      "status": "UNKNOWN",
+      "word_index": 19,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 12,
+      "line": 5,
+      "normalized": "만남은",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "만남은",
+      "status": "UNKNOWN",
+      "word_index": 20,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 6,
+      "normalized": "수학의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "수학의",
+      "status": "UNKNOWN",
+      "word_index": 21,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 6,
+      "normalized": "공식",
+      "reason": "",
+      "source": "공식",
+      "status": "AUTO",
+      "word_index": 22,
+      "start": 46.56,
+      "end": 47.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "공",
+          "start": 46.56,
+          "end": 47.2
+        },
+        {
+          "text": "식",
+          "start": 47.28,
+          "end": 47.44
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 6,
+      "normalized": "수학의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "수학의",
+      "status": "UNKNOWN",
+      "word_index": 23,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 6,
+      "normalized": "공식",
+      "reason": "",
+      "source": "공식",
+      "status": "AUTO",
+      "word_index": 24,
+      "start": 47.92,
+      "end": 48.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "공",
+          "start": 47.92,
+          "end": 48.08
+        },
+        {
+          "text": "식",
+          "start": 48.2,
+          "end": 48.32
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 7,
+      "normalized": "종교의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "종교의",
+      "status": "UNKNOWN",
+      "word_index": 25,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 7,
+      "normalized": "율법",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "율법",
+      "status": "UNKNOWN",
+      "word_index": 26,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 7,
+      "normalized": "율법",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "율법",
+      "status": "UNKNOWN",
+      "word_index": 27,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 8,
+      "normalized": "우주의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우주의",
+      "status": "UNKNOWN",
+      "word_index": 28,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 8,
+      "normalized": "섭리",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "섭리",
+      "status": "UNKNOWN",
+      "word_index": 29,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 8,
+      "normalized": "우주의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우주의",
+      "status": "UNKNOWN",
+      "word_index": 30,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 8,
+      "normalized": "섭리",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "섭리",
+      "status": "UNKNOWN",
+      "word_index": 31,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 9,
+      "normalized": "내게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "내게",
+      "status": "UNKNOWN",
+      "word_index": 32,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 9,
+      "normalized": "주어진",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "주어진",
+      "status": "UNKNOWN",
+      "word_index": 33,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 9,
+      "normalized": "운명의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "운명의",
+      "status": "UNKNOWN",
+      "word_index": 34,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 12,
+      "line": 9,
+      "normalized": "증거",
+      "reason": "",
+      "source": "증거",
+      "status": "AUTO",
+      "word_index": 35,
+      "start": 52.752,
+      "end": 53.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "증",
+          "start": 52.752,
+          "end": 52.848
+        },
+        {
+          "text": "거",
+          "start": 52.944,
+          "end": 53.04
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 9,
+      "normalized": "yuh",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "yuh",
+      "status": "UNKNOWN",
+      "word_index": 36,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 10,
+      "normalized": "너는",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "너는",
+      "status": "UNKNOWN",
+      "word_index": 37,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 10,
+      "normalized": "내",
+      "reason": "",
+      "source": "내",
+      "status": "AUTO",
+      "word_index": 38,
+      "start": 54.16,
+      "end": 54.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "내",
+          "start": 54.16,
+          "end": 54.24
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 10,
+      "normalized": "꿈의",
+      "reason": "",
+      "source": "꿈의",
+      "status": "AUTO",
+      "word_index": 39,
+      "start": 54.24,
+      "end": 54.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "꿈",
+          "start": 54.24,
+          "end": 54.4
+        },
+        {
+          "text": "의",
+          "start": 54.4,
+          "end": 54.48
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 10,
+      "normalized": "출처",
+      "reason": "",
+      "source": "출처",
+      "status": "AUTO",
+      "word_index": 40,
+      "start": 54.48,
+      "end": 54.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "출",
+          "start": 54.48,
+          "end": 54.8
+        },
+        {
+          "text": "처",
+          "start": 54.8,
+          "end": 54.96
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 10,
+      "normalized": "처",
+      "reason": "",
+      "source": "처",
+      "status": "AUTO",
+      "word_index": 41,
+      "start": 55.12,
+      "end": 55.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "처",
+          "start": 55.12,
+          "end": 55.28
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 11,
+      "normalized": "take",
+      "reason": "",
+      "source": "Take",
+      "status": "AUTO",
+      "word_index": 42,
+      "start": 55.6,
+      "end": 55.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "take",
+          "start": 55.6,
+          "end": 55.92
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 11,
+      "normalized": "it",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 43,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 11,
+      "normalized": "take",
+      "reason": "",
+      "source": "take",
+      "status": "AUTO",
+      "word_index": 44,
+      "start": 56.08,
+      "end": 56.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "take",
+          "start": 56.08,
+          "end": 56.4
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 11,
+      "normalized": "it",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 45,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 12,
+      "normalized": "너에게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "너에게",
+      "status": "UNKNOWN",
+      "word_index": 46,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 12,
+      "normalized": "내민",
+      "reason": "",
+      "source": "내민",
+      "status": "AUTO",
+      "word_index": 47,
+      "start": 56.96,
+      "end": 57.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "내",
+          "start": 56.96,
+          "end": 57.12
+        },
+        {
+          "text": "민",
+          "start": 57.2,
+          "end": 57.36
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 12,
+      "normalized": "내",
+      "reason": "",
+      "source": "내",
+      "status": "AUTO",
+      "word_index": 48,
+      "start": 57.36,
+      "end": 57.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "내",
+          "start": 57.36,
+          "end": 57.44
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 12,
+      "normalized": "손은",
+      "reason": "",
+      "source": "손은",
+      "status": "AUTO",
+      "word_index": 49,
+      "start": 57.44,
+      "end": 57.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "손",
+          "start": 57.44,
+          "end": 57.68
+        },
+        {
+          "text": "은",
+          "start": 57.68,
+          "end": 57.76
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 12,
+      "normalized": "정해진",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "정해진",
+      "status": "UNKNOWN",
+      "word_index": 50,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 17,
+      "line": 12,
+      "normalized": "숙명",
+      "reason": "",
+      "source": "숙명",
+      "status": "AUTO",
+      "word_index": 51,
+      "start": 58.24,
+      "end": 58.64,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "숙",
+          "start": 58.24,
+          "end": 58.4
+        },
+        {
+          "text": "명",
+          "start": 58.4,
+          "end": 58.64
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 13,
+      "normalized": "걱정하지",
+      "reason": "",
+      "source": "걱정하지",
+      "status": "AUTO",
+      "word_index": 52,
+      "start": 58.72,
+      "end": 59.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "걱",
+          "start": 58.72,
+          "end": 58.8
+        },
+        {
+          "text": "정",
+          "start": 58.8,
+          "end": 58.96
+        },
+        {
+          "text": "하",
+          "start": 58.96,
+          "end": 59.04
+        },
+        {
+          "text": "지",
+          "start": 59.12,
+          "end": 59.2
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 13,
+      "normalized": "마",
+      "reason": "",
+      "source": "마",
+      "status": "AUTO",
+      "word_index": 53,
+      "start": 59.2,
+      "end": 59.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "마",
+          "start": 59.2,
+          "end": 59.28
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 13,
+      "normalized": "love",
+      "reason": "",
+      "source": "love",
+      "status": "AUTO",
+      "word_index": 54,
+      "start": 59.6,
+      "end": 59.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 59.6,
+          "end": 59.76
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 14,
+      "normalized": "이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "이",
+      "status": "UNKNOWN",
+      "word_index": 55,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 14,
+      "normalized": "모든",
+      "reason": "",
+      "source": "모든",
+      "status": "AUTO",
+      "word_index": 56,
+      "start": 62.4,
+      "end": 62.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "모",
+          "start": 62.4,
+          "end": 62.56
+        },
+        {
+          "text": "든",
+          "start": 62.56,
+          "end": 62.8
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 14,
+      "normalized": "건",
+      "reason": "",
+      "source": "건",
+      "status": "AUTO",
+      "word_index": 57,
+      "start": 62.94,
+      "end": 63.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "건",
+          "start": 62.94,
+          "end": 63.08
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 14,
+      "normalized": "우연이",
+      "reason": "",
+      "source": "우연이",
+      "status": "AUTO",
+      "word_index": 58,
+      "start": 63.22,
+      "end": 64.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 63.22,
+          "end": 63.36
+        },
+        {
+          "text": "연",
+          "start": 63.74,
+          "end": 64.12
+        },
+        {
+          "text": "이",
+          "start": 64.5,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "column": 12,
+      "line": 14,
+      "normalized": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "아니니까",
+      "status": "UNKNOWN",
+      "word_index": 59,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 15,
+      "normalized": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우린",
+      "status": "UNKNOWN",
+      "word_index": 60,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 15,
+      "normalized": "완전",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "완전",
+      "status": "UNKNOWN",
+      "word_index": 61,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 15,
+      "normalized": "달라",
+      "reason": "",
+      "source": "달라",
+      "status": "AUTO",
+      "word_index": 62,
+      "start": 66.72,
+      "end": 66.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "달",
+          "start": 66.72,
+          "end": 66.8
+        },
+        {
+          "text": "라",
+          "start": 66.8,
+          "end": 66.88
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 15,
+      "normalized": "baby",
+      "reason": "",
+      "source": "baby",
+      "status": "AUTO",
+      "word_index": 63,
+      "start": 66.88,
+      "end": 67.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "baby",
+          "start": 66.88,
+          "end": 67.76
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 16,
+      "normalized": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "운명을",
+      "status": "UNKNOWN",
+      "word_index": 64,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 16,
+      "normalized": "찾아낸",
+      "reason": "",
+      "source": "찾아낸",
+      "status": "AUTO",
+      "word_index": 65,
+      "start": 68.466,
+      "end": 68.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "찾",
+          "start": 68.466,
+          "end": 68.533
+        },
+        {
+          "text": "아",
+          "start": 68.6,
+          "end": 68.666
+        },
+        {
+          "text": "낸",
+          "start": 68.733,
+          "end": 68.8
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 16,
+      "normalized": "둘이니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "둘이니까",
+      "status": "UNKNOWN",
+      "word_index": 66,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 17,
+      "normalized": "우주가",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우주가",
+      "status": "UNKNOWN",
+      "word_index": 67,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 17,
+      "normalized": "생긴",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "생긴",
+      "status": "UNKNOWN",
+      "word_index": 68,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 17,
+      "normalized": "그",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "그",
+      "status": "UNKNOWN",
+      "word_index": 69,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 17,
+      "normalized": "날부터",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "날부터",
+      "status": "UNKNOWN",
+      "word_index": 70,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 17,
+      "normalized": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "계속",
+      "status": "UNKNOWN",
+      "word_index": 71,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 18,
+      "line": 17,
+      "normalized": "계속",
+      "reason": "",
+      "source": "계속",
+      "status": "AUTO",
+      "word_index": 72,
+      "start": 70.48,
+      "end": 71.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "계",
+          "start": 70.48,
+          "end": 70.8
+        },
+        {
+          "text": "속",
+          "start": 71.12,
+          "end": 71.44
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 18,
+      "normalized": "무한의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "무한의",
+      "status": "UNKNOWN",
+      "word_index": 73,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 18,
+      "normalized": "세기를",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "세기를",
+      "status": "UNKNOWN",
+      "word_index": 74,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 18,
+      "normalized": "넘어서",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "넘어서",
+      "status": "UNKNOWN",
+      "word_index": 75,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 18,
+      "normalized": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "계속",
+      "status": "UNKNOWN",
+      "word_index": 76,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 17,
+      "line": 18,
+      "normalized": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "계속",
+      "status": "UNKNOWN",
+      "word_index": 77,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 21,
+      "line": 18,
+      "normalized": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "계속",
+      "status": "UNKNOWN",
+      "word_index": 78,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 24,
+      "line": 18,
+      "normalized": "ya",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "ya",
+      "status": "UNKNOWN",
+      "word_index": 79,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 19,
+      "normalized": "우린",
+      "reason": "",
+      "source": "우린",
+      "status": "AUTO",
+      "word_index": 80,
+      "start": 76.88,
+      "end": 78.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 76.88,
+          "end": 77.12
+        },
+        {
+          "text": "린",
+          "start": 77.6,
+          "end": 78.08
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 19,
+      "normalized": "전생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "전생에도",
+      "status": "UNKNOWN",
+      "word_index": 81,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 19,
+      "normalized": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우린",
+      "status": "UNKNOWN",
+      "word_index": 82,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 19,
+      "normalized": "전생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "전생에도",
+      "status": "UNKNOWN",
+      "word_index": 83,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 20,
+      "normalized": "아마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "아마",
+      "status": "UNKNOWN",
+      "word_index": 84,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 20,
+      "normalized": "다음",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "다음",
+      "status": "UNKNOWN",
+      "word_index": 85,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 20,
+      "normalized": "생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "생에도",
+      "status": "UNKNOWN",
+      "word_index": 86,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 12,
+      "line": 20,
+      "normalized": "아마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "아마",
+      "status": "UNKNOWN",
+      "word_index": 87,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 15,
+      "line": 20,
+      "normalized": "다음",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "다음",
+      "status": "UNKNOWN",
+      "word_index": 88,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 18,
+      "line": 20,
+      "normalized": "생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "생에도",
+      "status": "UNKNOWN",
+      "word_index": 89,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 21,
+      "normalized": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "영원히",
+      "status": "UNKNOWN",
+      "word_index": 90,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 21,
+      "normalized": "함께니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "함께니까",
+      "status": "UNKNOWN",
+      "word_index": 91,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 2,
+      "line": 22,
+      "normalized": "dna",
+      "reason": "",
+      "source": "DNA",
+      "status": "AUTO",
+      "word_index": 92,
+      "start": 79.36,
+      "end": 79.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 79.36,
+          "end": 79.44
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 23,
+      "normalized": "이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "이",
+      "status": "UNKNOWN",
+      "word_index": 93,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 23,
+      "normalized": "모든",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "모든",
+      "status": "UNKNOWN",
+      "word_index": 94,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 23,
+      "normalized": "건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "건",
+      "status": "UNKNOWN",
+      "word_index": 95,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 23,
+      "normalized": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우연이",
+      "status": "UNKNOWN",
+      "word_index": 96,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 12,
+      "line": 23,
+      "normalized": "아니니까",
+      "reason": "",
+      "source": "아니니까",
+      "status": "AUTO",
+      "word_index": 97,
+      "start": 85.98,
+      "end": 90.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "아",
+          "start": 85.98,
+          "end": 86.6
+        },
+        {
+          "text": "니",
+          "start": 87.22,
+          "end": 87.84
+        },
+        {
+          "text": "니",
+          "start": 88.46,
+          "end": 89.08
+        },
+        {
+          "text": "까",
+          "start": 89.7,
+          "end": 90.32
+        }
+      ]
+    },
+    {
+      "column": 2,
+      "line": 24,
+      "normalized": "dna",
+      "reason": "",
+      "source": "DNA",
+      "status": "AUTO",
+      "word_index": 98,
+      "start": 90.94,
+      "end": 91.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 90.94,
+          "end": 91.56
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 25,
+      "normalized": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "운명을",
+      "status": "UNKNOWN",
+      "word_index": 99,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 25,
+      "normalized": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "찾아낸",
+      "status": "UNKNOWN",
+      "word_index": 100,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 25,
+      "normalized": "둘이니까",
+      "reason": "",
+      "source": "둘이니까",
+      "status": "AUTO",
+      "word_index": 101,
+      "start": 96.048,
+      "end": 101.573,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "둘",
+          "start": 96.048,
+          "end": 96.837
+        },
+        {
+          "text": "이",
+          "start": 97.626,
+          "end": 98.416
+        },
+        {
+          "text": "니",
+          "start": 99.205,
+          "end": 99.994
+        },
+        {
+          "text": "까",
+          "start": 100.784,
+          "end": 101.573
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 25,
+      "normalized": "dna",
+      "reason": "",
+      "source": "DNA",
+      "status": "AUTO",
+      "word_index": 102,
+      "start": 102.362,
+      "end": 103.152,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 102.362,
+          "end": 103.152
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 26,
+      "normalized": "i",
+      "reason": "",
+      "source": "I",
+      "status": "AUTO",
+      "word_index": 103,
+      "start": 103.941,
+      "end": 104.73,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "i",
+          "start": 103.941,
+          "end": 104.73
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "line": 26,
+      "normalized": "want",
+      "reason": "",
+      "source": "want",
+      "status": "AUTO",
+      "word_index": 104,
+      "start": 105.52,
+      "end": 105.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "want",
+          "start": 105.52,
+          "end": 105.76
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 26,
+      "normalized": "it",
+      "reason": "",
+      "source": "it",
+      "status": "AUTO",
+      "word_index": 105,
+      "start": 105.76,
+      "end": 105.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "it",
+          "start": 105.76,
+          "end": 105.92
+        }
+      ]
+    },
+    {
+      "column": 12,
+      "line": 26,
+      "normalized": "this",
+      "reason": "",
+      "source": "this",
+      "status": "AUTO",
+      "word_index": 106,
+      "start": 105.92,
+      "end": 106.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "this",
+          "start": 105.92,
+          "end": 106.48
+        }
+      ]
+    },
+    {
+      "column": 17,
+      "line": 26,
+      "normalized": "love",
+      "reason": "",
+      "source": "love",
+      "status": "AUTO",
+      "word_index": 107,
+      "start": 106.48,
+      "end": 106.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 106.48,
+          "end": 106.72
+        }
+      ]
+    },
+    {
+      "column": 23,
+      "line": 26,
+      "normalized": "this",
+      "reason": "",
+      "source": "this",
+      "status": "AUTO",
+      "word_index": 108,
+      "start": 106.72,
+      "end": 106.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "this",
+          "start": 106.72,
+          "end": 106.88
+        }
+      ]
+    },
+    {
+      "column": 28,
+      "line": 26,
+      "normalized": "love",
+      "reason": "",
+      "source": "love",
+      "status": "AUTO",
+      "word_index": 109,
+      "start": 106.96,
+      "end": 107.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 106.96,
+          "end": 107.12
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 27,
+      "normalized": "ii",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "I-I",
+      "status": "UNKNOWN",
+      "word_index": 110,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 27,
+      "normalized": "want",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "want",
+      "status": "UNKNOWN",
+      "word_index": 111,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 27,
+      "normalized": "it",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 112,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 27,
+      "normalized": "real",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "real",
+      "status": "UNKNOWN",
+      "word_index": 113,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 19,
+      "line": 27,
+      "normalized": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "love",
+      "status": "UNKNOWN",
+      "word_index": 114,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 25,
+      "line": 27,
+      "normalized": "real",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "real",
+      "status": "UNKNOWN",
+      "word_index": 115,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 30,
+      "line": 27,
+      "normalized": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "love",
+      "status": "UNKNOWN",
+      "word_index": 116,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 28,
+      "normalized": "난",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "난",
+      "status": "UNKNOWN",
+      "word_index": 117,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 28,
+      "normalized": "너에게만",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "너에게만",
+      "status": "UNKNOWN",
+      "word_index": 118,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 28,
+      "normalized": "집중해",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "집중해",
+      "status": "UNKNOWN",
+      "word_index": 119,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 29,
+      "normalized": "좀",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "좀",
+      "status": "UNKNOWN",
+      "word_index": 120,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 29,
+      "normalized": "더",
+      "reason": "",
+      "source": "더",
+      "status": "AUTO",
+      "word_index": 121,
+      "start": 110.8,
+      "end": 110.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "더",
+          "start": 110.8,
+          "end": 110.96
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 29,
+      "normalized": "세게",
+      "reason": "",
+      "source": "세게",
+      "status": "AUTO",
+      "word_index": 122,
+      "start": 110.96,
+      "end": 111.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "세",
+          "start": 110.96,
+          "end": 111.12
+        },
+        {
+          "text": "게",
+          "start": 111.12,
+          "end": 111.28
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 29,
+      "normalized": "날",
+      "reason": "",
+      "source": "날",
+      "status": "AUTO",
+      "word_index": 123,
+      "start": 111.28,
+      "end": 111.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "날",
+          "start": 111.28,
+          "end": 111.76
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 29,
+      "normalized": "이끄네",
+      "reason": "",
+      "source": "이끄네",
+      "status": "AUTO",
+      "word_index": 124,
+      "start": 111.76,
+      "end": 112.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "이",
+          "start": 111.76,
+          "end": 111.84
+        },
+        {
+          "text": "끄",
+          "start": 111.84,
+          "end": 112.0
+        },
+        {
+          "text": "네",
+          "start": 112.0,
+          "end": 112.16
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 30,
+      "normalized": "태초의",
+      "reason": "",
+      "source": "태초의",
+      "status": "AUTO",
+      "word_index": 125,
+      "start": 112.16,
+      "end": 112.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "태",
+          "start": 112.16,
+          "end": 112.32
+        },
+        {
+          "text": "초",
+          "start": 112.4,
+          "end": 112.64
+        },
+        {
+          "text": "의",
+          "start": 112.72,
+          "end": 112.8
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 30,
+      "normalized": "dna",
+      "reason": "",
+      "source": "DNA",
+      "status": "AUTO",
+      "word_index": 126,
+      "start": 112.88,
+      "end": 113.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 112.88,
+          "end": 113.84
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 30,
+      "normalized": "dna",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "DNA",
+      "status": "UNKNOWN",
+      "word_index": 127,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 30,
+      "normalized": "가",
+      "reason": "",
+      "source": "가",
+      "status": "AUTO",
+      "word_index": 128,
+      "start": 114.08,
+      "end": 114.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "가",
+          "start": 114.08,
+          "end": 114.32
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 30,
+      "normalized": "널",
+      "reason": "",
+      "source": "널",
+      "status": "AUTO",
+      "word_index": 129,
+      "start": 114.573,
+      "end": 114.826,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "널",
+          "start": 114.573,
+          "end": 114.826
+        }
+      ]
+    },
+    {
+      "column": 18,
+      "line": 30,
+      "normalized": "원하는데",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "원하는데",
+      "status": "UNKNOWN",
+      "word_index": 130,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 24,
+      "line": 30,
+      "normalized": "하는데",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "하는데",
+      "status": "UNKNOWN",
+      "word_index": 131,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 31,
+      "normalized": "이건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "이건",
+      "status": "UNKNOWN",
+      "word_index": 132,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 31,
+      "normalized": "필연이야",
+      "reason": "",
+      "source": "필연이야",
+      "status": "AUTO",
+      "word_index": 133,
+      "start": 116.512,
+      "end": 118.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "필",
+          "start": 116.512,
+          "end": 116.736
+        },
+        {
+          "text": "연",
+          "start": 116.96,
+          "end": 117.184
+        },
+        {
+          "text": "이",
+          "start": 117.408,
+          "end": 117.632
+        },
+        {
+          "text": "야",
+          "start": 117.856,
+          "end": 118.08
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 31,
+      "normalized": "i",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "I",
+      "status": "UNKNOWN",
+      "word_index": 134,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 31,
+      "normalized": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "love",
+      "status": "UNKNOWN",
+      "word_index": 135,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 16,
+      "line": 31,
+      "normalized": "us",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "us",
+      "status": "UNKNOWN",
+      "word_index": 136,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 20,
+      "line": 31,
+      "normalized": "love",
+      "reason": "",
+      "source": "love",
+      "status": "AUTO",
+      "word_index": 137,
+      "start": 118.08,
+      "end": 118.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 118.08,
+          "end": 118.16
+        }
+      ]
+    },
+    {
+      "column": 25,
+      "line": 31,
+      "normalized": "us",
+      "reason": "",
+      "source": "us",
+      "status": "AUTO",
+      "word_index": 138,
+      "start": 118.16,
+      "end": 118.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "us",
+          "start": 118.16,
+          "end": 118.48
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 32,
+      "normalized": "우리만이",
+      "reason": "",
+      "source": "우리만이",
+      "status": "AUTO",
+      "word_index": 139,
+      "start": 118.48,
+      "end": 140.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 118.48,
+          "end": 118.64
+        },
+        {
+          "text": "리",
+          "start": 118.64,
+          "end": 118.72
+        },
+        {
+          "text": "만",
+          "start": 118.72,
+          "end": 118.88
+        },
+        {
+          "text": "이",
+          "start": 118.88,
+          "end": 140.72
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 32,
+      "normalized": "true",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "true",
+      "status": "UNKNOWN",
+      "word_index": 140,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 32,
+      "normalized": "lovers",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "lovers",
+      "status": "UNKNOWN",
+      "word_index": 141,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 19,
+      "line": 32,
+      "normalized": "lovers",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "lovers",
+      "status": "UNKNOWN",
+      "word_index": 142,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 33,
+      "normalized": "그녀를",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "그녀를",
+      "status": "UNKNOWN",
+      "word_index": 143,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 33,
+      "normalized": "볼",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "볼",
+      "status": "UNKNOWN",
+      "word_index": 144,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 33,
+      "normalized": "때마다",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "때마다",
+      "status": "UNKNOWN",
+      "word_index": 145,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 33,
+      "normalized": "소스라치게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "소스라치게",
+      "status": "UNKNOWN",
+      "word_index": 146,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 17,
+      "line": 33,
+      "normalized": "놀라",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "놀라",
+      "status": "UNKNOWN",
+      "word_index": 147,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 34,
+      "normalized": "신기하게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "신기하게",
+      "status": "UNKNOWN",
+      "word_index": 148,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 34,
+      "normalized": "자꾸만",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "자꾸만",
+      "status": "UNKNOWN",
+      "word_index": 149,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 34,
+      "normalized": "숨이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "숨이",
+      "status": "UNKNOWN",
+      "word_index": 150,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 34,
+      "normalized": "멎는",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "멎는",
+      "status": "UNKNOWN",
+      "word_index": 151,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 16,
+      "line": 34,
+      "normalized": "게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "게",
+      "status": "UNKNOWN",
+      "word_index": 152,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 18,
+      "line": 34,
+      "normalized": "참",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "참",
+      "status": "UNKNOWN",
+      "word_index": 153,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 20,
+      "line": 34,
+      "normalized": "이상해",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "이상해",
+      "status": "UNKNOWN",
+      "word_index": 154,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 25,
+      "line": 34,
+      "normalized": "설마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "설마",
+      "status": "UNKNOWN",
+      "word_index": 155,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 35,
+      "normalized": "이런",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "이런",
+      "status": "UNKNOWN",
+      "word_index": 156,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 35,
+      "normalized": "게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "게",
+      "status": "UNKNOWN",
+      "word_index": 157,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 35,
+      "normalized": "말로만",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "말로만",
+      "status": "UNKNOWN",
+      "word_index": 158,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 35,
+      "normalized": "듣던",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "듣던",
+      "status": "UNKNOWN",
+      "word_index": 159,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 35,
+      "normalized": "사랑이란",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "사랑이란",
+      "status": "UNKNOWN",
+      "word_index": 160,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 18,
+      "line": 35,
+      "normalized": "감정일까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "감정일까",
+      "status": "UNKNOWN",
+      "word_index": 161,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 25,
+      "line": 35,
+      "normalized": "oh",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "Oh",
+      "status": "UNKNOWN",
+      "word_index": 162,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 29,
+      "line": 35,
+      "normalized": "yeah",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "yeah",
+      "status": "UNKNOWN",
+      "word_index": 163,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 36,
+      "normalized": "애초부터",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "애초부터",
+      "status": "UNKNOWN",
+      "word_index": 164,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 36,
+      "normalized": "내",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "내",
+      "status": "UNKNOWN",
+      "word_index": 165,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 36,
+      "normalized": "심장은",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "심장은",
+      "status": "UNKNOWN",
+      "word_index": 166,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 12,
+      "line": 36,
+      "normalized": "널",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "널",
+      "status": "UNKNOWN",
+      "word_index": 167,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 36,
+      "normalized": "향해",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "향해",
+      "status": "UNKNOWN",
+      "word_index": 168,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 17,
+      "line": 36,
+      "normalized": "뛰니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "뛰니까",
+      "status": "UNKNOWN",
+      "word_index": 169,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 37,
+      "normalized": "걱정하지",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "걱정하지",
+      "status": "UNKNOWN",
+      "word_index": 170,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 37,
+      "normalized": "마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "마",
+      "status": "UNKNOWN",
+      "word_index": 171,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 37,
+      "normalized": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "love",
+      "status": "UNKNOWN",
+      "word_index": 172,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 38,
+      "normalized": "이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "이",
+      "status": "UNKNOWN",
+      "word_index": 173,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 38,
+      "normalized": "모든",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "모든",
+      "status": "UNKNOWN",
+      "word_index": 174,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 38,
+      "normalized": "건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "건",
+      "status": "UNKNOWN",
+      "word_index": 175,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 38,
+      "normalized": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우연이",
+      "status": "UNKNOWN",
+      "word_index": 176,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 12,
+      "line": 38,
+      "normalized": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "아니니까",
+      "status": "UNKNOWN",
+      "word_index": 177,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 39,
+      "normalized": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우린",
+      "status": "UNKNOWN",
+      "word_index": 178,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 39,
+      "normalized": "완전",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "완전",
+      "status": "UNKNOWN",
+      "word_index": 179,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 39,
+      "normalized": "달라",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "달라",
+      "status": "UNKNOWN",
+      "word_index": 180,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 39,
+      "normalized": "baby",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "baby",
+      "status": "UNKNOWN",
+      "word_index": 181,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 40,
+      "normalized": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "운명을",
+      "status": "UNKNOWN",
+      "word_index": 182,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 40,
+      "normalized": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "찾아낸",
+      "status": "UNKNOWN",
+      "word_index": 183,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 40,
+      "normalized": "둘이니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "둘이니까",
+      "status": "UNKNOWN",
+      "word_index": 184,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 41,
+      "normalized": "우주가",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우주가",
+      "status": "UNKNOWN",
+      "word_index": 185,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 41,
+      "normalized": "생긴",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "생긴",
+      "status": "UNKNOWN",
+      "word_index": 186,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 41,
+      "normalized": "그",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "그",
+      "status": "UNKNOWN",
+      "word_index": 187,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 41,
+      "normalized": "날부터",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "날부터",
+      "status": "UNKNOWN",
+      "word_index": 188,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 41,
+      "normalized": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "계속",
+      "status": "UNKNOWN",
+      "word_index": 189,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 18,
+      "line": 41,
+      "normalized": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "계속",
+      "status": "UNKNOWN",
+      "word_index": 190,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 42,
+      "normalized": "무한의",
+      "reason": "",
+      "source": "무한의",
+      "status": "AUTO",
+      "word_index": 191,
+      "start": 169.017,
+      "end": 170.103,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "무",
+          "start": 169.017,
+          "end": 169.234
+        },
+        {
+          "text": "한",
+          "start": 169.451,
+          "end": 169.669
+        },
+        {
+          "text": "의",
+          "start": 169.886,
+          "end": 170.103
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 42,
+      "normalized": "세기를",
+      "reason": "",
+      "source": "세기를",
+      "status": "AUTO",
+      "word_index": 192,
+      "start": 170.32,
+      "end": 171.407,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "세",
+          "start": 170.32,
+          "end": 170.538
+        },
+        {
+          "text": "기",
+          "start": 170.755,
+          "end": 170.972
+        },
+        {
+          "text": "를",
+          "start": 171.19,
+          "end": 171.407
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 42,
+      "normalized": "넘어서",
+      "reason": "",
+      "source": "넘어서",
+      "status": "AUTO",
+      "word_index": 193,
+      "start": 171.624,
+      "end": 172.71,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "넘",
+          "start": 171.624,
+          "end": 171.841
+        },
+        {
+          "text": "어",
+          "start": 172.059,
+          "end": 172.276
+        },
+        {
+          "text": "서",
+          "start": 172.493,
+          "end": 172.71
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 42,
+      "normalized": "계속",
+      "reason": "",
+      "source": "계속",
+      "status": "AUTO",
+      "word_index": 194,
+      "start": 172.928,
+      "end": 173.58,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "계",
+          "start": 172.928,
+          "end": 173.145
+        },
+        {
+          "text": "속",
+          "start": 173.362,
+          "end": 173.58
+        }
+      ]
+    },
+    {
+      "column": 17,
+      "line": 42,
+      "normalized": "계속",
+      "reason": "",
+      "source": "계속",
+      "status": "AUTO",
+      "word_index": 195,
+      "start": 173.797,
+      "end": 174.449,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "계",
+          "start": 173.797,
+          "end": 174.014
+        },
+        {
+          "text": "속",
+          "start": 174.231,
+          "end": 174.449
+        }
+      ]
+    },
+    {
+      "column": 21,
+      "line": 42,
+      "normalized": "계속",
+      "reason": "",
+      "source": "계속",
+      "status": "AUTO",
+      "word_index": 196,
+      "start": 174.666,
+      "end": 175.318,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "계",
+          "start": 174.666,
+          "end": 174.883
+        },
+        {
+          "text": "속",
+          "start": 175.1,
+          "end": 175.318
+        }
+      ]
+    },
+    {
+      "column": 24,
+      "line": 42,
+      "normalized": "ya",
+      "reason": "",
+      "source": "ya",
+      "status": "AUTO",
+      "word_index": 197,
+      "start": 175.535,
+      "end": 175.752,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "ya",
+          "start": 175.535,
+          "end": 175.752
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 43,
+      "normalized": "우린",
+      "reason": "",
+      "source": "우린",
+      "status": "AUTO",
+      "word_index": 198,
+      "start": 175.97,
+      "end": 176.621,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 175.97,
+          "end": 176.187
+        },
+        {
+          "text": "린",
+          "start": 176.404,
+          "end": 176.621
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 43,
+      "normalized": "전생에도",
+      "reason": "",
+      "source": "전생에도",
+      "status": "AUTO",
+      "word_index": 199,
+      "start": 176.839,
+      "end": 178.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "전",
+          "start": 176.839,
+          "end": 177.056
+        },
+        {
+          "text": "생",
+          "start": 177.273,
+          "end": 177.49
+        },
+        {
+          "text": "에",
+          "start": 177.708,
+          "end": 177.925
+        },
+        {
+          "text": "도",
+          "start": 178.142,
+          "end": 178.36
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 43,
+      "normalized": "우린",
+      "reason": "",
+      "source": "우린",
+      "status": "AUTO",
+      "word_index": 200,
+      "start": 178.577,
+      "end": 179.229,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 178.577,
+          "end": 178.794
+        },
+        {
+          "text": "린",
+          "start": 179.011,
+          "end": 179.229
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 43,
+      "normalized": "전생에도",
+      "reason": "",
+      "source": "전생에도",
+      "status": "AUTO",
+      "word_index": 201,
+      "start": 179.446,
+      "end": 180.967,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "전",
+          "start": 179.446,
+          "end": 179.663
+        },
+        {
+          "text": "생",
+          "start": 179.88,
+          "end": 180.098
+        },
+        {
+          "text": "에",
+          "start": 180.315,
+          "end": 180.532
+        },
+        {
+          "text": "도",
+          "start": 180.75,
+          "end": 180.967
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 44,
+      "normalized": "아마",
+      "reason": "",
+      "source": "아마",
+      "status": "AUTO",
+      "word_index": 202,
+      "start": 181.184,
+      "end": 181.836,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "아",
+          "start": 181.184,
+          "end": 181.401
+        },
+        {
+          "text": "마",
+          "start": 181.619,
+          "end": 181.836
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 44,
+      "normalized": "다음",
+      "reason": "",
+      "source": "다음",
+      "status": "AUTO",
+      "word_index": 203,
+      "start": 182.053,
+      "end": 182.705,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "다",
+          "start": 182.053,
+          "end": 182.27
+        },
+        {
+          "text": "음",
+          "start": 182.488,
+          "end": 182.705
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 44,
+      "normalized": "생에도",
+      "reason": "",
+      "source": "생에도",
+      "status": "AUTO",
+      "word_index": 204,
+      "start": 182.922,
+      "end": 184.009,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "생",
+          "start": 182.922,
+          "end": 183.14
+        },
+        {
+          "text": "에",
+          "start": 183.357,
+          "end": 183.574
+        },
+        {
+          "text": "도",
+          "start": 183.791,
+          "end": 184.009
+        }
+      ]
+    },
+    {
+      "column": 12,
+      "line": 44,
+      "normalized": "아마",
+      "reason": "",
+      "source": "아마",
+      "status": "AUTO",
+      "word_index": 205,
+      "start": 184.226,
+      "end": 184.878,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "아",
+          "start": 184.226,
+          "end": 184.443
+        },
+        {
+          "text": "마",
+          "start": 184.66,
+          "end": 184.878
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 44,
+      "normalized": "다음",
+      "reason": "",
+      "source": "다음",
+      "status": "AUTO",
+      "word_index": 206,
+      "start": 185.095,
+      "end": 185.747,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "다",
+          "start": 185.095,
+          "end": 185.312
+        },
+        {
+          "text": "음",
+          "start": 185.53,
+          "end": 185.747
+        }
+      ]
+    },
+    {
+      "column": 18,
+      "line": 44,
+      "normalized": "생에도",
+      "reason": "",
+      "source": "생에도",
+      "status": "AUTO",
+      "word_index": 207,
+      "start": 185.964,
+      "end": 187.05,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "생",
+          "start": 185.964,
+          "end": 186.181
+        },
+        {
+          "text": "에",
+          "start": 186.399,
+          "end": 186.616
+        },
+        {
+          "text": "도",
+          "start": 186.833,
+          "end": 187.05
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 45,
+      "normalized": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "영원히",
+      "status": "UNKNOWN",
+      "word_index": 208,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 45,
+      "normalized": "함께니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "함께니까",
+      "status": "UNKNOWN",
+      "word_index": 209,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 2,
+      "line": 46,
+      "normalized": "dna",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "DNA",
+      "status": "UNKNOWN",
+      "word_index": 210,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 47,
+      "normalized": "이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "이",
+      "status": "UNKNOWN",
+      "word_index": 211,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 47,
+      "normalized": "모든",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "모든",
+      "status": "UNKNOWN",
+      "word_index": 212,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 47,
+      "normalized": "건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "건",
+      "status": "UNKNOWN",
+      "word_index": 213,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 47,
+      "normalized": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우연이",
+      "status": "UNKNOWN",
+      "word_index": 214,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 12,
+      "line": 47,
+      "normalized": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "아니니까",
+      "status": "UNKNOWN",
+      "word_index": 215,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 2,
+      "line": 48,
+      "normalized": "dna",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "DNA",
+      "status": "UNKNOWN",
+      "word_index": 216,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 49,
+      "normalized": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "운명을",
+      "status": "UNKNOWN",
+      "word_index": 217,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 49,
+      "normalized": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "찾아낸",
+      "status": "UNKNOWN",
+      "word_index": 218,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 49,
+      "normalized": "둘이니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "둘이니까",
+      "status": "UNKNOWN",
+      "word_index": 219,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 49,
+      "normalized": "dna",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "DNA",
+      "status": "UNKNOWN",
+      "word_index": 220,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 50,
+      "normalized": "돌아보지",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "돌아보지",
+      "status": "UNKNOWN",
+      "word_index": 221,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 50,
+      "normalized": "말아",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "말아",
+      "status": "UNKNOWN",
+      "word_index": 222,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 51,
+      "normalized": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "운명을",
+      "status": "UNKNOWN",
+      "word_index": 223,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 51,
+      "normalized": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "찾아낸",
+      "status": "UNKNOWN",
+      "word_index": 224,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 51,
+      "normalized": "우리니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우리니까",
+      "status": "UNKNOWN",
+      "word_index": 225,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 52,
+      "normalized": "후회하지",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "후회하지",
+      "status": "UNKNOWN",
+      "word_index": 226,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 52,
+      "normalized": "말아",
+      "reason": "",
+      "source": "말아",
+      "status": "AUTO",
+      "word_index": 227,
+      "start": 190.265,
+      "end": 191.27,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "말",
+          "start": 190.265,
+          "end": 190.6
+        },
+        {
+          "text": "아",
+          "start": 190.935,
+          "end": 191.27
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 52,
+      "normalized": "baby",
+      "reason": "",
+      "source": "baby",
+      "status": "AUTO",
+      "word_index": 228,
+      "start": 191.605,
+      "end": 191.94,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "baby",
+          "start": 191.605,
+          "end": 191.94
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 53,
+      "normalized": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "영원히",
+      "status": "UNKNOWN",
+      "word_index": 229,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 53,
+      "normalized": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "영원히",
+      "status": "UNKNOWN",
+      "word_index": 230,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 54,
+      "normalized": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "영원히",
+      "status": "UNKNOWN",
+      "word_index": 231,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 54,
+      "normalized": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "영원히",
+      "status": "UNKNOWN",
+      "word_index": 232,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 55,
+      "normalized": "함께니까",
+      "reason": "",
+      "source": "함께니까",
+      "status": "AUTO",
+      "word_index": 233,
+      "start": 195.014,
+      "end": 196.821,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "함",
+          "start": 195.014,
+          "end": 195.272
+        },
+        {
+          "text": "께",
+          "start": 195.53,
+          "end": 195.789
+        },
+        {
+          "text": "니",
+          "start": 196.047,
+          "end": 196.305
+        },
+        {
+          "text": "까",
+          "start": 196.563,
+          "end": 196.821
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 56,
+      "normalized": "걱정하지",
+      "reason": "",
+      "source": "걱정하지",
+      "status": "AUTO",
+      "word_index": 234,
+      "start": 197.08,
+      "end": 198.887,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "걱",
+          "start": 197.08,
+          "end": 197.338
+        },
+        {
+          "text": "정",
+          "start": 197.596,
+          "end": 197.854
+        },
+        {
+          "text": "하",
+          "start": 198.112,
+          "end": 198.37
+        },
+        {
+          "text": "지",
+          "start": 198.629,
+          "end": 198.887
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 56,
+      "normalized": "마",
+      "reason": "",
+      "source": "마",
+      "status": "AUTO",
+      "word_index": 235,
+      "start": 199.145,
+      "end": 199.403,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "마",
+          "start": 199.145,
+          "end": 199.403
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 56,
+      "normalized": "love",
+      "reason": "",
+      "source": "love",
+      "status": "AUTO",
+      "word_index": 236,
+      "start": 199.661,
+      "end": 199.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 199.661,
+          "end": 199.92
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 56,
+      "normalized": "ohwhoa",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "oh-whoa",
+      "status": "UNKNOWN",
+      "word_index": 237,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 57,
+      "normalized": "이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "이",
+      "status": "UNKNOWN",
+      "word_index": 238,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 57,
+      "normalized": "모든",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "모든",
+      "status": "UNKNOWN",
+      "word_index": 239,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 57,
+      "normalized": "건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "건",
+      "status": "UNKNOWN",
+      "word_index": 240,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 57,
+      "normalized": "우연이",
+      "reason": "",
+      "source": "우연이",
+      "status": "AUTO",
+      "word_index": 241,
+      "start": 200.32,
+      "end": 202.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 200.32,
+          "end": 200.72
+        },
+        {
+          "text": "연",
+          "start": 201.12,
+          "end": 201.52
+        },
+        {
+          "text": "이",
+          "start": 201.92,
+          "end": 202.32
+        }
+      ]
+    },
+    {
+      "column": 12,
+      "line": 57,
+      "normalized": "아니니까",
+      "reason": "",
+      "source": "아니니까",
+      "status": "AUTO",
+      "word_index": 242,
+      "start": 202.72,
+      "end": 205.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "아",
+          "start": 202.72,
+          "end": 203.12
+        },
+        {
+          "text": "니",
+          "start": 203.52,
+          "end": 203.92
+        },
+        {
+          "text": "니",
+          "start": 204.32,
+          "end": 204.72
+        },
+        {
+          "text": "까",
+          "start": 205.12,
+          "end": 205.52
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 58,
+      "normalized": "우린",
+      "reason": "",
+      "source": "우린",
+      "status": "AUTO",
+      "word_index": 243,
+      "start": 205.92,
+      "end": 207.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 205.92,
+          "end": 206.32
+        },
+        {
+          "text": "린",
+          "start": 206.72,
+          "end": 207.12
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 58,
+      "normalized": "완전",
+      "reason": "",
+      "source": "완전",
+      "status": "AUTO",
+      "word_index": 244,
+      "start": 207.52,
+      "end": 208.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "완",
+          "start": 207.52,
+          "end": 207.92
+        },
+        {
+          "text": "전",
+          "start": 208.32,
+          "end": 208.72
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 58,
+      "normalized": "달라",
+      "reason": "",
+      "source": "달라",
+      "status": "AUTO",
+      "word_index": 245,
+      "start": 209.12,
+      "end": 210.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "달",
+          "start": 209.12,
+          "end": 209.52
+        },
+        {
+          "text": "라",
+          "start": 209.92,
+          "end": 210.32
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 58,
+      "normalized": "baby",
+      "reason": "",
+      "source": "baby",
+      "status": "AUTO",
+      "word_index": 246,
+      "start": 210.72,
+      "end": 211.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "baby",
+          "start": 210.72,
+          "end": 211.12
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 59,
+      "normalized": "운명을",
+      "reason": "",
+      "source": "운명을",
+      "status": "AUTO",
+      "word_index": 247,
+      "start": 211.52,
+      "end": 212.917,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "운",
+          "start": 211.52,
+          "end": 211.92
+        },
+        {
+          "text": "명",
+          "start": 211.92,
+          "end": 212.48
+        },
+        {
+          "text": "을",
+          "start": 212.698,
+          "end": 212.917
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 59,
+      "normalized": "찾아낸",
+      "reason": "",
+      "source": "찾아낸",
+      "status": "AUTO",
+      "word_index": 248,
+      "start": 213.136,
+      "end": 214.231,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "찾",
+          "start": 213.136,
+          "end": 213.355
+        },
+        {
+          "text": "아",
+          "start": 213.574,
+          "end": 213.793
+        },
+        {
+          "text": "낸",
+          "start": 214.012,
+          "end": 214.231
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 59,
+      "normalized": "둘이니까",
+      "reason": "",
+      "source": "둘이니까",
+      "status": "AUTO",
+      "word_index": 249,
+      "start": 214.45,
+      "end": 215.983,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "둘",
+          "start": 214.45,
+          "end": 214.669
+        },
+        {
+          "text": "이",
+          "start": 214.888,
+          "end": 215.107
+        },
+        {
+          "text": "니",
+          "start": 215.326,
+          "end": 215.545
+        },
+        {
+          "text": "까",
+          "start": 215.764,
+          "end": 215.983
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 59,
+      "normalized": "dna",
+      "reason": "",
+      "source": "DNA",
+      "status": "AUTO",
+      "word_index": 250,
+      "start": 216.202,
+      "end": 216.421,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 216.202,
+          "end": 216.421
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 60,
+      "normalized": "lalalalala",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "La-la-la-la-la",
+      "status": "UNKNOWN",
+      "word_index": 251,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 61,
+      "normalized": "lalalalala",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "La-la-la-la-la",
+      "status": "UNKNOWN",
+      "word_index": 252,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 62,
+      "normalized": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우연이",
+      "status": "UNKNOWN",
+      "word_index": 253,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 62,
+      "normalized": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "아니니까",
+      "status": "UNKNOWN",
+      "word_index": 254,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 2,
+      "line": 63,
+      "normalized": "dna",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "DNA",
+      "status": "UNKNOWN",
+      "word_index": 255,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 64,
+      "normalized": "lalalalala",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "La-la-la-la-la",
+      "status": "UNKNOWN",
+      "word_index": 256,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 65,
+      "normalized": "lalalalala",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "La-la-la-la-la",
+      "status": "UNKNOWN",
+      "word_index": 257,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 66,
+      "normalized": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "우연이",
+      "status": "UNKNOWN",
+      "word_index": 258,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 66,
+      "normalized": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "아니니까",
+      "status": "UNKNOWN",
+      "word_index": 259,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 66,
+      "normalized": "dna",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "source": "DNA",
+      "status": "UNKNOWN",
+      "word_index": 260,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    }
+  ],
+  "provenance": {
+    "method": "QWEN_FORCED_ALIGNMENT",
+    "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+    "model_choice": "auto",
+    "model_sha256": "45c4a57b2f9cbaea7344d0363e47fdb2e15dde660a6f6f2ac34961d3a2054fa8",
+    "wav_sha256": "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3",
+    "text_sha256": "4a88727ca64e412303f4bb341deaf5533dd2c3921d12a1cc2d63a3636ee366a1",
+    "request_signature": "31194b81acafbe47c8ebc57a7a030594057d19b4cd93ca0871414f1736fea514",
+    "language": "auto",
+    "versions": {
+      "accelerate": "1.12.0",
+      "nagisa": "0.2.11",
+      "qwen-asr": "0.0.6",
+      "soynlp": "0.0.493",
+      "torch": "2.8.0+cu128",
+      "torchaudio": "2.8.0+cu128",
+      "transformers": "4.57.6"
+    },
+    "settings": {
+      "algorithm_version": 2,
+      "chunk_frames": 650,
+      "context_frames": 150,
+      "frame_center": 200,
+      "frame_samples": 320,
+      "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+      "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+      "receptive_samples": 400,
+      "sample_rate": 16000
+    },
+    "audio": {
+      "duration": 234.44761904761904,
+      "sample_rate": 44100,
+      "channels": 2,
+      "frames": 10339140,
+      "subtype": "PCM_16",
+      "model_sample_rate": 16000
+    },
+    "device": "cuda:0",
+    "cache_reused": false,
+    "listening": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "word_count": 261,
+    "unsupported_words": 172,
+    "model_revision": "1c85775dfe71a2a90e6aeea682c6eb9df3d8848b",
+    "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+    "alignment_unit": "word",
+    "score_unavailable": true,
+    "korean_units": "hangul-syllable-spaces-latin-runs-v1",
+    "timestamp_postprocessing": "official-qwen-monotonic-fix; project-invalid-spans-unknown-only",
+    "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-revised-20261119\\audio\\attempt-9418f54dbc4d41ed970c77ab9a01276d\\qwen-observations.json",
+    "raw_observations_sha256": "26f7207be33ccde94cfc1d6cda565126299bb3228a872b2a14a60b8507193408"
+  }
+}

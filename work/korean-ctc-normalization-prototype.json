@@ -1,0 +1,1258 @@
+{
+  "kor": {
+    "source_words": 261,
+    "hangul_words": 207,
+    "hangul_exact_words": 207,
+    "hangul_parts": 519,
+    "hangul_exact_parts": 519,
+    "mismatches": [],
+    "samples": [
+      {
+        "source": "첫눈에",
+        "whole": "ceosnune",
+        "joined": "ceosnune",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "첫",
+            "normalized": "ceos"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "눈",
+            "normalized": "nun"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "에",
+            "normalized": "e"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "알아보게",
+        "whole": "alaboge",
+        "joined": "alaboge",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "알",
+            "normalized": "al"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "아",
+            "normalized": "a"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "보",
+            "normalized": "bo"
+          },
+          {
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "게",
+            "normalized": "ge"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "불러왔던",
+        "whole": "bulreowassdeon",
+        "joined": "bulreowassdeon",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "불",
+            "normalized": "bul"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "러",
+            "normalized": "reo"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "왔",
+            "normalized": "wass"
+          },
+          {
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "던",
+            "normalized": "deon"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "것처럼",
+        "whole": "geosceoreom",
+        "joined": "geosceoreom",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "것",
+            "normalized": "geos"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "처",
+            "normalized": "ceo"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "럼",
+            "normalized": "reom"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "DNA가",
+        "whole": "dnaga",
+        "joined": "dnaga",
+        "basis": "HANGUL_MIXED_SCRIPT_ORTHOGRAPHY",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "normalized": "dna"
+          },
+          {
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "가",
+            "normalized": "ga"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "혈관",
+        "whole": "hyeolgwan",
+        "joined": "hyeolgwan",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "혈",
+            "normalized": "hyeol"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "관",
+            "normalized": "gwan"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "만남은",
+        "whole": "mannameun",
+        "joined": "mannameun",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "만",
+            "normalized": "man"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "남",
+            "normalized": "nam"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "은",
+            "normalized": "eun"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "수학의",
+        "whole": "suhagyi",
+        "joined": "suhagyi",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "수",
+            "normalized": "su"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "학",
+            "normalized": "hag"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "의",
+            "normalized": "yi"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "율법",
+        "whole": "yulbeob",
+        "joined": "yulbeob",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "율",
+            "normalized": "yul"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "법",
+            "normalized": "beob"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "꿈의",
+        "whole": "ggumyi",
+        "joined": "ggumyi",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "꿈",
+            "normalized": "ggum"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "의",
+            "normalized": "yi"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "찾아",
+        "whole": "caja",
+        "joined": "caja",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "찾",
+            "normalized": "caj"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "아",
+            "normalized": "a"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "헤매던",
+        "whole": "hemaedeon",
+        "joined": "hemaedeon",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "헤",
+            "normalized": "he"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "매",
+            "normalized": "mae"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "던",
+            "normalized": "deon"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "너라는",
+        "whole": "neoraneun",
+        "joined": "neoraneun",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "너",
+            "normalized": "neo"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "라",
+            "normalized": "ra"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "는",
+            "normalized": "neun"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "정해진",
+        "whole": "jeonghaejin",
+        "joined": "jeonghaejin",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "정",
+            "normalized": "jeong"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "해",
+            "normalized": "hae"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "진",
+            "normalized": "jin"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "숙명",
+        "whole": "sugmyeong",
+        "joined": "sugmyeong",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "숙",
+            "normalized": "sug"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "명",
+            "normalized": "myeong"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "믿어",
+        "whole": "mideo",
+        "joined": "mideo",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "믿",
+            "normalized": "mid"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "어",
+            "normalized": "eo"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "같이",
+        "whole": "gati",
+        "joined": "gati",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "같",
+            "normalized": "gat"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "이",
+            "normalized": "i"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "국물",
+        "whole": "gugmul",
+        "joined": "gugmul",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "국",
+            "normalized": "gug"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "물",
+            "normalized": "mul"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "신라",
+        "whole": "sinra",
+        "joined": "sinra",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "신",
+            "normalized": "sin"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "라",
+            "normalized": "ra"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "좋아",
+        "whole": "joha",
+        "joined": "joha",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "좋",
+            "normalized": "joh"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "아",
+            "normalized": "a"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "읽어",
+        "whole": "ilgeo",
+        "joined": "ilgeo",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "읽",
+            "normalized": "ilg"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "어",
+            "normalized": "eo"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "알려줘",
+        "whole": "alryeojweo",
+        "joined": "alryeojweo",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "알",
+            "normalized": "al"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "려",
+            "normalized": "ryeo"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "줘",
+            "normalized": "jweo"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "밟는",
+        "whole": "balbneun",
+        "joined": "balbneun",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "밟",
+            "normalized": "balb"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "는",
+            "normalized": "neun"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "꽃잎",
+        "whole": "ggocip",
+        "joined": "ggocip",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "꽃",
+            "normalized": "ggoc"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "잎",
+            "normalized": "ip"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "먹는",
+        "whole": "meogneun",
+        "joined": "meogneun",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "먹",
+            "normalized": "meog"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "는",
+            "normalized": "neun"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "안녕",
+        "whole": "annyeong",
+        "joined": "annyeong",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "안",
+            "normalized": "an"
+          },
+          {
+            "source_start": 3,
+            "source_end": 6,
+            "source_text": "녕",
+            "normalized": "nyeong"
+          }
+        ],
+        "exact": true
+      }
+    ]
+  },
+  "auto": {
+    "source_words": 261,
+    "hangul_words": 207,
+    "hangul_exact_words": 207,
+    "hangul_parts": 519,
+    "hangul_exact_parts": 519,
+    "mismatches": [],
+    "samples": [
+      {
+        "source": "첫눈에",
+        "whole": "ceosnune",
+        "joined": "ceosnune",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "첫",
+            "normalized": "ceos"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "눈",
+            "normalized": "nun"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "에",
+            "normalized": "e"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "알아보게",
+        "whole": "alaboge",
+        "joined": "alaboge",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "알",
+            "normalized": "al"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "아",
+            "normalized": "a"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "보",
+            "normalized": "bo"
+          },
+          {
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "게",
+            "normalized": "ge"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "불러왔던",
+        "whole": "bulreowassdeon",
+        "joined": "bulreowassdeon",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "불",
+            "normalized": "bul"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "러",
+            "normalized": "reo"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "왔",
+            "normalized": "wass"
+          },
+          {
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "던",
+            "normalized": "deon"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "것처럼",
+        "whole": "geosceoreom",
+        "joined": "geosceoreom",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "것",
+            "normalized": "geos"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "처",
+            "normalized": "ceo"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "럼",
+            "normalized": "reom"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "DNA가",
+        "whole": "dnaga",
+        "joined": "dnaga",
+        "basis": "HANGUL_MIXED_SCRIPT_ORTHOGRAPHY",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "normalized": "dna"
+          },
+          {
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "가",
+            "normalized": "ga"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "혈관",
+        "whole": "hyeolgwan",
+        "joined": "hyeolgwan",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "혈",
+            "normalized": "hyeol"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "관",
+            "normalized": "gwan"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "만남은",
+        "whole": "mannameun",
+        "joined": "mannameun",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "만",
+            "normalized": "man"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "남",
+            "normalized": "nam"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "은",
+            "normalized": "eun"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "수학의",
+        "whole": "suhagyi",
+        "joined": "suhagyi",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "수",
+            "normalized": "su"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "학",
+            "normalized": "hag"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "의",
+            "normalized": "yi"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "율법",
+        "whole": "yulbeob",
+        "joined": "yulbeob",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "율",
+            "normalized": "yul"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "법",
+            "normalized": "beob"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "꿈의",
+        "whole": "ggumyi",
+        "joined": "ggumyi",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "꿈",
+            "normalized": "ggum"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "의",
+            "normalized": "yi"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "찾아",
+        "whole": "caja",
+        "joined": "caja",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "찾",
+            "normalized": "caj"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "아",
+            "normalized": "a"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "헤매던",
+        "whole": "hemaedeon",
+        "joined": "hemaedeon",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "헤",
+            "normalized": "he"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "매",
+            "normalized": "mae"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "던",
+            "normalized": "deon"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "너라는",
+        "whole": "neoraneun",
+        "joined": "neoraneun",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "너",
+            "normalized": "neo"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "라",
+            "normalized": "ra"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "는",
+            "normalized": "neun"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "정해진",
+        "whole": "jeonghaejin",
+        "joined": "jeonghaejin",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "정",
+            "normalized": "jeong"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "해",
+            "normalized": "hae"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "진",
+            "normalized": "jin"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "숙명",
+        "whole": "sugmyeong",
+        "joined": "sugmyeong",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "숙",
+            "normalized": "sug"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "명",
+            "normalized": "myeong"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "믿어",
+        "whole": "mideo",
+        "joined": "mideo",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "믿",
+            "normalized": "mid"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "어",
+            "normalized": "eo"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "같이",
+        "whole": "gati",
+        "joined": "gati",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "같",
+            "normalized": "gat"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "이",
+            "normalized": "i"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "국물",
+        "whole": "gugmul",
+        "joined": "gugmul",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "국",
+            "normalized": "gug"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "물",
+            "normalized": "mul"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "신라",
+        "whole": "sinra",
+        "joined": "sinra",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "신",
+            "normalized": "sin"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "라",
+            "normalized": "ra"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "좋아",
+        "whole": "joha",
+        "joined": "joha",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "좋",
+            "normalized": "joh"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "아",
+            "normalized": "a"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "읽어",
+        "whole": "ilgeo",
+        "joined": "ilgeo",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "읽",
+            "normalized": "ilg"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "어",
+            "normalized": "eo"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "알려줘",
+        "whole": "alryeojweo",
+        "joined": "alryeojweo",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "알",
+            "normalized": "al"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "려",
+            "normalized": "ryeo"
+          },
+          {
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "줘",
+            "normalized": "jweo"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "밟는",
+        "whole": "balbneun",
+        "joined": "balbneun",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "밟",
+            "normalized": "balb"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "는",
+            "normalized": "neun"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "꽃잎",
+        "whole": "ggocip",
+        "joined": "ggocip",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "꽃",
+            "normalized": "ggoc"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "잎",
+            "normalized": "ip"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "먹는",
+        "whole": "meogneun",
+        "joined": "meogneun",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "먹",
+            "normalized": "meog"
+          },
+          {
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "는",
+            "normalized": "neun"
+          }
+        ],
+        "exact": true
+      },
+      {
+        "source": "안녕",
+        "whole": "annyeong",
+        "joined": "annyeong",
+        "basis": "HANGUL_SYLLABLE_BLOCKS",
+        "units": [
+          {
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "안",
+            "normalized": "an"
+          },
+          {
+            "source_start": 3,
+            "source_end": 6,
+            "source_text": "녕",
+            "normalized": "nyeong"
+          }
+        ],
+        "exact": true
+      }
+    ]
+  }
+}

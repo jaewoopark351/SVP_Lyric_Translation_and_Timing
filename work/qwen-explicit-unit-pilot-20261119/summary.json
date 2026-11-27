@@ -1,0 +1,281 @@
+[
+  {
+    "window": "first_verse",
+    "words": 17,
+    "old_text": "첫 눈 에 널 알 아 보 게 됐 어 서 롤 불 러 왔 던 것 처 럼 내 혈 관 속 dna 가 말 해 줘 내 가 찾 아 헤 매 던 너 라 는 걸",
+    "new_text": "첫 눈 에 널 알 아 보 게 됐 어 서 롤 불 러 왔 던 것 처 럼 내 혈 관 속 d n a 가 말 해 줘 내 가 찾 아 헤 매 던 너 라 는 걸",
+    "old": {
+      "strict_mapping": "PASS",
+      "valid_source_words": 12,
+      "raw_unit_count": 39,
+      "raw_valid_units": 33,
+      "raw_zero_length_units": 5,
+      "raw_valid_normalized_characters": 35,
+      "expected_normalized_characters": 41,
+      "accepted_observed_units": 29,
+      "exact_source_candidate_windows": 27,
+      "inference_seconds": 17.077254300005734,
+      "error": null
+    },
+    "new": {
+      "strict_mapping": "PASS",
+      "valid_source_words": 11,
+      "raw_unit_count": 41,
+      "raw_valid_units": 34,
+      "raw_zero_length_units": 6,
+      "raw_valid_normalized_characters": 34,
+      "expected_normalized_characters": 41,
+      "accepted_observed_units": 27,
+      "exact_source_candidate_windows": 27,
+      "inference_seconds": 0.13650929999857908,
+      "error": null
+    },
+    "target_changes": [
+      {
+        "global_word_index": 10,
+        "source": "DNA가",
+        "old_status": "AUTO",
+        "new_status": "UNKNOWN",
+        "old_start_s": 37.825,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      }
+    ]
+  },
+  {
+    "window": "first_dna_drop",
+    "words": 11,
+    "old_text": "dna 이 모 든 건 우 연 이 아 니 니 까 dna 운 명 을 찾 아 낸 둘 이 니 까 dna",
+    "new_text": "d n a 이 모 든 건 우 연 이 아 니 니 까 d n a 운 명 을 찾 아 낸 둘 이 니 까 d n a",
+    "old": {
+      "strict_mapping": "PASS",
+      "valid_source_words": 5,
+      "raw_unit_count": 24,
+      "raw_valid_units": 14,
+      "raw_zero_length_units": 10,
+      "raw_valid_normalized_characters": 18,
+      "expected_normalized_characters": 30,
+      "accepted_observed_units": 6,
+      "exact_source_candidate_windows": 4,
+      "inference_seconds": 0.14389659999869764,
+      "error": null
+    },
+    "new": {
+      "strict_mapping": "PASS",
+      "valid_source_words": 3,
+      "raw_unit_count": 30,
+      "raw_valid_units": 14,
+      "raw_zero_length_units": 15,
+      "raw_valid_normalized_characters": 14,
+      "expected_normalized_characters": 30,
+      "accepted_observed_units": 4,
+      "exact_source_candidate_windows": 4,
+      "inference_seconds": 0.1477307999957702,
+      "error": null
+    },
+    "target_changes": [
+      {
+        "global_word_index": 92,
+        "source": "DNA",
+        "old_status": "UNKNOWN",
+        "new_status": "UNKNOWN",
+        "old_start_s": null,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      },
+      {
+        "global_word_index": 98,
+        "source": "DNA",
+        "old_status": "AUTO",
+        "new_status": "UNKNOWN",
+        "old_start_s": 99.27,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      },
+      {
+        "global_word_index": 102,
+        "source": "DNA",
+        "old_status": "AUTO",
+        "new_status": "UNKNOWN",
+        "old_start_s": 103.03,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      }
+    ]
+  },
+  {
+    "window": "second_dna_drop",
+    "words": 11,
+    "old_text": "dna 이 모 든 건 우 연 이 아 니 니 까 dna 운 명 을 찾 아 낸 둘 이 니 까 dna",
+    "new_text": "d n a 이 모 든 건 우 연 이 아 니 니 까 d n a 운 명 을 찾 아 낸 둘 이 니 까 d n a",
+    "old": {
+      "strict_mapping": "PASS",
+      "valid_source_words": 2,
+      "raw_unit_count": 24,
+      "raw_valid_units": 11,
+      "raw_zero_length_units": 13,
+      "raw_valid_normalized_characters": 15,
+      "expected_normalized_characters": 30,
+      "accepted_observed_units": 2,
+      "exact_source_candidate_windows": 0,
+      "inference_seconds": 0.1537263999998686,
+      "error": null
+    },
+    "new": {
+      "strict_mapping": "PASS",
+      "valid_source_words": 2,
+      "raw_unit_count": 30,
+      "raw_valid_units": 14,
+      "raw_zero_length_units": 16,
+      "raw_valid_normalized_characters": 14,
+      "expected_normalized_characters": 30,
+      "accepted_observed_units": 3,
+      "exact_source_candidate_windows": 3,
+      "inference_seconds": 0.14347080000152346,
+      "error": null
+    },
+    "target_changes": [
+      {
+        "global_word_index": 210,
+        "source": "DNA",
+        "old_status": "AUTO",
+        "new_status": "UNKNOWN",
+        "old_start_s": 162.5,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      },
+      {
+        "global_word_index": 216,
+        "source": "DNA",
+        "old_status": "UNKNOWN",
+        "new_status": "UNKNOWN",
+        "old_start_s": null,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      },
+      {
+        "global_word_index": 220,
+        "source": "DNA",
+        "old_status": "AUTO",
+        "new_status": "UNKNOWN",
+        "old_start_s": 178.66,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      }
+    ]
+  },
+  {
+    "window": "ending",
+    "words": 10,
+    "old_text": "lalalalala lalalalala 우 연 이 아 니 니 까 dna lalalalala lalalalala 우 연 이 아 니 니 까 dna",
+    "new_text": "la la la la la la la la la la 우 연 이 아 니 니 까 d n a la la la la la la la la la la 우 연 이 아 니 니 까 d n a",
+    "old": {
+      "strict_mapping": "PASS",
+      "valid_source_words": 5,
+      "raw_unit_count": 20,
+      "raw_valid_units": 11,
+      "raw_zero_length_units": 9,
+      "raw_valid_normalized_characters": 40,
+      "expected_normalized_characters": 60,
+      "accepted_observed_units": 7,
+      "exact_source_candidate_windows": 3,
+      "inference_seconds": 0.14685929999541258,
+      "error": null
+    },
+    "new": {
+      "strict_mapping": "PASS",
+      "valid_source_words": 1,
+      "raw_unit_count": 40,
+      "raw_valid_units": 17,
+      "raw_zero_length_units": 23,
+      "raw_valid_normalized_characters": 24,
+      "expected_normalized_characters": 60,
+      "accepted_observed_units": 3,
+      "exact_source_candidate_windows": 3,
+      "inference_seconds": 0.14763650000531925,
+      "error": null
+    },
+    "target_changes": [
+      {
+        "global_word_index": 251,
+        "source": "La-la-la-la-la",
+        "old_status": "AUTO",
+        "new_status": "UNKNOWN",
+        "old_start_s": 216.4,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      },
+      {
+        "global_word_index": 252,
+        "source": "La-la-la-la-la",
+        "old_status": "AUTO",
+        "new_status": "UNKNOWN",
+        "old_start_s": 218.8,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      },
+      {
+        "global_word_index": 255,
+        "source": "DNA",
+        "old_status": "AUTO",
+        "new_status": "UNKNOWN",
+        "old_start_s": 221.20000000000002,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      },
+      {
+        "global_word_index": 256,
+        "source": "La-la-la-la-la",
+        "old_status": "AUTO",
+        "new_status": "UNKNOWN",
+        "old_start_s": 223.44,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      },
+      {
+        "global_word_index": 257,
+        "source": "La-la-la-la-la",
+        "old_status": "UNKNOWN",
+        "new_status": "UNKNOWN",
+        "old_start_s": null,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      },
+      {
+        "global_word_index": 260,
+        "source": "DNA",
+        "old_status": "UNKNOWN",
+        "new_status": "UNKNOWN",
+        "old_start_s": null,
+        "new_start_s": null,
+        "start_delta_ms": null,
+        "old_exact_candidate_windows": 0,
+        "new_exact_candidate_windows": 0
+      }
+    ]
+  }
+]

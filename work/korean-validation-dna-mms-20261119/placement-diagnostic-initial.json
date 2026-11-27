@@ -1,0 +1,154 @@
+{
+  "diagnostic_only_not_exported": true,
+  "placed_words": 234,
+  "unplaced_words": 27,
+  "action_counts": {
+    "WORD_START": 234,
+    "CONTINUE": 157,
+    "TEXT_FRAGMENT": 202,
+    "NEXT_SYLLABLE": 10,
+    "UNASSIGNED_ORIGINAL": 22
+  },
+  "first_unplaced_words": [
+    {
+      "word_index": 0,
+      "line": 1,
+      "column": 1,
+      "source": "첫눈에",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 1,
+      "line": 1,
+      "column": 5,
+      "source": "널",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 2,
+      "line": 1,
+      "column": 7,
+      "source": "알아보게",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 3,
+      "line": 1,
+      "column": 12,
+      "source": "됐어",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 4,
+      "line": 2,
+      "column": 1,
+      "source": "서롤",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 5,
+      "line": 2,
+      "column": 4,
+      "source": "불러왔던",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 6,
+      "line": 2,
+      "column": 9,
+      "source": "것처럼",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 7,
+      "line": 3,
+      "column": 1,
+      "source": "내",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 8,
+      "line": 3,
+      "column": 3,
+      "source": "혈관",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 9,
+      "line": 3,
+      "column": 6,
+      "source": "속",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 10,
+      "line": 3,
+      "column": 8,
+      "source": "DNA가",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 11,
+      "line": 3,
+      "column": 13,
+      "source": "말해줘",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 12,
+      "line": 4,
+      "column": 1,
+      "source": "내가",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 13,
+      "line": 4,
+      "column": 4,
+      "source": "찾아",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 14,
+      "line": 4,
+      "column": 7,
+      "source": "헤매던",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 15,
+      "line": 4,
+      "column": 11,
+      "source": "너라는",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 16,
+      "line": 4,
+      "column": 15,
+      "source": "걸",
+      "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+    },
+    {
+      "word_index": 17,
+      "line": 5,
+      "column": 1,
+      "source": "우리",
+      "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+    },
+    {
+      "word_index": 36,
+      "line": 9,
+      "column": 16,
+      "source": "yuh",
+      "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+    },
+    {
+      "word_index": 41,
+      "line": 10,
+      "column": 13,
+      "source": "처",
+      "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Qwen explicit-unit exact-input GPU experiment
+
+Reference SHA-256: e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3
+One cached ForcedAligner 0.6B model instance, cuda:0; eight old/new calls; released after completion. All three original input hashes are unchanged.
+
+Window | valid source words old -> expanded request | raw zero-length units old -> expanded request
+first_verse | 12/17 -> 11/17 | 5/39 -> 6/41
+first_dna_drop | 5/11 -> 3/11 | 10/24 -> 15/30
+second_dna_drop | 2/11 -> 2/11 | 13/24 -> 16/30
+ending | 5/10 -> 1/10 | 9/20 -> 23/40
+
+The expanded DNA/La input request preserves exact normalized text but does not improve structural source-word coverage on these pilots; do not change the default Qwen request policy from this experiment. Existing source candidate correction remains independent.
+
+The four windows contain DNA and La repeats, but not the I-I token from line 27. I-I has only source-candidate unit-test evidence; no I-I raw audio result is claimed.
+
+Raw unit validity, normalized-character coverage and strict source correspondence are structural output measures, not measured sung phonetic correctness. No extra I-I GPU run was performed.
+No production request-policy or audio-inference code was edited. Raw old/new items and exact word timing differences are in comparison.json and the eight per-window JSON files.

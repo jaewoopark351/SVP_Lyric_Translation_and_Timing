@@ -1,0 +1,4488 @@
+{
+  "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+  "model_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\models\\qwen\\1c85775dfe71a2a90e6aeea682c6eb9df3d8848b",
+  "model_fingerprint": "45c4a57b2f9cbaea7344d0363e47fdb2e15dde660a6f6f2ac34961d3a2054fa8",
+  "model_load_count": 1,
+  "dtype": "torch.bfloat16",
+  "device": "cuda:0",
+  "source_hashes_before": {
+    ".wav": "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3",
+    ".txt": "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    ".svp": "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7"
+  },
+  "source_paths": {
+    ".wav": "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\1_BTS (방탄소년단) DNA_(Vocals).wav",
+    ".txt": "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 가사.txt",
+    ".svp": "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 여자 커버.svp"
+  },
+  "source_audio": {
+    "duration": 234.44761904761904,
+    "sample_rate": 44100,
+    "channels": 2,
+    "frames": 10339140,
+    "subtype": "PCM_16",
+    "model_sample_rate": 16000
+  },
+  "pilot_policy": "explicit-dna-letters-repeat-segments-preserve-normalized-concatenation-v1",
+  "timing_accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN",
+  "studio": "NOT_RUN",
+  "windows": [
+    {
+      "name": "first_verse",
+      "requested_start_s": 29.025,
+      "requested_end_s": 42.2,
+      "source_start_sample": 464400,
+      "source_stop_sample": 675200,
+      "actual_offset_s": 29.025,
+      "actual_duration_s": 13.175,
+      "source_word_count": 17,
+      "source_global_word_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "source_words": [
+        "첫눈에",
+        "널",
+        "알아보게",
+        "됐어",
+        "서롤",
+        "불러왔던",
+        "것처럼",
+        "내",
+        "혈관",
+        "속",
+        "DNA가",
+        "말해줘",
+        "내가",
+        "찾아",
+        "헤매던",
+        "너라는",
+        "걸"
+      ],
+      "input_texts": {
+        "old": "첫 눈 에 널 알 아 보 게 됐 어 서 롤 불 러 왔 던 것 처 럼 내 혈 관 속 dna 가 말 해 줘 내 가 찾 아 헤 매 던 너 라 는 걸",
+        "new": "첫 눈 에 널 알 아 보 게 됐 어 서 롤 불 러 왔 던 것 처 럼 내 혈 관 속 d n a 가 말 해 줘 내 가 찾 아 헤 매 던 너 라 는 걸"
+      },
+      "runs": {
+        "old": {
+          "raw_unit_count": 39,
+          "raw_valid_units": 33,
+          "raw_zero_length_units": 5,
+          "raw_valid_normalized_characters": 35,
+          "expected_normalized_characters": 41,
+          "timing_accuracy": "NOT_VERIFIED",
+          "strict_mapping": "PASS",
+          "valid_source_words": 12,
+          "accepted_observed_units": 29,
+          "unknown_source_words": 5,
+          "exact_source_candidate_windows": 27,
+          "mapped_words": [
+            {
+              "global_word_index": 0,
+              "source": "첫눈에",
+              "line": 1,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 29.584999999999997,
+              "end_s": 30.384999999999998,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "첫",
+                  "start_s": 29.584999999999997,
+                  "end_s": 29.985
+                },
+                {
+                  "text": "눈",
+                  "start_s": 29.985,
+                  "end_s": 30.305
+                },
+                {
+                  "text": "에",
+                  "start_s": 30.305,
+                  "end_s": 30.384999999999998
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "첫",
+                  "start_s": 29.584999999999997,
+                  "end_s": 29.985,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "눈",
+                  "start_s": 29.985,
+                  "end_s": 30.305,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "에",
+                  "start_s": 30.305,
+                  "end_s": 30.384999999999998,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 1,
+              "source": "널",
+              "line": 1,
+              "column": 5,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 30.465,
+              "end_s": 30.705,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "널",
+                  "start_s": 30.465,
+                  "end_s": 30.705
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "널",
+                  "start_s": 30.465,
+                  "end_s": 30.705,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 2,
+              "source": "알아보게",
+              "line": 1,
+              "column": 7,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 30.705,
+              "end_s": 31.584999999999997,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "알",
+                  "start_s": 30.705,
+                  "end_s": 30.945
+                },
+                {
+                  "text": "아",
+                  "start_s": 31.025,
+                  "end_s": 31.104999999999997
+                },
+                {
+                  "text": "보",
+                  "start_s": 31.185,
+                  "end_s": 31.345
+                },
+                {
+                  "text": "게",
+                  "start_s": 31.345,
+                  "end_s": 31.584999999999997
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "알",
+                  "start_s": 30.705,
+                  "end_s": 30.945,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "아",
+                  "start_s": 31.025,
+                  "end_s": 31.104999999999997,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "보",
+                  "start_s": 31.185,
+                  "end_s": 31.345,
+                  "p": null
+                },
+                {
+                  "part": 3,
+                  "source_fragment": "게",
+                  "start_s": 31.345,
+                  "end_s": 31.584999999999997,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 3,
+              "source": "됐어",
+              "line": 1,
+              "column": 12,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 31.584999999999997,
+              "end_s": 32.144999999999996,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "됐",
+                  "start_s": 31.584999999999997,
+                  "end_s": 32.065
+                },
+                {
+                  "text": "어",
+                  "start_s": 32.065,
+                  "end_s": 32.144999999999996
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "됐",
+                  "start_s": 31.584999999999997,
+                  "end_s": 32.065,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "어",
+                  "start_s": 32.065,
+                  "end_s": 32.144999999999996,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 4,
+              "source": "서롤",
+              "line": 2,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 5,
+              "source": "불러왔던",
+              "line": 2,
+              "column": 4,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 33.985,
+              "end_s": 34.864999999999995,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "불",
+                  "start_s": 33.985,
+                  "end_s": 34.144999999999996
+                },
+                {
+                  "text": "러",
+                  "start_s": 34.144999999999996,
+                  "end_s": 34.305
+                },
+                {
+                  "text": "왔",
+                  "start_s": 34.305,
+                  "end_s": 34.625
+                },
+                {
+                  "text": "던",
+                  "start_s": 34.625,
+                  "end_s": 34.864999999999995
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "불",
+                  "start_s": 33.985,
+                  "end_s": 34.144999999999996,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "러",
+                  "start_s": 34.144999999999996,
+                  "end_s": 34.305,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "왔",
+                  "start_s": 34.305,
+                  "end_s": 34.625,
+                  "p": null
+                },
+                {
+                  "part": 3,
+                  "source_fragment": "던",
+                  "start_s": 34.625,
+                  "end_s": 34.864999999999995,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 6,
+              "source": "것처럼",
+              "line": 2,
+              "column": 9,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 34.864999999999995,
+              "end_s": 35.265,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "것",
+                  "start_s": 34.864999999999995,
+                  "end_s": 35.105
+                },
+                {
+                  "text": "처",
+                  "start_s": 35.105,
+                  "end_s": 35.185
+                },
+                {
+                  "text": "럼",
+                  "start_s": 35.185,
+                  "end_s": 35.265
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "것",
+                  "start_s": 34.864999999999995,
+                  "end_s": 35.105,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "처",
+                  "start_s": 35.105,
+                  "end_s": 35.185,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "럼",
+                  "start_s": 35.185,
+                  "end_s": 35.265,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 7,
+              "source": "내",
+              "line": 3,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 36.945,
+              "end_s": 37.105,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "내",
+                  "start_s": 36.945,
+                  "end_s": 37.105
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "내",
+                  "start_s": 36.945,
+                  "end_s": 37.105,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 8,
+              "source": "혈관",
+              "line": 3,
+              "column": 3,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 9,
+              "source": "속",
+              "line": 3,
+              "column": 6,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 37.504999999999995,
+              "end_s": 37.825,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "속",
+                  "start_s": 37.504999999999995,
+                  "end_s": 37.825
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "속",
+                  "start_s": 37.504999999999995,
+                  "end_s": 37.825,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 10,
+              "source": "DNA가",
+              "line": 3,
+              "column": 8,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 37.825,
+              "end_s": 38.785,
+              "p": null,
+              "candidate_basis": "HANGUL_MIXED_SCRIPT_INITIALISM",
+              "observed_units": [
+                {
+                  "text": "dna",
+                  "start_s": 37.825,
+                  "end_s": 38.305
+                },
+                {
+                  "text": "가",
+                  "start_s": 38.545,
+                  "end_s": 38.785
+                }
+              ],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 11,
+              "source": "말해줘",
+              "line": 3,
+              "column": 13,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 38.785,
+              "end_s": 39.504999999999995,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "말",
+                  "start_s": 38.785,
+                  "end_s": 39.025
+                },
+                {
+                  "text": "해",
+                  "start_s": 39.025,
+                  "end_s": 39.265
+                },
+                {
+                  "text": "줘",
+                  "start_s": 39.265,
+                  "end_s": 39.504999999999995
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "말",
+                  "start_s": 38.785,
+                  "end_s": 39.025,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "해",
+                  "start_s": 39.025,
+                  "end_s": 39.265,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "줘",
+                  "start_s": 39.265,
+                  "end_s": 39.504999999999995,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 12,
+              "source": "내가",
+              "line": 4,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 40.625,
+              "end_s": 40.785,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "내",
+                  "start_s": 40.625,
+                  "end_s": 40.705
+                },
+                {
+                  "text": "가",
+                  "start_s": 40.705,
+                  "end_s": 40.785
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "내",
+                  "start_s": 40.625,
+                  "end_s": 40.705,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "가",
+                  "start_s": 40.705,
+                  "end_s": 40.785,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 13,
+              "source": "찾아",
+              "line": 4,
+              "column": 4,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 14,
+              "source": "헤매던",
+              "line": 4,
+              "column": 7,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 41.345,
+              "end_s": 42.065,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "헤",
+                  "start_s": 41.345,
+                  "end_s": 41.425
+                },
+                {
+                  "text": "매",
+                  "start_s": 41.504999999999995,
+                  "end_s": 41.665
+                },
+                {
+                  "text": "던",
+                  "start_s": 41.665,
+                  "end_s": 42.065
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "헤",
+                  "start_s": 41.345,
+                  "end_s": 41.425,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "매",
+                  "start_s": 41.504999999999995,
+                  "end_s": 41.665,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "던",
+                  "start_s": 41.665,
+                  "end_s": 42.065,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 15,
+              "source": "너라는",
+              "line": 4,
+              "column": 11,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 16,
+              "source": "걸",
+              "line": 4,
+              "column": 15,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            }
+          ],
+          "inference_seconds": 17.077254300005734,
+          "raw_items": [
+            {
+              "text": "첫",
+              "start_time": 0.56,
+              "end_time": 0.96
+            },
+            {
+              "text": "눈",
+              "start_time": 0.96,
+              "end_time": 1.28
+            },
+            {
+              "text": "에",
+              "start_time": 1.28,
+              "end_time": 1.36
+            },
+            {
+              "text": "널",
+              "start_time": 1.44,
+              "end_time": 1.68
+            },
+            {
+              "text": "알",
+              "start_time": 1.68,
+              "end_time": 1.92
+            },
+            {
+              "text": "아",
+              "start_time": 2.0,
+              "end_time": 2.08
+            },
+            {
+              "text": "보",
+              "start_time": 2.16,
+              "end_time": 2.32
+            },
+            {
+              "text": "게",
+              "start_time": 2.32,
+              "end_time": 2.56
+            },
+            {
+              "text": "됐",
+              "start_time": 2.56,
+              "end_time": 3.04
+            },
+            {
+              "text": "어",
+              "start_time": 3.04,
+              "end_time": 3.12
+            },
+            {
+              "text": "서",
+              "start_time": 3.12,
+              "end_time": 3.12
+            },
+            {
+              "text": "롤",
+              "start_time": 3.84,
+              "end_time": 4.88
+            },
+            {
+              "text": "불",
+              "start_time": 4.96,
+              "end_time": 5.12
+            },
+            {
+              "text": "러",
+              "start_time": 5.12,
+              "end_time": 5.28
+            },
+            {
+              "text": "왔",
+              "start_time": 5.28,
+              "end_time": 5.6
+            },
+            {
+              "text": "던",
+              "start_time": 5.6,
+              "end_time": 5.84
+            },
+            {
+              "text": "것",
+              "start_time": 5.84,
+              "end_time": 6.08
+            },
+            {
+              "text": "처",
+              "start_time": 6.08,
+              "end_time": 6.16
+            },
+            {
+              "text": "럼",
+              "start_time": 6.16,
+              "end_time": 6.24
+            },
+            {
+              "text": "내",
+              "start_time": 7.92,
+              "end_time": 8.08
+            },
+            {
+              "text": "혈",
+              "start_time": 8.08,
+              "end_time": 8.32
+            },
+            {
+              "text": "관",
+              "start_time": 8.32,
+              "end_time": 8.32
+            },
+            {
+              "text": "속",
+              "start_time": 8.48,
+              "end_time": 8.8
+            },
+            {
+              "text": "dna",
+              "start_time": 8.8,
+              "end_time": 9.28
+            },
+            {
+              "text": "가",
+              "start_time": 9.52,
+              "end_time": 9.76
+            },
+            {
+              "text": "말",
+              "start_time": 9.76,
+              "end_time": 10.0
+            },
+            {
+              "text": "해",
+              "start_time": 10.0,
+              "end_time": 10.24
+            },
+            {
+              "text": "줘",
+              "start_time": 10.24,
+              "end_time": 10.48
+            },
+            {
+              "text": "내",
+              "start_time": 11.6,
+              "end_time": 11.68
+            },
+            {
+              "text": "가",
+              "start_time": 11.68,
+              "end_time": 11.76
+            },
+            {
+              "text": "찾",
+              "start_time": 11.76,
+              "end_time": 12.16
+            },
+            {
+              "text": "아",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "헤",
+              "start_time": 12.32,
+              "end_time": 12.4
+            },
+            {
+              "text": "매",
+              "start_time": 12.48,
+              "end_time": 12.64
+            },
+            {
+              "text": "던",
+              "start_time": 12.64,
+              "end_time": 13.04
+            },
+            {
+              "text": "너",
+              "start_time": 13.04,
+              "end_time": 13.12
+            },
+            {
+              "text": "라",
+              "start_time": 13.12,
+              "end_time": 13.12
+            },
+            {
+              "text": "는",
+              "start_time": 13.12,
+              "end_time": 13.12
+            },
+            {
+              "text": "걸",
+              "start_time": 13.12,
+              "end_time": 13.2
+            }
+          ]
+        },
+        "new": {
+          "raw_unit_count": 41,
+          "raw_valid_units": 34,
+          "raw_zero_length_units": 6,
+          "raw_valid_normalized_characters": 34,
+          "expected_normalized_characters": 41,
+          "timing_accuracy": "NOT_VERIFIED",
+          "strict_mapping": "PASS",
+          "valid_source_words": 11,
+          "accepted_observed_units": 27,
+          "unknown_source_words": 6,
+          "exact_source_candidate_windows": 27,
+          "mapped_words": [
+            {
+              "global_word_index": 0,
+              "source": "첫눈에",
+              "line": 1,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 29.584999999999997,
+              "end_s": 30.384999999999998,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "첫",
+                  "start_s": 29.584999999999997,
+                  "end_s": 29.985
+                },
+                {
+                  "text": "눈",
+                  "start_s": 29.985,
+                  "end_s": 30.305
+                },
+                {
+                  "text": "에",
+                  "start_s": 30.305,
+                  "end_s": 30.384999999999998
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "첫",
+                  "start_s": 29.584999999999997,
+                  "end_s": 29.985,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "눈",
+                  "start_s": 29.985,
+                  "end_s": 30.305,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "에",
+                  "start_s": 30.305,
+                  "end_s": 30.384999999999998,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 1,
+              "source": "널",
+              "line": 1,
+              "column": 5,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 30.465,
+              "end_s": 30.705,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "널",
+                  "start_s": 30.465,
+                  "end_s": 30.705
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "널",
+                  "start_s": 30.465,
+                  "end_s": 30.705,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 2,
+              "source": "알아보게",
+              "line": 1,
+              "column": 7,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 30.705,
+              "end_s": 31.584999999999997,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "알",
+                  "start_s": 30.705,
+                  "end_s": 30.945
+                },
+                {
+                  "text": "아",
+                  "start_s": 31.025,
+                  "end_s": 31.104999999999997
+                },
+                {
+                  "text": "보",
+                  "start_s": 31.185,
+                  "end_s": 31.345
+                },
+                {
+                  "text": "게",
+                  "start_s": 31.345,
+                  "end_s": 31.584999999999997
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "알",
+                  "start_s": 30.705,
+                  "end_s": 30.945,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "아",
+                  "start_s": 31.025,
+                  "end_s": 31.104999999999997,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "보",
+                  "start_s": 31.185,
+                  "end_s": 31.345,
+                  "p": null
+                },
+                {
+                  "part": 3,
+                  "source_fragment": "게",
+                  "start_s": 31.345,
+                  "end_s": 31.584999999999997,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 3,
+              "source": "됐어",
+              "line": 1,
+              "column": 12,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 31.584999999999997,
+              "end_s": 32.144999999999996,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "됐",
+                  "start_s": 31.584999999999997,
+                  "end_s": 32.065
+                },
+                {
+                  "text": "어",
+                  "start_s": 32.065,
+                  "end_s": 32.144999999999996
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "됐",
+                  "start_s": 31.584999999999997,
+                  "end_s": 32.065,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "어",
+                  "start_s": 32.065,
+                  "end_s": 32.144999999999996,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 4,
+              "source": "서롤",
+              "line": 2,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 5,
+              "source": "불러왔던",
+              "line": 2,
+              "column": 4,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 33.985,
+              "end_s": 34.864999999999995,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "불",
+                  "start_s": 33.985,
+                  "end_s": 34.144999999999996
+                },
+                {
+                  "text": "러",
+                  "start_s": 34.144999999999996,
+                  "end_s": 34.305
+                },
+                {
+                  "text": "왔",
+                  "start_s": 34.305,
+                  "end_s": 34.625
+                },
+                {
+                  "text": "던",
+                  "start_s": 34.625,
+                  "end_s": 34.864999999999995
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "불",
+                  "start_s": 33.985,
+                  "end_s": 34.144999999999996,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "러",
+                  "start_s": 34.144999999999996,
+                  "end_s": 34.305,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "왔",
+                  "start_s": 34.305,
+                  "end_s": 34.625,
+                  "p": null
+                },
+                {
+                  "part": 3,
+                  "source_fragment": "던",
+                  "start_s": 34.625,
+                  "end_s": 34.864999999999995,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 6,
+              "source": "것처럼",
+              "line": 2,
+              "column": 9,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 34.864999999999995,
+              "end_s": 35.265,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "것",
+                  "start_s": 34.864999999999995,
+                  "end_s": 35.105
+                },
+                {
+                  "text": "처",
+                  "start_s": 35.105,
+                  "end_s": 35.185
+                },
+                {
+                  "text": "럼",
+                  "start_s": 35.185,
+                  "end_s": 35.265
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "것",
+                  "start_s": 34.864999999999995,
+                  "end_s": 35.105,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "처",
+                  "start_s": 35.105,
+                  "end_s": 35.185,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "럼",
+                  "start_s": 35.185,
+                  "end_s": 35.265,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 7,
+              "source": "내",
+              "line": 3,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 36.945,
+              "end_s": 37.105,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "내",
+                  "start_s": 36.945,
+                  "end_s": 37.105
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "내",
+                  "start_s": 36.945,
+                  "end_s": 37.105,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 8,
+              "source": "혈관",
+              "line": 3,
+              "column": 3,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 9,
+              "source": "속",
+              "line": 3,
+              "column": 6,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 37.504999999999995,
+              "end_s": 37.825,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "속",
+                  "start_s": 37.504999999999995,
+                  "end_s": 37.825
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "속",
+                  "start_s": 37.504999999999995,
+                  "end_s": 37.825,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 10,
+              "source": "DNA가",
+              "line": 3,
+              "column": 8,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_MIXED_SCRIPT_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 11,
+              "source": "말해줘",
+              "line": 3,
+              "column": 13,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 38.785,
+              "end_s": 39.504999999999995,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "말",
+                  "start_s": 38.785,
+                  "end_s": 39.025
+                },
+                {
+                  "text": "해",
+                  "start_s": 39.025,
+                  "end_s": 39.265
+                },
+                {
+                  "text": "줘",
+                  "start_s": 39.265,
+                  "end_s": 39.504999999999995
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "말",
+                  "start_s": 38.785,
+                  "end_s": 39.025,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "해",
+                  "start_s": 39.025,
+                  "end_s": 39.265,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "줘",
+                  "start_s": 39.265,
+                  "end_s": 39.504999999999995,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 12,
+              "source": "내가",
+              "line": 4,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 40.625,
+              "end_s": 40.785,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "내",
+                  "start_s": 40.625,
+                  "end_s": 40.705
+                },
+                {
+                  "text": "가",
+                  "start_s": 40.705,
+                  "end_s": 40.785
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "내",
+                  "start_s": 40.625,
+                  "end_s": 40.705,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "가",
+                  "start_s": 40.705,
+                  "end_s": 40.785,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 13,
+              "source": "찾아",
+              "line": 4,
+              "column": 4,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 14,
+              "source": "헤매던",
+              "line": 4,
+              "column": 7,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 41.345,
+              "end_s": 42.065,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "헤",
+                  "start_s": 41.345,
+                  "end_s": 41.425
+                },
+                {
+                  "text": "매",
+                  "start_s": 41.504999999999995,
+                  "end_s": 41.665
+                },
+                {
+                  "text": "던",
+                  "start_s": 41.665,
+                  "end_s": 42.065
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "헤",
+                  "start_s": 41.345,
+                  "end_s": 41.425,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "매",
+                  "start_s": 41.504999999999995,
+                  "end_s": 41.665,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "던",
+                  "start_s": 41.665,
+                  "end_s": 42.065,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 15,
+              "source": "너라는",
+              "line": 4,
+              "column": 11,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 16,
+              "source": "걸",
+              "line": 4,
+              "column": 15,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            }
+          ],
+          "inference_seconds": 0.13650929999857908,
+          "raw_items": [
+            {
+              "text": "첫",
+              "start_time": 0.56,
+              "end_time": 0.96
+            },
+            {
+              "text": "눈",
+              "start_time": 0.96,
+              "end_time": 1.28
+            },
+            {
+              "text": "에",
+              "start_time": 1.28,
+              "end_time": 1.36
+            },
+            {
+              "text": "널",
+              "start_time": 1.44,
+              "end_time": 1.68
+            },
+            {
+              "text": "알",
+              "start_time": 1.68,
+              "end_time": 1.92
+            },
+            {
+              "text": "아",
+              "start_time": 2.0,
+              "end_time": 2.08
+            },
+            {
+              "text": "보",
+              "start_time": 2.16,
+              "end_time": 2.32
+            },
+            {
+              "text": "게",
+              "start_time": 2.32,
+              "end_time": 2.56
+            },
+            {
+              "text": "됐",
+              "start_time": 2.56,
+              "end_time": 3.04
+            },
+            {
+              "text": "어",
+              "start_time": 3.04,
+              "end_time": 3.12
+            },
+            {
+              "text": "서",
+              "start_time": 3.12,
+              "end_time": 3.12
+            },
+            {
+              "text": "롤",
+              "start_time": 3.84,
+              "end_time": 4.88
+            },
+            {
+              "text": "불",
+              "start_time": 4.96,
+              "end_time": 5.12
+            },
+            {
+              "text": "러",
+              "start_time": 5.12,
+              "end_time": 5.28
+            },
+            {
+              "text": "왔",
+              "start_time": 5.28,
+              "end_time": 5.6
+            },
+            {
+              "text": "던",
+              "start_time": 5.6,
+              "end_time": 5.84
+            },
+            {
+              "text": "것",
+              "start_time": 5.84,
+              "end_time": 6.08
+            },
+            {
+              "text": "처",
+              "start_time": 6.08,
+              "end_time": 6.16
+            },
+            {
+              "text": "럼",
+              "start_time": 6.16,
+              "end_time": 6.24
+            },
+            {
+              "text": "내",
+              "start_time": 7.92,
+              "end_time": 8.08
+            },
+            {
+              "text": "혈",
+              "start_time": 8.08,
+              "end_time": 8.32
+            },
+            {
+              "text": "관",
+              "start_time": 8.32,
+              "end_time": 8.32
+            },
+            {
+              "text": "속",
+              "start_time": 8.48,
+              "end_time": 8.8
+            },
+            {
+              "text": "d",
+              "start_time": 8.8,
+              "end_time": 8.96
+            },
+            {
+              "text": "n",
+              "start_time": 8.96,
+              "end_time": 9.52
+            },
+            {
+              "text": "a",
+              "start_time": 9.52,
+              "end_time": 9.52
+            },
+            {
+              "text": "가",
+              "start_time": 9.52,
+              "end_time": 9.76
+            },
+            {
+              "text": "말",
+              "start_time": 9.76,
+              "end_time": 10.0
+            },
+            {
+              "text": "해",
+              "start_time": 10.0,
+              "end_time": 10.24
+            },
+            {
+              "text": "줘",
+              "start_time": 10.24,
+              "end_time": 10.48
+            },
+            {
+              "text": "내",
+              "start_time": 11.6,
+              "end_time": 11.68
+            },
+            {
+              "text": "가",
+              "start_time": 11.68,
+              "end_time": 11.76
+            },
+            {
+              "text": "찾",
+              "start_time": 11.76,
+              "end_time": 12.16
+            },
+            {
+              "text": "아",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "헤",
+              "start_time": 12.32,
+              "end_time": 12.4
+            },
+            {
+              "text": "매",
+              "start_time": 12.48,
+              "end_time": 12.64
+            },
+            {
+              "text": "던",
+              "start_time": 12.64,
+              "end_time": 13.04
+            },
+            {
+              "text": "너",
+              "start_time": 13.04,
+              "end_time": 13.12
+            },
+            {
+              "text": "라",
+              "start_time": 13.12,
+              "end_time": 13.12
+            },
+            {
+              "text": "는",
+              "start_time": 13.12,
+              "end_time": 13.12
+            },
+            {
+              "text": "걸",
+              "start_time": 13.12,
+              "end_time": 13.2
+            }
+          ]
+        }
+      },
+      "old_vs_new_word_changes": [
+        {
+          "global_word_index": 0,
+          "source": "첫눈에",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 29.584999999999997,
+          "new_start_s": 29.584999999999997,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 3,
+          "new_exact_candidate_windows": 3
+        },
+        {
+          "global_word_index": 1,
+          "source": "널",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 30.465,
+          "new_start_s": 30.465,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 1,
+          "new_exact_candidate_windows": 1
+        },
+        {
+          "global_word_index": 2,
+          "source": "알아보게",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 30.705,
+          "new_start_s": 30.705,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 4,
+          "new_exact_candidate_windows": 4
+        },
+        {
+          "global_word_index": 3,
+          "source": "됐어",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 31.584999999999997,
+          "new_start_s": 31.584999999999997,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 2,
+          "new_exact_candidate_windows": 2
+        },
+        {
+          "global_word_index": 4,
+          "source": "서롤",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 5,
+          "source": "불러왔던",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 33.985,
+          "new_start_s": 33.985,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 4,
+          "new_exact_candidate_windows": 4
+        },
+        {
+          "global_word_index": 6,
+          "source": "것처럼",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 34.864999999999995,
+          "new_start_s": 34.864999999999995,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 3,
+          "new_exact_candidate_windows": 3
+        },
+        {
+          "global_word_index": 7,
+          "source": "내",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 36.945,
+          "new_start_s": 36.945,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 1,
+          "new_exact_candidate_windows": 1
+        },
+        {
+          "global_word_index": 8,
+          "source": "혈관",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 9,
+          "source": "속",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 37.504999999999995,
+          "new_start_s": 37.504999999999995,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 1,
+          "new_exact_candidate_windows": 1
+        },
+        {
+          "global_word_index": 10,
+          "source": "DNA가",
+          "old_status": "AUTO",
+          "new_status": "UNKNOWN",
+          "old_start_s": 37.825,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 11,
+          "source": "말해줘",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 38.785,
+          "new_start_s": 38.785,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 3,
+          "new_exact_candidate_windows": 3
+        },
+        {
+          "global_word_index": 12,
+          "source": "내가",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 40.625,
+          "new_start_s": 40.625,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 2,
+          "new_exact_candidate_windows": 2
+        },
+        {
+          "global_word_index": 13,
+          "source": "찾아",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 14,
+          "source": "헤매던",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 41.345,
+          "new_start_s": 41.345,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 3,
+          "new_exact_candidate_windows": 3
+        },
+        {
+          "global_word_index": 15,
+          "source": "너라는",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 16,
+          "source": "걸",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        }
+      ]
+    },
+    {
+      "name": "first_dna_drop",
+      "requested_start_s": 87.75,
+      "requested_end_s": 103.65,
+      "source_start_sample": 1404000,
+      "source_stop_sample": 1658400,
+      "actual_offset_s": 87.75,
+      "actual_duration_s": 15.9,
+      "source_word_count": 11,
+      "source_global_word_indices": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ],
+      "source_words": [
+        "DNA",
+        "이",
+        "모든",
+        "건",
+        "우연이",
+        "아니니까",
+        "DNA",
+        "운명을",
+        "찾아낸",
+        "둘이니까",
+        "DNA"
+      ],
+      "input_texts": {
+        "old": "dna 이 모 든 건 우 연 이 아 니 니 까 dna 운 명 을 찾 아 낸 둘 이 니 까 dna",
+        "new": "d n a 이 모 든 건 우 연 이 아 니 니 까 d n a 운 명 을 찾 아 낸 둘 이 니 까 d n a"
+      },
+      "runs": {
+        "old": {
+          "raw_unit_count": 24,
+          "raw_valid_units": 14,
+          "raw_zero_length_units": 10,
+          "raw_valid_normalized_characters": 18,
+          "expected_normalized_characters": 30,
+          "timing_accuracy": "NOT_VERIFIED",
+          "strict_mapping": "PASS",
+          "valid_source_words": 5,
+          "accepted_observed_units": 6,
+          "unknown_source_words": 6,
+          "exact_source_candidate_windows": 4,
+          "mapped_words": [
+            {
+              "global_word_index": 92,
+              "source": "DNA",
+              "line": 22,
+              "column": 2,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 93,
+              "source": "이",
+              "line": 23,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 91.83,
+              "end_s": 91.99,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "이",
+                  "start_s": 91.83,
+                  "end_s": 91.99
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "이",
+                  "start_s": 91.83,
+                  "end_s": 91.99,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 94,
+              "source": "모든",
+              "line": 23,
+              "column": 3,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 91.99,
+              "end_s": 92.31,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "모",
+                  "start_s": 91.99,
+                  "end_s": 92.07
+                },
+                {
+                  "text": "든",
+                  "start_s": 92.07,
+                  "end_s": 92.31
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "모",
+                  "start_s": 91.99,
+                  "end_s": 92.07,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "든",
+                  "start_s": 92.07,
+                  "end_s": 92.31,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 95,
+              "source": "건",
+              "line": 23,
+              "column": 6,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 92.31,
+              "end_s": 92.55,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "건",
+                  "start_s": 92.31,
+                  "end_s": 92.55
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "건",
+                  "start_s": 92.31,
+                  "end_s": 92.55,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 96,
+              "source": "우연이",
+              "line": 23,
+              "column": 8,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 97,
+              "source": "아니니까",
+              "line": 23,
+              "column": 12,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 98,
+              "source": "DNA",
+              "line": 24,
+              "column": 2,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 99.27,
+              "end_s": 99.91,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [
+                {
+                  "text": "dna",
+                  "start_s": 99.27,
+                  "end_s": 99.91
+                }
+              ],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 99,
+              "source": "운명을",
+              "line": 25,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 100,
+              "source": "찾아낸",
+              "line": 25,
+              "column": 5,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 101,
+              "source": "둘이니까",
+              "line": 25,
+              "column": 9,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 102,
+              "source": "DNA",
+              "line": 25,
+              "column": 14,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 103.03,
+              "end_s": 103.43,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [
+                {
+                  "text": "dna",
+                  "start_s": 103.03,
+                  "end_s": 103.43
+                }
+              ],
+              "exact_candidate_windows": []
+            }
+          ],
+          "inference_seconds": 0.14389659999869764,
+          "raw_items": [
+            {
+              "text": "dna",
+              "start_time": 0.0,
+              "end_time": 0.0
+            },
+            {
+              "text": "이",
+              "start_time": 4.08,
+              "end_time": 4.24
+            },
+            {
+              "text": "모",
+              "start_time": 4.24,
+              "end_time": 4.32
+            },
+            {
+              "text": "든",
+              "start_time": 4.32,
+              "end_time": 4.56
+            },
+            {
+              "text": "건",
+              "start_time": 4.56,
+              "end_time": 4.8
+            },
+            {
+              "text": "우",
+              "start_time": 4.8,
+              "end_time": 5.12
+            },
+            {
+              "text": "연",
+              "start_time": 5.2,
+              "end_time": 5.2
+            },
+            {
+              "text": "이",
+              "start_time": 5.76,
+              "end_time": 5.76
+            },
+            {
+              "text": "아",
+              "start_time": 5.76,
+              "end_time": 6.16
+            },
+            {
+              "text": "니",
+              "start_time": 6.16,
+              "end_time": 6.64
+            },
+            {
+              "text": "니",
+              "start_time": 6.64,
+              "end_time": 6.64
+            },
+            {
+              "text": "까",
+              "start_time": 6.72,
+              "end_time": 8.64
+            },
+            {
+              "text": "dna",
+              "start_time": 11.52,
+              "end_time": 12.16
+            },
+            {
+              "text": "운",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "명",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "을",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "찾",
+              "start_time": 12.16,
+              "end_time": 12.32
+            },
+            {
+              "text": "아",
+              "start_time": 12.32,
+              "end_time": 12.32
+            },
+            {
+              "text": "낸",
+              "start_time": 12.32,
+              "end_time": 12.32
+            },
+            {
+              "text": "둘",
+              "start_time": 13.28,
+              "end_time": 13.28
+            },
+            {
+              "text": "이",
+              "start_time": 13.52,
+              "end_time": 14.0
+            },
+            {
+              "text": "니",
+              "start_time": 14.0,
+              "end_time": 14.08
+            },
+            {
+              "text": "까",
+              "start_time": 14.08,
+              "end_time": 14.16
+            },
+            {
+              "text": "dna",
+              "start_time": 15.28,
+              "end_time": 15.68
+            }
+          ]
+        },
+        "new": {
+          "raw_unit_count": 30,
+          "raw_valid_units": 14,
+          "raw_zero_length_units": 15,
+          "raw_valid_normalized_characters": 14,
+          "expected_normalized_characters": 30,
+          "timing_accuracy": "NOT_VERIFIED",
+          "strict_mapping": "PASS",
+          "valid_source_words": 3,
+          "accepted_observed_units": 4,
+          "unknown_source_words": 8,
+          "exact_source_candidate_windows": 4,
+          "mapped_words": [
+            {
+              "global_word_index": 92,
+              "source": "DNA",
+              "line": 22,
+              "column": 2,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 93,
+              "source": "이",
+              "line": 23,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 91.83,
+              "end_s": 91.99,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "이",
+                  "start_s": 91.83,
+                  "end_s": 91.99
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "이",
+                  "start_s": 91.83,
+                  "end_s": 91.99,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 94,
+              "source": "모든",
+              "line": 23,
+              "column": 3,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 91.99,
+              "end_s": 92.31,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "모",
+                  "start_s": 91.99,
+                  "end_s": 92.07
+                },
+                {
+                  "text": "든",
+                  "start_s": 92.07,
+                  "end_s": 92.31
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "모",
+                  "start_s": 91.99,
+                  "end_s": 92.07,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "든",
+                  "start_s": 92.07,
+                  "end_s": 92.31,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 95,
+              "source": "건",
+              "line": 23,
+              "column": 6,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 92.31,
+              "end_s": 92.55,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "건",
+                  "start_s": 92.31,
+                  "end_s": 92.55
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "건",
+                  "start_s": 92.31,
+                  "end_s": 92.55,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 96,
+              "source": "우연이",
+              "line": 23,
+              "column": 8,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 97,
+              "source": "아니니까",
+              "line": 23,
+              "column": 12,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 98,
+              "source": "DNA",
+              "line": 24,
+              "column": 2,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 99,
+              "source": "운명을",
+              "line": 25,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 100,
+              "source": "찾아낸",
+              "line": 25,
+              "column": 5,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 101,
+              "source": "둘이니까",
+              "line": 25,
+              "column": 9,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 102,
+              "source": "DNA",
+              "line": 25,
+              "column": 14,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            }
+          ],
+          "inference_seconds": 0.1477307999957702,
+          "raw_items": [
+            {
+              "text": "d",
+              "start_time": 0.0,
+              "end_time": 0.0
+            },
+            {
+              "text": "n",
+              "start_time": 0.0,
+              "end_time": 0.0
+            },
+            {
+              "text": "a",
+              "start_time": 0.96,
+              "end_time": 0.96
+            },
+            {
+              "text": "이",
+              "start_time": 4.08,
+              "end_time": 4.24
+            },
+            {
+              "text": "모",
+              "start_time": 4.24,
+              "end_time": 4.32
+            },
+            {
+              "text": "든",
+              "start_time": 4.32,
+              "end_time": 4.56
+            },
+            {
+              "text": "건",
+              "start_time": 4.56,
+              "end_time": 4.8
+            },
+            {
+              "text": "우",
+              "start_time": 4.8,
+              "end_time": 5.12
+            },
+            {
+              "text": "연",
+              "start_time": 5.2,
+              "end_time": 5.2
+            },
+            {
+              "text": "이",
+              "start_time": 5.76,
+              "end_time": 5.76
+            },
+            {
+              "text": "아",
+              "start_time": 5.76,
+              "end_time": 6.16
+            },
+            {
+              "text": "니",
+              "start_time": 6.16,
+              "end_time": 6.64
+            },
+            {
+              "text": "니",
+              "start_time": 6.64,
+              "end_time": 6.64
+            },
+            {
+              "text": "까",
+              "start_time": 6.72,
+              "end_time": 8.64
+            },
+            {
+              "text": "d",
+              "start_time": 11.52,
+              "end_time": 12.16
+            },
+            {
+              "text": "n",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "a",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "운",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "명",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "을",
+              "start_time": 12.16,
+              "end_time": 12.16
+            },
+            {
+              "text": "찾",
+              "start_time": 12.16,
+              "end_time": 12.32
+            },
+            {
+              "text": "아",
+              "start_time": 12.32,
+              "end_time": 12.32
+            },
+            {
+              "text": "낸",
+              "start_time": 12.32,
+              "end_time": 12.32
+            },
+            {
+              "text": "둘",
+              "start_time": 13.28,
+              "end_time": 13.28
+            },
+            {
+              "text": "이",
+              "start_time": 13.48,
+              "end_time": 13.68
+            },
+            {
+              "text": "니",
+              "start_time": 13.88,
+              "end_time": 14.08
+            },
+            {
+              "text": "까",
+              "start_time": 14.08,
+              "end_time": 14.16
+            },
+            {
+              "text": "d",
+              "start_time": 15.2,
+              "end_time": 15.68
+            },
+            {
+              "text": "n",
+              "start_time": 15.68,
+              "end_time": 15.68
+            },
+            {
+              "text": "a",
+              "start_time": 15.68,
+              "end_time": 15.92
+            }
+          ]
+        }
+      },
+      "old_vs_new_word_changes": [
+        {
+          "global_word_index": 92,
+          "source": "DNA",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 93,
+          "source": "이",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 91.83,
+          "new_start_s": 91.83,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 1,
+          "new_exact_candidate_windows": 1
+        },
+        {
+          "global_word_index": 94,
+          "source": "모든",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 91.99,
+          "new_start_s": 91.99,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 2,
+          "new_exact_candidate_windows": 2
+        },
+        {
+          "global_word_index": 95,
+          "source": "건",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 92.31,
+          "new_start_s": 92.31,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 1,
+          "new_exact_candidate_windows": 1
+        },
+        {
+          "global_word_index": 96,
+          "source": "우연이",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 97,
+          "source": "아니니까",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 98,
+          "source": "DNA",
+          "old_status": "AUTO",
+          "new_status": "UNKNOWN",
+          "old_start_s": 99.27,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 99,
+          "source": "운명을",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 100,
+          "source": "찾아낸",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 101,
+          "source": "둘이니까",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 102,
+          "source": "DNA",
+          "old_status": "AUTO",
+          "new_status": "UNKNOWN",
+          "old_start_s": 103.03,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        }
+      ]
+    },
+    {
+      "name": "second_dna_drop",
+      "requested_start_s": 162.5,
+      "requested_end_s": 182.2,
+      "source_start_sample": 2600000,
+      "source_stop_sample": 2915200,
+      "actual_offset_s": 162.5,
+      "actual_duration_s": 19.7,
+      "source_word_count": 11,
+      "source_global_word_indices": [
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220
+      ],
+      "source_words": [
+        "DNA",
+        "이",
+        "모든",
+        "건",
+        "우연이",
+        "아니니까",
+        "DNA",
+        "운명을",
+        "찾아낸",
+        "둘이니까",
+        "DNA"
+      ],
+      "input_texts": {
+        "old": "dna 이 모 든 건 우 연 이 아 니 니 까 dna 운 명 을 찾 아 낸 둘 이 니 까 dna",
+        "new": "d n a 이 모 든 건 우 연 이 아 니 니 까 d n a 운 명 을 찾 아 낸 둘 이 니 까 d n a"
+      },
+      "runs": {
+        "old": {
+          "raw_unit_count": 24,
+          "raw_valid_units": 11,
+          "raw_zero_length_units": 13,
+          "raw_valid_normalized_characters": 15,
+          "expected_normalized_characters": 30,
+          "timing_accuracy": "NOT_VERIFIED",
+          "strict_mapping": "PASS",
+          "valid_source_words": 2,
+          "accepted_observed_units": 2,
+          "unknown_source_words": 9,
+          "exact_source_candidate_windows": 0,
+          "mapped_words": [
+            {
+              "global_word_index": 210,
+              "source": "DNA",
+              "line": 46,
+              "column": 2,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 162.5,
+              "end_s": 163.46,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [
+                {
+                  "text": "dna",
+                  "start_s": 162.5,
+                  "end_s": 163.46
+                }
+              ],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 211,
+              "source": "이",
+              "line": 47,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 212,
+              "source": "모든",
+              "line": 47,
+              "column": 3,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 213,
+              "source": "건",
+              "line": 47,
+              "column": 6,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 214,
+              "source": "우연이",
+              "line": 47,
+              "column": 8,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 215,
+              "source": "아니니까",
+              "line": 47,
+              "column": 12,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 216,
+              "source": "DNA",
+              "line": 48,
+              "column": 2,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 217,
+              "source": "운명을",
+              "line": 49,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 218,
+              "source": "찾아낸",
+              "line": 49,
+              "column": 5,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 219,
+              "source": "둘이니까",
+              "line": 49,
+              "column": 9,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 220,
+              "source": "DNA",
+              "line": 49,
+              "column": 14,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 178.66,
+              "end_s": 178.82,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [
+                {
+                  "text": "dna",
+                  "start_s": 178.66,
+                  "end_s": 178.82
+                }
+              ],
+              "exact_candidate_windows": []
+            }
+          ],
+          "inference_seconds": 0.1537263999998686,
+          "raw_items": [
+            {
+              "text": "dna",
+              "start_time": 0.0,
+              "end_time": 0.96
+            },
+            {
+              "text": "이",
+              "start_time": 5.04,
+              "end_time": 5.04
+            },
+            {
+              "text": "모",
+              "start_time": 5.28,
+              "end_time": 5.28
+            },
+            {
+              "text": "든",
+              "start_time": 5.28,
+              "end_time": 5.52
+            },
+            {
+              "text": "건",
+              "start_time": 5.76,
+              "end_time": 5.76
+            },
+            {
+              "text": "우",
+              "start_time": 5.76,
+              "end_time": 5.76
+            },
+            {
+              "text": "연",
+              "start_time": 5.76,
+              "end_time": 7.12
+            },
+            {
+              "text": "이",
+              "start_time": 7.12,
+              "end_time": 7.68
+            },
+            {
+              "text": "아",
+              "start_time": 7.68,
+              "end_time": 7.68
+            },
+            {
+              "text": "니",
+              "start_time": 7.68,
+              "end_time": 7.68
+            },
+            {
+              "text": "니",
+              "start_time": 7.68,
+              "end_time": 7.68
+            },
+            {
+              "text": "까",
+              "start_time": 7.68,
+              "end_time": 9.6
+            },
+            {
+              "text": "dna",
+              "start_time": 12.48,
+              "end_time": 12.48
+            },
+            {
+              "text": "운",
+              "start_time": 12.96,
+              "end_time": 12.96
+            },
+            {
+              "text": "명",
+              "start_time": 12.96,
+              "end_time": 12.96
+            },
+            {
+              "text": "을",
+              "start_time": 12.96,
+              "end_time": 13.12
+            },
+            {
+              "text": "찾",
+              "start_time": 13.12,
+              "end_time": 13.28
+            },
+            {
+              "text": "아",
+              "start_time": 13.28,
+              "end_time": 13.28
+            },
+            {
+              "text": "낸",
+              "start_time": 13.28,
+              "end_time": 13.28
+            },
+            {
+              "text": "둘",
+              "start_time": 14.08,
+              "end_time": 14.24
+            },
+            {
+              "text": "이",
+              "start_time": 14.48,
+              "end_time": 14.96
+            },
+            {
+              "text": "니",
+              "start_time": 14.96,
+              "end_time": 14.96
+            },
+            {
+              "text": "까",
+              "start_time": 15.04,
+              "end_time": 15.12
+            },
+            {
+              "text": "dna",
+              "start_time": 16.16,
+              "end_time": 16.32
+            }
+          ]
+        },
+        "new": {
+          "raw_unit_count": 30,
+          "raw_valid_units": 14,
+          "raw_zero_length_units": 16,
+          "raw_valid_normalized_characters": 14,
+          "expected_normalized_characters": 30,
+          "timing_accuracy": "NOT_VERIFIED",
+          "strict_mapping": "PASS",
+          "valid_source_words": 2,
+          "accepted_observed_units": 3,
+          "unknown_source_words": 9,
+          "exact_source_candidate_windows": 3,
+          "mapped_words": [
+            {
+              "global_word_index": 210,
+              "source": "DNA",
+              "line": 46,
+              "column": 2,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 211,
+              "source": "이",
+              "line": 47,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 167.54,
+              "end_s": 167.62,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "이",
+                  "start_s": 167.54,
+                  "end_s": 167.62
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "이",
+                  "start_s": 167.54,
+                  "end_s": 167.62,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 212,
+              "source": "모든",
+              "line": 47,
+              "column": 3,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 167.62,
+              "end_s": 168.02,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "모",
+                  "start_s": 167.62,
+                  "end_s": 167.78
+                },
+                {
+                  "text": "든",
+                  "start_s": 167.78,
+                  "end_s": 168.02
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "모",
+                  "start_s": 167.62,
+                  "end_s": 167.78,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "든",
+                  "start_s": 167.78,
+                  "end_s": 168.02,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 213,
+              "source": "건",
+              "line": 47,
+              "column": 6,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 214,
+              "source": "우연이",
+              "line": 47,
+              "column": 8,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 215,
+              "source": "아니니까",
+              "line": 47,
+              "column": 12,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 216,
+              "source": "DNA",
+              "line": 48,
+              "column": 2,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 217,
+              "source": "운명을",
+              "line": 49,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 218,
+              "source": "찾아낸",
+              "line": 49,
+              "column": 5,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 219,
+              "source": "둘이니까",
+              "line": 49,
+              "column": 9,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 220,
+              "source": "DNA",
+              "line": 49,
+              "column": 14,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            }
+          ],
+          "inference_seconds": 0.14347080000152346,
+          "raw_items": [
+            {
+              "text": "d",
+              "start_time": 0.0,
+              "end_time": 0.16
+            },
+            {
+              "text": "n",
+              "start_time": 0.16,
+              "end_time": 0.16
+            },
+            {
+              "text": "a",
+              "start_time": 0.32,
+              "end_time": 0.32
+            },
+            {
+              "text": "이",
+              "start_time": 5.04,
+              "end_time": 5.12
+            },
+            {
+              "text": "모",
+              "start_time": 5.12,
+              "end_time": 5.28
+            },
+            {
+              "text": "든",
+              "start_time": 5.28,
+              "end_time": 5.52
+            },
+            {
+              "text": "건",
+              "start_time": 5.76,
+              "end_time": 5.76
+            },
+            {
+              "text": "우",
+              "start_time": 5.76,
+              "end_time": 5.76
+            },
+            {
+              "text": "연",
+              "start_time": 5.76,
+              "end_time": 5.76
+            },
+            {
+              "text": "이",
+              "start_time": 5.76,
+              "end_time": 5.76
+            },
+            {
+              "text": "아",
+              "start_time": 5.76,
+              "end_time": 5.76
+            },
+            {
+              "text": "니",
+              "start_time": 7.04,
+              "end_time": 7.6
+            },
+            {
+              "text": "니",
+              "start_time": 7.6,
+              "end_time": 7.68
+            },
+            {
+              "text": "까",
+              "start_time": 7.68,
+              "end_time": 9.6
+            },
+            {
+              "text": "d",
+              "start_time": 12.48,
+              "end_time": 12.48
+            },
+            {
+              "text": "n",
+              "start_time": 12.48,
+              "end_time": 12.96
+            },
+            {
+              "text": "a",
+              "start_time": 12.96,
+              "end_time": 12.96
+            },
+            {
+              "text": "운",
+              "start_time": 12.96,
+              "end_time": 12.96
+            },
+            {
+              "text": "명",
+              "start_time": 12.96,
+              "end_time": 12.96
+            },
+            {
+              "text": "을",
+              "start_time": 12.96,
+              "end_time": 13.12
+            },
+            {
+              "text": "찾",
+              "start_time": 13.12,
+              "end_time": 13.28
+            },
+            {
+              "text": "아",
+              "start_time": 13.28,
+              "end_time": 13.28
+            },
+            {
+              "text": "낸",
+              "start_time": 13.28,
+              "end_time": 13.28
+            },
+            {
+              "text": "둘",
+              "start_time": 14.08,
+              "end_time": 14.24
+            },
+            {
+              "text": "이",
+              "start_time": 14.48,
+              "end_time": 14.96
+            },
+            {
+              "text": "니",
+              "start_time": 14.96,
+              "end_time": 14.96
+            },
+            {
+              "text": "까",
+              "start_time": 15.04,
+              "end_time": 15.12
+            },
+            {
+              "text": "d",
+              "start_time": 16.16,
+              "end_time": 16.32
+            },
+            {
+              "text": "n",
+              "start_time": 16.32,
+              "end_time": 16.32
+            },
+            {
+              "text": "a",
+              "start_time": 16.48,
+              "end_time": 16.48
+            }
+          ]
+        }
+      },
+      "old_vs_new_word_changes": [
+        {
+          "global_word_index": 210,
+          "source": "DNA",
+          "old_status": "AUTO",
+          "new_status": "UNKNOWN",
+          "old_start_s": 162.5,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 211,
+          "source": "이",
+          "old_status": "UNKNOWN",
+          "new_status": "AUTO",
+          "old_start_s": null,
+          "new_start_s": 167.54,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 1
+        },
+        {
+          "global_word_index": 212,
+          "source": "모든",
+          "old_status": "UNKNOWN",
+          "new_status": "AUTO",
+          "old_start_s": null,
+          "new_start_s": 167.62,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 2
+        },
+        {
+          "global_word_index": 213,
+          "source": "건",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 214,
+          "source": "우연이",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 215,
+          "source": "아니니까",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 216,
+          "source": "DNA",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 217,
+          "source": "운명을",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 218,
+          "source": "찾아낸",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 219,
+          "source": "둘이니까",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 220,
+          "source": "DNA",
+          "old_status": "AUTO",
+          "new_status": "UNKNOWN",
+          "old_start_s": 178.66,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        }
+      ]
+    },
+    {
+      "name": "ending",
+      "requested_start_s": 216.4,
+      "requested_end_s": 234.44761904761904,
+      "source_start_sample": 3462400,
+      "source_stop_sample": 3751162,
+      "actual_offset_s": 216.4,
+      "actual_duration_s": 18.047625,
+      "source_word_count": 10,
+      "source_global_word_indices": [
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "source_words": [
+        "La-la-la-la-la",
+        "La-la-la-la-la",
+        "우연이",
+        "아니니까",
+        "DNA",
+        "La-la-la-la-la",
+        "La-la-la-la-la",
+        "우연이",
+        "아니니까",
+        "DNA"
+      ],
+      "input_texts": {
+        "old": "lalalalala lalalalala 우 연 이 아 니 니 까 dna lalalalala lalalalala 우 연 이 아 니 니 까 dna",
+        "new": "la la la la la la la la la la 우 연 이 아 니 니 까 d n a la la la la la la la la la la 우 연 이 아 니 니 까 d n a"
+      },
+      "runs": {
+        "old": {
+          "raw_unit_count": 20,
+          "raw_valid_units": 11,
+          "raw_zero_length_units": 9,
+          "raw_valid_normalized_characters": 40,
+          "expected_normalized_characters": 60,
+          "timing_accuracy": "NOT_VERIFIED",
+          "strict_mapping": "PASS",
+          "valid_source_words": 5,
+          "accepted_observed_units": 7,
+          "unknown_source_words": 5,
+          "exact_source_candidate_windows": 3,
+          "mapped_words": [
+            {
+              "global_word_index": 251,
+              "source": "La-la-la-la-la",
+              "line": 60,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 216.4,
+              "end_s": 218.8,
+              "p": null,
+              "candidate_basis": "LEXICAL_REPEAT_ORTHOGRAPHY",
+              "observed_units": [
+                {
+                  "text": "lalalalala",
+                  "start_s": 216.4,
+                  "end_s": 218.8
+                }
+              ],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 252,
+              "source": "La-la-la-la-la",
+              "line": 61,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 218.8,
+              "end_s": 218.96,
+              "p": null,
+              "candidate_basis": "LEXICAL_REPEAT_ORTHOGRAPHY",
+              "observed_units": [
+                {
+                  "text": "lalalalala",
+                  "start_s": 218.8,
+                  "end_s": 218.96
+                }
+              ],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 253,
+              "source": "우연이",
+              "line": 62,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 254,
+              "source": "아니니까",
+              "line": 62,
+              "column": 5,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 255,
+              "source": "DNA",
+              "line": 63,
+              "column": 2,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 221.20000000000002,
+              "end_s": 222.8,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [
+                {
+                  "text": "dna",
+                  "start_s": 221.20000000000002,
+                  "end_s": 222.8
+                }
+              ],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 256,
+              "source": "La-la-la-la-la",
+              "line": 64,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 223.44,
+              "end_s": 223.76000000000002,
+              "p": null,
+              "candidate_basis": "LEXICAL_REPEAT_ORTHOGRAPHY",
+              "observed_units": [
+                {
+                  "text": "lalalalala",
+                  "start_s": 223.44,
+                  "end_s": 223.76000000000002
+                }
+              ],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 257,
+              "source": "La-la-la-la-la",
+              "line": 65,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_REPEAT_ORTHOGRAPHY",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 258,
+              "source": "우연이",
+              "line": 66,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 227.44,
+              "end_s": 228.24,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "우",
+                  "start_s": 227.44,
+                  "end_s": 227.6
+                },
+                {
+                  "text": "연",
+                  "start_s": 227.68,
+                  "end_s": 228.08
+                },
+                {
+                  "text": "이",
+                  "start_s": 228.08,
+                  "end_s": 228.24
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "우",
+                  "start_s": 227.44,
+                  "end_s": 227.6,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "연",
+                  "start_s": 227.68,
+                  "end_s": 228.08,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "이",
+                  "start_s": 228.08,
+                  "end_s": 228.24,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 259,
+              "source": "아니니까",
+              "line": 66,
+              "column": 5,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 260,
+              "source": "DNA",
+              "line": 66,
+              "column": 10,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            }
+          ],
+          "inference_seconds": 0.14685929999541258,
+          "raw_items": [
+            {
+              "text": "lalalalala",
+              "start_time": 0.0,
+              "end_time": 2.4
+            },
+            {
+              "text": "lalalalala",
+              "start_time": 2.4,
+              "end_time": 2.56
+            },
+            {
+              "text": "우",
+              "start_time": 3.84,
+              "end_time": 3.84
+            },
+            {
+              "text": "연",
+              "start_time": 3.92,
+              "end_time": 4.24
+            },
+            {
+              "text": "이",
+              "start_time": 4.32,
+              "end_time": 4.48
+            },
+            {
+              "text": "아",
+              "start_time": 4.48,
+              "end_time": 4.48
+            },
+            {
+              "text": "니",
+              "start_time": 4.48,
+              "end_time": 4.48
+            },
+            {
+              "text": "니",
+              "start_time": 4.48,
+              "end_time": 4.48
+            },
+            {
+              "text": "까",
+              "start_time": 4.48,
+              "end_time": 4.8
+            },
+            {
+              "text": "dna",
+              "start_time": 4.8,
+              "end_time": 6.4
+            },
+            {
+              "text": "lalalalala",
+              "start_time": 7.04,
+              "end_time": 7.36
+            },
+            {
+              "text": "lalalalala",
+              "start_time": 9.44,
+              "end_time": 9.44
+            },
+            {
+              "text": "우",
+              "start_time": 11.04,
+              "end_time": 11.2
+            },
+            {
+              "text": "연",
+              "start_time": 11.28,
+              "end_time": 11.68
+            },
+            {
+              "text": "이",
+              "start_time": 11.68,
+              "end_time": 11.84
+            },
+            {
+              "text": "아",
+              "start_time": 11.84,
+              "end_time": 11.84
+            },
+            {
+              "text": "니",
+              "start_time": 11.84,
+              "end_time": 11.84
+            },
+            {
+              "text": "니",
+              "start_time": 11.84,
+              "end_time": 12.72
+            },
+            {
+              "text": "까",
+              "start_time": 12.8,
+              "end_time": 12.8
+            },
+            {
+              "text": "dna",
+              "start_time": 12.8,
+              "end_time": 12.8
+            }
+          ]
+        },
+        "new": {
+          "raw_unit_count": 40,
+          "raw_valid_units": 17,
+          "raw_zero_length_units": 23,
+          "raw_valid_normalized_characters": 24,
+          "expected_normalized_characters": 60,
+          "timing_accuracy": "NOT_VERIFIED",
+          "strict_mapping": "PASS",
+          "valid_source_words": 1,
+          "accepted_observed_units": 3,
+          "unknown_source_words": 9,
+          "exact_source_candidate_windows": 3,
+          "mapped_words": [
+            {
+              "global_word_index": 251,
+              "source": "La-la-la-la-la",
+              "line": 60,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_REPEAT_ORTHOGRAPHY",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 252,
+              "source": "La-la-la-la-la",
+              "line": 61,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_REPEAT_ORTHOGRAPHY",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 253,
+              "source": "우연이",
+              "line": 62,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 254,
+              "source": "아니니까",
+              "line": 62,
+              "column": 5,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 255,
+              "source": "DNA",
+              "line": 63,
+              "column": 2,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 256,
+              "source": "La-la-la-la-la",
+              "line": 64,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_REPEAT_ORTHOGRAPHY",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 257,
+              "source": "La-la-la-la-la",
+              "line": 65,
+              "column": 1,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_REPEAT_ORTHOGRAPHY",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 258,
+              "source": "우연이",
+              "line": 66,
+              "column": 1,
+              "status": "AUTO",
+              "reason": "",
+              "start_s": 227.44,
+              "end_s": 228.24,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [
+                {
+                  "text": "우",
+                  "start_s": 227.44,
+                  "end_s": 227.6
+                },
+                {
+                  "text": "연",
+                  "start_s": 227.68,
+                  "end_s": 228.08
+                },
+                {
+                  "text": "이",
+                  "start_s": 228.08,
+                  "end_s": 228.24
+                }
+              ],
+              "exact_candidate_windows": [
+                {
+                  "part": 0,
+                  "source_fragment": "우",
+                  "start_s": 227.44,
+                  "end_s": 227.6,
+                  "p": null
+                },
+                {
+                  "part": 1,
+                  "source_fragment": "연",
+                  "start_s": 227.68,
+                  "end_s": 228.08,
+                  "p": null
+                },
+                {
+                  "part": 2,
+                  "source_fragment": "이",
+                  "start_s": 228.08,
+                  "end_s": 228.24,
+                  "p": null
+                }
+              ]
+            },
+            {
+              "global_word_index": 259,
+              "source": "아니니까",
+              "line": 66,
+              "column": 5,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "HANGUL_SYLLABLE_BLOCKS",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            },
+            {
+              "global_word_index": 260,
+              "source": "DNA",
+              "line": 66,
+              "column": 10,
+              "status": "UNKNOWN",
+              "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+              "start_s": null,
+              "end_s": null,
+              "p": null,
+              "candidate_basis": "LEXICAL_INITIALISM",
+              "observed_units": [],
+              "exact_candidate_windows": []
+            }
+          ],
+          "inference_seconds": 0.14763650000531925,
+          "raw_items": [
+            {
+              "text": "la",
+              "start_time": 0.0,
+              "end_time": 0.08
+            },
+            {
+              "text": "la",
+              "start_time": 0.32,
+              "end_time": 0.32
+            },
+            {
+              "text": "la",
+              "start_time": 2.16,
+              "end_time": 2.4
+            },
+            {
+              "text": "la",
+              "start_time": 2.4,
+              "end_time": 2.4
+            },
+            {
+              "text": "la",
+              "start_time": 2.4,
+              "end_time": 2.4
+            },
+            {
+              "text": "la",
+              "start_time": 2.4,
+              "end_time": 2.4
+            },
+            {
+              "text": "la",
+              "start_time": 2.4,
+              "end_time": 2.56
+            },
+            {
+              "text": "la",
+              "start_time": 2.56,
+              "end_time": 3.84
+            },
+            {
+              "text": "la",
+              "start_time": 3.84,
+              "end_time": 3.84
+            },
+            {
+              "text": "la",
+              "start_time": 3.84,
+              "end_time": 3.84
+            },
+            {
+              "text": "우",
+              "start_time": 3.84,
+              "end_time": 3.84
+            },
+            {
+              "text": "연",
+              "start_time": 3.92,
+              "end_time": 4.24
+            },
+            {
+              "text": "이",
+              "start_time": 4.24,
+              "end_time": 4.48
+            },
+            {
+              "text": "아",
+              "start_time": 4.48,
+              "end_time": 4.48
+            },
+            {
+              "text": "니",
+              "start_time": 4.48,
+              "end_time": 4.48
+            },
+            {
+              "text": "니",
+              "start_time": 4.48,
+              "end_time": 4.48
+            },
+            {
+              "text": "까",
+              "start_time": 4.48,
+              "end_time": 4.8
+            },
+            {
+              "text": "d",
+              "start_time": 4.8,
+              "end_time": 6.4
+            },
+            {
+              "text": "n",
+              "start_time": 6.4,
+              "end_time": 6.4
+            },
+            {
+              "text": "a",
+              "start_time": 6.4,
+              "end_time": 6.4
+            },
+            {
+              "text": "la",
+              "start_time": 6.4,
+              "end_time": 6.4
+            },
+            {
+              "text": "la",
+              "start_time": 7.04,
+              "end_time": 7.36
+            },
+            {
+              "text": "la",
+              "start_time": 7.36,
+              "end_time": 7.36
+            },
+            {
+              "text": "la",
+              "start_time": 7.36,
+              "end_time": 7.36
+            },
+            {
+              "text": "la",
+              "start_time": 7.36,
+              "end_time": 7.36
+            },
+            {
+              "text": "la",
+              "start_time": 9.52,
+              "end_time": 9.6
+            },
+            {
+              "text": "la",
+              "start_time": 9.6,
+              "end_time": 11.04
+            },
+            {
+              "text": "la",
+              "start_time": 11.04,
+              "end_time": 11.04
+            },
+            {
+              "text": "la",
+              "start_time": 11.04,
+              "end_time": 11.04
+            },
+            {
+              "text": "la",
+              "start_time": 11.04,
+              "end_time": 11.04
+            },
+            {
+              "text": "우",
+              "start_time": 11.04,
+              "end_time": 11.2
+            },
+            {
+              "text": "연",
+              "start_time": 11.28,
+              "end_time": 11.68
+            },
+            {
+              "text": "이",
+              "start_time": 11.68,
+              "end_time": 11.84
+            },
+            {
+              "text": "아",
+              "start_time": 11.84,
+              "end_time": 11.84
+            },
+            {
+              "text": "니",
+              "start_time": 11.84,
+              "end_time": 11.84
+            },
+            {
+              "text": "니",
+              "start_time": 11.84,
+              "end_time": 11.84
+            },
+            {
+              "text": "까",
+              "start_time": 11.84,
+              "end_time": 12.16
+            },
+            {
+              "text": "d",
+              "start_time": 12.16,
+              "end_time": 12.32
+            },
+            {
+              "text": "n",
+              "start_time": 12.32,
+              "end_time": 12.48
+            },
+            {
+              "text": "a",
+              "start_time": 12.48,
+              "end_time": 12.48
+            }
+          ]
+        }
+      },
+      "old_vs_new_word_changes": [
+        {
+          "global_word_index": 251,
+          "source": "La-la-la-la-la",
+          "old_status": "AUTO",
+          "new_status": "UNKNOWN",
+          "old_start_s": 216.4,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 252,
+          "source": "La-la-la-la-la",
+          "old_status": "AUTO",
+          "new_status": "UNKNOWN",
+          "old_start_s": 218.8,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 253,
+          "source": "우연이",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 254,
+          "source": "아니니까",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 255,
+          "source": "DNA",
+          "old_status": "AUTO",
+          "new_status": "UNKNOWN",
+          "old_start_s": 221.20000000000002,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 256,
+          "source": "La-la-la-la-la",
+          "old_status": "AUTO",
+          "new_status": "UNKNOWN",
+          "old_start_s": 223.44,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 257,
+          "source": "La-la-la-la-la",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 258,
+          "source": "우연이",
+          "old_status": "AUTO",
+          "new_status": "AUTO",
+          "old_start_s": 227.44,
+          "new_start_s": 227.44,
+          "start_delta_ms": 0.0,
+          "old_exact_candidate_windows": 3,
+          "new_exact_candidate_windows": 3
+        },
+        {
+          "global_word_index": 259,
+          "source": "아니니까",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        },
+        {
+          "global_word_index": 260,
+          "source": "DNA",
+          "old_status": "UNKNOWN",
+          "new_status": "UNKNOWN",
+          "old_start_s": null,
+          "new_start_s": null,
+          "start_delta_ms": null,
+          "old_exact_candidate_windows": 0,
+          "new_exact_candidate_windows": 0
+        }
+      ]
+    }
+  ]
+}

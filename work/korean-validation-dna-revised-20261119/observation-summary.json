@@ -1,0 +1,78 @@
+{
+  "timed_words": 89,
+  "unknown_words": 172,
+  "timed_range": [
+    31.52,
+    216.421
+  ],
+  "raw_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-revised-20261119\\audio\\attempt-9418f54dbc4d41ed970c77ab9a01276d\\qwen-observations.json",
+  "raw_units": 573,
+  "raw_single_hangul_units": 518,
+  "raw_multi_hangul_units": 0,
+  "valid_raw_units": 245,
+  "raw_examples": [
+    {
+      "text": "첫",
+      "start_time": 29.6,
+      "end_time": 29.92
+    },
+    {
+      "text": "눈",
+      "start_time": 30.0,
+      "end_time": 30.32
+    },
+    {
+      "text": "에",
+      "start_time": 30.4,
+      "end_time": 30.4
+    },
+    {
+      "text": "널",
+      "start_time": 30.4,
+      "end_time": 30.4
+    },
+    {
+      "text": "알",
+      "start_time": 30.64,
+      "end_time": 31.12
+    },
+    {
+      "text": "아",
+      "start_time": 31.12,
+      "end_time": 31.12
+    },
+    {
+      "text": "보",
+      "start_time": 31.2,
+      "end_time": 31.36
+    },
+    {
+      "text": "게",
+      "start_time": 31.44,
+      "end_time": 31.52
+    },
+    {
+      "text": "됐",
+      "start_time": 31.52,
+      "end_time": 31.68
+    },
+    {
+      "text": "어",
+      "start_time": 32.08,
+      "end_time": 32.16
+    },
+    {
+      "text": "서",
+      "start_time": 32.16,
+      "end_time": 32.16
+    },
+    {
+      "text": "롤",
+      "start_time": 33.76,
+      "end_time": 33.92
+    }
+  ],
+  "unknown_reasons": {
+    "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.": 172
+  }
+}

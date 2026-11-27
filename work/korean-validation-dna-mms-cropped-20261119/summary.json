@@ -1,0 +1,163 @@
+{
+  "timed_count": 261,
+  "unknown_count": 0,
+  "sample_offset": 29.025,
+  "shifted_time_range": [
+    29.6375,
+    229.57750000000001
+  ],
+  "p_quantiles": {
+    "0.0": 0.000761,
+    "0.1": 0.012564,
+    "0.25": 0.062302,
+    "0.5": 0.24386,
+    "0.75": 0.430316,
+    "0.9": 0.572372,
+    "1.0": 0.943554
+  },
+  "p_below_055": 231,
+  "p_below_020": 116,
+  "first_words": [
+    {
+      "word_index": 0,
+      "source": "첫눈에",
+      "start": 29.6375,
+      "end": 30.2775,
+      "p": 0.181253
+    },
+    {
+      "word_index": 1,
+      "source": "널",
+      "start": 30.2975,
+      "end": 30.6775,
+      "p": 0.279389
+    },
+    {
+      "word_index": 2,
+      "source": "알아보게",
+      "start": 30.8175,
+      "end": 31.5175,
+      "p": 0.547819
+    },
+    {
+      "word_index": 3,
+      "source": "됐어",
+      "start": 31.6375,
+      "end": 33.2175,
+      "p": 0.237985
+    },
+    {
+      "word_index": 4,
+      "source": "서롤",
+      "start": 33.4375,
+      "end": 33.9175,
+      "p": 0.502375
+    },
+    {
+      "word_index": 5,
+      "source": "불러왔던",
+      "start": 33.9775,
+      "end": 34.8375,
+      "p": 0.34298
+    },
+    {
+      "word_index": 6,
+      "source": "것처럼",
+      "start": 34.8575,
+      "end": 35.7375,
+      "p": 0.317157
+    },
+    {
+      "word_index": 7,
+      "source": "내",
+      "start": 36.9775,
+      "end": 37.0975,
+      "p": 0.294963
+    },
+    {
+      "word_index": 8,
+      "source": "혈관",
+      "start": 37.177499999999995,
+      "end": 37.5175,
+      "p": 0.189093
+    },
+    {
+      "word_index": 9,
+      "source": "속",
+      "start": 37.6175,
+      "end": 37.7975,
+      "p": 0.426435
+    },
+    {
+      "word_index": 10,
+      "source": "DNA가",
+      "start": 37.8575,
+      "end": 38.677499999999995,
+      "p": 0.585744
+    },
+    {
+      "word_index": 11,
+      "source": "말해줘",
+      "start": 38.777499999999996,
+      "end": 40.7175,
+      "p": 0.330251
+    }
+  ],
+  "normalization_units_words": 207,
+  "observed_ctc_units": 521,
+  "placed_words": 255,
+  "unplaced_words": 6,
+  "action_counts": {
+    "WORD_START": 255,
+    "TEXT_FRAGMENT": 233,
+    "CONTINUE": 99,
+    "NEXT_SYLLABLE": 15,
+    "UNASSIGNED_ORIGINAL": 23
+  },
+  "provenance": {
+    "method": "CTC_FORCED_ALIGNMENT",
+    "model_id": "MMS_FA",
+    "model_choice": "MMS_FA",
+    "model_sha256": "20ef12963ab4924bef49ac4fc7f58ad5da2ee43b2c11bc8c853c9b90ecdbc680",
+    "wav_sha256": "effdcf522f789c1d353eb7e7c71c4046441f73bf81caa5879fa93ab2c9144b02",
+    "text_sha256": "4a88727ca64e412303f4bb341deaf5533dd2c3921d12a1cc2d63a3636ee366a1",
+    "request_signature": "57d521dcfbac2b1eb53ef49a526ecf2a9135daf1a1ee21b9657d6234ea2ad6bd",
+    "language": "kor",
+    "versions": {
+      "torch": "2.8.0+cu128",
+      "torchaudio": "2.8.0+cu128",
+      "uroman": "1.3.1.1"
+    },
+    "settings": {
+      "algorithm_version": 2,
+      "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "chunk_frames": 650,
+      "context_frames": 150,
+      "frame_center": 200,
+      "frame_samples": 320,
+      "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+      "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+      "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+      "receptive_samples": 400,
+      "sample_rate": 16000
+    },
+    "audio": {
+      "duration": 205.422625,
+      "sample_rate": 16000,
+      "channels": 1,
+      "frames": 3286762,
+      "subtype": "FLOAT",
+      "model_sample_rate": 16000
+    },
+    "device": "cuda:0",
+    "cache_reused": false,
+    "listening": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "word_count": 261,
+    "unsupported_words": 0,
+    "korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+    "observed_syllable_count": 521
+  },
+  "source_inputs_unchanged": true
+}

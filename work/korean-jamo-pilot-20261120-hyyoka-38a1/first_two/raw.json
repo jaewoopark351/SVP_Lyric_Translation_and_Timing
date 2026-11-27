@@ -1,0 +1,1607 @@
+{
+  "name": "first_two",
+  "source_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "requested_window": [
+    29.025,
+    36.5
+  ],
+  "sample_window": [
+    464400,
+    584000
+  ],
+  "actual_window": [
+    29.025,
+    36.5
+  ],
+  "frame_stride": 320,
+  "frame_center": 200,
+  "receptive_samples": 400,
+  "sample_rate": 16000,
+  "dtype": "float16 weights and compute; float32 logsoftmax/CTC alignment",
+  "target_ids": [
+    47,
+    6,
+    35,
+    42,
+    23,
+    42,
+    12,
+    45,
+    39,
+    42,
+    6,
+    5,
+    39,
+    12,
+    25,
+    5,
+    12,
+    25,
+    41,
+    29,
+    15,
+    45,
+    39,
+    27,
+    36,
+    1,
+    12,
+    6,
+    39,
+    35,
+    6,
+    5,
+    29,
+    5,
+    39,
+    41,
+    23,
+    5,
+    5,
+    6,
+    12,
+    17,
+    1,
+    27,
+    6,
+    42,
+    39,
+    15,
+    6,
+    35,
+    47,
+    6,
+    5,
+    6,
+    38
+  ],
+  "jamo_characters": [
+    {
+      "target_index": 0,
+      "label": "ㅊ",
+      "label_id": 47,
+      "start_frame": 29,
+      "end_frame": 30,
+      "start_s": 29.6175,
+      "end_s": 29.6375,
+      "ctc_p": 0.500339925289154
+    },
+    {
+      "target_index": 1,
+      "label": "ㅓ",
+      "label_id": 6,
+      "start_frame": 42,
+      "end_frame": 43,
+      "start_s": 29.877499999999998,
+      "end_s": 29.897499999999997,
+      "ctc_p": 0.035675644874572754
+    },
+    {
+      "target_index": 2,
+      "label": "ㅅ",
+      "label_id": 35,
+      "start_frame": 45,
+      "end_frame": 46,
+      "start_s": 29.9375,
+      "end_s": 29.9575,
+      "ctc_p": 0.0012508048675954342
+    },
+    {
+      "target_index": 3,
+      "label": "ㄴ",
+      "label_id": 42,
+      "start_frame": 51,
+      "end_frame": 52,
+      "start_s": 30.057499999999997,
+      "end_s": 30.077499999999997,
+      "ctc_p": 0.4833986461162567
+    },
+    {
+      "target_index": 4,
+      "label": "ㅜ",
+      "label_id": 23,
+      "start_frame": 54,
+      "end_frame": 55,
+      "start_s": 30.1175,
+      "end_s": 30.1375,
+      "ctc_p": 0.6242292523384094
+    },
+    {
+      "target_index": 5,
+      "label": "ㄴ",
+      "label_id": 42,
+      "start_frame": 63,
+      "end_frame": 65,
+      "start_s": 30.2975,
+      "end_s": 30.3375,
+      "ctc_p": 0.8294591307640076
+    },
+    {
+      "target_index": 6,
+      "label": "ㅇ",
+      "label_id": 12,
+      "start_frame": 66,
+      "end_frame": 67,
+      "start_s": 30.357499999999998,
+      "end_s": 30.377499999999998,
+      "ctc_p": 0.0505826510488987
+    },
+    {
+      "target_index": 7,
+      "label": "ㅔ",
+      "label_id": 45,
+      "start_frame": 67,
+      "end_frame": 68,
+      "start_s": 30.377499999999998,
+      "end_s": 30.397499999999997,
+      "ctc_p": 0.2012302279472351
+    },
+    {
+      "target_index": 8,
+      "label": "|",
+      "label_id": 39,
+      "start_frame": 70,
+      "end_frame": 71,
+      "start_s": 30.4375,
+      "end_s": 30.4575,
+      "ctc_p": 0.0018450559582561255
+    },
+    {
+      "target_index": 9,
+      "label": "ㄴ",
+      "label_id": 42,
+      "start_frame": 73,
+      "end_frame": 75,
+      "start_s": 30.4975,
+      "end_s": 30.537499999999998,
+      "ctc_p": 0.7692095637321472
+    },
+    {
+      "target_index": 10,
+      "label": "ㅓ",
+      "label_id": 6,
+      "start_frame": 77,
+      "end_frame": 78,
+      "start_s": 30.577499999999997,
+      "end_s": 30.5975,
+      "ctc_p": 0.004713965114206076
+    },
+    {
+      "target_index": 11,
+      "label": "ㄹ",
+      "label_id": 5,
+      "start_frame": 79,
+      "end_frame": 80,
+      "start_s": 30.6175,
+      "end_s": 30.6375,
+      "ctc_p": 0.9974828362464905
+    },
+    {
+      "target_index": 12,
+      "label": "|",
+      "label_id": 39,
+      "start_frame": 82,
+      "end_frame": 83,
+      "start_s": 30.6775,
+      "end_s": 30.697499999999998,
+      "ctc_p": 0.9977980852127075
+    },
+    {
+      "target_index": 13,
+      "label": "ㅇ",
+      "label_id": 12,
+      "start_frame": 86,
+      "end_frame": 88,
+      "start_s": 30.7575,
+      "end_s": 30.7975,
+      "ctc_p": 0.9955601692199707
+    },
+    {
+      "target_index": 14,
+      "label": "ㅏ",
+      "label_id": 25,
+      "start_frame": 89,
+      "end_frame": 90,
+      "start_s": 30.8175,
+      "end_s": 30.8375,
+      "ctc_p": 0.999659538269043
+    },
+    {
+      "target_index": 15,
+      "label": "ㄹ",
+      "label_id": 5,
+      "start_frame": 97,
+      "end_frame": 98,
+      "start_s": 30.9775,
+      "end_s": 30.9975,
+      "ctc_p": 0.9968795776367188
+    },
+    {
+      "target_index": 16,
+      "label": "ㅇ",
+      "label_id": 12,
+      "start_frame": 99,
+      "end_frame": 101,
+      "start_s": 31.0175,
+      "end_s": 31.057499999999997,
+      "ctc_p": 0.8287853002548218
+    },
+    {
+      "target_index": 17,
+      "label": "ㅏ",
+      "label_id": 25,
+      "start_frame": 102,
+      "end_frame": 103,
+      "start_s": 31.0775,
+      "end_s": 31.097499999999997,
+      "ctc_p": 0.9754241704940796
+    },
+    {
+      "target_index": 18,
+      "label": "ㅂ",
+      "label_id": 41,
+      "start_frame": 108,
+      "end_frame": 109,
+      "start_s": 31.197499999999998,
+      "end_s": 31.217499999999998,
+      "ctc_p": 0.08068903535604477
+    },
+    {
+      "target_index": 19,
+      "label": "ㅗ",
+      "label_id": 29,
+      "start_frame": 111,
+      "end_frame": 112,
+      "start_s": 31.2575,
+      "end_s": 31.2775,
+      "ctc_p": 0.030804678797721863
+    },
+    {
+      "target_index": 20,
+      "label": "ㄱ",
+      "label_id": 15,
+      "start_frame": 119,
+      "end_frame": 121,
+      "start_s": 31.417499999999997,
+      "end_s": 31.4575,
+      "ctc_p": 0.8560885190963745
+    },
+    {
+      "target_index": 21,
+      "label": "ㅔ",
+      "label_id": 45,
+      "start_frame": 125,
+      "end_frame": 126,
+      "start_s": 31.537499999999998,
+      "end_s": 31.557499999999997,
+      "ctc_p": 0.06440211832523346
+    },
+    {
+      "target_index": 22,
+      "label": "|",
+      "label_id": 39,
+      "start_frame": 128,
+      "end_frame": 129,
+      "start_s": 31.597499999999997,
+      "end_s": 31.6175,
+      "ctc_p": 0.6682317852973938
+    },
+    {
+      "target_index": 23,
+      "label": "ㄷ",
+      "label_id": 27,
+      "start_frame": 131,
+      "end_frame": 132,
+      "start_s": 31.6575,
+      "end_s": 31.6775,
+      "ctc_p": 0.07486911118030548
+    },
+    {
+      "target_index": 24,
+      "label": "ㅙ",
+      "label_id": 36,
+      "start_frame": 133,
+      "end_frame": 134,
+      "start_s": 31.697499999999998,
+      "end_s": 31.717499999999998,
+      "ctc_p": 0.0007765009067952633
+    },
+    {
+      "target_index": 25,
+      "label": "ㅆ",
+      "label_id": 1,
+      "start_frame": 144,
+      "end_frame": 145,
+      "start_s": 31.917499999999997,
+      "end_s": 31.9375,
+      "ctc_p": 0.135670468211174
+    },
+    {
+      "target_index": 26,
+      "label": "ㅇ",
+      "label_id": 12,
+      "start_frame": 150,
+      "end_frame": 151,
+      "start_s": 32.0375,
+      "end_s": 32.0575,
+      "ctc_p": 0.21832792460918427
+    },
+    {
+      "target_index": 27,
+      "label": "ㅓ",
+      "label_id": 6,
+      "start_frame": 152,
+      "end_frame": 153,
+      "start_s": 32.0775,
+      "end_s": 32.0975,
+      "ctc_p": 0.8214594721794128
+    },
+    {
+      "target_index": 28,
+      "label": "|",
+      "label_id": 39,
+      "start_frame": 157,
+      "end_frame": 159,
+      "start_s": 32.177499999999995,
+      "end_s": 32.2175,
+      "ctc_p": 0.6970623135566711
+    },
+    {
+      "target_index": 29,
+      "label": "ㅅ",
+      "label_id": 35,
+      "start_frame": 218,
+      "end_frame": 220,
+      "start_s": 33.3975,
+      "end_s": 33.4375,
+      "ctc_p": 0.5578799247741699
+    },
+    {
+      "target_index": 30,
+      "label": "ㅓ",
+      "label_id": 6,
+      "start_frame": 225,
+      "end_frame": 226,
+      "start_s": 33.5375,
+      "end_s": 33.5575,
+      "ctc_p": 0.36536702513694763
+    },
+    {
+      "target_index": 31,
+      "label": "ㄹ",
+      "label_id": 5,
+      "start_frame": 235,
+      "end_frame": 236,
+      "start_s": 33.7375,
+      "end_s": 33.7575,
+      "ctc_p": 0.9958493709564209
+    },
+    {
+      "target_index": 32,
+      "label": "ㅗ",
+      "label_id": 29,
+      "start_frame": 239,
+      "end_frame": 240,
+      "start_s": 33.817499999999995,
+      "end_s": 33.8375,
+      "ctc_p": 0.08854521065950394
+    },
+    {
+      "target_index": 33,
+      "label": "ㄹ",
+      "label_id": 5,
+      "start_frame": 240,
+      "end_frame": 241,
+      "start_s": 33.8375,
+      "end_s": 33.8575,
+      "ctc_p": 0.4623938798904419
+    },
+    {
+      "target_index": 34,
+      "label": "|",
+      "label_id": 39,
+      "start_frame": 244,
+      "end_frame": 246,
+      "start_s": 33.9175,
+      "end_s": 33.957499999999996,
+      "ctc_p": 0.7874338626861572
+    },
+    {
+      "target_index": 35,
+      "label": "ㅂ",
+      "label_id": 41,
+      "start_frame": 247,
+      "end_frame": 248,
+      "start_s": 33.9775,
+      "end_s": 33.9975,
+      "ctc_p": 0.9654683470726013
+    },
+    {
+      "target_index": 36,
+      "label": "ㅜ",
+      "label_id": 23,
+      "start_frame": 250,
+      "end_frame": 251,
+      "start_s": 34.0375,
+      "end_s": 34.0575,
+      "ctc_p": 0.8653510808944702
+    },
+    {
+      "target_index": 37,
+      "label": "ㄹ",
+      "label_id": 5,
+      "start_frame": 252,
+      "end_frame": 253,
+      "start_s": 34.0775,
+      "end_s": 34.0975,
+      "ctc_p": 0.9948763251304626
+    },
+    {
+      "target_index": 38,
+      "label": "ㄹ",
+      "label_id": 5,
+      "start_frame": 256,
+      "end_frame": 257,
+      "start_s": 34.1575,
+      "end_s": 34.177499999999995,
+      "ctc_p": 0.9931336641311646
+    },
+    {
+      "target_index": 39,
+      "label": "ㅓ",
+      "label_id": 6,
+      "start_frame": 258,
+      "end_frame": 259,
+      "start_s": 34.1975,
+      "end_s": 34.2175,
+      "ctc_p": 0.5680381655693054
+    },
+    {
+      "target_index": 40,
+      "label": "ㅇ",
+      "label_id": 12,
+      "start_frame": 267,
+      "end_frame": 268,
+      "start_s": 34.3775,
+      "end_s": 34.3975,
+      "ctc_p": 0.002439474454149604
+    },
+    {
+      "target_index": 41,
+      "label": "ㅘ",
+      "label_id": 17,
+      "start_frame": 269,
+      "end_frame": 270,
+      "start_s": 34.4175,
+      "end_s": 34.4375,
+      "ctc_p": 0.003009280888363719
+    },
+    {
+      "target_index": 42,
+      "label": "ㅆ",
+      "label_id": 1,
+      "start_frame": 277,
+      "end_frame": 278,
+      "start_s": 34.5775,
+      "end_s": 34.5975,
+      "ctc_p": 0.023513372987508774
+    },
+    {
+      "target_index": 43,
+      "label": "ㄷ",
+      "label_id": 27,
+      "start_frame": 281,
+      "end_frame": 282,
+      "start_s": 34.6575,
+      "end_s": 34.677499999999995,
+      "ctc_p": 0.7797871828079224
+    },
+    {
+      "target_index": 44,
+      "label": "ㅓ",
+      "label_id": 6,
+      "start_frame": 283,
+      "end_frame": 284,
+      "start_s": 34.6975,
+      "end_s": 34.7175,
+      "ctc_p": 0.005427686497569084
+    },
+    {
+      "target_index": 45,
+      "label": "ㄴ",
+      "label_id": 42,
+      "start_frame": 286,
+      "end_frame": 290,
+      "start_s": 34.7575,
+      "end_s": 34.8375,
+      "ctc_p": 0.8095443844795227
+    },
+    {
+      "target_index": 46,
+      "label": "|",
+      "label_id": 39,
+      "start_frame": 292,
+      "end_frame": 293,
+      "start_s": 34.8775,
+      "end_s": 34.8975,
+      "ctc_p": 0.9732193946838379
+    },
+    {
+      "target_index": 47,
+      "label": "ㄱ",
+      "label_id": 15,
+      "start_frame": 293,
+      "end_frame": 294,
+      "start_s": 34.8975,
+      "end_s": 34.9175,
+      "ctc_p": 0.9996046423912048
+    },
+    {
+      "target_index": 48,
+      "label": "ㅓ",
+      "label_id": 6,
+      "start_frame": 296,
+      "end_frame": 297,
+      "start_s": 34.957499999999996,
+      "end_s": 34.9775,
+      "ctc_p": 0.9971374273300171
+    },
+    {
+      "target_index": 49,
+      "label": "ㅅ",
+      "label_id": 35,
+      "start_frame": 299,
+      "end_frame": 300,
+      "start_s": 35.0175,
+      "end_s": 35.0375,
+      "ctc_p": 0.8772870898246765
+    },
+    {
+      "target_index": 50,
+      "label": "ㅊ",
+      "label_id": 47,
+      "start_frame": 303,
+      "end_frame": 304,
+      "start_s": 35.0975,
+      "end_s": 35.1175,
+      "ctc_p": 0.0018361127004027367
+    },
+    {
+      "target_index": 51,
+      "label": "ㅓ",
+      "label_id": 6,
+      "start_frame": 306,
+      "end_frame": 307,
+      "start_s": 35.1575,
+      "end_s": 35.177499999999995,
+      "ctc_p": 0.022344663739204407
+    },
+    {
+      "target_index": 52,
+      "label": "ㄹ",
+      "label_id": 5,
+      "start_frame": 310,
+      "end_frame": 311,
+      "start_s": 35.2375,
+      "end_s": 35.2575,
+      "ctc_p": 0.5781732201576233
+    },
+    {
+      "target_index": 53,
+      "label": "ㅓ",
+      "label_id": 6,
+      "start_frame": 313,
+      "end_frame": 314,
+      "start_s": 35.2975,
+      "end_s": 35.317499999999995,
+      "ctc_p": 0.0006268543074838817
+    },
+    {
+      "target_index": 54,
+      "label": "ㅁ",
+      "label_id": 38,
+      "start_frame": 336,
+      "end_frame": 337,
+      "start_s": 35.7575,
+      "end_s": 35.777499999999996,
+      "ctc_p": 0.007305770646780729
+    }
+  ],
+  "syllable_candidates": [
+    {
+      "source_word_index": 0,
+      "source_text": "첫눈에",
+      "source_char_start": 0,
+      "source_char_end": 1,
+      "text": "첫",
+      "jamo": "ㅊㅓㅅ",
+      "target_start": 0,
+      "target_end": 3,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 29.6175,
+      "end_s": 29.9575,
+      "ctc_p": 0.17908879167710742
+    },
+    {
+      "source_word_index": 0,
+      "source_text": "첫눈에",
+      "source_char_start": 1,
+      "source_char_end": 2,
+      "text": "눈",
+      "jamo": "ㄴㅜㄴ",
+      "target_start": 3,
+      "target_end": 6,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 30.057499999999997,
+      "end_s": 30.3375,
+      "ctc_p": 0.6456956764062246
+    },
+    {
+      "source_word_index": 0,
+      "source_text": "첫눈에",
+      "source_char_start": 2,
+      "source_char_end": 3,
+      "text": "에",
+      "jamo": "ㅇㅔ",
+      "target_start": 6,
+      "target_end": 8,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 30.357499999999998,
+      "end_s": 30.397499999999997,
+      "ctc_p": 0.1259064394980669
+    },
+    {
+      "source_word_index": 1,
+      "source_text": "널",
+      "source_char_start": 0,
+      "source_char_end": 1,
+      "text": "널",
+      "jamo": "ㄴㅓㄹ",
+      "target_start": 9,
+      "target_end": 12,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 30.4975,
+      "end_s": 30.6375,
+      "ctc_p": 0.5904687883642813
+    },
+    {
+      "source_word_index": 2,
+      "source_text": "알아보게",
+      "source_char_start": 0,
+      "source_char_end": 1,
+      "text": "알",
+      "jamo": "ㅇㅏㄹ",
+      "target_start": 13,
+      "target_end": 16,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 30.7575,
+      "end_s": 30.9975,
+      "ctc_p": 0.9973664283752441
+    },
+    {
+      "source_word_index": 2,
+      "source_text": "알아보게",
+      "source_char_start": 1,
+      "source_char_end": 2,
+      "text": "아",
+      "jamo": "ㅇㅏ",
+      "target_start": 16,
+      "target_end": 18,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 31.0175,
+      "end_s": 31.097499999999997,
+      "ctc_p": 0.9021047353744507
+    },
+    {
+      "source_word_index": 2,
+      "source_text": "알아보게",
+      "source_char_start": 2,
+      "source_char_end": 3,
+      "text": "보",
+      "jamo": "ㅂㅗ",
+      "target_start": 18,
+      "target_end": 20,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 31.197499999999998,
+      "end_s": 31.2775,
+      "ctc_p": 0.055746857076883316
+    },
+    {
+      "source_word_index": 2,
+      "source_text": "알아보게",
+      "source_char_start": 3,
+      "source_char_end": 4,
+      "text": "게",
+      "jamo": "ㄱㅔ",
+      "target_start": 20,
+      "target_end": 22,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 31.417499999999997,
+      "end_s": 31.557499999999997,
+      "ctc_p": 0.460245318710804
+    },
+    {
+      "source_word_index": 3,
+      "source_text": "됐어",
+      "source_char_start": 0,
+      "source_char_end": 1,
+      "text": "됐",
+      "jamo": "ㄷㅙㅆ",
+      "target_start": 23,
+      "target_end": 26,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 31.6575,
+      "end_s": 31.9375,
+      "ctc_p": 0.07043869343275826
+    },
+    {
+      "source_word_index": 3,
+      "source_text": "됐어",
+      "source_char_start": 1,
+      "source_char_end": 2,
+      "text": "어",
+      "jamo": "ㅇㅓ",
+      "target_start": 26,
+      "target_end": 28,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 32.0375,
+      "end_s": 32.0975,
+      "ctc_p": 0.5198936983942986
+    },
+    {
+      "source_word_index": 4,
+      "source_text": "서롤",
+      "source_char_start": 0,
+      "source_char_end": 1,
+      "text": "서",
+      "jamo": "ㅅㅓ",
+      "target_start": 29,
+      "target_end": 31,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 33.3975,
+      "end_s": 33.5575,
+      "ctc_p": 0.4616234749555588
+    },
+    {
+      "source_word_index": 4,
+      "source_text": "서롤",
+      "source_char_start": 1,
+      "source_char_end": 2,
+      "text": "롤",
+      "jamo": "ㄹㅗㄹ",
+      "target_start": 31,
+      "target_end": 34,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 33.7375,
+      "end_s": 33.8575,
+      "ctc_p": 0.5155961538354555
+    },
+    {
+      "source_word_index": 5,
+      "source_text": "불러왔던",
+      "source_char_start": 0,
+      "source_char_end": 1,
+      "text": "불",
+      "jamo": "ㅂㅜㄹ",
+      "target_start": 35,
+      "target_end": 38,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 33.9775,
+      "end_s": 34.0975,
+      "ctc_p": 0.9418985843658447
+    },
+    {
+      "source_word_index": 5,
+      "source_text": "불러왔던",
+      "source_char_start": 1,
+      "source_char_end": 2,
+      "text": "러",
+      "jamo": "ㄹㅓ",
+      "target_start": 38,
+      "target_end": 40,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 34.1575,
+      "end_s": 34.2175,
+      "ctc_p": 0.780585914850235
+    },
+    {
+      "source_word_index": 5,
+      "source_text": "불러왔던",
+      "source_char_start": 2,
+      "source_char_end": 3,
+      "text": "왔",
+      "jamo": "ㅇㅘㅆ",
+      "target_start": 40,
+      "target_end": 43,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 34.3775,
+      "end_s": 34.5975,
+      "ctc_p": 0.009654042776674032
+    },
+    {
+      "source_word_index": 5,
+      "source_text": "불러왔던",
+      "source_char_start": 3,
+      "source_char_end": 4,
+      "text": "던",
+      "jamo": "ㄷㅓㄴ",
+      "target_start": 43,
+      "target_end": 46,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 34.6575,
+      "end_s": 34.8375,
+      "ctc_p": 0.531586417928338
+    },
+    {
+      "source_word_index": 6,
+      "source_text": "것처럼",
+      "source_char_start": 0,
+      "source_char_end": 1,
+      "text": "것",
+      "jamo": "ㄱㅓㅅ",
+      "target_start": 47,
+      "target_end": 50,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 34.8975,
+      "end_s": 35.0375,
+      "ctc_p": 0.9580097198486328
+    },
+    {
+      "source_word_index": 6,
+      "source_text": "것처럼",
+      "source_char_start": 1,
+      "source_char_end": 2,
+      "text": "처",
+      "jamo": "ㅊㅓ",
+      "target_start": 50,
+      "target_end": 52,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 35.0975,
+      "end_s": 35.177499999999995,
+      "ctc_p": 0.012090388219803572
+    },
+    {
+      "source_word_index": 6,
+      "source_text": "것처럼",
+      "source_char_start": 2,
+      "source_char_end": 3,
+      "text": "럼",
+      "jamo": "ㄹㅓㅁ",
+      "target_start": 52,
+      "target_end": 55,
+      "boundary_basis": "NATIVE_JAMO_CTC",
+      "start_s": 35.2375,
+      "end_s": 35.777499999999996,
+      "ctc_p": 0.19536861503729597
+    }
+  ],
+  "greedy_jamo_text": "ㅊㅣㅇㅏㄱㄴㅜㄹㅣㄴㅐㅅㄴㅏㄹ|ㅇㅏㄹㅇㅏㅃㅡ|ㄱㅡㅅ|ㅈㅜㅎㅔㅅㅓ|ㅇㅡㅁㅅㅗㄹㅇㅡ|ㅂㅜㄹㄹㅓㄱㅎㅏㅇㅑㄷㅡㄴ|ㄱㅓㅅㅈㅜㄹㅏ",
+  "greedy_argmax_frames": {
+    "ㅐ": 1,
+    "ㄹ": 7,
+    "ㅓ": 3,
+    "ㅣ": 2,
+    "ㅇ": 8,
+    "ㄱ": 5,
+    "ㅈ": 2,
+    "ㅜ": 4,
+    "ㅏ": 6,
+    "ㄷ": 1,
+    "ㅗ": 1,
+    "ㅎ": 2,
+    "ㅑ": 1,
+    "ㅡ": 5,
+    "ㅃ": 1,
+    "ㅅ": 6,
+    "ㅁ": 1,
+    "|": 9,
+    "ㅂ": 1,
+    "ㄴ": 9,
+    "ㅔ": 1,
+    "ㅊ": 1,
+    "[PAD]": 296
+  },
+  "target_jamo_text": "ㅊㅓㅅㄴㅜㄴㅇㅔ|ㄴㅓㄹ|ㅇㅏㄹㅇㅏㅂㅗㄱㅔ|ㄷㅙㅆㅇㅓ|ㅅㅓㄹㅗㄹ|ㅂㅜㄹㄹㅓㅇㅘㅆㄷㅓㄴ|ㄱㅓㅅㅊㅓㄹㅓㅁ",
+  "greedy_target_edit_distance": 36,
+  "greedy_comparison_limit": "Exact target-label spelling diagnostic, not manually established phonetic accuracy. Wider crop can contain additional unselected speech.",
+  "comparison": [
+    {
+      "source_word_index": 0,
+      "source": "첫눈에",
+      "native_start_s": 29.6175,
+      "native_end_s": 30.397499999999997,
+      "native_units": [
+        {
+          "source_word_index": 0,
+          "source_text": "첫눈에",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "첫",
+          "jamo": "ㅊㅓㅅ",
+          "target_start": 0,
+          "target_end": 3,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 29.6175,
+          "end_s": 29.9575,
+          "ctc_p": 0.17908879167710742
+        },
+        {
+          "source_word_index": 0,
+          "source_text": "첫눈에",
+          "source_char_start": 1,
+          "source_char_end": 2,
+          "text": "눈",
+          "jamo": "ㄴㅜㄴ",
+          "target_start": 3,
+          "target_end": 6,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 30.057499999999997,
+          "end_s": 30.3375,
+          "ctc_p": 0.6456956764062246
+        },
+        {
+          "source_word_index": 0,
+          "source_text": "첫눈에",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "에",
+          "jamo": "ㅇㅔ",
+          "target_start": 6,
+          "target_end": 8,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 30.357499999999998,
+          "end_s": 30.397499999999997,
+          "ctc_p": 0.1259064394980669
+        }
+      ],
+      "mms_start_s": 29.6375,
+      "mms_end_s": 30.2775,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 29.917499999999997,
+          "normalized": "ceos",
+          "observation_method": "CTC",
+          "p": 0.153221,
+          "start": 29.6375,
+          "text": "첫"
+        },
+        {
+          "char_end": 7,
+          "char_start": 4,
+          "end": 30.217499999999998,
+          "normalized": "nun",
+          "observation_method": "CTC",
+          "p": 0.278484,
+          "start": 30.0175,
+          "text": "눈"
+        },
+        {
+          "char_end": 8,
+          "char_start": 7,
+          "end": 30.2775,
+          "normalized": "e",
+          "observation_method": "CTC",
+          "p": 0.001686,
+          "start": 30.2575,
+          "text": "에"
+        }
+      ],
+      "mms_p": 0.181253,
+      "qwen_phrase_start_s": 29.584999999999997,
+      "qwen_phrase_end_s": 30.384999999999998,
+      "qwen_phrase_units": [
+        {
+          "text": "첫",
+          "start": 29.584999999999997,
+          "end": 29.985
+        },
+        {
+          "text": "눈",
+          "start": 29.985,
+          "end": 30.305
+        },
+        {
+          "text": "에",
+          "start": 30.305,
+          "end": 30.384999999999998
+        }
+      ],
+      "comparison_status": "MODEL_ESTIMATES_ONLY_NO_GROUND_TRUTH"
+    },
+    {
+      "source_word_index": 1,
+      "source": "널",
+      "native_start_s": 30.4975,
+      "native_end_s": 30.6375,
+      "native_units": [
+        {
+          "source_word_index": 1,
+          "source_text": "널",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "널",
+          "jamo": "ㄴㅓㄹ",
+          "target_start": 9,
+          "target_end": 12,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 30.4975,
+          "end_s": 30.6375,
+          "ctc_p": 0.5904687883642813
+        }
+      ],
+      "mms_start_s": 30.2975,
+      "mms_end_s": 30.6775,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 30.6775,
+          "normalized": "neol",
+          "observation_method": "CTC",
+          "p": 0.279389,
+          "start": 30.2975,
+          "text": "널"
+        }
+      ],
+      "mms_p": 0.279389,
+      "qwen_phrase_start_s": 30.465,
+      "qwen_phrase_end_s": 30.705,
+      "qwen_phrase_units": [
+        {
+          "text": "널",
+          "start": 30.465,
+          "end": 30.705
+        }
+      ],
+      "comparison_status": "MODEL_ESTIMATES_ONLY_NO_GROUND_TRUTH"
+    },
+    {
+      "source_word_index": 2,
+      "source": "알아보게",
+      "native_start_s": 30.7575,
+      "native_end_s": 31.557499999999997,
+      "native_units": [
+        {
+          "source_word_index": 2,
+          "source_text": "알아보게",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "알",
+          "jamo": "ㅇㅏㄹ",
+          "target_start": 13,
+          "target_end": 16,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 30.7575,
+          "end_s": 30.9975,
+          "ctc_p": 0.9973664283752441
+        },
+        {
+          "source_word_index": 2,
+          "source_text": "알아보게",
+          "source_char_start": 1,
+          "source_char_end": 2,
+          "text": "아",
+          "jamo": "ㅇㅏ",
+          "target_start": 16,
+          "target_end": 18,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 31.0175,
+          "end_s": 31.097499999999997,
+          "ctc_p": 0.9021047353744507
+        },
+        {
+          "source_word_index": 2,
+          "source_text": "알아보게",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "보",
+          "jamo": "ㅂㅗ",
+          "target_start": 18,
+          "target_end": 20,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 31.197499999999998,
+          "end_s": 31.2775,
+          "ctc_p": 0.055746857076883316
+        },
+        {
+          "source_word_index": 2,
+          "source_text": "알아보게",
+          "source_char_start": 3,
+          "source_char_end": 4,
+          "text": "게",
+          "jamo": "ㄱㅔ",
+          "target_start": 20,
+          "target_end": 22,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 31.417499999999997,
+          "end_s": 31.557499999999997,
+          "ctc_p": 0.460245318710804
+        }
+      ],
+      "mms_start_s": 30.8175,
+      "mms_end_s": 31.5175,
+      "mms_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 31.0175,
+          "normalized": "al",
+          "observation_method": "CTC",
+          "p": 0.497341,
+          "start": 30.8175,
+          "text": "알"
+        },
+        {
+          "char_end": 3,
+          "char_start": 2,
+          "end": 31.0775,
+          "normalized": "a",
+          "observation_method": "CTC",
+          "p": 0.939208,
+          "start": 31.057499999999997,
+          "text": "아"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 31.2975,
+          "normalized": "bo",
+          "observation_method": "CTC",
+          "p": 0.479352,
+          "start": 31.1775,
+          "text": "보"
+        },
+        {
+          "char_end": 7,
+          "char_start": 5,
+          "end": 31.5175,
+          "normalized": "ge",
+          "observation_method": "CTC",
+          "p": 0.471071,
+          "start": 31.417499999999997,
+          "text": "게"
+        }
+      ],
+      "mms_p": 0.547819,
+      "qwen_phrase_start_s": 30.705,
+      "qwen_phrase_end_s": 31.584999999999997,
+      "qwen_phrase_units": [
+        {
+          "text": "알",
+          "start": 30.705,
+          "end": 30.945
+        },
+        {
+          "text": "아",
+          "start": 31.025,
+          "end": 31.185
+        },
+        {
+          "text": "보",
+          "start": 31.185,
+          "end": 31.345
+        },
+        {
+          "text": "게",
+          "start": 31.345,
+          "end": 31.584999999999997
+        }
+      ],
+      "comparison_status": "MODEL_ESTIMATES_ONLY_NO_GROUND_TRUTH"
+    },
+    {
+      "source_word_index": 3,
+      "source": "됐어",
+      "native_start_s": 31.6575,
+      "native_end_s": 32.0975,
+      "native_units": [
+        {
+          "source_word_index": 3,
+          "source_text": "됐어",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "됐",
+          "jamo": "ㄷㅙㅆ",
+          "target_start": 23,
+          "target_end": 26,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 31.6575,
+          "end_s": 31.9375,
+          "ctc_p": 0.07043869343275826
+        },
+        {
+          "source_word_index": 3,
+          "source_text": "됐어",
+          "source_char_start": 1,
+          "source_char_end": 2,
+          "text": "어",
+          "jamo": "ㅇㅓ",
+          "target_start": 26,
+          "target_end": 28,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 32.0375,
+          "end_s": 32.0975,
+          "ctc_p": 0.5198936983942986
+        }
+      ],
+      "mms_start_s": 31.6375,
+      "mms_end_s": 33.2175,
+      "mms_units": [
+        {
+          "char_end": 6,
+          "char_start": 0,
+          "end": 32.0175,
+          "normalized": "dwaiss",
+          "observation_method": "CTC",
+          "p": 0.312962,
+          "start": 31.6375,
+          "text": "됐"
+        },
+        {
+          "char_end": 8,
+          "char_start": 6,
+          "end": 33.2175,
+          "normalized": "eo",
+          "observation_method": "CTC",
+          "p": 0.013055,
+          "start": 32.1175,
+          "text": "어"
+        }
+      ],
+      "mms_p": 0.237985,
+      "qwen_phrase_start_s": 31.584999999999997,
+      "qwen_phrase_end_s": 32.144999999999996,
+      "qwen_phrase_units": [
+        {
+          "text": "됐",
+          "start": 31.584999999999997,
+          "end": 32.065
+        },
+        {
+          "text": "어",
+          "start": 32.065,
+          "end": 32.144999999999996
+        }
+      ],
+      "comparison_status": "MODEL_ESTIMATES_ONLY_NO_GROUND_TRUTH"
+    },
+    {
+      "source_word_index": 4,
+      "source": "서롤",
+      "native_start_s": 33.3975,
+      "native_end_s": 33.8575,
+      "native_units": [
+        {
+          "source_word_index": 4,
+          "source_text": "서롤",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "서",
+          "jamo": "ㅅㅓ",
+          "target_start": 29,
+          "target_end": 31,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 33.3975,
+          "end_s": 33.5575,
+          "ctc_p": 0.4616234749555588
+        },
+        {
+          "source_word_index": 4,
+          "source_text": "서롤",
+          "source_char_start": 1,
+          "source_char_end": 2,
+          "text": "롤",
+          "jamo": "ㄹㅗㄹ",
+          "target_start": 31,
+          "target_end": 34,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 33.7375,
+          "end_s": 33.8575,
+          "ctc_p": 0.5155961538354555
+        }
+      ],
+      "mms_start_s": 33.4375,
+      "mms_end_s": 33.9175,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 33.5975,
+          "normalized": "seo",
+          "observation_method": "CTC",
+          "p": 0.648676,
+          "start": 33.4375,
+          "text": "서"
+        },
+        {
+          "char_end": 6,
+          "char_start": 3,
+          "end": 33.9175,
+          "normalized": "rol",
+          "observation_method": "CTC",
+          "p": 0.356074,
+          "start": 33.7375,
+          "text": "롤"
+        }
+      ],
+      "mms_p": 0.502375,
+      "qwen_phrase_start_s": null,
+      "qwen_phrase_end_s": null,
+      "qwen_phrase_units": [],
+      "comparison_status": "MODEL_ESTIMATES_ONLY_NO_GROUND_TRUTH"
+    },
+    {
+      "source_word_index": 5,
+      "source": "불러왔던",
+      "native_start_s": 33.9775,
+      "native_end_s": 34.8375,
+      "native_units": [
+        {
+          "source_word_index": 5,
+          "source_text": "불러왔던",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "불",
+          "jamo": "ㅂㅜㄹ",
+          "target_start": 35,
+          "target_end": 38,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 33.9775,
+          "end_s": 34.0975,
+          "ctc_p": 0.9418985843658447
+        },
+        {
+          "source_word_index": 5,
+          "source_text": "불러왔던",
+          "source_char_start": 1,
+          "source_char_end": 2,
+          "text": "러",
+          "jamo": "ㄹㅓ",
+          "target_start": 38,
+          "target_end": 40,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 34.1575,
+          "end_s": 34.2175,
+          "ctc_p": 0.780585914850235
+        },
+        {
+          "source_word_index": 5,
+          "source_text": "불러왔던",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "왔",
+          "jamo": "ㅇㅘㅆ",
+          "target_start": 40,
+          "target_end": 43,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 34.3775,
+          "end_s": 34.5975,
+          "ctc_p": 0.009654042776674032
+        },
+        {
+          "source_word_index": 5,
+          "source_text": "불러왔던",
+          "source_char_start": 3,
+          "source_char_end": 4,
+          "text": "던",
+          "jamo": "ㄷㅓㄴ",
+          "target_start": 43,
+          "target_end": 46,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 34.6575,
+          "end_s": 34.8375,
+          "ctc_p": 0.531586417928338
+        }
+      ],
+      "mms_start_s": 33.9775,
+      "mms_end_s": 34.8375,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 34.1575,
+          "normalized": "bul",
+          "observation_method": "CTC",
+          "p": 0.695764,
+          "start": 33.9775,
+          "text": "불"
+        },
+        {
+          "char_end": 6,
+          "char_start": 3,
+          "end": 34.2175,
+          "normalized": "reo",
+          "observation_method": "CTC",
+          "p": 0.125775,
+          "start": 34.1575,
+          "text": "러"
+        },
+        {
+          "char_end": 10,
+          "char_start": 6,
+          "end": 34.5775,
+          "normalized": "wass",
+          "observation_method": "CTC",
+          "p": 0.295637,
+          "start": 34.2575,
+          "text": "왔"
+        },
+        {
+          "char_end": 14,
+          "char_start": 10,
+          "end": 34.8375,
+          "normalized": "deon",
+          "observation_method": "CTC",
+          "p": 0.288638,
+          "start": 34.637499999999996,
+          "text": "던"
+        }
+      ],
+      "mms_p": 0.34298,
+      "qwen_phrase_start_s": 33.985,
+      "qwen_phrase_end_s": 34.864999999999995,
+      "qwen_phrase_units": [
+        {
+          "text": "불",
+          "start": 33.985,
+          "end": 34.144999999999996
+        },
+        {
+          "text": "러",
+          "start": 34.144999999999996,
+          "end": 34.305
+        },
+        {
+          "text": "왔",
+          "start": 34.305,
+          "end": 34.625
+        },
+        {
+          "text": "던",
+          "start": 34.625,
+          "end": 34.864999999999995
+        }
+      ],
+      "comparison_status": "MODEL_ESTIMATES_ONLY_NO_GROUND_TRUTH"
+    },
+    {
+      "source_word_index": 6,
+      "source": "것처럼",
+      "native_start_s": 34.8975,
+      "native_end_s": 35.777499999999996,
+      "native_units": [
+        {
+          "source_word_index": 6,
+          "source_text": "것처럼",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "것",
+          "jamo": "ㄱㅓㅅ",
+          "target_start": 47,
+          "target_end": 50,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 34.8975,
+          "end_s": 35.0375,
+          "ctc_p": 0.9580097198486328
+        },
+        {
+          "source_word_index": 6,
+          "source_text": "것처럼",
+          "source_char_start": 1,
+          "source_char_end": 2,
+          "text": "처",
+          "jamo": "ㅊㅓ",
+          "target_start": 50,
+          "target_end": 52,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 35.0975,
+          "end_s": 35.177499999999995,
+          "ctc_p": 0.012090388219803572
+        },
+        {
+          "source_word_index": 6,
+          "source_text": "것처럼",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "럼",
+          "jamo": "ㄹㅓㅁ",
+          "target_start": 52,
+          "target_end": 55,
+          "boundary_basis": "NATIVE_JAMO_CTC",
+          "start_s": 35.2375,
+          "end_s": 35.777499999999996,
+          "ctc_p": 0.19536861503729597
+        }
+      ],
+      "mms_start_s": 34.8575,
+      "mms_end_s": 35.7375,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 35.0175,
+          "normalized": "geos",
+          "observation_method": "CTC",
+          "p": 0.176133,
+          "start": 34.8575,
+          "text": "것"
+        },
+        {
+          "char_end": 7,
+          "char_start": 4,
+          "end": 35.1975,
+          "normalized": "ceo",
+          "observation_method": "CTC",
+          "p": 0.375516,
+          "start": 35.0775,
+          "text": "처"
+        },
+        {
+          "char_end": 11,
+          "char_start": 7,
+          "end": 35.7375,
+          "normalized": "reom",
+          "observation_method": "CTC",
+          "p": 0.414412,
+          "start": 35.2575,
+          "text": "럼"
+        }
+      ],
+      "mms_p": 0.317157,
+      "qwen_phrase_start_s": 34.864999999999995,
+      "qwen_phrase_end_s": 35.745,
+      "qwen_phrase_units": [
+        {
+          "text": "것",
+          "start": 34.864999999999995,
+          "end": 35.025
+        },
+        {
+          "text": "처",
+          "start": 35.025,
+          "end": 35.185
+        },
+        {
+          "text": "럼",
+          "start": 35.185,
+          "end": 35.745
+        }
+      ],
+      "comparison_status": "MODEL_ESTIMATES_ONLY_NO_GROUND_TRUTH"
+    }
+  ],
+  "inference_seconds": 16.221412181854248,
+  "forced_path_limit": "Every forced target has positive span by construction; this is not accuracy or coverage.",
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

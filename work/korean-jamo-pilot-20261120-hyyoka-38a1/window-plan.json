@@ -1,0 +1,65 @@
+{
+  "plans": [
+    [
+      "first_two",
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      29.025,
+      36.5,
+      false
+    ],
+    [
+      "line23_wide",
+      [
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      90.0,
+      95.5,
+      false
+    ],
+    [
+      "line23_tight",
+      [
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      91.5,
+      95.5,
+      false
+    ],
+    [
+      "ending_dna",
+      [
+        260
+      ],
+      229.9,
+      234.44761904761904,
+      true
+    ],
+    [
+      "ending_dna_wide",
+      [
+        260
+      ],
+      228.1,
+      234.44761904761904,
+      true
+    ]
+  ],
+  "line23_evidence": "Whisper word candidates: first word90.24-91.86, following words91.86-94.46; original note run200+ begins91.695. Wide preserves earliest coarse candidate; tight is sensitivity only.",
+  "ending_evidence": "Full original WAV retained. Exact source word260 is DNA; explicit D=디,N=엔,A=에이 alias is hypothesis sidecar only."
+}

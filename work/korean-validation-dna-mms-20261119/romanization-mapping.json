@@ -1,0 +1,64 @@
+{
+  "hangul_tokens": 207,
+  "exact_per_character_romanization": 207,
+  "examples": [
+    {
+      "source": "첫눈에",
+      "normalized": "ceosnune",
+      "parts": [
+        "ceos",
+        "nun",
+        "e"
+      ],
+      "exact": true
+    },
+    {
+      "source": "널",
+      "normalized": "neol",
+      "parts": [
+        "neol"
+      ],
+      "exact": true
+    },
+    {
+      "source": "알아보게",
+      "normalized": "alaboge",
+      "parts": [
+        "al",
+        "a",
+        "bo",
+        "ge"
+      ],
+      "exact": true
+    },
+    {
+      "source": "됐어",
+      "normalized": "dwaisseo",
+      "parts": [
+        "dwaiss",
+        "eo"
+      ],
+      "exact": true
+    },
+    {
+      "source": "서롤",
+      "normalized": "seorol",
+      "parts": [
+        "seo",
+        "rol"
+      ],
+      "exact": true
+    },
+    {
+      "source": "불러왔던",
+      "normalized": "bulreowassdeon",
+      "parts": [
+        "bul",
+        "reo",
+        "wass",
+        "deon"
+      ],
+      "exact": true
+    }
+  ]
+}

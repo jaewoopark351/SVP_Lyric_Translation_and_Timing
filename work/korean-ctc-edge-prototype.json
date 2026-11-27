@@ -1,0 +1,4657 @@
+[
+  {
+    "source": "첫눈에",
+    "whole": "ceosnune",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "첫",
+        "normalized": "ceos"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "눈",
+        "normalized": "nun"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "에",
+        "normalized": "e"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "널",
+    "whole": "neol",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "널",
+        "normalized": "neol"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "알아보게",
+    "whole": "alaboge",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "알",
+        "normalized": "al"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "보",
+        "normalized": "bo"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "게",
+        "normalized": "ge"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "됐어",
+    "whole": "dwaisseo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "됐",
+        "normalized": "dwaiss"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "어",
+        "normalized": "eo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "서롤",
+    "whole": "seorol",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "서",
+        "normalized": "seo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "롤",
+        "normalized": "rol"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "불러왔던",
+    "whole": "bulreowassdeon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "불",
+        "normalized": "bul"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "러",
+        "normalized": "reo"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "왔",
+        "normalized": "wass"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "던",
+        "normalized": "deon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "것처럼",
+    "whole": "geosceoreom",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "것",
+        "normalized": "geos"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "처",
+        "normalized": "ceo"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "럼",
+        "normalized": "reom"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "내",
+    "whole": "nae",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "내",
+        "normalized": "nae"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "혈관",
+    "whole": "hyeolgwan",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "혈",
+        "normalized": "hyeol"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "관",
+        "normalized": "gwan"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "속",
+    "whole": "sog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "DNA가",
+    "whole": "dnaga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "D",
+        "normalized": "d"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "N",
+        "normalized": "n"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "A",
+        "normalized": "a"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "가",
+        "normalized": "ga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "말해줘",
+    "whole": "malhaejweo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "말",
+        "normalized": "mal"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "해",
+        "normalized": "hae"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "줘",
+        "normalized": "jweo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "내가",
+    "whole": "naega",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "내",
+        "normalized": "nae"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "가",
+        "normalized": "ga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "찾아",
+    "whole": "caja",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "찾",
+        "normalized": "caj"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "헤매던",
+    "whole": "hemaedeon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "헤",
+        "normalized": "he"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "매",
+        "normalized": "mae"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "던",
+        "normalized": "deon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "너라는",
+    "whole": "neoraneun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "너",
+        "normalized": "neo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "라",
+        "normalized": "ra"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "는",
+        "normalized": "neun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "걸",
+    "whole": "geol",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "걸",
+        "normalized": "geol"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우리",
+    "whole": "uri",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "리",
+        "normalized": "ri"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "만남은",
+    "whole": "mannameun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "만",
+        "normalized": "man"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "남",
+        "normalized": "nam"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "은",
+        "normalized": "eun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우리",
+    "whole": "uri",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "리",
+        "normalized": "ri"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "만남은",
+    "whole": "mannameun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "만",
+        "normalized": "man"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "남",
+        "normalized": "nam"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "은",
+        "normalized": "eun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "수학의",
+    "whole": "suhagyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "수",
+        "normalized": "su"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "학",
+        "normalized": "hag"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "공식",
+    "whole": "gongsig",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "공",
+        "normalized": "gong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "식",
+        "normalized": "sig"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "수학의",
+    "whole": "suhagyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "수",
+        "normalized": "su"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "학",
+        "normalized": "hag"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "공식",
+    "whole": "gongsig",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "공",
+        "normalized": "gong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "식",
+        "normalized": "sig"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "종교의",
+    "whole": "jonggyoyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "종",
+        "normalized": "jong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "교",
+        "normalized": "gyo"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "율법",
+    "whole": "yulbeob",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "율",
+        "normalized": "yul"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "법",
+        "normalized": "beob"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "율법",
+    "whole": "yulbeob",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "율",
+        "normalized": "yul"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "법",
+        "normalized": "beob"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우주의",
+    "whole": "ujuyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "주",
+        "normalized": "ju"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "섭리",
+    "whole": "seobri",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "섭",
+        "normalized": "seob"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "리",
+        "normalized": "ri"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우주의",
+    "whole": "ujuyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "주",
+        "normalized": "ju"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "섭리",
+    "whole": "seobri",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "섭",
+        "normalized": "seob"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "리",
+        "normalized": "ri"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "내게",
+    "whole": "naege",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "내",
+        "normalized": "nae"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "게",
+        "normalized": "ge"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "주어진",
+    "whole": "jueojin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "주",
+        "normalized": "ju"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "어",
+        "normalized": "eo"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "진",
+        "normalized": "jin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "운명의",
+    "whole": "unmyeongyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "운",
+        "normalized": "un"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "명",
+        "normalized": "myeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "증거",
+    "whole": "jeunggeo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "증",
+        "normalized": "jeung"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "거",
+        "normalized": "geo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "너는",
+    "whole": "neoneun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "너",
+        "normalized": "neo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "는",
+        "normalized": "neun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "내",
+    "whole": "nae",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "내",
+        "normalized": "nae"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "꿈의",
+    "whole": "ggumyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "꿈",
+        "normalized": "ggum"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "출처",
+    "whole": "culceo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "출",
+        "normalized": "cul"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "처",
+        "normalized": "ceo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "처",
+    "whole": "ceo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "처",
+        "normalized": "ceo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "너에게",
+    "whole": "neoege",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "너",
+        "normalized": "neo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "게",
+        "normalized": "ge"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "내민",
+    "whole": "naemin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "내",
+        "normalized": "nae"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "민",
+        "normalized": "min"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "내",
+    "whole": "nae",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "내",
+        "normalized": "nae"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "손은",
+    "whole": "soneun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "손",
+        "normalized": "son"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "은",
+        "normalized": "eun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "정해진",
+    "whole": "jeonghaejin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "정",
+        "normalized": "jeong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "해",
+        "normalized": "hae"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "진",
+        "normalized": "jin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "숙명",
+    "whole": "sugmyeong",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "숙",
+        "normalized": "sug"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "명",
+        "normalized": "myeong"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "걱정하지",
+    "whole": "geogjeonghaji",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "걱",
+        "normalized": "geog"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "정",
+        "normalized": "jeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "하",
+        "normalized": "ha"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "지",
+        "normalized": "ji"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "마",
+    "whole": "ma",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "마",
+        "normalized": "ma"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "이",
+    "whole": "i",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "모든",
+    "whole": "modeun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "모",
+        "normalized": "mo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "든",
+        "normalized": "deun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "건",
+    "whole": "geon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "건",
+        "normalized": "geon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우연이",
+    "whole": "uyeoni",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "연",
+        "normalized": "yeon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아니니까",
+    "whole": "aninigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우린",
+    "whole": "urin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "린",
+        "normalized": "rin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "완전",
+    "whole": "wanjeon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "완",
+        "normalized": "wan"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "전",
+        "normalized": "jeon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "달라",
+    "whole": "dalra",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "달",
+        "normalized": "dal"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "라",
+        "normalized": "ra"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "운명을",
+    "whole": "unmyeongeul",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "운",
+        "normalized": "un"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "명",
+        "normalized": "myeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "을",
+        "normalized": "eul"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "찾아낸",
+    "whole": "cajanaen",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "찾",
+        "normalized": "caj"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "낸",
+        "normalized": "naen"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "둘이니까",
+    "whole": "dulinigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "둘",
+        "normalized": "dul"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우주가",
+    "whole": "ujuga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "주",
+        "normalized": "ju"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "가",
+        "normalized": "ga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "생긴",
+    "whole": "saenggin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "긴",
+        "normalized": "gin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "그",
+    "whole": "geu",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "그",
+        "normalized": "geu"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "날부터",
+    "whole": "nalbuteo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "날",
+        "normalized": "nal"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "부",
+        "normalized": "bu"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "터",
+        "normalized": "teo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "무한의",
+    "whole": "muhanyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "무",
+        "normalized": "mu"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "한",
+        "normalized": "han"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "세기를",
+    "whole": "segireul",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "세",
+        "normalized": "se"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "기",
+        "normalized": "gi"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "를",
+        "normalized": "reul"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "넘어서",
+    "whole": "neomeoseo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "넘",
+        "normalized": "neom"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "어",
+        "normalized": "eo"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "서",
+        "normalized": "seo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우린",
+    "whole": "urin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "린",
+        "normalized": "rin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "전생에도",
+    "whole": "jeonsaengedo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "전",
+        "normalized": "jeon"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "도",
+        "normalized": "do"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우린",
+    "whole": "urin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "린",
+        "normalized": "rin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "전생에도",
+    "whole": "jeonsaengedo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "전",
+        "normalized": "jeon"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "도",
+        "normalized": "do"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아마",
+    "whole": "ama",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "마",
+        "normalized": "ma"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "다음",
+    "whole": "daeum",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "다",
+        "normalized": "da"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "음",
+        "normalized": "eum"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "생에도",
+    "whole": "saengedo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "도",
+        "normalized": "do"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아마",
+    "whole": "ama",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "마",
+        "normalized": "ma"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "다음",
+    "whole": "daeum",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "다",
+        "normalized": "da"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "음",
+        "normalized": "eum"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "생에도",
+    "whole": "saengedo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "도",
+        "normalized": "do"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "영원히",
+    "whole": "yeongweonhi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "영",
+        "normalized": "yeong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "원",
+        "normalized": "weon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "히",
+        "normalized": "hi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "함께니까",
+    "whole": "hamggenigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "함",
+        "normalized": "ham"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "께",
+        "normalized": "gge"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "이",
+    "whole": "i",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "모든",
+    "whole": "modeun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "모",
+        "normalized": "mo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "든",
+        "normalized": "deun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "건",
+    "whole": "geon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "건",
+        "normalized": "geon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우연이",
+    "whole": "uyeoni",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "연",
+        "normalized": "yeon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아니니까",
+    "whole": "aninigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "운명을",
+    "whole": "unmyeongeul",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "운",
+        "normalized": "un"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "명",
+        "normalized": "myeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "을",
+        "normalized": "eul"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "찾아낸",
+    "whole": "cajanaen",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "찾",
+        "normalized": "caj"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "낸",
+        "normalized": "naen"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "둘이니까",
+    "whole": "dulinigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "둘",
+        "normalized": "dul"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "난",
+    "whole": "nan",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "난",
+        "normalized": "nan"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "너에게만",
+    "whole": "neoegeman",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "너",
+        "normalized": "neo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "게",
+        "normalized": "ge"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "만",
+        "normalized": "man"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "집중해",
+    "whole": "jibjunghae",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "집",
+        "normalized": "jib"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "중",
+        "normalized": "jung"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "해",
+        "normalized": "hae"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "좀",
+    "whole": "jom",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "좀",
+        "normalized": "jom"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "더",
+    "whole": "deo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "더",
+        "normalized": "deo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "세게",
+    "whole": "sege",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "세",
+        "normalized": "se"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "게",
+        "normalized": "ge"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "날",
+    "whole": "nal",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "날",
+        "normalized": "nal"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "이끄네",
+    "whole": "iggeune",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "끄",
+        "normalized": "ggeu"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "네",
+        "normalized": "ne"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "태초의",
+    "whole": "taecoyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "태",
+        "normalized": "tae"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "초",
+        "normalized": "co"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "가",
+    "whole": "ga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "가",
+        "normalized": "ga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "널",
+    "whole": "neol",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "널",
+        "normalized": "neol"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "원하는데",
+    "whole": "weonhaneunde",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "원",
+        "normalized": "weon"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "하",
+        "normalized": "ha"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "는",
+        "normalized": "neun"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "데",
+        "normalized": "de"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "하는데",
+    "whole": "haneunde",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "하",
+        "normalized": "ha"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "는",
+        "normalized": "neun"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "데",
+        "normalized": "de"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "이건",
+    "whole": "igeon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "건",
+        "normalized": "geon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "필연이야",
+    "whole": "pilyeoniya",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "필",
+        "normalized": "pil"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "연",
+        "normalized": "yeon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "야",
+        "normalized": "ya"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우리만이",
+    "whole": "urimani",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "리",
+        "normalized": "ri"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "만",
+        "normalized": "man"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "그녀를",
+    "whole": "geunyeoreul",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "그",
+        "normalized": "geu"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "녀",
+        "normalized": "nyeo"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "를",
+        "normalized": "reul"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "볼",
+    "whole": "bol",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "볼",
+        "normalized": "bol"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "때마다",
+    "whole": "ddaemada",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "때",
+        "normalized": "ddae"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "마",
+        "normalized": "ma"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "다",
+        "normalized": "da"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "소스라치게",
+    "whole": "soseuracige",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "소",
+        "normalized": "so"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "스",
+        "normalized": "seu"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "라",
+        "normalized": "ra"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "치",
+        "normalized": "ci"
+      },
+      {
+        "source_start": 4,
+        "source_end": 5,
+        "text": "게",
+        "normalized": "ge"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "놀라",
+    "whole": "nolra",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "놀",
+        "normalized": "nol"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "라",
+        "normalized": "ra"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "신기하게",
+    "whole": "singihage",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "신",
+        "normalized": "sin"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "기",
+        "normalized": "gi"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "하",
+        "normalized": "ha"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "게",
+        "normalized": "ge"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "자꾸만",
+    "whole": "jagguman",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "자",
+        "normalized": "ja"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "꾸",
+        "normalized": "ggu"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "만",
+        "normalized": "man"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "숨이",
+    "whole": "sumi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "숨",
+        "normalized": "sum"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "멎는",
+    "whole": "meojneun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "멎",
+        "normalized": "meoj"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "는",
+        "normalized": "neun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "게",
+    "whole": "ge",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "게",
+        "normalized": "ge"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "참",
+    "whole": "cam",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "참",
+        "normalized": "cam"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "이상해",
+    "whole": "isanghae",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "상",
+        "normalized": "sang"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "해",
+        "normalized": "hae"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "설마",
+    "whole": "seolma",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "설",
+        "normalized": "seol"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "마",
+        "normalized": "ma"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "이런",
+    "whole": "ireon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "런",
+        "normalized": "reon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "게",
+    "whole": "ge",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "게",
+        "normalized": "ge"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "말로만",
+    "whole": "malroman",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "말",
+        "normalized": "mal"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "로",
+        "normalized": "ro"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "만",
+        "normalized": "man"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "듣던",
+    "whole": "deuddeon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "듣",
+        "normalized": "deud"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "던",
+        "normalized": "deon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "사랑이란",
+    "whole": "sarangiran",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "사",
+        "normalized": "sa"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "랑",
+        "normalized": "rang"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "란",
+        "normalized": "ran"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "감정일까",
+    "whole": "gamjeongilgga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "감",
+        "normalized": "gam"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "정",
+        "normalized": "jeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "일",
+        "normalized": "il"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "애초부터",
+    "whole": "aecobuteo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "애",
+        "normalized": "ae"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "초",
+        "normalized": "co"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "부",
+        "normalized": "bu"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "터",
+        "normalized": "teo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "내",
+    "whole": "nae",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "내",
+        "normalized": "nae"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "심장은",
+    "whole": "simjangeun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "심",
+        "normalized": "sim"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "장",
+        "normalized": "jang"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "은",
+        "normalized": "eun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "널",
+    "whole": "neol",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "널",
+        "normalized": "neol"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "향해",
+    "whole": "hyanghae",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "향",
+        "normalized": "hyang"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "해",
+        "normalized": "hae"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "뛰니까",
+    "whole": "ddwinigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "뛰",
+        "normalized": "ddwi"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "걱정하지",
+    "whole": "geogjeonghaji",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "걱",
+        "normalized": "geog"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "정",
+        "normalized": "jeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "하",
+        "normalized": "ha"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "지",
+        "normalized": "ji"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "마",
+    "whole": "ma",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "마",
+        "normalized": "ma"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "이",
+    "whole": "i",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "모든",
+    "whole": "modeun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "모",
+        "normalized": "mo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "든",
+        "normalized": "deun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "건",
+    "whole": "geon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "건",
+        "normalized": "geon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우연이",
+    "whole": "uyeoni",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "연",
+        "normalized": "yeon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아니니까",
+    "whole": "aninigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우린",
+    "whole": "urin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "린",
+        "normalized": "rin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "완전",
+    "whole": "wanjeon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "완",
+        "normalized": "wan"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "전",
+        "normalized": "jeon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "달라",
+    "whole": "dalra",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "달",
+        "normalized": "dal"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "라",
+        "normalized": "ra"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "운명을",
+    "whole": "unmyeongeul",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "운",
+        "normalized": "un"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "명",
+        "normalized": "myeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "을",
+        "normalized": "eul"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "찾아낸",
+    "whole": "cajanaen",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "찾",
+        "normalized": "caj"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "낸",
+        "normalized": "naen"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "둘이니까",
+    "whole": "dulinigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "둘",
+        "normalized": "dul"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우주가",
+    "whole": "ujuga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "주",
+        "normalized": "ju"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "가",
+        "normalized": "ga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "생긴",
+    "whole": "saenggin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "긴",
+        "normalized": "gin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "그",
+    "whole": "geu",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "그",
+        "normalized": "geu"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "날부터",
+    "whole": "nalbuteo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "날",
+        "normalized": "nal"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "부",
+        "normalized": "bu"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "터",
+        "normalized": "teo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "무한의",
+    "whole": "muhanyi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "무",
+        "normalized": "mu"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "한",
+        "normalized": "han"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "의",
+        "normalized": "yi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "세기를",
+    "whole": "segireul",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "세",
+        "normalized": "se"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "기",
+        "normalized": "gi"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "를",
+        "normalized": "reul"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "넘어서",
+    "whole": "neomeoseo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "넘",
+        "normalized": "neom"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "어",
+        "normalized": "eo"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "서",
+        "normalized": "seo"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "계속",
+    "whole": "gyesog",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "계",
+        "normalized": "gye"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "속",
+        "normalized": "sog"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우린",
+    "whole": "urin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "린",
+        "normalized": "rin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "전생에도",
+    "whole": "jeonsaengedo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "전",
+        "normalized": "jeon"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "도",
+        "normalized": "do"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우린",
+    "whole": "urin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "린",
+        "normalized": "rin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "전생에도",
+    "whole": "jeonsaengedo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "전",
+        "normalized": "jeon"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "도",
+        "normalized": "do"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아마",
+    "whole": "ama",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "마",
+        "normalized": "ma"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "다음",
+    "whole": "daeum",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "다",
+        "normalized": "da"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "음",
+        "normalized": "eum"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "생에도",
+    "whole": "saengedo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "도",
+        "normalized": "do"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아마",
+    "whole": "ama",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "마",
+        "normalized": "ma"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "다음",
+    "whole": "daeum",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "다",
+        "normalized": "da"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "음",
+        "normalized": "eum"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "생에도",
+    "whole": "saengedo",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "생",
+        "normalized": "saeng"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "에",
+        "normalized": "e"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "도",
+        "normalized": "do"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "영원히",
+    "whole": "yeongweonhi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "영",
+        "normalized": "yeong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "원",
+        "normalized": "weon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "히",
+        "normalized": "hi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "함께니까",
+    "whole": "hamggenigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "함",
+        "normalized": "ham"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "께",
+        "normalized": "gge"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "이",
+    "whole": "i",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "모든",
+    "whole": "modeun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "모",
+        "normalized": "mo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "든",
+        "normalized": "deun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "건",
+    "whole": "geon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "건",
+        "normalized": "geon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우연이",
+    "whole": "uyeoni",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "연",
+        "normalized": "yeon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아니니까",
+    "whole": "aninigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "운명을",
+    "whole": "unmyeongeul",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "운",
+        "normalized": "un"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "명",
+        "normalized": "myeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "을",
+        "normalized": "eul"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "찾아낸",
+    "whole": "cajanaen",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "찾",
+        "normalized": "caj"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "낸",
+        "normalized": "naen"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "둘이니까",
+    "whole": "dulinigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "둘",
+        "normalized": "dul"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "돌아보지",
+    "whole": "dolaboji",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "돌",
+        "normalized": "dol"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "보",
+        "normalized": "bo"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "지",
+        "normalized": "ji"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "말아",
+    "whole": "mala",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "말",
+        "normalized": "mal"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "운명을",
+    "whole": "unmyeongeul",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "운",
+        "normalized": "un"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "명",
+        "normalized": "myeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "을",
+        "normalized": "eul"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "찾아낸",
+    "whole": "cajanaen",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "찾",
+        "normalized": "caj"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "낸",
+        "normalized": "naen"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우리니까",
+    "whole": "urinigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "리",
+        "normalized": "ri"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "후회하지",
+    "whole": "huhoehaji",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "후",
+        "normalized": "hu"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "회",
+        "normalized": "hoe"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "하",
+        "normalized": "ha"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "지",
+        "normalized": "ji"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "말아",
+    "whole": "mala",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "말",
+        "normalized": "mal"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "영원히",
+    "whole": "yeongweonhi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "영",
+        "normalized": "yeong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "원",
+        "normalized": "weon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "히",
+        "normalized": "hi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "영원히",
+    "whole": "yeongweonhi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "영",
+        "normalized": "yeong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "원",
+        "normalized": "weon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "히",
+        "normalized": "hi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "영원히",
+    "whole": "yeongweonhi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "영",
+        "normalized": "yeong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "원",
+        "normalized": "weon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "히",
+        "normalized": "hi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "영원히",
+    "whole": "yeongweonhi",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "영",
+        "normalized": "yeong"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "원",
+        "normalized": "weon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "히",
+        "normalized": "hi"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "함께니까",
+    "whole": "hamggenigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "함",
+        "normalized": "ham"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "께",
+        "normalized": "gge"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "걱정하지",
+    "whole": "geogjeonghaji",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "걱",
+        "normalized": "geog"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "정",
+        "normalized": "jeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "하",
+        "normalized": "ha"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "지",
+        "normalized": "ji"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "마",
+    "whole": "ma",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "마",
+        "normalized": "ma"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "이",
+    "whole": "i",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "모든",
+    "whole": "modeun",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "모",
+        "normalized": "mo"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "든",
+        "normalized": "deun"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "건",
+    "whole": "geon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "건",
+        "normalized": "geon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우연이",
+    "whole": "uyeoni",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "연",
+        "normalized": "yeon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아니니까",
+    "whole": "aninigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우린",
+    "whole": "urin",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "린",
+        "normalized": "rin"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "완전",
+    "whole": "wanjeon",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "완",
+        "normalized": "wan"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "전",
+        "normalized": "jeon"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "달라",
+    "whole": "dalra",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "달",
+        "normalized": "dal"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "라",
+        "normalized": "ra"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "운명을",
+    "whole": "unmyeongeul",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "운",
+        "normalized": "un"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "명",
+        "normalized": "myeong"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "을",
+        "normalized": "eul"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "찾아낸",
+    "whole": "cajanaen",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "찾",
+        "normalized": "caj"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "낸",
+        "normalized": "naen"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "둘이니까",
+    "whole": "dulinigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "둘",
+        "normalized": "dul"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "이",
+        "normalized": "i"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우연이",
+    "whole": "uyeoni",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "연",
+        "normalized": "yeon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아니니까",
+    "whole": "aninigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "우연이",
+    "whole": "uyeoni",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "우",
+        "normalized": "u"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "연",
+        "normalized": "yeon"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "이",
+        "normalized": "i"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "아니니까",
+    "whole": "aninigga",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "아",
+        "normalized": "a"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "니",
+        "normalized": "ni"
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "까",
+        "normalized": "gga"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "source": "첫눈에",
+    "whole": "ceosnune",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "ᄎ",
+        "normalized": ""
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "ᅥ",
+        "normalized": "eo"
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "ᆺ",
+        "normalized": ""
+      },
+      {
+        "source_start": 3,
+        "source_end": 4,
+        "text": "ᄂ",
+        "normalized": ""
+      },
+      {
+        "source_start": 4,
+        "source_end": 5,
+        "text": "ᅮ",
+        "normalized": "u"
+      },
+      {
+        "source_start": 5,
+        "source_end": 6,
+        "text": "ᆫ",
+        "normalized": ""
+      },
+      {
+        "source_start": 6,
+        "source_end": 7,
+        "text": "ᄋ",
+        "normalized": ""
+      },
+      {
+        "source_start": 7,
+        "source_end": 8,
+        "text": "ᅦ",
+        "normalized": "e"
+      }
+    ],
+    "exact": false
+  },
+  {
+    "source": "별-빛",
+    "whole": "byeolbic",
+    "units": [
+      {
+        "source_start": 0,
+        "source_end": 1,
+        "text": "별",
+        "normalized": "byeol"
+      },
+      {
+        "source_start": 1,
+        "source_end": 2,
+        "text": "-",
+        "normalized": ""
+      },
+      {
+        "source_start": 2,
+        "source_end": 3,
+        "text": "빛",
+        "normalized": "bic"
+      }
+    ],
+    "exact": true
+  }
+]

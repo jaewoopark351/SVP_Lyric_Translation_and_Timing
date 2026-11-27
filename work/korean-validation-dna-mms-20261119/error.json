@@ -1,0 +1,4 @@
+{
+  "error": "음성 정렬 자료의 시각 또는 신뢰도가 올바르지 않습니다.",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-baseline-20261119\\run_comparison.py\", line 45, in <module>\n    aligned, provenance = align_words(\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\svp_alignment\\audio\\alignment.py\", line 286, in align_words\n    worker.wait()\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\svp_alignment\\audio\\alignment.py\", line 156, in _validate_result\n    start, end, probability = float(char['start']), float(char['end']), float(char['p'])\nValueError: 음성 정렬 자료의 시각 또는 신뢰도가 올바르지 않습니다.\n"
+}

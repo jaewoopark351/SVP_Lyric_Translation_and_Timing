@@ -1,0 +1,692 @@
+[
+  {
+    "note": 2,
+    "onset_s": 30.065,
+    "previous": "눈에",
+    "corrected": "눈",
+    "old_word": 0,
+    "new_word": 0,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 3,
+    "onset_s": 30.315,
+    "previous": "널",
+    "corrected": "에",
+    "old_word": 1,
+    "new_word": 0,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 4,
+    "onset_s": 30.525,
+    "previous": "-",
+    "corrected": "널",
+    "old_word": 1,
+    "new_word": 1,
+    "old_action": "CONTINUE",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 26,
+    "onset_s": 37.895,
+    "previous": "DNA",
+    "corrected": "D",
+    "old_word": 10,
+    "new_word": 10,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 27,
+    "onset_s": 38.145,
+    "previous": "-",
+    "corrected": "N",
+    "old_word": 10,
+    "new_word": 10,
+    "old_action": "CONTINUE",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 28,
+    "onset_s": 38.385,
+    "previous": "-",
+    "corrected": "A",
+    "old_word": 10,
+    "new_word": 10,
+    "old_action": "CONTINUE",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 44,
+    "onset_s": 43.9,
+    "previous": "-",
+    "corrected": "우",
+    "old_word": 18,
+    "new_word": 19,
+    "old_action": "CONTINUE",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 45,
+    "onset_s": 44.01,
+    "previous": "우리",
+    "corrected": "리",
+    "old_word": 19,
+    "new_word": 19,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 47,
+    "onset_s": 44.365,
+    "previous": "수학의",
+    "corrected": "수학",
+    "old_word": 21,
+    "new_word": 21,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 48,
+    "onset_s": 44.59,
+    "previous": "공",
+    "corrected": "의",
+    "old_word": 22,
+    "new_word": 21,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 49,
+    "onset_s": 45.05,
+    "previous": "-",
+    "corrected": "공",
+    "old_word": 22,
+    "new_word": 22,
+    "old_action": "CONTINUE",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 51,
+    "onset_s": 45.54,
+    "previous": "-",
+    "corrected": "수",
+    "old_word": 22,
+    "new_word": 23,
+    "old_action": "CONTINUE",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 52,
+    "onset_s": 45.755,
+    "previous": "수학",
+    "corrected": "학",
+    "old_word": 23,
+    "new_word": 23,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 62,
+    "onset_s": 48.275,
+    "previous": "율법",
+    "corrected": "율",
+    "old_word": 26,
+    "new_word": 26,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 63,
+    "onset_s": 48.535,
+    "previous": "율",
+    "corrected": "법",
+    "old_word": 27,
+    "new_word": 26,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 64,
+    "onset_s": 48.675,
+    "previous": "법",
+    "corrected": "율",
+    "old_word": 27,
+    "new_word": 27,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 65,
+    "onset_s": 48.97,
+    "previous": "-",
+    "corrected": "법",
+    "old_word": 27,
+    "new_word": 27,
+    "old_action": "CONTINUE",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 66,
+    "onset_s": 49.235,
+    "previous": "-",
+    "corrected": "우",
+    "old_word": 27,
+    "new_word": 28,
+    "old_action": "CONTINUE",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 67,
+    "onset_s": 49.575,
+    "previous": "우주",
+    "corrected": "주",
+    "old_word": 28,
+    "new_word": 28,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 166,
+    "onset_s": 78.335,
+    "previous": "계속",
+    "corrected": "계",
+    "old_word": 77,
+    "new_word": 77,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 167,
+    "onset_s": 78.555,
+    "previous": "계속",
+    "corrected": "속",
+    "old_word": 78,
+    "new_word": 77,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 168,
+    "onset_s": 78.77,
+    "previous": "ya",
+    "corrected": "계속",
+    "old_word": 79,
+    "new_word": 78,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 169,
+    "onset_s": 78.925,
+    "previous": "우린",
+    "corrected": "ya",
+    "old_word": 80,
+    "new_word": 79,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 228,
+    "onset_s": 103.01,
+    "previous": "DNA",
+    "corrected": "D",
+    "old_word": 102,
+    "new_word": 102,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 229,
+    "onset_s": 103.205,
+    "previous": "-",
+    "corrected": "NA",
+    "old_word": 102,
+    "new_word": 102,
+    "old_action": "CONTINUE",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 258,
+    "onset_s": 112.49499999929138,
+    "previous": "초의",
+    "corrected": "초",
+    "old_word": 125,
+    "new_word": 125,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 259,
+    "onset_s": 112.68999999929139,
+    "previous": "DNA",
+    "corrected": "의",
+    "old_word": 126,
+    "new_word": 125,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 260,
+    "onset_s": 112.92999999929138,
+    "previous": "DNA",
+    "corrected": "DNA",
+    "old_word": 127,
+    "new_word": 126,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 261,
+    "onset_s": 113.13499999929138,
+    "previous": "-",
+    "corrected": "DNA",
+    "old_word": 127,
+    "new_word": 127,
+    "old_action": "CONTINUE",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 262,
+    "onset_s": 113.37999999929139,
+    "previous": "-",
+    "corrected": "+",
+    "old_word": 127,
+    "new_word": 127,
+    "old_action": "CONTINUE",
+    "new_action": "NEXT_SYLLABLE"
+  },
+  {
+    "note": 263,
+    "onset_s": 113.58499999929138,
+    "previous": "-",
+    "corrected": "+",
+    "old_word": 127,
+    "new_word": 127,
+    "old_action": "CONTINUE",
+    "new_action": "NEXT_SYLLABLE"
+  },
+  {
+    "note": 283,
+    "onset_s": 117.98499999929139,
+    "previous": "-",
+    "corrected": "love",
+    "old_word": 136,
+    "new_word": 137,
+    "old_action": "CONTINUE",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 284,
+    "onset_s": 118.20999999929138,
+    "previous": "love",
+    "corrected": "us",
+    "old_word": 137,
+    "new_word": 138,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 285,
+    "onset_s": 118.43999999929139,
+    "previous": "us",
+    "corrected": "우",
+    "old_word": 138,
+    "new_word": 139,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 286,
+    "onset_s": 118.64999999929138,
+    "previous": "우리",
+    "corrected": "리",
+    "old_word": 139,
+    "new_word": 139,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 395,
+    "onset_s": 149.14499999929137,
+    "previous": "-",
+    "corrected": "주",
+    "old_word": 185,
+    "new_word": 185,
+    "old_action": "CONTINUE",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 396,
+    "onset_s": 149.4049999992914,
+    "previous": "주",
+    "corrected": "-",
+    "old_word": 185,
+    "new_word": 185,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "CONTINUE"
+  },
+  {
+    "note": 413,
+    "onset_s": 154.04499999929138,
+    "previous": "-",
+    "corrected": "를",
+    "old_word": 192,
+    "new_word": 192,
+    "old_action": "CONTINUE",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 414,
+    "onset_s": 154.22499999929138,
+    "previous": "를",
+    "corrected": "넘",
+    "old_word": 192,
+    "new_word": 193,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 415,
+    "onset_s": 154.4699999992914,
+    "previous": "넘어서",
+    "corrected": "어서",
+    "old_word": 193,
+    "new_word": 193,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 425,
+    "onset_s": 156.41499999929138,
+    "previous": "-",
+    "corrected": "우린",
+    "old_word": 197,
+    "new_word": 198,
+    "old_action": "CONTINUE",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 426,
+    "onset_s": 156.7849999992914,
+    "previous": "우린",
+    "corrected": "전생",
+    "old_word": 198,
+    "new_word": 199,
+    "old_action": "WORD_START",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 427,
+    "onset_s": 157.17499999929137,
+    "previous": "전생에도",
+    "corrected": "에도",
+    "old_word": 199,
+    "new_word": 199,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 434,
+    "onset_s": 158.9049999992914,
+    "previous": "-",
+    "corrected": "아",
+    "old_word": 201,
+    "new_word": 202,
+    "old_action": "CONTINUE",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 435,
+    "onset_s": 159.17499999929137,
+    "previous": "아마",
+    "corrected": "마",
+    "old_word": 202,
+    "new_word": 202,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 440,
+    "onset_s": 160.73499999929138,
+    "previous": "la",
+    "corrected": "다",
+    "old_word": null,
+    "new_word": 206,
+    "old_action": "UNASSIGNED_ORIGINAL",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 441,
+    "onset_s": 160.92499999929137,
+    "previous": "다음",
+    "corrected": "음",
+    "old_word": 206,
+    "new_word": 206,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 452,
+    "onset_s": 167.5899999992914,
+    "previous": "-",
+    "corrected": "든",
+    "old_word": 212,
+    "new_word": 212,
+    "old_action": "CONTINUE",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 454,
+    "onset_s": 167.83499999929137,
+    "previous": "든",
+    "corrected": "-",
+    "old_word": 212,
+    "new_word": 212,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "CONTINUE"
+  },
+  {
+    "note": 465,
+    "onset_s": 171.3734051225907,
+    "previous": "-",
+    "corrected": "까",
+    "old_word": 215,
+    "new_word": 215,
+    "old_action": "CONTINUE",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 466,
+    "onset_s": 171.7749999992914,
+    "previous": "까",
+    "corrected": "-",
+    "old_word": 215,
+    "new_word": 215,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "CONTINUE"
+  },
+  {
+    "note": 563,
+    "onset_s": 211.88499999929138,
+    "previous": "-",
+    "corrected": "을",
+    "old_word": 247,
+    "new_word": 247,
+    "old_action": "CONTINUE",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 566,
+    "onset_s": 212.3399999992914,
+    "previous": "을",
+    "corrected": "-",
+    "old_word": 247,
+    "new_word": 247,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "CONTINUE"
+  },
+  {
+    "note": 576,
+    "onset_s": 215.8399999992914,
+    "previous": "-",
+    "corrected": "+",
+    "old_word": 250,
+    "new_word": 250,
+    "old_action": "CONTINUE",
+    "new_action": "NEXT_SYLLABLE"
+  },
+  {
+    "note": 577,
+    "onset_s": 216.08499999929137,
+    "previous": "-",
+    "corrected": "+",
+    "old_word": 250,
+    "new_word": 250,
+    "old_action": "CONTINUE",
+    "new_action": "NEXT_SYLLABLE"
+  },
+  {
+    "note": 602,
+    "onset_s": 224.1199999992914,
+    "previous": "-",
+    "corrected": "+",
+    "old_word": 255,
+    "new_word": 255,
+    "old_action": "CONTINUE",
+    "new_action": "NEXT_SYLLABLE"
+  },
+  {
+    "note": 603,
+    "onset_s": 224.35499999929138,
+    "previous": "-",
+    "corrected": "+",
+    "old_word": 255,
+    "new_word": 255,
+    "old_action": "CONTINUE",
+    "new_action": "NEXT_SYLLABLE"
+  },
+  {
+    "note": 614,
+    "onset_s": 227.73999999929137,
+    "previous": "a-la-l",
+    "corrected": "a-la-la",
+    "old_word": 257,
+    "new_word": 257,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 615,
+    "onset_s": 228.06999999929138,
+    "previous": "a",
+    "corrected": "우",
+    "old_word": 257,
+    "new_word": 258,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 616,
+    "onset_s": 228.29999999929137,
+    "previous": "우연",
+    "corrected": "연이",
+    "old_word": 258,
+    "new_word": 258,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 617,
+    "onset_s": 228.6549999992914,
+    "previous": "이",
+    "corrected": "아",
+    "old_word": 258,
+    "new_word": 259,
+    "old_action": "TEXT_FRAGMENT",
+    "new_action": "WORD_START"
+  },
+  {
+    "note": 618,
+    "onset_s": 228.97499999929138,
+    "previous": "아니니",
+    "corrected": "니니",
+    "old_word": 259,
+    "new_word": 259,
+    "old_action": "WORD_START",
+    "new_action": "TEXT_FRAGMENT"
+  },
+  {
+    "note": 11,
+    "onset_s": 32.9,
+    "previous": "-",
+    "corrected": "la",
+    "old_word": 3,
+    "new_word": null,
+    "old_action": "CONTINUE",
+    "new_action": "UNASSIGNED_ORIGINAL"
+  },
+  {
+    "note": 12,
+    "onset_s": 33.125,
+    "previous": "-",
+    "corrected": "la",
+    "old_word": 3,
+    "new_word": null,
+    "old_action": "CONTINUE",
+    "new_action": "UNASSIGNED_ORIGINAL"
+  },
+  {
+    "note": 200,
+    "onset_s": 91.695,
+    "previous": "건",
+    "corrected": "la",
+    "old_word": 95,
+    "new_word": null,
+    "old_action": "WORD_START",
+    "new_action": "UNASSIGNED_ORIGINAL"
+  },
+  {
+    "note": 201,
+    "onset_s": 91.89,
+    "previous": "-",
+    "corrected": "la",
+    "old_word": 95,
+    "new_word": null,
+    "old_action": "CONTINUE",
+    "new_action": "UNASSIGNED_ORIGINAL"
+  },
+  {
+    "note": 539,
+    "onset_s": 203.8099999992914,
+    "previous": "-",
+    "corrected": "la",
+    "old_word": 236,
+    "new_word": null,
+    "old_action": "CONTINUE",
+    "new_action": "UNASSIGNED_ORIGINAL"
+  },
+  {
+    "note": 540,
+    "onset_s": 204.0949999992914,
+    "previous": "-",
+    "corrected": "la",
+    "old_word": 236,
+    "new_word": null,
+    "old_action": "CONTINUE",
+    "new_action": "UNASSIGNED_ORIGINAL"
+  },
+  {
+    "note": 541,
+    "onset_s": 204.29499999929138,
+    "previous": "-",
+    "corrected": "la",
+    "old_word": 236,
+    "new_word": null,
+    "old_action": "CONTINUE",
+    "new_action": "UNASSIGNED_ORIGINAL"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "http_config": "PASS",
+  "port": 28672,
+  "component_count": 81,
+  "prior_gui_28671": "PRESERVED"
+}

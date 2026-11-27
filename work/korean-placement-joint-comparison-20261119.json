@@ -1,0 +1,179 @@
+{
+  "description": "Placement-policy comparison using unchanged cached MMS observations, without new acoustic inference or listening. Candidate boundaries are not verified phonetic accuracy.",
+  "before": {
+    "elapsed_s": 0.260753399998066,
+    "placed_words": 255,
+    "unplaced_words": 6,
+    "assigned_notes": 503,
+    "sustain_notes": 99,
+    "compressed_notes": 74,
+    "unassigned_notes": 23
+  },
+  "after": {
+    "elapsed_s": 0.31885809999948833,
+    "placed_words": 253,
+    "unplaced_words": 8,
+    "assigned_notes": 523,
+    "sustain_notes": 73,
+    "compressed_notes": 71,
+    "unassigned_notes": 29
+  },
+  "changed_unplaced": [
+    {
+      "word_index": 80,
+      "source": "우린",
+      "old_head": 168,
+      "new_head": null,
+      "observation": {
+        "end": 79.0375,
+        "p": 0.025788,
+        "start": 78.9575
+      }
+    },
+    {
+      "word_index": 95,
+      "source": "건",
+      "old_head": 199,
+      "new_head": null,
+      "observation": {
+        "end": 91.5975,
+        "p": 0.024685,
+        "start": 91.2575
+      }
+    }
+  ],
+  "first_notes": [
+    {
+      "note_number": 1,
+      "start_s": 29.775,
+      "before": "첫",
+      "after": "첫"
+    },
+    {
+      "note_number": 2,
+      "start_s": 30.065,
+      "before": "눈에",
+      "after": "눈"
+    },
+    {
+      "note_number": 3,
+      "start_s": 30.315,
+      "before": "널",
+      "after": "에"
+    },
+    {
+      "note_number": 4,
+      "start_s": 30.525,
+      "before": "-",
+      "after": "널"
+    },
+    {
+      "note_number": 5,
+      "start_s": 30.76,
+      "before": "알",
+      "after": "알"
+    },
+    {
+      "note_number": 6,
+      "start_s": 30.99,
+      "before": "아",
+      "after": "아"
+    },
+    {
+      "note_number": 7,
+      "start_s": 31.22,
+      "before": "보",
+      "after": "보"
+    },
+    {
+      "note_number": 8,
+      "start_s": 31.455,
+      "before": "게",
+      "after": "게"
+    },
+    {
+      "note_number": 9,
+      "start_s": 31.715,
+      "before": "됐",
+      "after": "됐"
+    },
+    {
+      "note_number": 10,
+      "start_s": 32.065,
+      "before": "어",
+      "after": "어"
+    },
+    {
+      "note_number": 11,
+      "start_s": 32.9,
+      "before": "-",
+      "after": null
+    },
+    {
+      "note_number": 12,
+      "start_s": 33.125,
+      "before": "-",
+      "after": null
+    }
+  ],
+  "score_rest": [
+    {
+      "note_number": 451,
+      "start_s": 164.38999999929138,
+      "end_s": 164.9299999992914,
+      "before": "모",
+      "after": "모",
+      "action": "WORD_START",
+      "reason": "악보의 공백 다음에는 지속음 대신 새 음절 후보를 배치했습니다. 공백 전후의 실제 발음 대응은 확인이 필요합니다. 실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. CTC 평균 점수가 0.55 미만입니다. 점수는 발음 정확도의 확률이 아닙니다."
+    },
+    {
+      "note_number": 452,
+      "start_s": 167.5899999992914,
+      "end_s": 167.7149999992914,
+      "before": "-",
+      "after": "든",
+      "action": "TEXT_FRAGMENT",
+      "reason": "악보의 공백 다음에는 지속음 대신 새 음절 후보를 배치했습니다. 공백 전후의 실제 발음 대응은 확인이 필요합니다. 실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. CTC 평균 점수가 0.55 미만입니다. 점수는 발음 정확도의 확률이 아닙니다. 같은 원문 단어가 소유한 연속 음표의 지속음 후보입니다. CTC 문자 종료를 실제 발음 종료로 사용하지 않았으며 실제 지속 발음·공백·새 자음 확인이 필요합니다. 같은 원문 단어가 소유한 연속 음표의 지속음 후보입니다. CTC 문자 종료를 실제 발음 종료로 사용하지 않았으며 실제 지속 발음·공백·새 자음 확인이 필요합니다."
+    },
+    {
+      "note_number": 453,
+      "start_s": 167.7149999992914,
+      "end_s": 167.83499999929137,
+      "before": "-",
+      "after": "-",
+      "action": "CONTINUE",
+      "reason": "악보의 공백 다음에는 지속음 대신 새 음절 후보를 배치했습니다. 공백 전후의 실제 발음 대응은 확인이 필요합니다. 같은 원문 단어가 소유한 연속 음표의 지속음 후보입니다. CTC 문자 종료를 실제 발음 종료로 사용하지 않았으며 실제 지속 발음·공백·새 자음 확인이 필요합니다."
+    },
+    {
+      "note_number": 454,
+      "start_s": 167.83499999929137,
+      "end_s": 168.04999999929137,
+      "before": "든",
+      "after": "-",
+      "action": "CONTINUE",
+      "reason": "악보의 공백 다음에는 지속음 대신 새 음절 후보를 배치했습니다. 공백 전후의 실제 발음 대응은 확인이 필요합니다. 같은 원문 단어가 소유한 연속 음표의 지속음 후보입니다. CTC 문자 종료를 실제 발음 종료로 사용하지 않았으며 실제 지속 발음·공백·새 자음 확인이 필요합니다."
+    },
+    {
+      "note_number": 455,
+      "start_s": 168.04999999929137,
+      "end_s": 168.2749999992914,
+      "before": "건",
+      "after": "건",
+      "action": "WORD_START",
+      "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. CTC 평균 점수가 0.55 미만입니다. 점수는 발음 정확도의 확률이 아닙니다. 같은 원문 단어가 소유한 연속 음표의 지속음 후보입니다. CTC 문자 종료를 실제 발음 종료로 사용하지 않았으며 실제 지속 발음·공백·새 자음 확인이 필요합니다."
+    }
+  ],
+  "verification": {
+    "placed_words": 253,
+    "unplaced_words": 8,
+    "source_order": "PASS",
+    "pronunciation": "NOT_VERIFIED",
+    "placement_policy": "word_note_groups_v1",
+    "symbol_chains": "PASS",
+    "source_accounting": "PASS"
+  },
+  "non_lyric_fields": "PASS",
+  "acoustic_inference": "NOT_RUN_CACHED_OBSERVATIONS",
+  "listening": "NOT_RUN",
+  "overall": "NOT_VERIFIED"
+}

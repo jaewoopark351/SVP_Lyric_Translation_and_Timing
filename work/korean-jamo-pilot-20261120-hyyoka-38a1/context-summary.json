@@ -1,0 +1,191 @@
+{
+  "summaries": [
+    {
+      "name": "ending_context",
+      "words": [
+        {
+          "source_word_index": 258,
+          "source": "우연이",
+          "start_s": 227.8125,
+          "end_s": 228.13250000000002
+        },
+        {
+          "source_word_index": 259,
+          "source": "아니니까",
+          "start_s": 228.29250000000002,
+          "end_s": 229.3925
+        },
+        {
+          "source_word_index": 260,
+          "source": "DNA",
+          "start_s": 230.3725,
+          "end_s": 231.2525
+        }
+      ],
+      "dna_alias_units": [
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "디",
+          "jamo": "ㄷㅣ",
+          "target_start": 17,
+          "target_end": 19,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 230.3725,
+          "end_s": 230.45250000000001,
+          "ctc_p": 0.24768086906988174
+        },
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 1,
+          "source_char_end": 2,
+          "text": "엔",
+          "jamo": "ㅇㅔㄴ",
+          "target_start": 19,
+          "target_end": 22,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 230.57250000000002,
+          "end_s": 230.7125,
+          "ctc_p": 0.21820951675969505
+        },
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "에",
+          "jamo": "ㅇㅔ",
+          "target_start": 22,
+          "target_end": 24,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 230.85250000000002,
+          "end_s": 230.9325,
+          "ctc_p": 0.017144846846349537
+        },
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "이",
+          "jamo": "ㅇㅣ",
+          "target_start": 24,
+          "target_end": 26,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 231.01250000000002,
+          "end_s": 231.2525,
+          "ctc_p": 0.017188180005177855
+        }
+      ],
+      "target_jamo_length": 26,
+      "greedy_jamo_length": 28,
+      "greedy_target_edit_distance": 19,
+      "dna_units_below_005": 2
+    },
+    {
+      "name": "ending_context_wide",
+      "words": [
+        {
+          "source_word_index": 258,
+          "source": "우연이",
+          "start_s": 226.7325,
+          "end_s": 228.1525
+        },
+        {
+          "source_word_index": 259,
+          "source": "아니니까",
+          "start_s": 228.2925,
+          "end_s": 229.3925
+        },
+        {
+          "source_word_index": 260,
+          "source": "DNA",
+          "start_s": 230.3725,
+          "end_s": 231.2525
+        }
+      ],
+      "dna_alias_units": [
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 0,
+          "source_char_end": 1,
+          "text": "디",
+          "jamo": "ㄷㅣ",
+          "target_start": 17,
+          "target_end": 19,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 230.3725,
+          "end_s": 230.4525,
+          "ctc_p": 0.13427431386662647
+        },
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 1,
+          "source_char_end": 2,
+          "text": "엔",
+          "jamo": "ㅇㅔㄴ",
+          "target_start": 19,
+          "target_end": 22,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 230.4725,
+          "end_s": 230.7125,
+          "ctc_p": 0.4448881937059923
+        },
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "에",
+          "jamo": "ㅇㅔ",
+          "target_start": 22,
+          "target_end": 24,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 230.8525,
+          "end_s": 230.9325,
+          "ctc_p": 0.023916346835903823
+        },
+        {
+          "source_word_index": 260,
+          "source_text": "DNA",
+          "source_char_start": 2,
+          "source_char_end": 3,
+          "text": "이",
+          "jamo": "ㅇㅣ",
+          "target_start": 24,
+          "target_end": 26,
+          "boundary_basis": "LEXICAL_ALIAS_JAMO_HYPOTHESIS",
+          "start_s": 231.0125,
+          "end_s": 231.2525,
+          "ctc_p": 0.0195839402731508
+        }
+      ],
+      "target_jamo_length": 26,
+      "greedy_jamo_length": 31,
+      "greedy_target_edit_distance": 25,
+      "dna_units_below_005": 2
+    }
+  ],
+  "source_hashes_before": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "source_hashes_after": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "seconds": 20.87701153755188,
+  "model_id": "hyyoka/wav2vec2-xlsr-korean-senior",
+  "revision": "9c00dc1ccac66c7486406bbd8ab89a92d38966f7",
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN",
+  "production_edits": false,
+  "gpu_released": true
+}

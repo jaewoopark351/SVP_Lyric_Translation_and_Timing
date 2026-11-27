@@ -1,0 +1,1082 @@
+{
+  "timed_count": 57,
+  "unknown_count": 204,
+  "word_count": 261,
+  "timed_range": [
+    30.72,
+    123.04
+  ],
+  "unknown_words": [
+    {
+      "word_index": 0,
+      "source": "첫눈에",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 1,
+      "source": "널",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 6,
+      "source": "것처럼",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 14,
+      "source": "헤매던",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 18,
+      "source": "만남은",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 19,
+      "source": "우리",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 20,
+      "source": "만남은",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 21,
+      "source": "수학의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 24,
+      "source": "공식",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 25,
+      "source": "종교의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 26,
+      "source": "율법",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 27,
+      "source": "율법",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 29,
+      "source": "섭리",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 30,
+      "source": "우주의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 31,
+      "source": "섭리",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 32,
+      "source": "내게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 34,
+      "source": "운명의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 35,
+      "source": "증거",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 41,
+      "source": "처",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 43,
+      "source": "it",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 45,
+      "source": "it",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 53,
+      "source": "마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 54,
+      "source": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 57,
+      "source": "건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 60,
+      "source": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 64,
+      "source": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 65,
+      "source": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 71,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 72,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 73,
+      "source": "무한의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 74,
+      "source": "세기를",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 75,
+      "source": "넘어서",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 76,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 77,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 78,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 79,
+      "source": "ya",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 80,
+      "source": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 81,
+      "source": "전생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 82,
+      "source": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 83,
+      "source": "전생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 84,
+      "source": "아마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 85,
+      "source": "다음",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 86,
+      "source": "생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 87,
+      "source": "아마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 88,
+      "source": "다음",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 90,
+      "source": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 91,
+      "source": "함께니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 93,
+      "source": "이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 94,
+      "source": "모든",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 95,
+      "source": "건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 96,
+      "source": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 97,
+      "source": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 98,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 99,
+      "source": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 100,
+      "source": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 101,
+      "source": "둘이니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 102,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 103,
+      "source": "I",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 105,
+      "source": "it",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 110,
+      "source": "I-I",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 111,
+      "source": "want",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 112,
+      "source": "it",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 114,
+      "source": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 115,
+      "source": "real",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 116,
+      "source": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 117,
+      "source": "난",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 118,
+      "source": "너에게만",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 119,
+      "source": "집중해",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 120,
+      "source": "좀",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 126,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 127,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 128,
+      "source": "가",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 129,
+      "source": "널",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 130,
+      "source": "원하는데",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 131,
+      "source": "하는데",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 132,
+      "source": "이건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 133,
+      "source": "필연이야",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 134,
+      "source": "I",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 135,
+      "source": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 136,
+      "source": "us",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 137,
+      "source": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 138,
+      "source": "us",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 139,
+      "source": "우리만이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 140,
+      "source": "true",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 141,
+      "source": "lovers",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 142,
+      "source": "lovers",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 143,
+      "source": "그녀를",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 144,
+      "source": "볼",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 145,
+      "source": "때마다",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 146,
+      "source": "소스라치게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 147,
+      "source": "놀라",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 148,
+      "source": "신기하게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 149,
+      "source": "자꾸만",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 150,
+      "source": "숨이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 151,
+      "source": "멎는",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 152,
+      "source": "게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 153,
+      "source": "참",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 154,
+      "source": "이상해",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 155,
+      "source": "설마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 156,
+      "source": "이런",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 157,
+      "source": "게",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 158,
+      "source": "말로만",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 159,
+      "source": "듣던",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 160,
+      "source": "사랑이란",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 161,
+      "source": "감정일까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 162,
+      "source": "Oh",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 163,
+      "source": "yeah",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 164,
+      "source": "애초부터",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 165,
+      "source": "내",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 166,
+      "source": "심장은",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 167,
+      "source": "널",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 168,
+      "source": "향해",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 169,
+      "source": "뛰니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 170,
+      "source": "걱정하지",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 171,
+      "source": "마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 172,
+      "source": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 173,
+      "source": "이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 174,
+      "source": "모든",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 175,
+      "source": "건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 176,
+      "source": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 177,
+      "source": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 178,
+      "source": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 179,
+      "source": "완전",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 180,
+      "source": "달라",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 181,
+      "source": "baby",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 182,
+      "source": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 183,
+      "source": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 184,
+      "source": "둘이니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 185,
+      "source": "우주가",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 186,
+      "source": "생긴",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 187,
+      "source": "그",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 188,
+      "source": "날부터",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 189,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 190,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 191,
+      "source": "무한의",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 192,
+      "source": "세기를",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 193,
+      "source": "넘어서",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 194,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 195,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 196,
+      "source": "계속",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 197,
+      "source": "ya",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 198,
+      "source": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 199,
+      "source": "전생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 200,
+      "source": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 201,
+      "source": "전생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 202,
+      "source": "아마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 203,
+      "source": "다음",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 204,
+      "source": "생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 205,
+      "source": "아마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 206,
+      "source": "다음",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 207,
+      "source": "생에도",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 208,
+      "source": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 209,
+      "source": "함께니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 210,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 211,
+      "source": "이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 212,
+      "source": "모든",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 213,
+      "source": "건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 214,
+      "source": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 215,
+      "source": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 216,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 217,
+      "source": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 218,
+      "source": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 219,
+      "source": "둘이니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 220,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 221,
+      "source": "돌아보지",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 222,
+      "source": "말아",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 223,
+      "source": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 224,
+      "source": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 225,
+      "source": "우리니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 226,
+      "source": "후회하지",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 227,
+      "source": "말아",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 228,
+      "source": "baby",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 229,
+      "source": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 230,
+      "source": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 231,
+      "source": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 232,
+      "source": "영원히",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 233,
+      "source": "함께니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 234,
+      "source": "걱정하지",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 235,
+      "source": "마",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 236,
+      "source": "love",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 237,
+      "source": "oh-whoa",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 238,
+      "source": "이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 239,
+      "source": "모든",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 240,
+      "source": "건",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 241,
+      "source": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 242,
+      "source": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 243,
+      "source": "우린",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 244,
+      "source": "완전",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 245,
+      "source": "달라",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 246,
+      "source": "baby",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 247,
+      "source": "운명을",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 248,
+      "source": "찾아낸",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 249,
+      "source": "둘이니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 250,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 251,
+      "source": "La-la-la-la-la",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 252,
+      "source": "La-la-la-la-la",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 253,
+      "source": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 254,
+      "source": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 255,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 256,
+      "source": "La-la-la-la-la",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 257,
+      "source": "La-la-la-la-la",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 258,
+      "source": "우연이",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 259,
+      "source": "아니니까",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    },
+    {
+      "word_index": 260,
+      "source": "DNA",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+    }
+  ],
+  "provenance": {
+    "method": "QWEN_FORCED_ALIGNMENT",
+    "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+    "model_choice": "Qwen/Qwen3-ForcedAligner-0.6B",
+    "model_sha256": "45c4a57b2f9cbaea7344d0363e47fdb2e15dde660a6f6f2ac34961d3a2054fa8",
+    "wav_sha256": "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3",
+    "text_sha256": "4a88727ca64e412303f4bb341deaf5533dd2c3921d12a1cc2d63a3636ee366a1",
+    "request_signature": "395f33414b89df6e2d5f81e9c955bab055c99bf904f56bb8b298a07162da4849",
+    "language": "kor",
+    "versions": {
+      "accelerate": "1.12.0",
+      "nagisa": "0.2.11",
+      "qwen-asr": "0.0.6",
+      "soynlp": "0.0.493",
+      "torch": "2.8.0+cu128",
+      "torchaudio": "2.8.0+cu128",
+      "transformers": "4.57.6"
+    },
+    "settings": {
+      "algorithm_version": 2,
+      "chunk_frames": 650,
+      "context_frames": 150,
+      "frame_center": 200,
+      "frame_samples": 320,
+      "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+      "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+      "receptive_samples": 400,
+      "sample_rate": 16000
+    },
+    "audio": {
+      "duration": 234.44761904761904,
+      "sample_rate": 44100,
+      "channels": 2,
+      "frames": 10339140,
+      "subtype": "PCM_16",
+      "model_sample_rate": 16000
+    },
+    "device": "cuda:0",
+    "cache_reused": false,
+    "listening": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "word_count": 261,
+    "unsupported_words": 204,
+    "model_revision": "1c85775dfe71a2a90e6aeea682c6eb9df3d8848b",
+    "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+    "alignment_unit": "word",
+    "score_unavailable": true,
+    "timestamp_postprocessing": "official-qwen-monotonic-fix; project-invalid-spans-unknown-only",
+    "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-baseline-20261119\\audio\\attempt-b8c96227e15e4592a9e96d9becba03bb\\qwen-observations.json",
+    "raw_observations_sha256": "a02cfbfdb19735383b89c6a9519525f20f7196c71f6f5f3ea1ce7fca4a54b477"
+  }
+}

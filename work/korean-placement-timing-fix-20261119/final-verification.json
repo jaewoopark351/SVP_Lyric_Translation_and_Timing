@@ -1,0 +1,25 @@
+{
+  "independent_parse_and_non_lyrics_comparison": "PASS",
+  "source_hashes": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "recovery": {
+    "954ab50c-49ac-4000-af47-14b4c61537ca": "COMPLETED",
+    "66c32721-4b83-4918-9267-07fa77561b0f": "COMPLETED"
+  },
+  "whole_suite": {
+    "passed": 375,
+    "seconds": 97.493
+  },
+  "gui_http": {
+    "http_config": "PASS",
+    "port": 28672,
+    "component_count": 81,
+    "prior_gui_28671": "PRESERVED"
+  },
+  "listening": "NOT_RUN",
+  "studio_open": "NOT_RUN",
+  "overall": "NOT_VERIFIED"
+}

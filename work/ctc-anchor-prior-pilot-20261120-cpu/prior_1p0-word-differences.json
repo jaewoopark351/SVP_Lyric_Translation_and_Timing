@@ -1,0 +1,5543 @@
+[
+  {
+    "word_index": 0,
+    "line": 1,
+    "column": 1,
+    "source": "첫눈에",
+    "baseline_start": 29.6325,
+    "candidate_start": 29.6325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 30.3925,
+    "candidate_end": 30.3925,
+    "baseline_p": 0.21905796609007666,
+    "candidate_p": 0.21905796609007666,
+    "baseline_note_indices_1based": [
+      1,
+      2,
+      3
+    ],
+    "candidate_note_indices_1based": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "word_index": 1,
+    "line": 1,
+    "column": 5,
+    "source": "널",
+    "baseline_start": 30.4925,
+    "candidate_start": 30.4925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 30.6725,
+    "candidate_end": 30.6725,
+    "baseline_p": 0.236481284349793,
+    "candidate_p": 0.236481284349793,
+    "baseline_note_indices_1based": [
+      4
+    ],
+    "candidate_note_indices_1based": [
+      4
+    ]
+  },
+  {
+    "word_index": 2,
+    "line": 1,
+    "column": 7,
+    "source": "알아보게",
+    "baseline_start": 30.8325,
+    "candidate_start": 30.8325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 31.5325,
+    "candidate_end": 31.5325,
+    "baseline_p": 0.5271323389772858,
+    "candidate_p": 0.5271323389772858,
+    "baseline_note_indices_1based": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "candidate_note_indices_1based": [
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "word_index": 3,
+    "line": 1,
+    "column": 12,
+    "source": "됐어",
+    "baseline_start": 31.6525,
+    "candidate_start": 31.6525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 33.212500000000006,
+    "candidate_end": 33.212500000000006,
+    "baseline_p": 0.212038720073906,
+    "candidate_p": 0.212038720073906,
+    "baseline_note_indices_1based": [
+      9,
+      10
+    ],
+    "candidate_note_indices_1based": [
+      9,
+      10
+    ]
+  },
+  {
+    "word_index": 4,
+    "line": 2,
+    "column": 1,
+    "source": "서롤",
+    "baseline_start": 33.4525,
+    "candidate_start": 33.4525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 33.9125,
+    "candidate_end": 33.9125,
+    "baseline_p": 0.4291211321445492,
+    "candidate_p": 0.4291211321445492,
+    "baseline_note_indices_1based": [
+      13,
+      14
+    ],
+    "candidate_note_indices_1based": [
+      13,
+      14
+    ]
+  },
+  {
+    "word_index": 5,
+    "line": 2,
+    "column": 4,
+    "source": "불러왔던",
+    "baseline_start": 33.972500000000004,
+    "candidate_start": 33.972500000000004,
+    "start_delta_ms": 0.0,
+    "baseline_end": 34.8325,
+    "candidate_end": 34.8325,
+    "baseline_p": 0.3003386395648704,
+    "candidate_p": 0.3003386395648704,
+    "baseline_note_indices_1based": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "candidate_note_indices_1based": [
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "word_index": 6,
+    "line": 2,
+    "column": 9,
+    "source": "것처럼",
+    "baseline_start": 34.9125,
+    "candidate_start": 34.9125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 35.7325,
+    "candidate_end": 35.7325,
+    "baseline_p": 0.2780708662189268,
+    "candidate_p": 0.2780708662189268,
+    "baseline_note_indices_1based": [
+      19,
+      20,
+      21
+    ],
+    "candidate_note_indices_1based": [
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "word_index": 7,
+    "line": 3,
+    "column": 1,
+    "source": "내",
+    "baseline_start": 36.99250000000001,
+    "candidate_start": 36.99250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 37.0925,
+    "candidate_end": 37.0925,
+    "baseline_p": 0.21683790656970814,
+    "candidate_p": 0.21683790656970814,
+    "baseline_note_indices_1based": [
+      22
+    ],
+    "candidate_note_indices_1based": [
+      22
+    ]
+  },
+  {
+    "word_index": 8,
+    "line": 3,
+    "column": 3,
+    "source": "혈관",
+    "baseline_start": 37.1925,
+    "candidate_start": 37.1925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 37.5125,
+    "candidate_end": 37.5125,
+    "baseline_p": 0.19391013299011522,
+    "candidate_p": 0.19391013299011522,
+    "baseline_note_indices_1based": [
+      23,
+      24
+    ],
+    "candidate_note_indices_1based": [
+      23,
+      24
+    ]
+  },
+  {
+    "word_index": 9,
+    "line": 3,
+    "column": 6,
+    "source": "속",
+    "baseline_start": 37.612500000000004,
+    "candidate_start": 37.612500000000004,
+    "start_delta_ms": 0.0,
+    "baseline_end": 37.81250000000001,
+    "candidate_end": 37.81250000000001,
+    "baseline_p": 0.46352726841966313,
+    "candidate_p": 0.46352726841966313,
+    "baseline_note_indices_1based": [
+      25
+    ],
+    "candidate_note_indices_1based": [
+      25
+    ]
+  },
+  {
+    "word_index": 10,
+    "line": 3,
+    "column": 8,
+    "source": "DNA가",
+    "baseline_start": 37.852500000000006,
+    "candidate_start": 37.852500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 38.67250000000001,
+    "candidate_end": 38.67250000000001,
+    "baseline_p": 0.48859390914440154,
+    "candidate_p": 0.48859390914440154,
+    "baseline_note_indices_1based": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "candidate_note_indices_1based": [
+      26,
+      27,
+      28,
+      29
+    ]
+  },
+  {
+    "word_index": 11,
+    "line": 3,
+    "column": 13,
+    "source": "말해줘",
+    "baseline_start": 38.792500000000004,
+    "candidate_start": 38.792500000000004,
+    "start_delta_ms": 0.0,
+    "baseline_end": 40.6325,
+    "candidate_end": 40.6325,
+    "baseline_p": 0.33467137682091563,
+    "candidate_p": 0.33467137682091563,
+    "baseline_note_indices_1based": [
+      30,
+      31,
+      32
+    ],
+    "candidate_note_indices_1based": [
+      30,
+      31,
+      32
+    ]
+  },
+  {
+    "word_index": 12,
+    "line": 4,
+    "column": 1,
+    "source": "내가",
+    "baseline_start": 40.6325,
+    "candidate_start": 40.6325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 40.81250000000001,
+    "candidate_end": 40.81250000000001,
+    "baseline_p": 0.02959619015455246,
+    "candidate_p": 0.02959619015455246,
+    "baseline_note_indices_1based": [
+      33
+    ],
+    "candidate_note_indices_1based": [
+      33
+    ]
+  },
+  {
+    "word_index": 13,
+    "line": 4,
+    "column": 4,
+    "source": "찾아",
+    "baseline_start": 40.892500000000005,
+    "candidate_start": 40.892500000000005,
+    "start_delta_ms": 0.0,
+    "baseline_end": 41.2725,
+    "candidate_end": 41.2725,
+    "baseline_p": 0.8253915160894394,
+    "candidate_p": 0.8253915160894394,
+    "baseline_note_indices_1based": [
+      34,
+      35
+    ],
+    "candidate_note_indices_1based": [
+      34,
+      35
+    ]
+  },
+  {
+    "word_index": 14,
+    "line": 4,
+    "column": 7,
+    "source": "헤매던",
+    "baseline_start": 41.352500000000006,
+    "candidate_start": 41.352500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 41.99250000000001,
+    "candidate_end": 41.99250000000001,
+    "baseline_p": 0.5262060426434295,
+    "candidate_p": 0.5262060426434295,
+    "baseline_note_indices_1based": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "candidate_note_indices_1based": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  {
+    "word_index": 15,
+    "line": 4,
+    "column": 11,
+    "source": "너라는",
+    "baseline_start": 42.032500000000006,
+    "candidate_start": 42.032500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 42.532500000000006,
+    "candidate_end": 42.532500000000006,
+    "baseline_p": 0.4621724262122168,
+    "candidate_p": 0.4621724262122168,
+    "baseline_note_indices_1based": [
+      40,
+      41
+    ],
+    "candidate_note_indices_1based": [
+      40,
+      41
+    ]
+  },
+  {
+    "word_index": 16,
+    "line": 4,
+    "column": 15,
+    "source": "걸",
+    "baseline_start": 42.6325,
+    "candidate_start": 42.6325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 42.99250000000001,
+    "candidate_end": 42.99250000000001,
+    "baseline_p": 0.30829664159728054,
+    "candidate_p": 0.30829664159728054,
+    "baseline_note_indices_1based": [
+      42
+    ],
+    "candidate_note_indices_1based": [
+      42
+    ]
+  },
+  {
+    "word_index": 17,
+    "line": 5,
+    "column": 1,
+    "source": "우리",
+    "baseline_start": 42.99250000000001,
+    "candidate_start": 42.99250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 43.472500000000004,
+    "candidate_end": 43.472500000000004,
+    "baseline_p": 0.004040499120795478,
+    "candidate_p": 0.004040499120795478,
+    "baseline_note_indices_1based": [
+      43
+    ],
+    "candidate_note_indices_1based": [
+      43
+    ]
+  },
+  {
+    "word_index": 18,
+    "line": 5,
+    "column": 4,
+    "source": "만남은",
+    "baseline_start": 43.7325,
+    "candidate_start": 43.7325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 43.9525,
+    "candidate_end": 43.9525,
+    "baseline_p": 0.044559338592484385,
+    "candidate_p": 0.044559338592484385,
+    "baseline_note_indices_1based": [
+      44
+    ],
+    "candidate_note_indices_1based": [
+      44
+    ]
+  },
+  {
+    "word_index": 19,
+    "line": 5,
+    "column": 9,
+    "source": "우리",
+    "baseline_start": 43.9525,
+    "candidate_start": 43.9525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 44.072500000000005,
+    "candidate_end": 44.072500000000005,
+    "baseline_p": 0.3005668723247557,
+    "candidate_p": 0.3005668723247557,
+    "baseline_note_indices_1based": [
+      45
+    ],
+    "candidate_note_indices_1based": [
+      45
+    ]
+  },
+  {
+    "word_index": 20,
+    "line": 5,
+    "column": 12,
+    "source": "만남은",
+    "baseline_start": 44.1325,
+    "candidate_start": 44.1325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 44.3725,
+    "candidate_end": 44.3725,
+    "baseline_p": 0.09541851461916748,
+    "candidate_p": 0.09541851461916748,
+    "baseline_note_indices_1based": [
+      46,
+      47
+    ],
+    "candidate_note_indices_1based": [
+      46,
+      47
+    ]
+  },
+  {
+    "word_index": 21,
+    "line": 6,
+    "column": 1,
+    "source": "수학의",
+    "baseline_start": 44.3725,
+    "candidate_start": 44.3725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 44.712500000000006,
+    "candidate_end": 44.712500000000006,
+    "baseline_p": 0.025852289907301644,
+    "candidate_p": 0.025852289907301644,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 22,
+    "line": 6,
+    "column": 5,
+    "source": "공식",
+    "baseline_start": 44.7725,
+    "candidate_start": 44.7725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 45.67250000000001,
+    "candidate_end": 45.67250000000001,
+    "baseline_p": 0.003022380430983113,
+    "candidate_p": 0.003022380430983113,
+    "baseline_note_indices_1based": [
+      48,
+      49,
+      50
+    ],
+    "candidate_note_indices_1based": [
+      48,
+      49,
+      50
+    ]
+  },
+  {
+    "word_index": 23,
+    "line": 6,
+    "column": 9,
+    "source": "수학의",
+    "baseline_start": 45.6925,
+    "candidate_start": 45.6925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 46.0925,
+    "candidate_end": 46.0925,
+    "baseline_p": 0.04054613115399012,
+    "candidate_p": 0.04054613115399012,
+    "baseline_note_indices_1based": [
+      51,
+      52,
+      53
+    ],
+    "candidate_note_indices_1based": [
+      51,
+      52,
+      53
+    ]
+  },
+  {
+    "word_index": 24,
+    "line": 6,
+    "column": 13,
+    "source": "공식",
+    "baseline_start": 46.1525,
+    "candidate_start": 46.1525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 46.5925,
+    "candidate_end": 46.5925,
+    "baseline_p": 0.019384450179391673,
+    "candidate_p": 0.019384450179391673,
+    "baseline_note_indices_1based": [
+      54,
+      55
+    ],
+    "candidate_note_indices_1based": [
+      54,
+      55
+    ]
+  },
+  {
+    "word_index": 25,
+    "line": 7,
+    "column": 1,
+    "source": "종교의",
+    "baseline_start": 47.532500000000006,
+    "candidate_start": 47.532500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 48.1925,
+    "candidate_end": 48.1925,
+    "baseline_p": 0.020535846421909,
+    "candidate_p": 0.020535846421909,
+    "baseline_note_indices_1based": [
+      59,
+      60,
+      61
+    ],
+    "candidate_note_indices_1based": [
+      59,
+      60,
+      61
+    ]
+  },
+  {
+    "word_index": 26,
+    "line": 7,
+    "column": 5,
+    "source": "율법",
+    "baseline_start": 48.2725,
+    "candidate_start": 48.2725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 48.5525,
+    "candidate_end": 48.5525,
+    "baseline_p": 0.04115177093522756,
+    "candidate_p": 0.04115177093522756,
+    "baseline_note_indices_1based": [
+      62,
+      63
+    ],
+    "candidate_note_indices_1based": [
+      62,
+      63
+    ]
+  },
+  {
+    "word_index": 27,
+    "line": 7,
+    "column": 9,
+    "source": "율법",
+    "baseline_start": 48.572500000000005,
+    "candidate_start": 48.572500000000005,
+    "start_delta_ms": 0.0,
+    "baseline_end": 49.432500000000005,
+    "candidate_end": 49.432500000000005,
+    "baseline_p": 0.0023236928744673996,
+    "candidate_p": 0.0023236928744673996,
+    "baseline_note_indices_1based": [
+      64,
+      65
+    ],
+    "candidate_note_indices_1based": [
+      64,
+      65
+    ]
+  },
+  {
+    "word_index": 28,
+    "line": 8,
+    "column": 1,
+    "source": "우주의",
+    "baseline_start": 49.472500000000004,
+    "candidate_start": 49.472500000000004,
+    "start_delta_ms": 0.0,
+    "baseline_end": 49.63250000000001,
+    "candidate_end": 49.63250000000001,
+    "baseline_p": 0.030649271415313706,
+    "candidate_p": 0.030649271415313706,
+    "baseline_note_indices_1based": [
+      66,
+      67
+    ],
+    "candidate_note_indices_1based": [
+      66,
+      67
+    ]
+  },
+  {
+    "word_index": 29,
+    "line": 8,
+    "column": 5,
+    "source": "섭리",
+    "baseline_start": 49.63250000000001,
+    "candidate_start": 49.63250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 49.752500000000005,
+    "candidate_end": 49.752500000000005,
+    "baseline_p": 0.0008332437476686513,
+    "candidate_p": 0.0008332437476686513,
+    "baseline_note_indices_1based": [
+      68
+    ],
+    "candidate_note_indices_1based": [
+      68
+    ]
+  },
+  {
+    "word_index": 30,
+    "line": 8,
+    "column": 9,
+    "source": "우주의",
+    "baseline_start": 49.7725,
+    "candidate_start": 49.7725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 49.8725,
+    "candidate_end": 49.8725,
+    "baseline_p": 0.0012144189124228433,
+    "candidate_p": 0.0012144189124228433,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 31,
+    "line": 8,
+    "column": 13,
+    "source": "섭리",
+    "baseline_start": 49.8725,
+    "candidate_start": 49.8725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 50.212500000000006,
+    "candidate_end": 50.212500000000006,
+    "baseline_p": 0.028613883448997512,
+    "candidate_p": 0.028613883448997512,
+    "baseline_note_indices_1based": [
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "candidate_note_indices_1based": [
+      69,
+      70,
+      71,
+      72,
+      73
+    ]
+  },
+  {
+    "word_index": 32,
+    "line": 9,
+    "column": 1,
+    "source": "내게",
+    "baseline_start": 51.472500000000004,
+    "candidate_start": 51.472500000000004,
+    "start_delta_ms": 0.0,
+    "baseline_end": 51.712500000000006,
+    "candidate_end": 51.712500000000006,
+    "baseline_p": 0.06392357217846438,
+    "candidate_p": 0.06392357217846438,
+    "baseline_note_indices_1based": [
+      75,
+      76
+    ],
+    "candidate_note_indices_1based": [
+      75,
+      76
+    ]
+  },
+  {
+    "word_index": 33,
+    "line": 9,
+    "column": 4,
+    "source": "주어진",
+    "baseline_start": 51.752500000000005,
+    "candidate_start": 51.752500000000005,
+    "start_delta_ms": 0.0,
+    "baseline_end": 52.2725,
+    "candidate_end": 52.2725,
+    "baseline_p": 0.28947959625760894,
+    "candidate_p": 0.28947959625760894,
+    "baseline_note_indices_1based": [
+      77,
+      78,
+      79
+    ],
+    "candidate_note_indices_1based": [
+      77,
+      78,
+      79
+    ]
+  },
+  {
+    "word_index": 34,
+    "line": 9,
+    "column": 8,
+    "source": "운명의",
+    "baseline_start": 52.31250000000001,
+    "candidate_start": 52.31250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 52.6525,
+    "candidate_end": 52.6525,
+    "baseline_p": 0.45708396839909254,
+    "candidate_p": 0.45708396839909254,
+    "baseline_note_indices_1based": [
+      80,
+      81,
+      82
+    ],
+    "candidate_note_indices_1based": [
+      80,
+      81,
+      82
+    ]
+  },
+  {
+    "word_index": 35,
+    "line": 9,
+    "column": 12,
+    "source": "증거",
+    "baseline_start": 52.712500000000006,
+    "candidate_start": 52.712500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 52.99250000000001,
+    "candidate_end": 52.99250000000001,
+    "baseline_p": 0.22418342570745153,
+    "candidate_p": 0.22418342570745153,
+    "baseline_note_indices_1based": [
+      83,
+      84
+    ],
+    "candidate_note_indices_1based": [
+      83,
+      84
+    ]
+  },
+  {
+    "word_index": 36,
+    "line": 9,
+    "column": 16,
+    "source": "yuh",
+    "baseline_start": 53.352500000000006,
+    "candidate_start": 53.352500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 53.4125,
+    "candidate_end": 53.4125,
+    "baseline_p": 0.10881270102981944,
+    "candidate_p": 0.10881270102981944,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 37,
+    "line": 10,
+    "column": 1,
+    "source": "너는",
+    "baseline_start": 53.792500000000004,
+    "candidate_start": 53.792500000000004,
+    "start_delta_ms": 0.0,
+    "baseline_end": 54.072500000000005,
+    "candidate_end": 54.072500000000005,
+    "baseline_p": 0.43438327969800283,
+    "candidate_p": 0.43438327969800283,
+    "baseline_note_indices_1based": [
+      85,
+      86
+    ],
+    "candidate_note_indices_1based": [
+      85,
+      86
+    ]
+  },
+  {
+    "word_index": 38,
+    "line": 10,
+    "column": 4,
+    "source": "내",
+    "baseline_start": 54.0925,
+    "candidate_start": 54.0925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 54.17250000000001,
+    "candidate_end": 54.17250000000001,
+    "baseline_p": 0.4569806950554873,
+    "candidate_p": 0.4569806950554873,
+    "baseline_note_indices_1based": [
+      87
+    ],
+    "candidate_note_indices_1based": [
+      87
+    ]
+  },
+  {
+    "word_index": 39,
+    "line": 10,
+    "column": 6,
+    "source": "꿈의",
+    "baseline_start": 54.252500000000005,
+    "candidate_start": 54.252500000000005,
+    "start_delta_ms": 0.0,
+    "baseline_end": 54.472500000000004,
+    "candidate_end": 54.472500000000004,
+    "baseline_p": 0.3528395254300752,
+    "candidate_p": 0.3528395254300752,
+    "baseline_note_indices_1based": [
+      88,
+      89
+    ],
+    "candidate_note_indices_1based": [
+      88,
+      89
+    ]
+  },
+  {
+    "word_index": 40,
+    "line": 10,
+    "column": 9,
+    "source": "출처",
+    "baseline_start": 54.532500000000006,
+    "candidate_start": 54.532500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 54.8325,
+    "candidate_end": 54.8325,
+    "baseline_p": 0.2975458204358195,
+    "candidate_p": 0.2975458204358195,
+    "baseline_note_indices_1based": [
+      90,
+      91
+    ],
+    "candidate_note_indices_1based": [
+      90,
+      91
+    ]
+  },
+  {
+    "word_index": 41,
+    "line": 10,
+    "column": 13,
+    "source": "처",
+    "baseline_start": 55.17250000000001,
+    "candidate_start": 55.17250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 55.292500000000004,
+    "candidate_end": 55.292500000000004,
+    "baseline_p": 0.11585008742016119,
+    "candidate_p": 0.11585008742016119,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 42,
+    "line": 11,
+    "column": 1,
+    "source": "Take",
+    "baseline_start": 55.63250000000001,
+    "candidate_start": 55.63250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 55.8725,
+    "candidate_end": 55.8725,
+    "baseline_p": 0.09766019316157326,
+    "candidate_p": 0.09766019316157326,
+    "baseline_note_indices_1based": [
+      92
+    ],
+    "candidate_note_indices_1based": [
+      92
+    ]
+  },
+  {
+    "word_index": 43,
+    "line": 11,
+    "column": 6,
+    "source": "it",
+    "baseline_start": 55.8725,
+    "candidate_start": 55.8725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 55.9525,
+    "candidate_end": 55.9525,
+    "baseline_p": 0.002070793998427689,
+    "candidate_p": 0.002070793998427689,
+    "baseline_note_indices_1based": [
+      93
+    ],
+    "candidate_note_indices_1based": [
+      93
+    ]
+  },
+  {
+    "word_index": 44,
+    "line": 11,
+    "column": 10,
+    "source": "take",
+    "baseline_start": 56.13250000000001,
+    "candidate_start": 56.13250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 56.352500000000006,
+    "candidate_end": 56.352500000000006,
+    "baseline_p": 0.15135251099127345,
+    "candidate_p": 0.15135251099127345,
+    "baseline_note_indices_1based": [
+      94
+    ],
+    "candidate_note_indices_1based": [
+      94
+    ]
+  },
+  {
+    "word_index": 45,
+    "line": 11,
+    "column": 15,
+    "source": "it",
+    "baseline_start": 56.352500000000006,
+    "candidate_start": 56.352500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 56.432500000000005,
+    "candidate_end": 56.432500000000005,
+    "baseline_p": 0.006087215064326301,
+    "candidate_p": 0.006087215064326301,
+    "baseline_note_indices_1based": [
+      95
+    ],
+    "candidate_note_indices_1based": [
+      95
+    ]
+  },
+  {
+    "word_index": 46,
+    "line": 12,
+    "column": 1,
+    "source": "너에게",
+    "baseline_start": 56.5925,
+    "candidate_start": 56.5925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 56.9525,
+    "candidate_end": 56.9525,
+    "baseline_p": 0.3424746570623635,
+    "candidate_p": 0.3424746570623635,
+    "baseline_note_indices_1based": [
+      96,
+      97,
+      98
+    ],
+    "candidate_note_indices_1based": [
+      96,
+      97,
+      98
+    ]
+  },
+  {
+    "word_index": 47,
+    "line": 12,
+    "column": 5,
+    "source": "내민",
+    "baseline_start": 57.032500000000006,
+    "candidate_start": 57.032500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 57.31250000000001,
+    "candidate_end": 57.31250000000001,
+    "baseline_p": 0.4691686950003107,
+    "candidate_p": 0.4691686950003107,
+    "baseline_note_indices_1based": [
+      99,
+      100
+    ],
+    "candidate_note_indices_1based": [
+      99,
+      100
+    ]
+  },
+  {
+    "word_index": 48,
+    "line": 12,
+    "column": 8,
+    "source": "내",
+    "baseline_start": 57.352500000000006,
+    "candidate_start": 57.352500000000006,
+    "start_delta_ms": 0.0,
+    "baseline_end": 57.4125,
+    "candidate_end": 57.4125,
+    "baseline_p": 0.617611559954336,
+    "candidate_p": 0.617611559954336,
+    "baseline_note_indices_1based": [
+      101
+    ],
+    "candidate_note_indices_1based": [
+      101
+    ]
+  },
+  {
+    "word_index": 49,
+    "line": 12,
+    "column": 10,
+    "source": "손은",
+    "baseline_start": 57.5125,
+    "candidate_start": 57.5125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 57.792500000000004,
+    "candidate_end": 57.792500000000004,
+    "baseline_p": 0.4110173693334218,
+    "candidate_p": 0.4110173693334218,
+    "baseline_note_indices_1based": [
+      102,
+      103
+    ],
+    "candidate_note_indices_1based": [
+      102,
+      103
+    ]
+  },
+  {
+    "word_index": 50,
+    "line": 12,
+    "column": 13,
+    "source": "정해진",
+    "baseline_start": 57.81250000000001,
+    "candidate_start": 57.81250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 58.252500000000005,
+    "candidate_end": 58.252500000000005,
+    "baseline_p": 0.34526103268779645,
+    "candidate_p": 0.34526103268779645,
+    "baseline_note_indices_1based": [
+      104,
+      105,
+      106
+    ],
+    "candidate_note_indices_1based": [
+      104,
+      105,
+      106
+    ]
+  },
+  {
+    "word_index": 51,
+    "line": 12,
+    "column": 17,
+    "source": "숙명",
+    "baseline_start": 58.2725,
+    "candidate_start": 58.2725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 58.67250000000001,
+    "candidate_end": 58.67250000000001,
+    "baseline_p": 0.415971702393209,
+    "candidate_p": 0.415971702393209,
+    "baseline_note_indices_1based": [
+      107,
+      108
+    ],
+    "candidate_note_indices_1based": [
+      107,
+      108
+    ]
+  },
+  {
+    "word_index": 52,
+    "line": 13,
+    "column": 1,
+    "source": "걱정하지",
+    "baseline_start": 58.7325,
+    "candidate_start": 58.7325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 59.2325,
+    "candidate_end": 59.2325,
+    "baseline_p": 0.23964138012398997,
+    "candidate_p": 0.23964138012398997,
+    "baseline_note_indices_1based": [
+      109,
+      110,
+      111
+    ],
+    "candidate_note_indices_1based": [
+      109,
+      110,
+      111
+    ]
+  },
+  {
+    "word_index": 53,
+    "line": 13,
+    "column": 6,
+    "source": "마",
+    "baseline_start": 59.3725,
+    "candidate_start": 59.3725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 59.49250000000001,
+    "candidate_end": 59.49250000000001,
+    "baseline_p": 0.8639833927154541,
+    "candidate_p": 0.8639833927154541,
+    "baseline_note_indices_1based": [
+      112
+    ],
+    "candidate_note_indices_1based": [
+      112
+    ]
+  },
+  {
+    "word_index": 54,
+    "line": 13,
+    "column": 8,
+    "source": "love",
+    "baseline_start": 59.99250000000001,
+    "candidate_start": 59.99250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 60.81250000000001,
+    "candidate_end": 60.81250000000001,
+    "baseline_p": 0.0686726791500405,
+    "candidate_p": 0.0686726791500405,
+    "baseline_note_indices_1based": [
+      113,
+      114
+    ],
+    "candidate_note_indices_1based": [
+      113,
+      114
+    ]
+  },
+  {
+    "word_index": 55,
+    "line": 14,
+    "column": 1,
+    "source": "이",
+    "baseline_start": 62.3725,
+    "candidate_start": 61.032500000000006,
+    "start_delta_ms": -1339.9999999999964,
+    "baseline_end": 62.392500000000005,
+    "candidate_end": 61.0525,
+    "baseline_p": 0.8305506110191345,
+    "candidate_p": 0.0006080222083255649,
+    "baseline_note_indices_1based": [
+      115
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 56,
+    "line": 14,
+    "column": 3,
+    "source": "모든",
+    "baseline_start": 62.45250000000001,
+    "candidate_start": 62.45250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 62.7325,
+    "candidate_end": 62.7325,
+    "baseline_p": 0.39498024076844257,
+    "candidate_p": 0.39498024076844257,
+    "baseline_note_indices_1based": [
+      116,
+      117
+    ],
+    "candidate_note_indices_1based": [
+      116,
+      117
+    ]
+  },
+  {
+    "word_index": 57,
+    "line": 14,
+    "column": 6,
+    "source": "건",
+    "baseline_start": 62.81250000000001,
+    "candidate_start": 62.81250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 62.99250000000001,
+    "candidate_end": 62.99250000000001,
+    "baseline_p": 0.40848522644955665,
+    "candidate_p": 0.40848522644955665,
+    "baseline_note_indices_1based": [
+      118
+    ],
+    "candidate_note_indices_1based": [
+      118
+    ]
+  },
+  {
+    "word_index": 58,
+    "line": 14,
+    "column": 8,
+    "source": "우연이",
+    "baseline_start": 63.13250000000001,
+    "candidate_start": 63.13250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 63.852500000000006,
+    "candidate_end": 63.852500000000006,
+    "baseline_p": 0.4979017129323135,
+    "candidate_p": 0.4979017129323135,
+    "baseline_note_indices_1based": [
+      119,
+      120,
+      121
+    ],
+    "candidate_note_indices_1based": [
+      119,
+      120,
+      121
+    ]
+  },
+  {
+    "word_index": 59,
+    "line": 14,
+    "column": 12,
+    "source": "아니니까",
+    "baseline_start": 64.0725,
+    "candidate_start": 64.0725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 65.05250000000001,
+    "candidate_end": 65.05250000000001,
+    "baseline_p": 0.4726900546447723,
+    "candidate_p": 0.4726900546447723,
+    "baseline_note_indices_1based": [
+      122,
+      123,
+      124,
+      125,
+      126
+    ],
+    "candidate_note_indices_1based": [
+      122,
+      123,
+      124,
+      125,
+      126
+    ]
+  },
+  {
+    "word_index": 60,
+    "line": 15,
+    "column": 1,
+    "source": "우린",
+    "baseline_start": 66.0925,
+    "candidate_start": 66.0925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 66.2525,
+    "candidate_end": 66.2525,
+    "baseline_p": 0.04949735105037689,
+    "candidate_p": 0.04949735105037689,
+    "baseline_note_indices_1based": [
+      127
+    ],
+    "candidate_note_indices_1based": [
+      127
+    ]
+  },
+  {
+    "word_index": 61,
+    "line": 15,
+    "column": 4,
+    "source": "완전",
+    "baseline_start": 66.2925,
+    "candidate_start": 66.2925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 66.69250000000001,
+    "candidate_end": 66.69250000000001,
+    "baseline_p": 0.03324610752419436,
+    "candidate_p": 0.03324610752419436,
+    "baseline_note_indices_1based": [
+      128,
+      129
+    ],
+    "candidate_note_indices_1based": [
+      128,
+      129
+    ]
+  },
+  {
+    "word_index": 62,
+    "line": 15,
+    "column": 7,
+    "source": "달라",
+    "baseline_start": 66.7525,
+    "candidate_start": 66.7525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 67.5925,
+    "candidate_end": 67.5925,
+    "baseline_p": 0.06192358143161982,
+    "candidate_p": 0.06192358143161982,
+    "baseline_note_indices_1based": [
+      130,
+      131,
+      132
+    ],
+    "candidate_note_indices_1based": [
+      130,
+      131
+    ]
+  },
+  {
+    "word_index": 63,
+    "line": 15,
+    "column": 10,
+    "source": "baby",
+    "baseline_start": 68.3725,
+    "candidate_start": 67.77250000000001,
+    "start_delta_ms": -599.9999999999943,
+    "baseline_end": 69.63250000000001,
+    "candidate_end": 69.63250000000001,
+    "baseline_p": 0.044779123505577445,
+    "candidate_p": 0.039123530325014144,
+    "baseline_note_indices_1based": [
+      133,
+      134
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 64,
+    "line": 16,
+    "column": 1,
+    "source": "운명을",
+    "baseline_start": 69.8125,
+    "candidate_start": 69.8125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 70.3525,
+    "candidate_end": 70.3525,
+    "baseline_p": 0.05991482349848163,
+    "candidate_p": 0.05991482349848163,
+    "baseline_note_indices_1based": [
+      135,
+      136,
+      137
+    ],
+    "candidate_note_indices_1based": [
+      135,
+      136,
+      137
+    ]
+  },
+  {
+    "word_index": 65,
+    "line": 16,
+    "column": 5,
+    "source": "찾아낸",
+    "baseline_start": 70.41250000000001,
+    "candidate_start": 70.41250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 71.3125,
+    "candidate_end": 71.3125,
+    "baseline_p": 0.3527865003416082,
+    "candidate_p": 0.3527865003416082,
+    "baseline_note_indices_1based": [
+      138,
+      139,
+      140
+    ],
+    "candidate_note_indices_1based": [
+      138,
+      139,
+      140
+    ]
+  },
+  {
+    "word_index": 66,
+    "line": 16,
+    "column": 9,
+    "source": "둘이니까",
+    "baseline_start": 71.3925,
+    "candidate_start": 71.3925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 72.4525,
+    "candidate_end": 72.4525,
+    "baseline_p": 0.2398069224590371,
+    "candidate_p": 0.2398069224590371,
+    "baseline_note_indices_1based": [
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147
+    ],
+    "candidate_note_indices_1based": [
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147
+    ]
+  },
+  {
+    "word_index": 67,
+    "line": 17,
+    "column": 1,
+    "source": "우주가",
+    "baseline_start": 73.4925,
+    "candidate_start": 73.4925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 73.9925,
+    "candidate_end": 73.9925,
+    "baseline_p": 0.019710309244692324,
+    "candidate_p": 0.019710309244692324,
+    "baseline_note_indices_1based": [
+      148,
+      149,
+      150
+    ],
+    "candidate_note_indices_1based": [
+      148,
+      149,
+      150
+    ]
+  },
+  {
+    "word_index": 68,
+    "line": 17,
+    "column": 5,
+    "source": "생긴",
+    "baseline_start": 74.13250000000001,
+    "candidate_start": 74.13250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 74.77250000000001,
+    "candidate_end": 74.77250000000001,
+    "baseline_p": 0.01464711031076149,
+    "candidate_p": 0.01464711031076149,
+    "baseline_note_indices_1based": [
+      151,
+      152
+    ],
+    "candidate_note_indices_1based": [
+      151,
+      152
+    ]
+  },
+  {
+    "word_index": 69,
+    "line": 17,
+    "column": 8,
+    "source": "그",
+    "baseline_start": 74.83250000000001,
+    "candidate_start": 74.83250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 75.0325,
+    "candidate_end": 75.0325,
+    "baseline_p": 0.0025108631622667112,
+    "candidate_p": 0.0025108631622667112,
+    "baseline_note_indices_1based": [
+      153
+    ],
+    "candidate_note_indices_1based": [
+      153
+    ]
+  },
+  {
+    "word_index": 70,
+    "line": 17,
+    "column": 10,
+    "source": "날부터",
+    "baseline_start": 75.0725,
+    "candidate_start": 75.0725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 75.9925,
+    "candidate_end": 75.9925,
+    "baseline_p": 0.009463340555157629,
+    "candidate_p": 0.009463340555157629,
+    "baseline_note_indices_1based": [
+      154,
+      155,
+      156,
+      157
+    ],
+    "candidate_note_indices_1based": [
+      154,
+      155,
+      156,
+      157
+    ]
+  },
+  {
+    "word_index": 71,
+    "line": 17,
+    "column": 14,
+    "source": "계속",
+    "baseline_start": 75.9925,
+    "candidate_start": 75.9925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 76.2525,
+    "candidate_end": 76.2525,
+    "baseline_p": 0.005274530412862077,
+    "candidate_p": 0.005274530412862077,
+    "baseline_note_indices_1based": [
+      158,
+      159
+    ],
+    "candidate_note_indices_1based": [
+      158,
+      159
+    ]
+  },
+  {
+    "word_index": 72,
+    "line": 17,
+    "column": 18,
+    "source": "계속",
+    "baseline_start": 77.3525,
+    "candidate_start": 76.27250000000001,
+    "start_delta_ms": -1079.9999999999982,
+    "baseline_end": 78.2125,
+    "candidate_end": 77.13250000000001,
+    "baseline_p": 0.006140605599891084,
+    "candidate_p": 0.0004903555951993136,
+    "baseline_note_indices_1based": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 73,
+    "line": 18,
+    "column": 1,
+    "source": "무한의",
+    "baseline_start": 79.0925,
+    "candidate_start": 77.13250000000001,
+    "start_delta_ms": -1959.9999999999936,
+    "baseline_end": 79.7125,
+    "candidate_end": 77.6525,
+    "baseline_p": 0.022668132173878672,
+    "candidate_p": 0.010140622367284127,
+    "baseline_note_indices_1based": [
+      170,
+      171,
+      172
+    ],
+    "candidate_note_indices_1based": [
+      160,
+      161,
+      162
+    ]
+  },
+  {
+    "word_index": 74,
+    "line": 18,
+    "column": 5,
+    "source": "세기를",
+    "baseline_start": 79.7525,
+    "candidate_start": 77.7925,
+    "start_delta_ms": -1959.9999999999936,
+    "baseline_end": 81.5925,
+    "candidate_end": 78.55250000000001,
+    "baseline_p": 0.09309891787779634,
+    "candidate_p": 0.0053666365499793756,
+    "baseline_note_indices_1based": [
+      173,
+      174,
+      175,
+      176,
+      177
+    ],
+    "candidate_note_indices_1based": [
+      163,
+      164,
+      165,
+      166,
+      167
+    ]
+  },
+  {
+    "word_index": 75,
+    "line": 18,
+    "column": 9,
+    "source": "넘어서",
+    "baseline_start": 81.63250000000001,
+    "candidate_start": 78.7525,
+    "start_delta_ms": -2880.0000000000095,
+    "baseline_end": 81.91250000000001,
+    "candidate_end": 79.61250000000001,
+    "baseline_p": 0.10743855788152562,
+    "candidate_p": 0.00835386249592476,
+    "baseline_note_indices_1based": [
+      178,
+      179
+    ],
+    "candidate_note_indices_1based": [
+      168,
+      169,
+      170,
+      171
+    ]
+  },
+  {
+    "word_index": 76,
+    "line": 18,
+    "column": 13,
+    "source": "계속",
+    "baseline_start": 81.9325,
+    "candidate_start": 79.6525,
+    "start_delta_ms": -2280.000000000001,
+    "baseline_end": 82.0925,
+    "candidate_end": 79.91250000000001,
+    "baseline_p": 0.14018444529089416,
+    "candidate_p": 0.04367150558391586,
+    "baseline_note_indices_1based": [
+      180
+    ],
+    "candidate_note_indices_1based": [
+      172,
+      173
+    ]
+  },
+  {
+    "word_index": 77,
+    "line": 18,
+    "column": 17,
+    "source": "계속",
+    "baseline_start": 82.11250000000001,
+    "candidate_start": 79.9325,
+    "start_delta_ms": -2180.000000000007,
+    "baseline_end": 82.2325,
+    "candidate_end": 80.4525,
+    "baseline_p": 0.13995237286629467,
+    "candidate_p": 0.0010113410401875929,
+    "baseline_note_indices_1based": [
+      181
+    ],
+    "candidate_note_indices_1based": [
+      174,
+      175,
+      176
+    ]
+  },
+  {
+    "word_index": 78,
+    "line": 18,
+    "column": 21,
+    "source": "계속",
+    "baseline_start": 82.2525,
+    "candidate_start": 80.5125,
+    "start_delta_ms": -1739.999999999995,
+    "baseline_end": 83.3525,
+    "candidate_end": 80.83250000000001,
+    "baseline_p": 0.03402680126600899,
+    "candidate_p": 0.0005203533655731007,
+    "baseline_note_indices_1based": [
+      182
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 79,
+    "line": 18,
+    "column": 24,
+    "source": "ya",
+    "baseline_start": 83.3525,
+    "candidate_start": 80.91250000000001,
+    "start_delta_ms": -2439.9999999999977,
+    "baseline_end": 83.41250000000001,
+    "candidate_end": 81.0125,
+    "baseline_p": 0.45866799243958667,
+    "candidate_p": 0.0005567747211898677,
+    "baseline_note_indices_1based": [
+      183
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 80,
+    "line": 19,
+    "column": 1,
+    "source": "우린",
+    "baseline_start": 83.4525,
+    "candidate_start": 81.0325,
+    "start_delta_ms": -2420.000000000002,
+    "baseline_end": 83.5925,
+    "candidate_end": 81.2125,
+    "baseline_p": 0.005665653590767761,
+    "candidate_p": 0.00039045473022270016,
+    "baseline_note_indices_1based": [
+      184,
+      185
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 81,
+    "line": 19,
+    "column": 4,
+    "source": "전생에도",
+    "baseline_start": 83.61250000000001,
+    "candidate_start": 81.2325,
+    "start_delta_ms": -2380.0000000000095,
+    "baseline_end": 84.2125,
+    "candidate_end": 81.5725,
+    "baseline_p": 0.3427685413189465,
+    "candidate_p": 0.03263405044708634,
+    "baseline_note_indices_1based": [
+      186,
+      187,
+      188,
+      189
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 82,
+    "line": 19,
+    "column": 10,
+    "source": "우린",
+    "baseline_start": 84.5125,
+    "candidate_start": 81.5925,
+    "start_delta_ms": -2920.000000000002,
+    "baseline_end": 85.13250000000001,
+    "candidate_end": 81.7525,
+    "baseline_p": 0.0076806428405689076,
+    "candidate_p": 0.451870089804288,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": [
+      177,
+      178
+    ]
+  },
+  {
+    "word_index": 83,
+    "line": 19,
+    "column": 13,
+    "source": "전생에도",
+    "baseline_start": 85.1725,
+    "candidate_start": 81.7925,
+    "start_delta_ms": -3379.9999999999955,
+    "baseline_end": 85.69250000000001,
+    "candidate_end": 82.1725,
+    "baseline_p": 0.16754501015141918,
+    "candidate_p": 0.27806738058279734,
+    "baseline_note_indices_1based": [
+      190,
+      191
+    ],
+    "candidate_note_indices_1based": [
+      179,
+      180,
+      181
+    ]
+  },
+  {
+    "word_index": 84,
+    "line": 20,
+    "column": 1,
+    "source": "아마",
+    "baseline_start": 85.7925,
+    "candidate_start": 82.19250000000001,
+    "start_delta_ms": -3599.9999999999945,
+    "baseline_end": 86.0125,
+    "candidate_end": 82.2525,
+    "baseline_p": 0.018910507050653298,
+    "candidate_p": 0.0013618161125729482,
+    "baseline_note_indices_1based": [
+      192
+    ],
+    "candidate_note_indices_1based": [
+      182
+    ]
+  },
+  {
+    "word_index": 85,
+    "line": 20,
+    "column": 4,
+    "source": "다음",
+    "baseline_start": 86.11250000000001,
+    "candidate_start": 82.2525,
+    "start_delta_ms": -3860.0000000000136,
+    "baseline_end": 86.3925,
+    "candidate_end": 82.77250000000001,
+    "baseline_p": 0.3065284328913549,
+    "candidate_p": 0.37585551463998856,
+    "baseline_note_indices_1based": [
+      193
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 86,
+    "line": 20,
+    "column": 7,
+    "source": "생에도",
+    "baseline_start": 86.5125,
+    "candidate_start": 82.7925,
+    "start_delta_ms": -3719.999999999999,
+    "baseline_end": 87.11250000000001,
+    "candidate_end": 83.41250000000001,
+    "baseline_p": 0.21251536197087262,
+    "candidate_p": 0.01121155419969,
+    "baseline_note_indices_1based": [
+      194,
+      195,
+      196
+    ],
+    "candidate_note_indices_1based": [
+      183,
+      184
+    ]
+  },
+  {
+    "word_index": 87,
+    "line": 20,
+    "column": 12,
+    "source": "아마",
+    "baseline_start": 87.1725,
+    "candidate_start": 83.4525,
+    "start_delta_ms": -3719.999999999999,
+    "baseline_end": 88.19250000000001,
+    "candidate_end": 83.55250000000001,
+    "baseline_p": 0.15298054569090405,
+    "candidate_p": 0.49350496226300794,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": [
+      185
+    ]
+  },
+  {
+    "word_index": 88,
+    "line": 20,
+    "column": 15,
+    "source": "다음",
+    "baseline_start": 88.19250000000001,
+    "candidate_start": 83.61250000000001,
+    "start_delta_ms": -4579.999999999998,
+    "baseline_end": 88.4925,
+    "candidate_end": 83.7525,
+    "baseline_p": 0.043615066108759495,
+    "candidate_p": 0.3065639350868878,
+    "baseline_note_indices_1based": [
+      198
+    ],
+    "candidate_note_indices_1based": [
+      186
+    ]
+  },
+  {
+    "word_index": 89,
+    "line": 20,
+    "column": 18,
+    "source": "생에도",
+    "baseline_start": 88.55250000000001,
+    "candidate_start": 83.7925,
+    "start_delta_ms": -4760.0000000000055,
+    "baseline_end": 88.77250000000001,
+    "candidate_end": 84.2125,
+    "baseline_p": 0.18781543907243758,
+    "candidate_p": 0.4839357705786824,
+    "baseline_note_indices_1based": [
+      199
+    ],
+    "candidate_note_indices_1based": [
+      187,
+      188,
+      189
+    ]
+  },
+  {
+    "word_index": 90,
+    "line": 21,
+    "column": 1,
+    "source": "영원히",
+    "baseline_start": 88.8525,
+    "candidate_start": 85.1725,
+    "start_delta_ms": -3680.000000000007,
+    "baseline_end": 90.77250000000001,
+    "candidate_end": 86.0125,
+    "baseline_p": 0.011026245256123895,
+    "candidate_p": 0.3450437956727745,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": [
+      190,
+      191,
+      192
+    ]
+  },
+  {
+    "word_index": 91,
+    "line": 21,
+    "column": 5,
+    "source": "함께니까",
+    "baseline_start": 90.77250000000001,
+    "candidate_start": 86.11250000000001,
+    "start_delta_ms": -4659.999999999996,
+    "baseline_end": 91.1525,
+    "candidate_end": 87.19250000000001,
+    "baseline_p": 0.017030870044519277,
+    "candidate_p": 0.45632420924746175,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": [
+      193,
+      194,
+      195,
+      196,
+      197
+    ]
+  },
+  {
+    "word_index": 92,
+    "line": 22,
+    "column": 2,
+    "source": "DNA",
+    "baseline_start": 91.91250000000001,
+    "candidate_start": 88.19250000000001,
+    "start_delta_ms": -3719.999999999999,
+    "baseline_end": 91.97250000000001,
+    "candidate_end": 88.77250000000001,
+    "baseline_p": 0.0476690250604103,
+    "candidate_p": 0.12886662843326727,
+    "baseline_note_indices_1based": [
+      200,
+      201
+    ],
+    "candidate_note_indices_1based": [
+      198,
+      199
+    ]
+  },
+  {
+    "word_index": 93,
+    "line": 23,
+    "column": 1,
+    "source": "이",
+    "baseline_start": 91.9925,
+    "candidate_start": 91.13250000000001,
+    "start_delta_ms": -859.9999999999994,
+    "baseline_end": 92.0125,
+    "candidate_end": 91.1525,
+    "baseline_p": 0.018620025366544724,
+    "candidate_p": 0.2627027630805969,
+    "baseline_note_indices_1based": [
+      202
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 94,
+    "line": 23,
+    "column": 3,
+    "source": "모든",
+    "baseline_start": 92.0125,
+    "candidate_start": 91.9325,
+    "start_delta_ms": -79.9999999999983,
+    "baseline_end": 92.2925,
+    "candidate_end": 92.2925,
+    "baseline_p": 0.2724315974143489,
+    "candidate_p": 0.280031167116249,
+    "baseline_note_indices_1based": [
+      203
+    ],
+    "candidate_note_indices_1based": [
+      201,
+      202,
+      203
+    ]
+  },
+  {
+    "word_index": 95,
+    "line": 23,
+    "column": 6,
+    "source": "건",
+    "baseline_start": 92.3525,
+    "candidate_start": 92.3525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 92.5325,
+    "candidate_end": 92.5325,
+    "baseline_p": 0.4056758723600069,
+    "candidate_p": 0.4056758723600069,
+    "baseline_note_indices_1based": [
+      204
+    ],
+    "candidate_note_indices_1based": [
+      204
+    ]
+  },
+  {
+    "word_index": 96,
+    "line": 23,
+    "column": 8,
+    "source": "우연이",
+    "baseline_start": 92.6725,
+    "candidate_start": 92.6725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 93.41250000000001,
+    "candidate_end": 93.41250000000001,
+    "baseline_p": 0.3234757808968425,
+    "candidate_p": 0.3234757808968425,
+    "baseline_note_indices_1based": [
+      205,
+      206,
+      207
+    ],
+    "candidate_note_indices_1based": [
+      205,
+      206,
+      207
+    ]
+  },
+  {
+    "word_index": 97,
+    "line": 23,
+    "column": 12,
+    "source": "아니니까",
+    "baseline_start": 93.61250000000001,
+    "candidate_start": 93.61250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 96.1525,
+    "candidate_end": 96.1525,
+    "baseline_p": 0.36490683583542705,
+    "candidate_p": 0.36490683583542705,
+    "baseline_note_indices_1based": [
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216
+    ],
+    "candidate_note_indices_1based": [
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216
+    ]
+  },
+  {
+    "word_index": 98,
+    "line": 24,
+    "column": 2,
+    "source": "DNA",
+    "baseline_start": 99.27250000000001,
+    "candidate_start": 99.27250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 99.33250000000001,
+    "candidate_end": 99.33250000000001,
+    "baseline_p": 0.006945378311987345,
+    "candidate_p": 0.006945378311987345,
+    "baseline_note_indices_1based": [
+      217
+    ],
+    "candidate_note_indices_1based": [
+      217
+    ]
+  },
+  {
+    "word_index": 99,
+    "line": 25,
+    "column": 1,
+    "source": "운명을",
+    "baseline_start": 99.33250000000001,
+    "candidate_start": 99.33250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 99.8925,
+    "candidate_end": 99.8925,
+    "baseline_p": 0.12169992625256948,
+    "candidate_p": 0.12169992625256948,
+    "baseline_note_indices_1based": [
+      218,
+      219
+    ],
+    "candidate_note_indices_1based": [
+      218,
+      219
+    ]
+  },
+  {
+    "word_index": 100,
+    "line": 25,
+    "column": 5,
+    "source": "찾아낸",
+    "baseline_start": 99.9525,
+    "candidate_start": 99.9525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 100.8725,
+    "candidate_end": 100.8725,
+    "baseline_p": 0.5829746148083359,
+    "candidate_p": 0.5829746148083359,
+    "baseline_note_indices_1based": [
+      220,
+      221,
+      222
+    ],
+    "candidate_note_indices_1based": [
+      220,
+      221,
+      222
+    ]
+  },
+  {
+    "word_index": 101,
+    "line": 25,
+    "column": 9,
+    "source": "둘이니까",
+    "baseline_start": 100.91250000000001,
+    "candidate_start": 100.91250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 101.97250000000001,
+    "candidate_end": 103.0725,
+    "baseline_p": 0.3386291801539806,
+    "candidate_p": 0.2676254943944514,
+    "baseline_note_indices_1based": [
+      223,
+      224,
+      225,
+      226,
+      227
+    ],
+    "candidate_note_indices_1based": [
+      223,
+      224,
+      225,
+      226,
+      227
+    ]
+  },
+  {
+    "word_index": 102,
+    "line": 25,
+    "column": 14,
+    "source": "DNA",
+    "baseline_start": 102.97250000000001,
+    "candidate_start": 103.4525,
+    "start_delta_ms": 479.99999999998977,
+    "baseline_end": 103.0725,
+    "candidate_end": 105.55250000000001,
+    "baseline_p": 0.05560699349734932,
+    "candidate_p": 0.6177936544020971,
+    "baseline_note_indices_1based": [
+      228
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 103,
+    "line": 26,
+    "column": 1,
+    "source": "I",
+    "baseline_start": 103.13250000000001,
+    "candidate_start": 105.5725,
+    "start_delta_ms": 2439.9999999999977,
+    "baseline_end": 103.1525,
+    "candidate_end": 105.5925,
+    "baseline_p": 0.009081532247364521,
+    "candidate_p": 0.5803586840629578,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": [
+      231
+    ]
+  },
+  {
+    "word_index": 104,
+    "line": 26,
+    "column": 3,
+    "source": "want",
+    "baseline_start": 103.2325,
+    "candidate_start": 105.61250000000001,
+    "start_delta_ms": 2380.0000000000095,
+    "baseline_end": 103.47250000000001,
+    "candidate_end": 105.77250000000001,
+    "baseline_p": 0.14088837904273532,
+    "candidate_p": 0.5884644983598264,
+    "baseline_note_indices_1based": [
+      229
+    ],
+    "candidate_note_indices_1based": [
+      232
+    ]
+  },
+  {
+    "word_index": 105,
+    "line": 26,
+    "column": 8,
+    "source": "it",
+    "baseline_start": 103.5325,
+    "candidate_start": 106.0125,
+    "start_delta_ms": 2480.000000000004,
+    "baseline_end": 103.77250000000001,
+    "candidate_end": 106.13250000000001,
+    "baseline_p": 0.00521409185603261,
+    "candidate_p": 0.20436944885295816,
+    "baseline_note_indices_1based": [
+      230
+    ],
+    "candidate_note_indices_1based": [
+      233
+    ]
+  },
+  {
+    "word_index": 106,
+    "line": 26,
+    "column": 12,
+    "source": "this",
+    "baseline_start": 103.8125,
+    "candidate_start": 106.19250000000001,
+    "start_delta_ms": 2380.0000000000095,
+    "baseline_end": 105.61250000000001,
+    "candidate_end": 106.4325,
+    "baseline_p": 0.16790890249581025,
+    "candidate_p": 0.26662763154672575,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": [
+      234
+    ]
+  },
+  {
+    "word_index": 107,
+    "line": 26,
+    "column": 17,
+    "source": "love",
+    "baseline_start": 105.61250000000001,
+    "candidate_start": 106.5125,
+    "start_delta_ms": 899.9999999999915,
+    "baseline_end": 106.0325,
+    "candidate_end": 106.6725,
+    "baseline_p": 0.14473157456346541,
+    "candidate_p": 0.016762066046794644,
+    "baseline_note_indices_1based": [
+      232
+    ],
+    "candidate_note_indices_1based": [
+      235
+    ]
+  },
+  {
+    "word_index": 108,
+    "line": 26,
+    "column": 23,
+    "source": "this",
+    "baseline_start": 106.05250000000001,
+    "candidate_start": 106.6725,
+    "start_delta_ms": 619.9999999999903,
+    "baseline_end": 106.4325,
+    "candidate_end": 106.91250000000001,
+    "baseline_p": 0.46007277821536263,
+    "candidate_p": 0.04326185119134607,
+    "baseline_note_indices_1based": [
+      233,
+      234
+    ],
+    "candidate_note_indices_1based": [
+      236
+    ]
+  },
+  {
+    "word_index": 109,
+    "line": 26,
+    "column": 28,
+    "source": "love",
+    "baseline_start": 106.5125,
+    "candidate_start": 106.91250000000001,
+    "start_delta_ms": 400.0000000000057,
+    "baseline_end": 107.3125,
+    "candidate_end": 107.3725,
+    "baseline_p": 0.016875518718734384,
+    "candidate_p": 0.00024881179729163705,
+    "baseline_note_indices_1based": [
+      235,
+      236,
+      237
+    ],
+    "candidate_note_indices_1based": [
+      237
+    ]
+  },
+  {
+    "word_index": 110,
+    "line": 27,
+    "column": 1,
+    "source": "I-I",
+    "baseline_start": 107.3525,
+    "candidate_start": 107.3725,
+    "start_delta_ms": 19.99999999999602,
+    "baseline_end": 107.41250000000001,
+    "candidate_end": 107.4325,
+    "baseline_p": 0.1648731806781143,
+    "candidate_p": 0.018794063478708267,
+    "baseline_note_indices_1based": [
+      238
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 111,
+    "line": 27,
+    "column": 5,
+    "source": "want",
+    "baseline_start": 107.4325,
+    "candidate_start": 107.4325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 107.5925,
+    "candidate_end": 107.5925,
+    "baseline_p": 0.6049298301804811,
+    "candidate_p": 0.6049298301804811,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": [
+      238
+    ]
+  },
+  {
+    "word_index": 112,
+    "line": 27,
+    "column": 10,
+    "source": "it",
+    "baseline_start": 107.8525,
+    "candidate_start": 107.8525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 107.8925,
+    "candidate_end": 107.8925,
+    "baseline_p": 0.08088231902820553,
+    "candidate_p": 0.08088231902820553,
+    "baseline_note_indices_1based": [
+      239
+    ],
+    "candidate_note_indices_1based": [
+      239
+    ]
+  },
+  {
+    "word_index": 113,
+    "line": 27,
+    "column": 14,
+    "source": "real",
+    "baseline_start": 107.8925,
+    "candidate_start": 107.8925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 107.9925,
+    "candidate_end": 107.9925,
+    "baseline_p": 0.036324547986623656,
+    "candidate_p": 0.036324547986623656,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 114,
+    "line": 27,
+    "column": 19,
+    "source": "love",
+    "baseline_start": 108.0325,
+    "candidate_start": 108.0325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 108.13250000000001,
+    "candidate_end": 108.13250000000001,
+    "baseline_p": 0.24990088117368714,
+    "candidate_p": 0.24990088117368714,
+    "baseline_note_indices_1based": [
+      240
+    ],
+    "candidate_note_indices_1based": [
+      240
+    ]
+  },
+  {
+    "word_index": 115,
+    "line": 27,
+    "column": 25,
+    "source": "real",
+    "baseline_start": 108.13250000000001,
+    "candidate_start": 108.13250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 108.2125,
+    "candidate_end": 108.2125,
+    "baseline_p": 0.030959124072069244,
+    "candidate_p": 0.030959124072069244,
+    "baseline_note_indices_1based": [
+      241
+    ],
+    "candidate_note_indices_1based": [
+      241
+    ]
+  },
+  {
+    "word_index": 116,
+    "line": 27,
+    "column": 30,
+    "source": "love",
+    "baseline_start": 108.27250000000001,
+    "candidate_start": 108.27250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 108.7325,
+    "candidate_end": 108.7325,
+    "baseline_p": 0.2722367537307946,
+    "candidate_p": 0.2722367537307946,
+    "baseline_note_indices_1based": [
+      242
+    ],
+    "candidate_note_indices_1based": [
+      242
+    ]
+  },
+  {
+    "word_index": 117,
+    "line": 28,
+    "column": 1,
+    "source": "난",
+    "baseline_start": 108.7325,
+    "candidate_start": 108.7325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 108.91250000000001,
+    "candidate_end": 108.91250000000001,
+    "baseline_p": 0.8895109494527181,
+    "candidate_p": 0.8895109494527181,
+    "baseline_note_indices_1based": [
+      243
+    ],
+    "candidate_note_indices_1based": [
+      243
+    ]
+  },
+  {
+    "word_index": 118,
+    "line": 28,
+    "column": 3,
+    "source": "너에게만",
+    "baseline_start": 108.97250000000001,
+    "candidate_start": 108.97250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 109.83250000000001,
+    "candidate_end": 109.83250000000001,
+    "baseline_p": 0.7639821531241372,
+    "candidate_p": 0.7639821531241372,
+    "baseline_note_indices_1based": [
+      244,
+      245,
+      246,
+      247,
+      248
+    ],
+    "candidate_note_indices_1based": [
+      244,
+      245,
+      246,
+      247,
+      248
+    ]
+  },
+  {
+    "word_index": 119,
+    "line": 28,
+    "column": 8,
+    "source": "집중해",
+    "baseline_start": 109.8725,
+    "candidate_start": 109.8725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 110.27250000000001,
+    "candidate_end": 110.27250000000001,
+    "baseline_p": 0.41741512807002434,
+    "candidate_p": 0.41741512807002434,
+    "baseline_note_indices_1based": [
+      249,
+      250
+    ],
+    "candidate_note_indices_1based": [
+      249,
+      250
+    ]
+  },
+  {
+    "word_index": 120,
+    "line": 29,
+    "column": 1,
+    "source": "좀",
+    "baseline_start": 110.5725,
+    "candidate_start": 110.5725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 110.77250000000001,
+    "candidate_end": 110.77250000000001,
+    "baseline_p": 0.630050947268804,
+    "candidate_p": 0.630050947268804,
+    "baseline_note_indices_1based": [
+      251
+    ],
+    "candidate_note_indices_1based": [
+      251
+    ]
+  },
+  {
+    "word_index": 121,
+    "line": 29,
+    "column": 3,
+    "source": "더",
+    "baseline_start": 110.8125,
+    "candidate_start": 110.8125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 110.8925,
+    "candidate_end": 110.8925,
+    "baseline_p": 0.4300215302707026,
+    "candidate_p": 0.4300215302707026,
+    "baseline_note_indices_1based": [
+      252
+    ],
+    "candidate_note_indices_1based": [
+      252
+    ]
+  },
+  {
+    "word_index": 122,
+    "line": 29,
+    "column": 5,
+    "source": "세게",
+    "baseline_start": 111.0125,
+    "candidate_start": 111.0125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 111.2125,
+    "candidate_end": 111.2125,
+    "baseline_p": 0.5964241847395897,
+    "candidate_p": 0.5964241847395897,
+    "baseline_note_indices_1based": [
+      253
+    ],
+    "candidate_note_indices_1based": [
+      253
+    ]
+  },
+  {
+    "word_index": 123,
+    "line": 29,
+    "column": 8,
+    "source": "날",
+    "baseline_start": 111.5325,
+    "candidate_start": 111.5325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 111.75250000000001,
+    "candidate_end": 111.75250000000001,
+    "baseline_p": 0.6473495238848651,
+    "candidate_p": 0.6473495238848651,
+    "baseline_note_indices_1based": [
+      254
+    ],
+    "candidate_note_indices_1based": [
+      254
+    ]
+  },
+  {
+    "word_index": 124,
+    "line": 29,
+    "column": 10,
+    "source": "이끄네",
+    "baseline_start": 111.7925,
+    "candidate_start": 111.7925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 112.11250000000001,
+    "candidate_end": 112.11250000000001,
+    "baseline_p": 0.18113430324436713,
+    "candidate_p": 0.18113430324436713,
+    "baseline_note_indices_1based": [
+      255,
+      256
+    ],
+    "candidate_note_indices_1based": [
+      255,
+      256
+    ]
+  },
+  {
+    "word_index": 125,
+    "line": 30,
+    "column": 1,
+    "source": "태초의",
+    "baseline_start": 112.19250000000001,
+    "candidate_start": 112.19250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 112.6725,
+    "candidate_end": 112.6725,
+    "baseline_p": 0.46792393926131937,
+    "candidate_p": 0.46792393926131937,
+    "baseline_note_indices_1based": [
+      257,
+      258
+    ],
+    "candidate_note_indices_1based": [
+      257,
+      258
+    ]
+  },
+  {
+    "word_index": 126,
+    "line": 30,
+    "column": 5,
+    "source": "DNA",
+    "baseline_start": 112.6725,
+    "candidate_start": 112.6725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 112.75250000000001,
+    "candidate_end": 112.75250000000001,
+    "baseline_p": 0.07882137309449415,
+    "candidate_p": 0.07882137309449415,
+    "baseline_note_indices_1based": [
+      259
+    ],
+    "candidate_note_indices_1based": [
+      259
+    ]
+  },
+  {
+    "word_index": 127,
+    "line": 30,
+    "column": 10,
+    "source": "DNA",
+    "baseline_start": 112.8925,
+    "candidate_start": 112.8925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 112.9925,
+    "candidate_end": 112.9925,
+    "baseline_p": 0.14112683989029998,
+    "candidate_p": 0.14112683989029998,
+    "baseline_note_indices_1based": [
+      260
+    ],
+    "candidate_note_indices_1based": [
+      260
+    ]
+  },
+  {
+    "word_index": 128,
+    "line": 30,
+    "column": 14,
+    "source": "가",
+    "baseline_start": 113.0925,
+    "candidate_start": 113.0925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 113.2125,
+    "candidate_end": 113.2125,
+    "baseline_p": 0.016505645588040352,
+    "candidate_p": 0.016505645588040352,
+    "baseline_note_indices_1based": [
+      261
+    ],
+    "candidate_note_indices_1based": [
+      261
+    ]
+  },
+  {
+    "word_index": 129,
+    "line": 30,
+    "column": 16,
+    "source": "널",
+    "baseline_start": 113.3725,
+    "candidate_start": 113.3725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 114.3725,
+    "candidate_end": 114.3725,
+    "baseline_p": 0.16689626682637027,
+    "candidate_p": 0.16689626682637027,
+    "baseline_note_indices_1based": [
+      262,
+      263,
+      264,
+      265,
+      266
+    ],
+    "candidate_note_indices_1based": [
+      262,
+      263,
+      264,
+      265,
+      266
+    ]
+  },
+  {
+    "word_index": 130,
+    "line": 30,
+    "column": 18,
+    "source": "원하는데",
+    "baseline_start": 114.5125,
+    "candidate_start": 114.5125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 115.2925,
+    "candidate_end": 115.2925,
+    "baseline_p": 0.02018390093811225,
+    "candidate_p": 0.02018390093811225,
+    "baseline_note_indices_1based": [
+      267,
+      268,
+      269,
+      270
+    ],
+    "candidate_note_indices_1based": [
+      267,
+      268,
+      269,
+      270
+    ]
+  },
+  {
+    "word_index": 131,
+    "line": 30,
+    "column": 24,
+    "source": "하는데",
+    "baseline_start": 115.41250000000001,
+    "candidate_start": 115.41250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 116.33250000000001,
+    "candidate_end": 116.33250000000001,
+    "baseline_p": 0.05989963552184463,
+    "candidate_p": 0.05989963552184463,
+    "baseline_note_indices_1based": [
+      271,
+      272,
+      273,
+      274
+    ],
+    "candidate_note_indices_1based": [
+      271,
+      272,
+      273,
+      274
+    ]
+  },
+  {
+    "word_index": 132,
+    "line": 31,
+    "column": 1,
+    "source": "이건",
+    "baseline_start": 116.33250000000001,
+    "candidate_start": 116.33250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 116.47250000000001,
+    "candidate_end": 116.47250000000001,
+    "baseline_p": 0.4821440512008849,
+    "candidate_p": 0.4821440512008849,
+    "baseline_note_indices_1based": [
+      275
+    ],
+    "candidate_note_indices_1based": [
+      275
+    ]
+  },
+  {
+    "word_index": 133,
+    "line": 31,
+    "column": 4,
+    "source": "필연이야",
+    "baseline_start": 116.5725,
+    "candidate_start": 116.5725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 117.1525,
+    "candidate_end": 117.1525,
+    "baseline_p": 0.3823893545079045,
+    "candidate_p": 0.3823893545079045,
+    "baseline_note_indices_1based": [
+      276,
+      277,
+      278,
+      279
+    ],
+    "candidate_note_indices_1based": [
+      276,
+      277,
+      278,
+      279
+    ]
+  },
+  {
+    "word_index": 134,
+    "line": 31,
+    "column": 9,
+    "source": "I",
+    "baseline_start": 117.33250000000001,
+    "candidate_start": 117.33250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 117.3525,
+    "candidate_end": 117.3525,
+    "baseline_p": 0.0023236132692545652,
+    "candidate_p": 0.0023236132692545652,
+    "baseline_note_indices_1based": [
+      280
+    ],
+    "candidate_note_indices_1based": [
+      280
+    ]
+  },
+  {
+    "word_index": 135,
+    "line": 31,
+    "column": 11,
+    "source": "love",
+    "baseline_start": 117.5125,
+    "candidate_start": 117.5125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 117.8125,
+    "candidate_end": 117.8125,
+    "baseline_p": 0.5786615093238652,
+    "candidate_p": 0.5786615093238652,
+    "baseline_note_indices_1based": [
+      281
+    ],
+    "candidate_note_indices_1based": [
+      281
+    ]
+  },
+  {
+    "word_index": 136,
+    "line": 31,
+    "column": 16,
+    "source": "us",
+    "baseline_start": 117.83250000000001,
+    "candidate_start": 117.83250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 117.8725,
+    "candidate_end": 117.8725,
+    "baseline_p": 0.4691266330773942,
+    "candidate_p": 0.4691266330773942,
+    "baseline_note_indices_1based": [
+      282
+    ],
+    "candidate_note_indices_1based": [
+      282
+    ]
+  },
+  {
+    "word_index": 137,
+    "line": 31,
+    "column": 20,
+    "source": "love",
+    "baseline_start": 117.9525,
+    "candidate_start": 117.9525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 118.47250000000001,
+    "candidate_end": 118.47250000000001,
+    "baseline_p": 0.003000699663971318,
+    "candidate_p": 0.003000699663971318,
+    "baseline_note_indices_1based": [
+      283,
+      284
+    ],
+    "candidate_note_indices_1based": [
+      283,
+      284
+    ]
+  },
+  {
+    "word_index": 138,
+    "line": 31,
+    "column": 25,
+    "source": "us",
+    "baseline_start": 118.4925,
+    "candidate_start": 118.4925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 118.5325,
+    "candidate_end": 118.5325,
+    "baseline_p": 0.45826269205463177,
+    "candidate_p": 0.45826269205463177,
+    "baseline_note_indices_1based": [
+      285
+    ],
+    "candidate_note_indices_1based": [
+      285
+    ]
+  },
+  {
+    "word_index": 139,
+    "line": 32,
+    "column": 1,
+    "source": "우리만이",
+    "baseline_start": 118.5925,
+    "candidate_start": 118.5925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 119.0125,
+    "candidate_end": 119.0125,
+    "baseline_p": 0.7080882765086634,
+    "candidate_p": 0.7080882765086634,
+    "baseline_note_indices_1based": [
+      286,
+      287,
+      288
+    ],
+    "candidate_note_indices_1based": [
+      286,
+      287,
+      288
+    ]
+  },
+  {
+    "word_index": 140,
+    "line": 32,
+    "column": 6,
+    "source": "true",
+    "baseline_start": 119.0925,
+    "candidate_start": 119.0925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 119.2325,
+    "candidate_end": 119.2325,
+    "baseline_p": 0.26952553317823913,
+    "candidate_p": 0.26952553317823913,
+    "baseline_note_indices_1based": [
+      289
+    ],
+    "candidate_note_indices_1based": [
+      289
+    ]
+  },
+  {
+    "word_index": 141,
+    "line": 32,
+    "column": 11,
+    "source": "lovers",
+    "baseline_start": 119.2325,
+    "candidate_start": 119.2325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 119.3525,
+    "candidate_end": 119.3525,
+    "baseline_p": 0.002994324366833704,
+    "candidate_p": 0.002994324366833704,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 142,
+    "line": 32,
+    "column": 19,
+    "source": "lovers",
+    "baseline_start": 119.3525,
+    "candidate_start": 119.3525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 119.69250000000001,
+    "candidate_end": 119.69250000000001,
+    "baseline_p": 0.5601194559677273,
+    "candidate_p": 0.5601194559677273,
+    "baseline_note_indices_1based": [
+      290,
+      291,
+      292
+    ],
+    "candidate_note_indices_1based": [
+      290,
+      291,
+      292
+    ]
+  },
+  {
+    "word_index": 143,
+    "line": 33,
+    "column": 1,
+    "source": "그녀를",
+    "baseline_start": 120.05250000000001,
+    "candidate_start": 120.05250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 120.61250000000001,
+    "candidate_end": 120.61250000000001,
+    "baseline_p": 0.12602306556866757,
+    "candidate_p": 0.12602306556866757,
+    "baseline_note_indices_1based": [
+      293,
+      294,
+      295
+    ],
+    "candidate_note_indices_1based": [
+      293,
+      294,
+      295
+    ]
+  },
+  {
+    "word_index": 144,
+    "line": 33,
+    "column": 5,
+    "source": "볼",
+    "baseline_start": 120.6525,
+    "candidate_start": 120.6525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 120.8125,
+    "candidate_end": 120.8125,
+    "baseline_p": 0.6210176319194337,
+    "candidate_p": 0.6210176319194337,
+    "baseline_note_indices_1based": [
+      296
+    ],
+    "candidate_note_indices_1based": [
+      296
+    ]
+  },
+  {
+    "word_index": 145,
+    "line": 33,
+    "column": 7,
+    "source": "때마다",
+    "baseline_start": 120.8125,
+    "candidate_start": 120.8125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 121.3125,
+    "candidate_end": 121.3125,
+    "baseline_p": 0.5581975752065773,
+    "candidate_p": 0.5581975752065773,
+    "baseline_note_indices_1based": [
+      297,
+      298,
+      299
+    ],
+    "candidate_note_indices_1based": [
+      297,
+      298,
+      299
+    ]
+  },
+  {
+    "word_index": 146,
+    "line": 33,
+    "column": 11,
+    "source": "소스라치게",
+    "baseline_start": 121.55250000000001,
+    "candidate_start": 121.6525,
+    "start_delta_ms": 99.99999999999432,
+    "baseline_end": 122.0325,
+    "candidate_end": 122.77250000000001,
+    "baseline_p": 0.12987694520349827,
+    "candidate_p": 0.48096043277870526,
+    "baseline_note_indices_1based": [
+      300,
+      301
+    ],
+    "candidate_note_indices_1based": [
+      300,
+      301,
+      302,
+      303
+    ]
+  },
+  {
+    "word_index": 147,
+    "line": 33,
+    "column": 17,
+    "source": "놀라",
+    "baseline_start": 122.0325,
+    "candidate_start": 122.8125,
+    "start_delta_ms": 780.0000000000011,
+    "baseline_end": 122.25250000000001,
+    "candidate_end": 123.1725,
+    "baseline_p": 0.1943124202080071,
+    "candidate_p": 0.4696670854697004,
+    "baseline_note_indices_1based": [
+      302
+    ],
+    "candidate_note_indices_1based": [
+      304,
+      305
+    ]
+  },
+  {
+    "word_index": 148,
+    "line": 34,
+    "column": 1,
+    "source": "신기하게",
+    "baseline_start": 122.3525,
+    "candidate_start": 123.3125,
+    "start_delta_ms": 959.9999999999937,
+    "baseline_end": 122.61250000000001,
+    "candidate_end": 124.41250000000001,
+    "baseline_p": 0.11210748898752677,
+    "candidate_p": 0.0024899769470923478,
+    "baseline_note_indices_1based": [
+      303
+    ],
+    "candidate_note_indices_1based": [
+      306,
+      307,
+      308,
+      309
+    ]
+  },
+  {
+    "word_index": 149,
+    "line": 34,
+    "column": 6,
+    "source": "자꾸만",
+    "baseline_start": 122.63250000000001,
+    "candidate_start": 124.55250000000001,
+    "start_delta_ms": 1920.0000000000018,
+    "baseline_end": 122.83250000000001,
+    "candidate_end": 125.0325,
+    "baseline_p": 0.2205750901121064,
+    "candidate_p": 0.0009469649612583453,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": [
+      310,
+      311,
+      312
+    ]
+  },
+  {
+    "word_index": 150,
+    "line": 34,
+    "column": 10,
+    "source": "숨이",
+    "baseline_start": 122.83250000000001,
+    "candidate_start": 125.11250000000001,
+    "start_delta_ms": 2280.000000000001,
+    "baseline_end": 122.91250000000001,
+    "candidate_end": 125.3125,
+    "baseline_p": 0.0012320824043854373,
+    "candidate_p": 0.0011102585958724376,
+    "baseline_note_indices_1based": [
+      304
+    ],
+    "candidate_note_indices_1based": [
+      313,
+      314
+    ]
+  },
+  {
+    "word_index": 151,
+    "line": 34,
+    "column": 13,
+    "source": "멎는",
+    "baseline_start": 122.91250000000001,
+    "candidate_start": 125.3725,
+    "start_delta_ms": 2459.9999999999936,
+    "baseline_end": 123.7125,
+    "candidate_end": 125.69250000000001,
+    "baseline_p": 0.048650998092853115,
+    "candidate_p": 0.00031695133384346263,
+    "baseline_note_indices_1based": [
+      305,
+      306
+    ],
+    "candidate_note_indices_1based": [
+      315
+    ]
+  },
+  {
+    "word_index": 152,
+    "line": 34,
+    "column": 16,
+    "source": "게",
+    "baseline_start": 123.75250000000001,
+    "candidate_start": 125.69250000000001,
+    "start_delta_ms": 1939.9999999999977,
+    "baseline_end": 124.41250000000001,
+    "candidate_end": 125.75250000000001,
+    "baseline_p": 0.005690599558874965,
+    "candidate_p": 0.00024836690863594413,
+    "baseline_note_indices_1based": [
+      307,
+      308
+    ],
+    "candidate_note_indices_1based": [
+      316
+    ]
+  },
+  {
+    "word_index": 153,
+    "line": 34,
+    "column": 18,
+    "source": "참",
+    "baseline_start": 124.55250000000001,
+    "candidate_start": 125.8125,
+    "start_delta_ms": 1259.999999999991,
+    "baseline_end": 126.0725,
+    "candidate_end": 126.0725,
+    "baseline_p": 0.0018595621998732288,
+    "candidate_p": 0.0016058965023451794,
+    "baseline_note_indices_1based": [
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317
+    ],
+    "candidate_note_indices_1based": [
+      317
+    ]
+  },
+  {
+    "word_index": 154,
+    "line": 34,
+    "column": 20,
+    "source": "이상해",
+    "baseline_start": 126.0925,
+    "candidate_start": 126.0925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 126.4925,
+    "candidate_end": 126.4925,
+    "baseline_p": 0.0036142867411399493,
+    "candidate_p": 0.0036142867411399493,
+    "baseline_note_indices_1based": [
+      318,
+      319,
+      320
+    ],
+    "candidate_note_indices_1based": [
+      318,
+      319,
+      320
+    ]
+  },
+  {
+    "word_index": 155,
+    "line": 34,
+    "column": 25,
+    "source": "설마",
+    "baseline_start": 126.5125,
+    "candidate_start": 126.5125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 126.8525,
+    "candidate_end": 126.8525,
+    "baseline_p": 0.007869601472824192,
+    "candidate_p": 0.007869601472824192,
+    "baseline_note_indices_1based": [
+      321,
+      322
+    ],
+    "candidate_note_indices_1based": [
+      321,
+      322
+    ]
+  },
+  {
+    "word_index": 156,
+    "line": 35,
+    "column": 1,
+    "source": "이런",
+    "baseline_start": 127.0325,
+    "candidate_start": 127.0325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 127.3725,
+    "candidate_end": 127.3725,
+    "baseline_p": 0.4443450292921625,
+    "candidate_p": 0.4443450292921625,
+    "baseline_note_indices_1based": [
+      323,
+      324
+    ],
+    "candidate_note_indices_1based": [
+      323,
+      324
+    ]
+  },
+  {
+    "word_index": 157,
+    "line": 35,
+    "column": 4,
+    "source": "게",
+    "baseline_start": 127.4325,
+    "candidate_start": 127.4325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 127.5325,
+    "candidate_end": 127.5325,
+    "baseline_p": 0.9142048060894012,
+    "candidate_p": 0.9142048060894012,
+    "baseline_note_indices_1based": [
+      325
+    ],
+    "candidate_note_indices_1based": [
+      325
+    ]
+  },
+  {
+    "word_index": 158,
+    "line": 35,
+    "column": 6,
+    "source": "말로만",
+    "baseline_start": 127.63250000000001,
+    "candidate_start": 127.63250000000001,
+    "start_delta_ms": 0.0,
+    "baseline_end": 128.0925,
+    "candidate_end": 128.0925,
+    "baseline_p": 0.6487599463725928,
+    "candidate_p": 0.6487599463725928,
+    "baseline_note_indices_1based": [
+      326,
+      327,
+      328
+    ],
+    "candidate_note_indices_1based": [
+      326,
+      327,
+      328
+    ]
+  },
+  {
+    "word_index": 159,
+    "line": 35,
+    "column": 10,
+    "source": "듣던",
+    "baseline_start": 128.1325,
+    "candidate_start": 128.1325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 128.3525,
+    "candidate_end": 128.3525,
+    "baseline_p": 0.0743665004210925,
+    "candidate_p": 0.0743665004210925,
+    "baseline_note_indices_1based": [
+      329,
+      330
+    ],
+    "candidate_note_indices_1based": [
+      329,
+      330
+    ]
+  },
+  {
+    "word_index": 160,
+    "line": 35,
+    "column": 13,
+    "source": "사랑이란",
+    "baseline_start": 128.4125,
+    "candidate_start": 128.4125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 128.99249999999998,
+    "candidate_end": 128.99249999999998,
+    "baseline_p": 0.4583441909402609,
+    "candidate_p": 0.4583441909402609,
+    "baseline_note_indices_1based": [
+      331,
+      332,
+      333,
+      334
+    ],
+    "candidate_note_indices_1based": [
+      331,
+      332,
+      333,
+      334
+    ]
+  },
+  {
+    "word_index": 161,
+    "line": 35,
+    "column": 18,
+    "source": "감정일까",
+    "baseline_start": 129.0325,
+    "candidate_start": 129.0325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 129.61249999999998,
+    "candidate_end": 129.61249999999998,
+    "baseline_p": 0.20088194192346867,
+    "candidate_p": 0.20088194192346867,
+    "baseline_note_indices_1based": [
+      335,
+      336,
+      337,
+      338
+    ],
+    "candidate_note_indices_1based": [
+      335,
+      336,
+      337,
+      338
+    ]
+  },
+  {
+    "word_index": 162,
+    "line": 35,
+    "column": 25,
+    "source": "Oh",
+    "baseline_start": 130.17249999999999,
+    "candidate_start": 130.17249999999999,
+    "start_delta_ms": 0.0,
+    "baseline_end": 131.1525,
+    "candidate_end": 131.1525,
+    "baseline_p": 0.0017803622467909008,
+    "candidate_p": 0.0017803622467909008,
+    "baseline_note_indices_1based": [
+      339,
+      340,
+      341
+    ],
+    "candidate_note_indices_1based": [
+      339,
+      340,
+      341
+    ]
+  },
+  {
+    "word_index": 163,
+    "line": 35,
+    "column": 29,
+    "source": "yeah",
+    "baseline_start": 131.17249999999999,
+    "candidate_start": 131.17249999999999,
+    "start_delta_ms": 0.0,
+    "baseline_end": 131.2925,
+    "candidate_end": 131.2925,
+    "baseline_p": 0.16003456810722128,
+    "candidate_p": 0.16003456810722128,
+    "baseline_note_indices_1based": [
+      342
+    ],
+    "candidate_note_indices_1based": [
+      342
+    ]
+  },
+  {
+    "word_index": 164,
+    "line": 36,
+    "column": 1,
+    "source": "애초부터",
+    "baseline_start": 131.2925,
+    "candidate_start": 131.2925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 131.7325,
+    "candidate_end": 131.7325,
+    "baseline_p": 0.31150550417886635,
+    "candidate_p": 0.31150550417886635,
+    "baseline_note_indices_1based": [
+      343,
+      344,
+      345
+    ],
+    "candidate_note_indices_1based": [
+      343,
+      344,
+      345
+    ]
+  },
+  {
+    "word_index": 165,
+    "line": 36,
+    "column": 6,
+    "source": "내",
+    "baseline_start": 131.7925,
+    "candidate_start": 131.7925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 131.9325,
+    "candidate_end": 131.9325,
+    "baseline_p": 0.5547383576631546,
+    "candidate_p": 0.5547383576631546,
+    "baseline_note_indices_1based": [
+      346
+    ],
+    "candidate_note_indices_1based": [
+      346
+    ]
+  },
+  {
+    "word_index": 166,
+    "line": 36,
+    "column": 8,
+    "source": "심장은",
+    "baseline_start": 131.9525,
+    "candidate_start": 131.9525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 132.39249999999998,
+    "candidate_end": 132.39249999999998,
+    "baseline_p": 0.5250119853299111,
+    "candidate_p": 0.5250119853299111,
+    "baseline_note_indices_1based": [
+      347,
+      348
+    ],
+    "candidate_note_indices_1based": [
+      347,
+      348
+    ]
+  },
+  {
+    "word_index": 167,
+    "line": 36,
+    "column": 12,
+    "source": "널",
+    "baseline_start": 132.4125,
+    "candidate_start": 132.4125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 132.55249999999998,
+    "candidate_end": 132.55249999999998,
+    "baseline_p": 0.17419282952323556,
+    "candidate_p": 0.17419282952323556,
+    "baseline_note_indices_1based": [
+      349
+    ],
+    "candidate_note_indices_1based": [
+      349
+    ]
+  },
+  {
+    "word_index": 168,
+    "line": 36,
+    "column": 14,
+    "source": "향해",
+    "baseline_start": 132.55249999999998,
+    "candidate_start": 132.55249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 132.89249999999998,
+    "candidate_end": 132.89249999999998,
+    "baseline_p": 0.4189723029267043,
+    "candidate_p": 0.4189723029267043,
+    "baseline_note_indices_1based": [
+      350,
+      351
+    ],
+    "candidate_note_indices_1based": [
+      350,
+      351
+    ]
+  },
+  {
+    "word_index": 169,
+    "line": 36,
+    "column": 17,
+    "source": "뛰니까",
+    "baseline_start": 132.89249999999998,
+    "candidate_start": 132.89249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 133.3125,
+    "candidate_end": 133.3125,
+    "baseline_p": 0.1754974915852977,
+    "candidate_p": 0.1754974915852977,
+    "baseline_note_indices_1based": [
+      352,
+      353
+    ],
+    "candidate_note_indices_1based": [
+      352,
+      353
+    ]
+  },
+  {
+    "word_index": 170,
+    "line": 37,
+    "column": 1,
+    "source": "걱정하지",
+    "baseline_start": 134.33249999999998,
+    "candidate_start": 134.33249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 134.9325,
+    "candidate_end": 134.9325,
+    "baseline_p": 0.07280248786824253,
+    "candidate_p": 0.07280248786824253,
+    "baseline_note_indices_1based": [
+      354,
+      355,
+      356
+    ],
+    "candidate_note_indices_1based": [
+      354,
+      355,
+      356
+    ]
+  },
+  {
+    "word_index": 171,
+    "line": 37,
+    "column": 6,
+    "source": "마",
+    "baseline_start": 135.05249999999998,
+    "candidate_start": 135.05249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 135.17249999999999,
+    "candidate_end": 135.17249999999999,
+    "baseline_p": 0.3153926581144333,
+    "candidate_p": 0.3153926581144333,
+    "baseline_note_indices_1based": [
+      357,
+      358
+    ],
+    "candidate_note_indices_1based": [
+      357,
+      358
+    ]
+  },
+  {
+    "word_index": 172,
+    "line": 37,
+    "column": 8,
+    "source": "love",
+    "baseline_start": 135.77249999999998,
+    "candidate_start": 135.77249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 138.0725,
+    "candidate_end": 138.0725,
+    "baseline_p": 0.14653979026479647,
+    "candidate_p": 0.14653979026479647,
+    "baseline_note_indices_1based": [
+      359,
+      360
+    ],
+    "candidate_note_indices_1based": [
+      359,
+      360
+    ]
+  },
+  {
+    "word_index": 173,
+    "line": 38,
+    "column": 1,
+    "source": "이",
+    "baseline_start": 138.0725,
+    "candidate_start": 138.0725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 138.0925,
+    "candidate_end": 138.0925,
+    "baseline_p": 0.10308374464511871,
+    "candidate_p": 0.10308374464511871,
+    "baseline_note_indices_1based": [
+      361
+    ],
+    "candidate_note_indices_1based": [
+      361
+    ]
+  },
+  {
+    "word_index": 174,
+    "line": 38,
+    "column": 3,
+    "source": "모든",
+    "baseline_start": 138.1525,
+    "candidate_start": 138.1525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 138.4125,
+    "candidate_end": 138.4125,
+    "baseline_p": 0.0825705137103796,
+    "candidate_p": 0.0825705137103796,
+    "baseline_note_indices_1based": [
+      362
+    ],
+    "candidate_note_indices_1based": [
+      362
+    ]
+  },
+  {
+    "word_index": 175,
+    "line": 38,
+    "column": 6,
+    "source": "건",
+    "baseline_start": 138.49249999999998,
+    "candidate_start": 138.49249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 138.6925,
+    "candidate_end": 138.6925,
+    "baseline_p": 0.028152015365776606,
+    "candidate_p": 0.028152015365776606,
+    "baseline_note_indices_1based": [
+      363
+    ],
+    "candidate_note_indices_1based": [
+      363
+    ]
+  },
+  {
+    "word_index": 176,
+    "line": 38,
+    "column": 8,
+    "source": "우연이",
+    "baseline_start": 138.8125,
+    "candidate_start": 138.8125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 139.5125,
+    "candidate_end": 139.5125,
+    "baseline_p": 0.03537815335827569,
+    "candidate_p": 0.03537815335827569,
+    "baseline_note_indices_1based": [
+      364,
+      365,
+      366,
+      367,
+      368
+    ],
+    "candidate_note_indices_1based": [
+      364,
+      365,
+      366,
+      367,
+      368
+    ]
+  },
+  {
+    "word_index": 177,
+    "line": 38,
+    "column": 12,
+    "source": "아니니까",
+    "baseline_start": 139.7525,
+    "candidate_start": 139.7525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 141.7525,
+    "candidate_end": 141.7525,
+    "baseline_p": 0.04117001472332049,
+    "candidate_p": 0.04117001472332049,
+    "baseline_note_indices_1based": [
+      369,
+      370,
+      371,
+      372,
+      373,
+      374
+    ],
+    "candidate_note_indices_1based": [
+      369,
+      370,
+      371,
+      372,
+      373,
+      374
+    ]
+  },
+  {
+    "word_index": 178,
+    "line": 39,
+    "column": 1,
+    "source": "우린",
+    "baseline_start": 141.7525,
+    "candidate_start": 141.7525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 141.9125,
+    "candidate_end": 141.9125,
+    "baseline_p": 0.30453575076535344,
+    "candidate_p": 0.30453575076535344,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 179,
+    "line": 39,
+    "column": 4,
+    "source": "완전",
+    "baseline_start": 141.9725,
+    "candidate_start": 141.9725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 142.3525,
+    "candidate_end": 142.3525,
+    "baseline_p": 0.40474678474544945,
+    "candidate_p": 0.40474678474544945,
+    "baseline_note_indices_1based": [
+      375,
+      376
+    ],
+    "candidate_note_indices_1based": [
+      375,
+      376
+    ]
+  },
+  {
+    "word_index": 180,
+    "line": 39,
+    "column": 7,
+    "source": "달라",
+    "baseline_start": 142.4325,
+    "candidate_start": 142.4325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 143.27249999999998,
+    "candidate_end": 143.27249999999998,
+    "baseline_p": 0.22365038767457007,
+    "candidate_p": 0.22365038767457007,
+    "baseline_note_indices_1based": [
+      377,
+      378,
+      379,
+      380
+    ],
+    "candidate_note_indices_1based": [
+      377,
+      378,
+      379,
+      380
+    ]
+  },
+  {
+    "word_index": 181,
+    "line": 39,
+    "column": 10,
+    "source": "baby",
+    "baseline_start": 144.0325,
+    "candidate_start": 143.8725,
+    "start_delta_ms": -159.9999999999966,
+    "baseline_end": 145.4325,
+    "candidate_end": 145.4325,
+    "baseline_p": 0.24176487675867975,
+    "candidate_p": 0.207773964619264,
+    "baseline_note_indices_1based": [
+      381,
+      382
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 182,
+    "line": 40,
+    "column": 1,
+    "source": "운명을",
+    "baseline_start": 145.4725,
+    "candidate_start": 145.4725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 146.0125,
+    "candidate_end": 146.0125,
+    "baseline_p": 0.1320860933787613,
+    "candidate_p": 0.1320860933787613,
+    "baseline_note_indices_1based": [
+      383,
+      384,
+      385
+    ],
+    "candidate_note_indices_1based": [
+      383,
+      384,
+      385
+    ]
+  },
+  {
+    "word_index": 183,
+    "line": 40,
+    "column": 5,
+    "source": "찾아낸",
+    "baseline_start": 146.0725,
+    "candidate_start": 146.0725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 147.0125,
+    "candidate_end": 147.0125,
+    "baseline_p": 0.4454967240453698,
+    "candidate_p": 0.4454967240453698,
+    "baseline_note_indices_1based": [
+      386,
+      387,
+      388,
+      389
+    ],
+    "candidate_note_indices_1based": [
+      386,
+      387,
+      388,
+      389
+    ]
+  },
+  {
+    "word_index": 184,
+    "line": 40,
+    "column": 9,
+    "source": "둘이니까",
+    "baseline_start": 147.0725,
+    "candidate_start": 147.0725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 148.11249999999998,
+    "candidate_end": 148.11249999999998,
+    "baseline_p": 0.28279500144223374,
+    "candidate_p": 0.28279500144223374,
+    "baseline_note_indices_1based": [
+      390,
+      391,
+      392,
+      393,
+      394
+    ],
+    "candidate_note_indices_1based": [
+      390,
+      391,
+      392,
+      393,
+      394
+    ]
+  },
+  {
+    "word_index": 185,
+    "line": 41,
+    "column": 1,
+    "source": "우주가",
+    "baseline_start": 149.4525,
+    "candidate_start": 149.4525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 149.67249999999999,
+    "candidate_end": 149.67249999999999,
+    "baseline_p": 0.029175430920440705,
+    "candidate_p": 0.029175430920440705,
+    "baseline_note_indices_1based": [
+      396,
+      397
+    ],
+    "candidate_note_indices_1based": [
+      396,
+      397
+    ]
+  },
+  {
+    "word_index": 186,
+    "line": 41,
+    "column": 5,
+    "source": "생긴",
+    "baseline_start": 149.8125,
+    "candidate_start": 149.8125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 150.4525,
+    "candidate_end": 150.4525,
+    "baseline_p": 0.1249888923484832,
+    "candidate_p": 0.1249888923484832,
+    "baseline_note_indices_1based": [
+      398,
+      399
+    ],
+    "candidate_note_indices_1based": [
+      398,
+      399
+    ]
+  },
+  {
+    "word_index": 187,
+    "line": 41,
+    "column": 8,
+    "source": "그",
+    "baseline_start": 150.5325,
+    "candidate_start": 150.5325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 150.67249999999999,
+    "candidate_end": 150.67249999999999,
+    "baseline_p": 0.11438909924860734,
+    "candidate_p": 0.11438909924860734,
+    "baseline_note_indices_1based": [
+      400
+    ],
+    "candidate_note_indices_1based": [
+      400
+    ]
+  },
+  {
+    "word_index": 188,
+    "line": 41,
+    "column": 10,
+    "source": "날부터",
+    "baseline_start": 150.6925,
+    "candidate_start": 150.6925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 151.3525,
+    "candidate_end": 151.3525,
+    "baseline_p": 0.06077094432839658,
+    "candidate_p": 0.06077094432839658,
+    "baseline_note_indices_1based": [
+      401,
+      402,
+      403
+    ],
+    "candidate_note_indices_1based": [
+      401,
+      402,
+      403
+    ]
+  },
+  {
+    "word_index": 189,
+    "line": 41,
+    "column": 14,
+    "source": "계속",
+    "baseline_start": 151.67249999999999,
+    "candidate_start": 151.67249999999999,
+    "start_delta_ms": 0.0,
+    "baseline_end": 151.9525,
+    "candidate_end": 151.9525,
+    "baseline_p": 0.061467640907115616,
+    "candidate_p": 0.061467640907115616,
+    "baseline_note_indices_1based": [
+      404,
+      405,
+      406,
+      407
+    ],
+    "candidate_note_indices_1based": [
+      404,
+      405,
+      406,
+      407
+    ]
+  },
+  {
+    "word_index": 190,
+    "line": 41,
+    "column": 18,
+    "source": "계속",
+    "baseline_start": 152.83249999999998,
+    "candidate_start": 152.83249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 153.0325,
+    "candidate_end": 153.0325,
+    "baseline_p": 0.007139713202680771,
+    "candidate_p": 0.007139713202680771,
+    "baseline_note_indices_1based": [
+      408
+    ],
+    "candidate_note_indices_1based": [
+      408
+    ]
+  },
+  {
+    "word_index": 191,
+    "line": 42,
+    "column": 1,
+    "source": "무한의",
+    "baseline_start": 153.05249999999998,
+    "candidate_start": 153.05249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 153.3525,
+    "candidate_end": 153.3525,
+    "baseline_p": 0.1323832086553531,
+    "candidate_p": 0.1323832086553531,
+    "baseline_note_indices_1based": [
+      409,
+      410
+    ],
+    "candidate_note_indices_1based": [
+      409,
+      410
+    ]
+  },
+  {
+    "word_index": 192,
+    "line": 42,
+    "column": 5,
+    "source": "세기를",
+    "baseline_start": 153.4725,
+    "candidate_start": 153.4725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 154.39249999999998,
+    "candidate_end": 154.39249999999998,
+    "baseline_p": 0.13007162075518863,
+    "candidate_p": 0.13007162075518863,
+    "baseline_note_indices_1based": [
+      411,
+      412,
+      413,
+      414
+    ],
+    "candidate_note_indices_1based": [
+      411,
+      412,
+      413,
+      414
+    ]
+  },
+  {
+    "word_index": 193,
+    "line": 42,
+    "column": 9,
+    "source": "넘어서",
+    "baseline_start": 154.4525,
+    "candidate_start": 154.4525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 154.89249999999998,
+    "candidate_end": 154.89249999999998,
+    "baseline_p": 0.09329548509170611,
+    "candidate_p": 0.09329548509170611,
+    "baseline_note_indices_1based": [
+      415,
+      416
+    ],
+    "candidate_note_indices_1based": [
+      415,
+      416
+    ]
+  },
+  {
+    "word_index": 194,
+    "line": 42,
+    "column": 13,
+    "source": "계속",
+    "baseline_start": 154.89249999999998,
+    "candidate_start": 154.89249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 155.0125,
+    "candidate_end": 155.0125,
+    "baseline_p": 0.02030977861431893,
+    "candidate_p": 0.02030977861431893,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 195,
+    "line": 42,
+    "column": 17,
+    "source": "계속",
+    "baseline_start": 155.0325,
+    "candidate_start": 155.0325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 155.3125,
+    "candidate_end": 155.3125,
+    "baseline_p": 0.12047622709602972,
+    "candidate_p": 0.12047622709602972,
+    "baseline_note_indices_1based": [
+      417
+    ],
+    "candidate_note_indices_1based": [
+      417
+    ]
+  },
+  {
+    "word_index": 196,
+    "line": 42,
+    "column": 21,
+    "source": "계속",
+    "baseline_start": 155.33249999999998,
+    "candidate_start": 155.33249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 155.6325,
+    "candidate_end": 155.6325,
+    "baseline_p": 0.26856320289274055,
+    "candidate_p": 0.26856320289274055,
+    "baseline_note_indices_1based": [
+      418,
+      419,
+      420,
+      421,
+      422,
+      423
+    ],
+    "candidate_note_indices_1based": [
+      418,
+      419,
+      420,
+      421,
+      422,
+      423
+    ]
+  },
+  {
+    "word_index": 197,
+    "line": 42,
+    "column": 24,
+    "source": "ya",
+    "baseline_start": 157.17249999999999,
+    "candidate_start": 157.17249999999999,
+    "start_delta_ms": 0.0,
+    "baseline_end": 157.2125,
+    "candidate_end": 157.2125,
+    "baseline_p": 0.006289752200245857,
+    "candidate_p": 0.006289752200245857,
+    "baseline_note_indices_1based": [
+      427
+    ],
+    "candidate_note_indices_1based": [
+      427
+    ]
+  },
+  {
+    "word_index": 198,
+    "line": 43,
+    "column": 1,
+    "source": "우린",
+    "baseline_start": 157.2325,
+    "candidate_start": 157.2325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 157.4325,
+    "candidate_end": 157.4325,
+    "baseline_p": 0.394919915124774,
+    "candidate_p": 0.394919915124774,
+    "baseline_note_indices_1based": [
+      428
+    ],
+    "candidate_note_indices_1based": [
+      428
+    ]
+  },
+  {
+    "word_index": 199,
+    "line": 43,
+    "column": 4,
+    "source": "전생에도",
+    "baseline_start": 157.4525,
+    "candidate_start": 157.4525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 158.05249999999998,
+    "candidate_end": 158.05249999999998,
+    "baseline_p": 0.467691339183754,
+    "candidate_p": 0.467691339183754,
+    "baseline_note_indices_1based": [
+      429,
+      430,
+      431,
+      432
+    ],
+    "candidate_note_indices_1based": [
+      429,
+      430,
+      431,
+      432
+    ]
+  },
+  {
+    "word_index": 200,
+    "line": 43,
+    "column": 10,
+    "source": "우린",
+    "baseline_start": 158.11249999999998,
+    "candidate_start": 158.11249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 158.1925,
+    "candidate_end": 158.1925,
+    "baseline_p": 0.002845898961822968,
+    "candidate_p": 0.002845898961822968,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 201,
+    "line": 43,
+    "column": 13,
+    "source": "전생에도",
+    "baseline_start": 158.1925,
+    "candidate_start": 158.1925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 159.0725,
+    "candidate_end": 159.0725,
+    "baseline_p": 0.0021285781264547645,
+    "candidate_p": 0.0021285781264547645,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 202,
+    "line": 44,
+    "column": 1,
+    "source": "아마",
+    "baseline_start": 159.11249999999998,
+    "candidate_start": 159.11249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 159.2325,
+    "candidate_end": 159.2325,
+    "baseline_p": 0.7100197374820709,
+    "candidate_p": 0.7100197374820709,
+    "baseline_note_indices_1based": [
+      434,
+      435
+    ],
+    "candidate_note_indices_1based": [
+      434,
+      435
+    ]
+  },
+  {
+    "word_index": 203,
+    "line": 44,
+    "column": 4,
+    "source": "다음",
+    "baseline_start": 159.27249999999998,
+    "candidate_start": 159.27249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 159.4125,
+    "candidate_end": 159.4125,
+    "baseline_p": 0.20702775116078556,
+    "candidate_p": 0.20702775116078556,
+    "baseline_note_indices_1based": [
+      436
+    ],
+    "candidate_note_indices_1based": [
+      436
+    ]
+  },
+  {
+    "word_index": 204,
+    "line": 44,
+    "column": 7,
+    "source": "생에도",
+    "baseline_start": 159.4725,
+    "candidate_start": 159.4725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 159.8725,
+    "candidate_end": 159.8725,
+    "baseline_p": 0.5159755481872708,
+    "candidate_p": 0.5159755481872708,
+    "baseline_note_indices_1based": [
+      437,
+      438,
+      439
+    ],
+    "candidate_note_indices_1based": [
+      437,
+      438,
+      439
+    ]
+  },
+  {
+    "word_index": 205,
+    "line": 44,
+    "column": 12,
+    "source": "아마",
+    "baseline_start": 159.99249999999998,
+    "candidate_start": 159.99249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 160.0725,
+    "candidate_end": 160.0725,
+    "baseline_p": 0.005730334106677522,
+    "candidate_p": 0.005730334106677522,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 206,
+    "line": 44,
+    "column": 15,
+    "source": "다음",
+    "baseline_start": 160.8525,
+    "candidate_start": 160.8525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 161.0325,
+    "candidate_end": 161.0325,
+    "baseline_p": 0.014031180494930596,
+    "candidate_p": 0.014031180494930596,
+    "baseline_note_indices_1based": [
+      440,
+      441
+    ],
+    "candidate_note_indices_1based": [
+      440,
+      441
+    ]
+  },
+  {
+    "word_index": 207,
+    "line": 44,
+    "column": 18,
+    "source": "생에도",
+    "baseline_start": 161.0325,
+    "candidate_start": 161.0325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 161.33249999999998,
+    "candidate_end": 161.33249999999998,
+    "baseline_p": 0.19683957384040696,
+    "candidate_p": 0.19683957384040696,
+    "baseline_note_indices_1based": [
+      442,
+      443
+    ],
+    "candidate_note_indices_1based": [
+      442,
+      443
+    ]
+  },
+  {
+    "word_index": 208,
+    "line": 45,
+    "column": 1,
+    "source": "영원히",
+    "baseline_start": 161.3525,
+    "candidate_start": 161.3525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 161.7125,
+    "candidate_end": 161.7125,
+    "baseline_p": 0.1511198098451132,
+    "candidate_p": 0.1511198098451132,
+    "baseline_note_indices_1based": [
+      444
+    ],
+    "candidate_note_indices_1based": [
+      444
+    ]
+  },
+  {
+    "word_index": 209,
+    "line": 45,
+    "column": 5,
+    "source": "함께니까",
+    "baseline_start": 161.83249999999998,
+    "candidate_start": 161.83249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 162.89249999999998,
+    "candidate_end": 162.89249999999998,
+    "baseline_p": 0.4910570821640166,
+    "candidate_p": 0.4910570821640166,
+    "baseline_note_indices_1based": [
+      445,
+      446,
+      447,
+      448
+    ],
+    "candidate_note_indices_1based": [
+      445,
+      446,
+      447,
+      448
+    ]
+  },
+  {
+    "word_index": 210,
+    "line": 46,
+    "column": 2,
+    "source": "DNA",
+    "baseline_start": 163.0325,
+    "candidate_start": 163.0325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 163.0925,
+    "candidate_end": 163.0925,
+    "baseline_p": 0.024843304403475486,
+    "candidate_p": 0.024843304403475486,
+    "baseline_note_indices_1based": [
+      449
+    ],
+    "candidate_note_indices_1based": [
+      449
+    ]
+  },
+  {
+    "word_index": 211,
+    "line": 47,
+    "column": 1,
+    "source": "이",
+    "baseline_start": 164.0125,
+    "candidate_start": 164.0125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 164.0325,
+    "candidate_end": 164.0325,
+    "baseline_p": 0.09420201182365417,
+    "candidate_p": 0.09420201182365417,
+    "baseline_note_indices_1based": [
+      450
+    ],
+    "candidate_note_indices_1based": [
+      450
+    ]
+  },
+  {
+    "word_index": 212,
+    "line": 47,
+    "column": 3,
+    "source": "모든",
+    "baseline_start": 164.11249999999998,
+    "candidate_start": 164.11249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 167.99249999999998,
+    "candidate_end": 167.99249999999998,
+    "baseline_p": 0.017106180486734957,
+    "candidate_p": 0.017106180486734957,
+    "baseline_note_indices_1based": [
+      451
+    ],
+    "candidate_note_indices_1based": [
+      451
+    ]
+  },
+  {
+    "word_index": 213,
+    "line": 47,
+    "column": 6,
+    "source": "건",
+    "baseline_start": 167.99249999999998,
+    "candidate_start": 167.99249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 169.0325,
+    "candidate_end": 169.0325,
+    "baseline_p": 0.22113861283287406,
+    "candidate_p": 0.22113861283287406,
+    "baseline_note_indices_1based": [
+      455,
+      456,
+      457,
+      458
+    ],
+    "candidate_note_indices_1based": [
+      455,
+      456,
+      457,
+      458
+    ]
+  },
+  {
+    "word_index": 214,
+    "line": 47,
+    "column": 8,
+    "source": "우연이",
+    "baseline_start": 169.0725,
+    "candidate_start": 169.0725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 169.7125,
+    "candidate_end": 169.7125,
+    "baseline_p": 0.3452682135005792,
+    "candidate_p": 0.3452682135005792,
+    "baseline_note_indices_1based": [
+      459,
+      460,
+      461
+    ],
+    "candidate_note_indices_1based": [
+      459,
+      460,
+      461
+    ]
+  },
+  {
+    "word_index": 215,
+    "line": 47,
+    "column": 12,
+    "source": "아니니까",
+    "baseline_start": 169.7925,
+    "candidate_start": 169.7925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 170.27249999999998,
+    "candidate_end": 170.27249999999998,
+    "baseline_p": 0.21449375978045282,
+    "candidate_p": 0.21449375978045282,
+    "baseline_note_indices_1based": [
+      462,
+      463,
+      464
+    ],
+    "candidate_note_indices_1based": [
+      462,
+      463
+    ]
+  },
+  {
+    "word_index": 216,
+    "line": 48,
+    "column": 2,
+    "source": "DNA",
+    "baseline_start": 170.4125,
+    "candidate_start": 170.4125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 172.5125,
+    "candidate_end": 170.5725,
+    "baseline_p": 0.004296575459496428,
+    "candidate_p": 0.0038774196873418987,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": [
+      464
+    ]
+  },
+  {
+    "word_index": 217,
+    "line": 49,
+    "column": 1,
+    "source": "운명을",
+    "baseline_start": 175.0125,
+    "candidate_start": 171.8125,
+    "start_delta_ms": -3199.9999999999886,
+    "baseline_end": 175.5325,
+    "candidate_end": 175.5325,
+    "baseline_p": 0.1677438507428054,
+    "candidate_p": 0.14337610647039997,
+    "baseline_note_indices_1based": [
+      467,
+      468,
+      469
+    ],
+    "candidate_note_indices_1based": [
+      466,
+      467,
+      468,
+      469
+    ]
+  },
+  {
+    "word_index": 218,
+    "line": 49,
+    "column": 5,
+    "source": "찾아낸",
+    "baseline_start": 175.6325,
+    "candidate_start": 175.6325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 176.55249999999998,
+    "candidate_end": 176.55249999999998,
+    "baseline_p": 0.5764885584649164,
+    "candidate_p": 0.5764885584649164,
+    "baseline_note_indices_1based": [
+      470,
+      471,
+      472
+    ],
+    "candidate_note_indices_1based": [
+      470,
+      471,
+      472
+    ]
+  },
+  {
+    "word_index": 219,
+    "line": 49,
+    "column": 9,
+    "source": "둘이니까",
+    "baseline_start": 176.61249999999998,
+    "candidate_start": 176.61249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 177.6525,
+    "candidate_end": 177.6525,
+    "baseline_p": 0.3132188225992852,
+    "candidate_p": 0.3132188225992852,
+    "baseline_note_indices_1based": [
+      473,
+      474,
+      475,
+      476,
+      477
+    ],
+    "candidate_note_indices_1based": [
+      473,
+      474,
+      475,
+      476,
+      477
+    ]
+  },
+  {
+    "word_index": 220,
+    "line": 49,
+    "column": 14,
+    "source": "DNA",
+    "baseline_start": 178.6525,
+    "candidate_start": 178.6525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 179.27249999999998,
+    "candidate_end": 179.27249999999998,
+    "baseline_p": 0.32573261360327405,
+    "candidate_p": 0.32573261360327405,
+    "baseline_note_indices_1based": [
+      478,
+      479,
+      480
+    ],
+    "candidate_note_indices_1based": [
+      478,
+      479,
+      480
+    ]
+  },
+  {
+    "word_index": 221,
+    "line": 50,
+    "column": 1,
+    "source": "돌아보지",
+    "baseline_start": 182.3125,
+    "candidate_start": 182.3125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 182.9125,
+    "candidate_end": 182.9125,
+    "baseline_p": 0.4589704405516386,
+    "candidate_p": 0.4589704405516386,
+    "baseline_note_indices_1based": [
+      481,
+      482,
+      483,
+      484
+    ],
+    "candidate_note_indices_1based": [
+      481,
+      482,
+      483,
+      484
+    ]
+  },
+  {
+    "word_index": 222,
+    "line": 50,
+    "column": 6,
+    "source": "말아",
+    "baseline_start": 183.0325,
+    "candidate_start": 182.9525,
+    "start_delta_ms": -80.0000000000125,
+    "baseline_end": 183.4725,
+    "candidate_end": 183.1525,
+    "baseline_p": 0.3341430779546499,
+    "candidate_p": 0.4285225276835263,
+    "baseline_note_indices_1based": [
+      485,
+      486
+    ],
+    "candidate_note_indices_1based": [
+      485
+    ]
+  },
+  {
+    "word_index": 223,
+    "line": 51,
+    "column": 1,
+    "source": "운명을",
+    "baseline_start": 186.0925,
+    "candidate_start": 183.4525,
+    "start_delta_ms": -2640.0000000000146,
+    "baseline_end": 186.6325,
+    "candidate_end": 186.6325,
+    "baseline_p": 0.3378755404423414,
+    "candidate_p": 0.27304447725923225,
+    "baseline_note_indices_1based": [
+      487,
+      488,
+      489
+    ],
+    "candidate_note_indices_1based": [
+      486,
+      487,
+      488,
+      489
+    ]
+  },
+  {
+    "word_index": 224,
+    "line": 51,
+    "column": 5,
+    "source": "찾아낸",
+    "baseline_start": 186.6925,
+    "candidate_start": 186.6925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 187.61249999999998,
+    "candidate_end": 187.61249999999998,
+    "baseline_p": 0.6055142232216895,
+    "candidate_p": 0.6055142232216895,
+    "baseline_note_indices_1based": [
+      490,
+      491,
+      492
+    ],
+    "candidate_note_indices_1based": [
+      490,
+      491,
+      492
+    ]
+  },
+  {
+    "word_index": 225,
+    "line": 51,
+    "column": 9,
+    "source": "우리니까",
+    "baseline_start": 187.7525,
+    "candidate_start": 187.7525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 188.7125,
+    "candidate_end": 188.7125,
+    "baseline_p": 0.4266700460575521,
+    "candidate_p": 0.4266700460575521,
+    "baseline_note_indices_1based": [
+      493,
+      494,
+      495,
+      496,
+      497
+    ],
+    "candidate_note_indices_1based": [
+      493,
+      494,
+      495,
+      496,
+      497
+    ]
+  },
+  {
+    "word_index": 226,
+    "line": 52,
+    "column": 1,
+    "source": "후회하지",
+    "baseline_start": 189.67249999999999,
+    "candidate_start": 189.67249999999999,
+    "start_delta_ms": 0.0,
+    "baseline_end": 190.3125,
+    "candidate_end": 190.3125,
+    "baseline_p": 0.4359317441445051,
+    "candidate_p": 0.4359317441445051,
+    "baseline_note_indices_1based": [
+      498,
+      499,
+      500
+    ],
+    "candidate_note_indices_1based": [
+      498,
+      499,
+      500
+    ]
+  },
+  {
+    "word_index": 227,
+    "line": 52,
+    "column": 6,
+    "source": "말아",
+    "baseline_start": 190.3725,
+    "candidate_start": 190.3725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 191.2525,
+    "candidate_end": 191.2525,
+    "baseline_p": 0.32487627817317843,
+    "candidate_p": 0.32487627817317843,
+    "baseline_note_indices_1based": [
+      501,
+      502,
+      503
+    ],
+    "candidate_note_indices_1based": [
+      501,
+      502,
+      503
+    ]
+  },
+  {
+    "word_index": 228,
+    "line": 52,
+    "column": 9,
+    "source": "baby",
+    "baseline_start": 192.0325,
+    "candidate_start": 192.0325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 192.77249999999998,
+    "candidate_end": 192.77249999999998,
+    "baseline_p": 0.4059030181961134,
+    "candidate_p": 0.4059030181961134,
+    "baseline_note_indices_1based": [
+      504,
+      505,
+      506
+    ],
+    "candidate_note_indices_1based": [
+      504,
+      505,
+      506
+    ]
+  },
+  {
+    "word_index": 229,
+    "line": 53,
+    "column": 1,
+    "source": "영원히",
+    "baseline_start": 193.3725,
+    "candidate_start": 193.3725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 194.3525,
+    "candidate_end": 194.3525,
+    "baseline_p": 0.23916109363463792,
+    "candidate_p": 0.23916109363463792,
+    "baseline_note_indices_1based": [
+      507,
+      508,
+      509
+    ],
+    "candidate_note_indices_1based": [
+      507,
+      508,
+      509
+    ]
+  },
+  {
+    "word_index": 230,
+    "line": 53,
+    "column": 6,
+    "source": "영원히",
+    "baseline_start": 194.3525,
+    "candidate_start": 194.3525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 194.89249999999998,
+    "candidate_end": 194.89249999999998,
+    "baseline_p": 0.1524383318345909,
+    "candidate_p": 0.1524383318345909,
+    "baseline_note_indices_1based": [
+      510,
+      511,
+      512
+    ],
+    "candidate_note_indices_1based": [
+      510,
+      511,
+      512
+    ]
+  },
+  {
+    "word_index": 231,
+    "line": 54,
+    "column": 1,
+    "source": "영원히",
+    "baseline_start": 195.27249999999998,
+    "candidate_start": 195.27249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 195.83249999999998,
+    "candidate_end": 195.83249999999998,
+    "baseline_p": 0.2815073410006748,
+    "candidate_p": 0.2815073410006748,
+    "baseline_note_indices_1based": [
+      513,
+      514,
+      515
+    ],
+    "candidate_note_indices_1based": [
+      513,
+      514,
+      515
+    ]
+  },
+  {
+    "word_index": 232,
+    "line": 54,
+    "column": 6,
+    "source": "영원히",
+    "baseline_start": 196.1925,
+    "candidate_start": 196.1925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 196.77249999999998,
+    "candidate_end": 196.77249999999998,
+    "baseline_p": 0.31055523713108746,
+    "candidate_p": 0.31055523713108746,
+    "baseline_note_indices_1based": [
+      516,
+      517,
+      518
+    ],
+    "candidate_note_indices_1based": [
+      516,
+      517,
+      518
+    ]
+  },
+  {
+    "word_index": 233,
+    "line": 55,
+    "column": 1,
+    "source": "함께니까",
+    "baseline_start": 198.67249999999999,
+    "candidate_start": 197.4525,
+    "start_delta_ms": -1219.9999999999989,
+    "baseline_end": 199.77249999999998,
+    "candidate_end": 199.77249999999998,
+    "baseline_p": 0.3253312965389341,
+    "candidate_p": 0.28617550700172695,
+    "baseline_note_indices_1based": [
+      524,
+      525,
+      526,
+      527,
+      528,
+      529
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 234,
+    "line": 56,
+    "column": 1,
+    "source": "걱정하지",
+    "baseline_start": 200.83249999999998,
+    "candidate_start": 200.83249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 201.3725,
+    "candidate_end": 201.3725,
+    "baseline_p": 0.12032813258254184,
+    "candidate_p": 0.12032813258254184,
+    "baseline_note_indices_1based": [
+      530,
+      531,
+      532
+    ],
+    "candidate_note_indices_1based": [
+      530,
+      531,
+      532
+    ]
+  },
+  {
+    "word_index": 235,
+    "line": 56,
+    "column": 6,
+    "source": "마",
+    "baseline_start": 201.4725,
+    "candidate_start": 201.4725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 201.5925,
+    "candidate_end": 201.5925,
+    "baseline_p": 0.7169836461544037,
+    "candidate_p": 0.7169836461544037,
+    "baseline_note_indices_1based": [
+      533,
+      534,
+      535
+    ],
+    "candidate_note_indices_1based": [
+      533,
+      534,
+      535
+    ]
+  },
+  {
+    "word_index": 236,
+    "line": 56,
+    "column": 8,
+    "source": "love",
+    "baseline_start": 202.2525,
+    "candidate_start": 202.2525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 204.5925,
+    "candidate_end": 204.5925,
+    "baseline_p": 0.29145073966355994,
+    "candidate_p": 0.29145073966355994,
+    "baseline_note_indices_1based": [
+      536,
+      537,
+      538
+    ],
+    "candidate_note_indices_1based": [
+      536,
+      537,
+      538
+    ]
+  },
+  {
+    "word_index": 237,
+    "line": 56,
+    "column": 14,
+    "source": "oh-whoa",
+    "baseline_start": 204.6325,
+    "candidate_start": 204.6325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 204.89249999999998,
+    "candidate_end": 204.89249999999998,
+    "baseline_p": 0.07434593649425854,
+    "candidate_p": 0.07434593649425854,
+    "baseline_note_indices_1based": [
+      542,
+      543
+    ],
+    "candidate_note_indices_1based": [
+      542,
+      543
+    ]
+  },
+  {
+    "word_index": 238,
+    "line": 57,
+    "column": 1,
+    "source": "이",
+    "baseline_start": 205.0325,
+    "candidate_start": 205.0325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 205.05249999999998,
+    "candidate_end": 205.05249999999998,
+    "baseline_p": 0.037288323044776917,
+    "candidate_p": 0.037288323044776917,
+    "baseline_note_indices_1based": [
+      544
+    ],
+    "candidate_note_indices_1based": [
+      544
+    ]
+  },
+  {
+    "word_index": 239,
+    "line": 57,
+    "column": 3,
+    "source": "모든",
+    "baseline_start": 205.11249999999998,
+    "candidate_start": 205.11249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 205.4725,
+    "candidate_end": 205.4725,
+    "baseline_p": 0.06205847735206286,
+    "candidate_p": 0.06205847735206286,
+    "baseline_note_indices_1based": [
+      545,
+      546
+    ],
+    "candidate_note_indices_1based": [
+      545,
+      546
+    ]
+  },
+  {
+    "word_index": 240,
+    "line": 57,
+    "column": 6,
+    "source": "건",
+    "baseline_start": 205.5725,
+    "candidate_start": 205.5725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 205.9525,
+    "candidate_end": 205.9525,
+    "baseline_p": 0.3910243045538664,
+    "candidate_p": 0.3910243045538664,
+    "baseline_note_indices_1based": [
+      547
+    ],
+    "candidate_note_indices_1based": [
+      547
+    ]
+  },
+  {
+    "word_index": 241,
+    "line": 57,
+    "column": 8,
+    "source": "우연이",
+    "baseline_start": 205.9925,
+    "candidate_start": 205.9925,
+    "start_delta_ms": 0.0,
+    "baseline_end": 206.61249999999998,
+    "candidate_end": 206.61249999999998,
+    "baseline_p": 0.18612182283929238,
+    "candidate_p": 0.18612182283929238,
+    "baseline_note_indices_1based": [
+      548,
+      549,
+      550
+    ],
+    "candidate_note_indices_1based": [
+      548,
+      549,
+      550
+    ]
+  },
+  {
+    "word_index": 242,
+    "line": 57,
+    "column": 12,
+    "source": "아니니까",
+    "baseline_start": 206.6525,
+    "candidate_start": 206.6525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 207.1925,
+    "candidate_end": 207.1925,
+    "baseline_p": 0.28001419827342033,
+    "candidate_p": 0.28001419827342033,
+    "baseline_note_indices_1based": [
+      551,
+      552
+    ],
+    "candidate_note_indices_1based": [
+      551,
+      552
+    ]
+  },
+  {
+    "word_index": 243,
+    "line": 58,
+    "column": 1,
+    "source": "우린",
+    "baseline_start": 207.3525,
+    "candidate_start": 207.3525,
+    "start_delta_ms": 0.0,
+    "baseline_end": 208.3525,
+    "candidate_end": 208.3525,
+    "baseline_p": 0.04759755056875292,
+    "candidate_p": 0.04759755056875292,
+    "baseline_note_indices_1based": [
+      553,
+      554
+    ],
+    "candidate_note_indices_1based": [
+      553,
+      554
+    ]
+  },
+  {
+    "word_index": 244,
+    "line": 58,
+    "column": 4,
+    "source": "완전",
+    "baseline_start": 208.4325,
+    "candidate_start": 208.4325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 208.8125,
+    "candidate_end": 208.8125,
+    "baseline_p": 0.23108462043040032,
+    "candidate_p": 0.23108462043040032,
+    "baseline_note_indices_1based": [
+      555,
+      556
+    ],
+    "candidate_note_indices_1based": [
+      555,
+      556
+    ]
+  },
+  {
+    "word_index": 245,
+    "line": 58,
+    "column": 7,
+    "source": "달라",
+    "baseline_start": 208.8725,
+    "candidate_start": 208.8725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 209.7325,
+    "candidate_end": 209.7325,
+    "baseline_p": 0.17581425183452665,
+    "candidate_p": 0.17581425183452665,
+    "baseline_note_indices_1based": [
+      557,
+      558,
+      559
+    ],
+    "candidate_note_indices_1based": [
+      557,
+      558,
+      559
+    ]
+  },
+  {
+    "word_index": 246,
+    "line": 58,
+    "column": 10,
+    "source": "baby",
+    "baseline_start": 210.4125,
+    "candidate_start": 210.4725,
+    "start_delta_ms": 60.000000000002274,
+    "baseline_end": 210.5125,
+    "candidate_end": 210.9925,
+    "baseline_p": 0.0042576962150633335,
+    "candidate_p": 0.0375703605968738,
+    "baseline_note_indices_1based": [
+      560
+    ],
+    "candidate_note_indices_1based": [
+      560,
+      561
+    ]
+  },
+  {
+    "word_index": 247,
+    "line": 59,
+    "column": 1,
+    "source": "운명을",
+    "baseline_start": 210.5725,
+    "candidate_start": 211.0725,
+    "start_delta_ms": 500.0,
+    "baseline_end": 212.3525,
+    "candidate_end": 212.4925,
+    "baseline_p": 0.1890365053391592,
+    "candidate_p": 0.09067101185527546,
+    "baseline_note_indices_1based": [
+      561,
+      562,
+      563,
+      564,
+      565
+    ],
+    "candidate_note_indices_1based": [
+      562,
+      563,
+      564,
+      565,
+      566
+    ]
+  },
+  {
+    "word_index": 248,
+    "line": 59,
+    "column": 5,
+    "source": "찾아낸",
+    "baseline_start": 212.5325,
+    "candidate_start": 212.5325,
+    "start_delta_ms": 0.0,
+    "baseline_end": 213.4525,
+    "candidate_end": 213.4525,
+    "baseline_p": 0.433590371045284,
+    "candidate_p": 0.433590371045284,
+    "baseline_note_indices_1based": [
+      566,
+      567,
+      568,
+      569
+    ],
+    "candidate_note_indices_1based": [
+      567,
+      568,
+      569
+    ]
+  },
+  {
+    "word_index": 249,
+    "line": 59,
+    "column": 9,
+    "source": "둘이니까",
+    "baseline_start": 213.5125,
+    "candidate_start": 213.5125,
+    "start_delta_ms": 0.0,
+    "baseline_end": 214.55249999999998,
+    "candidate_end": 214.55249999999998,
+    "baseline_p": 0.30128070067278007,
+    "candidate_p": 0.30128070067278007,
+    "baseline_note_indices_1based": [
+      570,
+      571,
+      572,
+      573,
+      574
+    ],
+    "candidate_note_indices_1based": [
+      570,
+      571,
+      572,
+      573,
+      574
+    ]
+  },
+  {
+    "word_index": 250,
+    "line": 59,
+    "column": 14,
+    "source": "DNA",
+    "baseline_start": 215.61249999999998,
+    "candidate_start": 215.61249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 216.83249999999998,
+    "candidate_end": 216.83249999999998,
+    "baseline_p": 0.015298427237818638,
+    "candidate_p": 0.015298427237818638,
+    "baseline_note_indices_1based": [
+      575,
+      576,
+      577,
+      578,
+      579
+    ],
+    "candidate_note_indices_1based": [
+      575,
+      576,
+      577,
+      578,
+      579
+    ]
+  },
+  {
+    "word_index": 251,
+    "line": 60,
+    "column": 1,
+    "source": "La-la-la-la-la",
+    "baseline_start": 216.9725,
+    "candidate_start": 216.9725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 219.3725,
+    "candidate_end": 218.9125,
+    "baseline_p": 0.01532574716839008,
+    "candidate_p": 0.00952130970545113,
+    "baseline_note_indices_1based": [
+      580,
+      581,
+      582,
+      583,
+      584,
+      585,
+      586,
+      587
+    ],
+    "candidate_note_indices_1based": [
+      580,
+      581,
+      582,
+      583,
+      584,
+      585
+    ]
+  },
+  {
+    "word_index": 252,
+    "line": 61,
+    "column": 1,
+    "source": "La-la-la-la-la",
+    "baseline_start": 219.5325,
+    "candidate_start": 218.9125,
+    "start_delta_ms": -620.0000000000045,
+    "baseline_end": 220.17249999999999,
+    "candidate_end": 220.0925,
+    "baseline_p": 0.010746325459331274,
+    "candidate_p": 0.016309093980817126,
+    "baseline_note_indices_1based": [
+      588,
+      589,
+      590
+    ],
+    "candidate_note_indices_1based": [
+      586,
+      587,
+      588,
+      589,
+      590
+    ]
+  },
+  {
+    "word_index": 253,
+    "line": 62,
+    "column": 1,
+    "source": "우연이",
+    "baseline_start": 220.17249999999999,
+    "candidate_start": 220.1525,
+    "start_delta_ms": -19.99999999998181,
+    "baseline_end": 220.5725,
+    "candidate_end": 220.5725,
+    "baseline_p": 0.14696780757124847,
+    "candidate_p": 0.14963575369135165,
+    "baseline_note_indices_1based": [
+      591
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 254,
+    "line": 62,
+    "column": 5,
+    "source": "아니니까",
+    "baseline_start": 220.5725,
+    "candidate_start": 220.5725,
+    "start_delta_ms": 0.0,
+    "baseline_end": 221.1525,
+    "candidate_end": 220.9525,
+    "baseline_p": 0.19224082833898137,
+    "candidate_p": 0.18163471725347335,
+    "baseline_note_indices_1based": [
+      592,
+      593
+    ],
+    "candidate_note_indices_1based": [
+      591,
+      592,
+      593
+    ]
+  },
+  {
+    "word_index": 255,
+    "line": 63,
+    "column": 2,
+    "source": "DNA",
+    "baseline_start": 221.2525,
+    "candidate_start": 220.9525,
+    "start_delta_ms": -300.00000000001137,
+    "baseline_end": 221.67249999999999,
+    "candidate_end": 221.1325,
+    "baseline_p": 0.21777004981413484,
+    "candidate_p": 0.00771055044606328,
+    "baseline_note_indices_1based": [
+      594,
+      595
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 256,
+    "line": 64,
+    "column": 1,
+    "source": "La-la-la-la-la",
+    "baseline_start": 221.83249999999998,
+    "candidate_start": 221.1325,
+    "start_delta_ms": -699.9999999999886,
+    "baseline_end": 224.2125,
+    "candidate_end": 221.67249999999999,
+    "baseline_p": 0.06206425663767732,
+    "candidate_p": 0.003751014209410641,
+    "baseline_note_indices_1based": [
+      596,
+      597,
+      598,
+      599,
+      600,
+      601,
+      602
+    ],
+    "candidate_note_indices_1based": [
+      594,
+      595
+    ]
+  },
+  {
+    "word_index": 257,
+    "line": 65,
+    "column": 1,
+    "source": "La-la-la-la-la",
+    "baseline_start": 224.3525,
+    "candidate_start": 221.83249999999998,
+    "start_delta_ms": -2520.00000000001,
+    "baseline_end": 226.2925,
+    "candidate_end": 222.2325,
+    "baseline_p": 0.012839912273921072,
+    "candidate_p": 0.060493198018957625,
+    "baseline_note_indices_1based": [
+      603,
+      604,
+      605,
+      606,
+      607,
+      608,
+      609,
+      610,
+      611
+    ],
+    "candidate_note_indices_1based": [
+      596,
+      597
+    ]
+  },
+  {
+    "word_index": 258,
+    "line": 66,
+    "column": 1,
+    "source": "우연이",
+    "baseline_start": 227.4525,
+    "candidate_start": 222.2325,
+    "start_delta_ms": -5219.999999999999,
+    "baseline_end": 228.1525,
+    "candidate_end": 228.1525,
+    "baseline_p": 0.30515881938238937,
+    "candidate_p": 0.2967334361746907,
+    "baseline_note_indices_1based": [
+      613,
+      614,
+      615
+    ],
+    "candidate_note_indices_1based": []
+  },
+  {
+    "word_index": 259,
+    "line": 66,
+    "column": 5,
+    "source": "아니니까",
+    "baseline_start": 228.39249999999998,
+    "candidate_start": 228.39249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 229.39249999999998,
+    "candidate_end": 229.39249999999998,
+    "baseline_p": 0.5093743659563188,
+    "candidate_p": 0.5093743659563188,
+    "baseline_note_indices_1based": [
+      616,
+      617,
+      618,
+      619,
+      620
+    ],
+    "candidate_note_indices_1based": [
+      616,
+      617,
+      618,
+      619,
+      620
+    ]
+  },
+  {
+    "word_index": 260,
+    "line": 66,
+    "column": 10,
+    "source": "DNA",
+    "baseline_start": 234.33249999999998,
+    "candidate_start": 234.33249999999998,
+    "start_delta_ms": 0.0,
+    "baseline_end": 234.44761904761904,
+    "candidate_end": 234.44761904761904,
+    "baseline_p": 0.012062378693372011,
+    "candidate_p": 0.012062378693372011,
+    "baseline_note_indices_1based": [],
+    "candidate_note_indices_1based": []
+  }
+]

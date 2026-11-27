@@ -1,0 +1,102 @@
+{
+  "timed_words": 45,
+  "unknown_words": 216,
+  "timed_range": [
+    34.96,
+    205.48
+  ],
+  "recognition_status": {
+    "UNMATCHED": 164,
+    "MATCHED": 45,
+    "AMBIGUOUS": 14,
+    "INVALID_OBSERVATION": 38
+  },
+  "raw_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-heavy-20261119\\audio\\attempt-16602b2b4ea94abfa69642c23f1857bb\\asr-observations.json",
+  "raw_units": 466,
+  "raw_single_hangul_units": 440,
+  "raw_multi_hangul_units": 0,
+  "valid_raw_units": 267,
+  "raw_examples": [
+    {
+      "text": "춤",
+      "start_time": 29.6,
+      "end_time": 29.92
+    },
+    {
+      "text": "은",
+      "start_time": 30.0,
+      "end_time": 30.32
+    },
+    {
+      "text": "날",
+      "start_time": 30.32,
+      "end_time": 30.48
+    },
+    {
+      "text": "알",
+      "start_time": 30.72,
+      "end_time": 31.12
+    },
+    {
+      "text": "아",
+      "start_time": 31.12,
+      "end_time": 31.12
+    },
+    {
+      "text": "보",
+      "start_time": 31.2,
+      "end_time": 31.36
+    },
+    {
+      "text": "고",
+      "start_time": 31.36,
+      "end_time": 31.36
+    },
+    {
+      "text": "있",
+      "start_time": 31.44,
+      "end_time": 31.44
+    },
+    {
+      "text": "어",
+      "start_time": 31.44,
+      "end_time": 31.52
+    },
+    {
+      "text": "서",
+      "start_time": 31.92,
+      "end_time": 32.16
+    },
+    {
+      "text": "로",
+      "start_time": 32.16,
+      "end_time": 33.28
+    },
+    {
+      "text": "불",
+      "start_time": 33.92,
+      "end_time": 34.24
+    },
+    {
+      "text": "러",
+      "start_time": 34.24,
+      "end_time": 34.56
+    },
+    {
+      "text": "뜨",
+      "start_time": 34.56,
+      "end_time": 34.8
+    },
+    {
+      "text": "거",
+      "start_time": 34.8,
+      "end_time": 34.96
+    }
+  ],
+  "recognized_text": "춤은 날 알아보고 있어 서로 불러 뜨거워 내 얼굴 속에 내가만 나를 찾아해줘 뭐라 그걸 우리만의 와게까지 더 열외기봐 언제 와서니 만약에 두었으면 지금 너는 내 꿈에 숨소 Take it Take it 너에게 내 미스터는 해지 숨겨 잊지 말아 힘든 건 우연이 아니니까 우리 완전 더 빨리봐 오늘 찾아낸 두리니까 어두가 생기면 나부터 계속 무한의 세계를 넘어 서 계속 우리 자신을 더 아마도 자신도 영원히 함께니까 힘든 건 우연이 아니니까 오늘 찾아낸 두리니까 두근해 I want it this love I want a little love 날 너에게 만져주게 좀 더 세게 나를 그네 탈출에 시간을 하는데 이건 필연이야 I love us 우리만의 true love 끊이를 보 때마다 소스라 Take it all 나 생기야 다짜고막 미모니게 담을 당은 소라 이 단계 말로만 듣던 사랑의 감정을 가 All in 에서부터 날 달는 너 향해 두는 거 잊지 말아 힘든 건 우연이 아니니까 우리 완전 더 빨리봐 오늘 찾아낸 두리니까 어두가 생기면 나부터 계속 무한의 세계를 넘어 서 계속 우리 자신을 더 아마도 자신도 영원히 함께니까 힘든 건 우연이 아니니까 오늘 찾아낸 두리니까 두근해돌아보지 마, 운명을 찾아는 우리니까. 후회하지 마, baby. 영원히, 영원히, 영원히, 영원히 할 거니까. 걱정하지 마, love. 모든 건 우연이 아니니까. 완전 다른 다른데, 나를 찾아는 둘이니까. 우연이 아니니까. 우연이 아니니까.",
+  "unknown_reasons": {
+    "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.": 164,
+    "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.": 14,
+    "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.": 38
+  }
+}

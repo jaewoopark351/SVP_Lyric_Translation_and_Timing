@@ -1,0 +1,63 @@
+{
+  "input_word_count": 261,
+  "important": "Timed candidates and posterior means are not verified pronunciation; final production window run still pending. Full WAV raw MMS failed strict rounding check.",
+  "runs": [
+    {
+      "route": "Qwen original Korean",
+      "timed_words": 57,
+      "unknown_words": 204,
+      "time_range": [
+        30.72,
+        123.04
+      ],
+      "workspace": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-baseline-20261119"
+    },
+    {
+      "route": "Qwen Hangul units",
+      "timed_words": 89,
+      "unknown_words": 172,
+      "time_range": [
+        31.52,
+        216.421
+      ],
+      "workspace": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-revised-20261119"
+    },
+    {
+      "route": "Qwen ASR + aligner",
+      "timed_words": 45,
+      "unknown_words": 216,
+      "time_range": [
+        34.96,
+        205.48
+      ],
+      "workspace": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-heavy-20261119"
+    },
+    {
+      "route": "MMS full WAV (raw output; terminal rounding validation failure)",
+      "timed_words": 261,
+      "unknown_words": 0,
+      "time_range": [
+        0.7725,
+        234.44762
+      ],
+      "p_median": 0.160035,
+      "p_below_055": 239,
+      "first_word_start": 0.7725,
+      "placed_words_diagnostic": 234
+    },
+    {
+      "route": "MMS score extent crop diagnostic",
+      "timed_words": 261,
+      "unknown_words": 0,
+      "time_range": [
+        29.6375,
+        229.57750000000001
+      ],
+      "p_median": 0.24386,
+      "p_below_055": 231,
+      "first_word_start": 29.6375,
+      "placed_words_diagnostic": 255,
+      "unplaced_words": 6
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "official_log_probability": -6088.9096249333015,
+  "custom": {
+    "status": "PASS",
+    "native_ctc_recurrence": "PASS",
+    "target_sequence": "PASS",
+    "backtrace_score": "PASS",
+    "all_target_states_observed": "PASS",
+    "constraint_occupancy": "PASS",
+    "path_log_probability": -6088.9096249333015,
+    "seconds": 1.1917025999937323
+  },
+  "score_difference_custom_minus_official": 0.0,
+  "label_path_frames_differ": 0,
+  "target_sequence_equal": true,
+  "official_merge_targets_equal": true,
+  "tolerance_log_probability": 0.05,
+  "result": "PASS"
+}

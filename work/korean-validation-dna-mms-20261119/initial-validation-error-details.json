@@ -1,0 +1,19 @@
+{
+  "raw_result": "work\\korean-validation-dna-mms-20261119\\audio\\attempt-9e3ecffad19349f4b43f1fa7928218d9\\result.json",
+  "bad_count": 1,
+  "bad": [
+    {
+      "word": 260,
+      "source": "DNA",
+      "char": {
+        "char": "a",
+        "label": "a",
+        "start": 234.4325,
+        "end": 234.44762,
+        "p": 0.023939
+      },
+      "previous": 234.3725,
+      "duration": 234.44761904761904
+    }
+  ]
+}

@@ -1,0 +1,2749 @@
+{
+  "input_and_policy": {
+    "input_paths": [
+      "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 여자 커버.svp",
+      "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 가사.txt",
+      "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\1_BTS (방탄소년단) DNA_(Vocals).wav"
+    ],
+    "source_hashes_before": [
+      "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+      "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+      "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+    ],
+    "cached_emissions_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\echora-dna-benchmark-20261119-42af\\mms-logprobs.npy",
+    "cached_emissions_sha256": "1fc499bcb4e08a5064a60552a850bfafae8af063197f045084bd2f7c693d0c49",
+    "emissions_shape": [
+      11722,
+      28
+    ],
+    "selected_shape": [
+      10271,
+      28
+    ],
+    "requested_score_window_start_s": 29.025,
+    "first_absolute_frame": 1451,
+    "first_frame_center_s": 29.0325,
+    "frame_step_s": 0.02,
+    "frame_center_offset_s": 0.0125,
+    "source_words": 261,
+    "source_units": 591,
+    "target_characters": 1613,
+    "production_normalized_words_byte_identical": true,
+    "anchors": 131,
+    "anchor_truth_status": "EXPERIMENTAL_PRIORS_NOT_GROUND_TRUTH",
+    "mask_policy": "Entire first target character state occupancy must lie in Whisper start +/- band. No emission score modification.",
+    "normalization_scope": "Orthographic source labels identical to production; full-emission slice phase/context differs from fresh production audio crop.",
+    "model_loading": "NOT_RUN",
+    "gpu": "NOT_USED",
+    "cpu_threads": 4,
+    "accuracy": "NOT_VERIFIED",
+    "listening": "NOT_RUN",
+    "svp_export": "NOT_RUN"
+  },
+  "source_hashes_after": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "algorithm_proof": {
+    "official_log_probability": -6088.9096249333015,
+    "custom": {
+      "status": "PASS",
+      "native_ctc_recurrence": "PASS",
+      "target_sequence": "PASS",
+      "backtrace_score": "PASS",
+      "all_target_states_observed": "PASS",
+      "constraint_occupancy": "PASS",
+      "path_log_probability": -6088.9096249333015,
+      "seconds": 1.1917025999937323
+    },
+    "score_difference_custom_minus_official": 0.0,
+    "label_path_frames_differ": 0,
+    "target_sequence_equal": true,
+    "official_merge_targets_equal": true,
+    "tolerance_log_probability": 0.05,
+    "result": "PASS"
+  },
+  "comparisons": {
+    "unconstrained": {
+      "ctc": {
+        "status": "PASS",
+        "native_ctc_recurrence": "PASS",
+        "target_sequence": "PASS",
+        "backtrace_score": "PASS",
+        "all_target_states_observed": "PASS",
+        "constraint_occupancy": "PASS",
+        "path_log_probability": -6088.9096249333015,
+        "seconds": 1.1917025999937323
+      },
+      "placement": {
+        "verification": {
+          "placed_words": 240,
+          "unplaced_words": 21,
+          "source_order": "PASS",
+          "pronunciation": "NOT_VERIFIED",
+          "placement_policy": "word_note_groups_v1",
+          "symbol_chains": "PASS",
+          "source_accounting": "PASS"
+        },
+        "candidate_parts": 621,
+        "unplaced_indices": [
+          21,
+          30,
+          36,
+          41,
+          82,
+          87,
+          90,
+          91,
+          103,
+          106,
+          111,
+          113,
+          141,
+          149,
+          178,
+          194,
+          200,
+          201,
+          205,
+          216,
+          260
+        ],
+        "unplaced": [
+          {
+            "word_index": 21,
+            "line": 6,
+            "column": 1,
+            "source": "수학의",
+            "start": 44.3725,
+            "end": 44.712500000000006,
+            "p": 0.025852289907301644,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 30,
+            "line": 8,
+            "column": 9,
+            "source": "우주의",
+            "start": 49.7725,
+            "end": 49.8725,
+            "p": 0.0012144189124228433,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 36,
+            "line": 9,
+            "column": 16,
+            "source": "yuh",
+            "start": 53.352500000000006,
+            "end": 53.4125,
+            "p": 0.10881270102981944,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 41,
+            "line": 10,
+            "column": 13,
+            "source": "처",
+            "start": 55.17250000000001,
+            "end": 55.292500000000004,
+            "p": 0.11585008742016119,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 82,
+            "line": 19,
+            "column": 10,
+            "source": "우린",
+            "start": 84.5125,
+            "end": 85.13250000000001,
+            "p": 0.0076806428405689076,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 87,
+            "line": 20,
+            "column": 12,
+            "source": "아마",
+            "start": 87.1725,
+            "end": 88.19250000000001,
+            "p": 0.15298054569090405,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 90,
+            "line": 21,
+            "column": 1,
+            "source": "영원히",
+            "start": 88.8525,
+            "end": 90.77250000000001,
+            "p": 0.011026245256123895,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 91,
+            "line": 21,
+            "column": 5,
+            "source": "함께니까",
+            "start": 90.77250000000001,
+            "end": 91.1525,
+            "p": 0.017030870044519277,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 103,
+            "line": 26,
+            "column": 1,
+            "source": "I",
+            "start": 103.13250000000001,
+            "end": 103.1525,
+            "p": 0.009081532247364521,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 106,
+            "line": 26,
+            "column": 12,
+            "source": "this",
+            "start": 103.8125,
+            "end": 105.61250000000001,
+            "p": 0.16790890249581025,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 111,
+            "line": 27,
+            "column": 5,
+            "source": "want",
+            "start": 107.4325,
+            "end": 107.5925,
+            "p": 0.6049298301804811,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 113,
+            "line": 27,
+            "column": 14,
+            "source": "real",
+            "start": 107.8925,
+            "end": 107.9925,
+            "p": 0.036324547986623656,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 141,
+            "line": 32,
+            "column": 11,
+            "source": "lovers",
+            "start": 119.2325,
+            "end": 119.3525,
+            "p": 0.002994324366833704,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+          },
+          {
+            "word_index": 149,
+            "line": 34,
+            "column": 6,
+            "source": "자꾸만",
+            "start": 122.63250000000001,
+            "end": 122.83250000000001,
+            "p": 0.2205750901121064,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 178,
+            "line": 39,
+            "column": 1,
+            "source": "우린",
+            "start": 141.7525,
+            "end": 141.9125,
+            "p": 0.30453575076535344,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 194,
+            "line": 42,
+            "column": 13,
+            "source": "계속",
+            "start": 154.89249999999998,
+            "end": 155.0125,
+            "p": 0.02030977861431893,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 200,
+            "line": 43,
+            "column": 10,
+            "source": "우린",
+            "start": 158.11249999999998,
+            "end": 158.1925,
+            "p": 0.002845898961822968,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 201,
+            "line": 43,
+            "column": 13,
+            "source": "전생에도",
+            "start": 158.1925,
+            "end": 159.0725,
+            "p": 0.0021285781264547645,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 205,
+            "line": 44,
+            "column": 12,
+            "source": "아마",
+            "start": 159.99249999999998,
+            "end": 160.0725,
+            "p": 0.005730334106677522,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 216,
+            "line": 48,
+            "column": 2,
+            "source": "DNA",
+            "start": 170.4125,
+            "end": 172.5125,
+            "p": 0.004296575459496428,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+          },
+          {
+            "word_index": 260,
+            "line": 66,
+            "column": 10,
+            "source": "DNA",
+            "start": 234.33249999999998,
+            "end": 234.44761904761904,
+            "p": 0.012062378693372011,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+          }
+        ],
+        "unassigned_note_count": 35,
+        "compressed_attack_count": 66,
+        "continuation_note_count": 99,
+        "acoustic_accuracy": "NOT_VERIFIED",
+        "note_onsets_and_durations": "UNCHANGED_IN_MEMORY_NO_SVP_WRITE"
+      }
+    },
+    "prior_0p75": {
+      "ctc": {
+        "status": "PASS",
+        "native_ctc_recurrence": "PASS",
+        "target_sequence": "PASS",
+        "backtrace_score": "PASS",
+        "all_target_states_observed": "PASS",
+        "constraint_occupancy": "PASS",
+        "path_log_probability": -6280.2585347691565,
+        "seconds": 1.421679099999892
+      },
+      "placement": {
+        "verification": {
+          "placed_words": 233,
+          "unplaced_words": 28,
+          "source_order": "PASS",
+          "pronunciation": "NOT_VERIFIED",
+          "placement_policy": "word_note_groups_v1",
+          "symbol_chains": "PASS",
+          "source_accounting": "PASS"
+        },
+        "candidate_parts": 621,
+        "unplaced_indices": [
+          21,
+          30,
+          36,
+          41,
+          55,
+          63,
+          72,
+          78,
+          79,
+          80,
+          81,
+          84,
+          85,
+          93,
+          110,
+          113,
+          141,
+          178,
+          181,
+          194,
+          200,
+          201,
+          205,
+          233,
+          238,
+          255,
+          258,
+          260
+        ],
+        "unplaced": [
+          {
+            "word_index": 21,
+            "line": 6,
+            "column": 1,
+            "source": "수학의",
+            "start": 44.3725,
+            "end": 44.712500000000006,
+            "p": 0.025852289907301644,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 30,
+            "line": 8,
+            "column": 9,
+            "source": "우주의",
+            "start": 49.7725,
+            "end": 49.8725,
+            "p": 0.0012144189124228433,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 36,
+            "line": 9,
+            "column": 16,
+            "source": "yuh",
+            "start": 53.352500000000006,
+            "end": 53.4125,
+            "p": 0.10881270102981944,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 41,
+            "line": 10,
+            "column": 13,
+            "source": "처",
+            "start": 55.17250000000001,
+            "end": 55.292500000000004,
+            "p": 0.11585008742016119,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 55,
+            "line": 14,
+            "column": 1,
+            "source": "이",
+            "start": 61.032500000000006,
+            "end": 61.0525,
+            "p": 0.0006080222083255649,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 63,
+            "line": 15,
+            "column": 10,
+            "source": "baby",
+            "start": 67.77250000000001,
+            "end": 69.63250000000001,
+            "p": 0.039123530325014144,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+          },
+          {
+            "word_index": 72,
+            "line": 17,
+            "column": 18,
+            "source": "계속",
+            "start": 76.27250000000001,
+            "end": 77.13250000000001,
+            "p": 0.0004903555951993136,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 78,
+            "line": 18,
+            "column": 21,
+            "source": "계속",
+            "start": 80.5125,
+            "end": 80.83250000000001,
+            "p": 0.0005203533655731007,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 79,
+            "line": 18,
+            "column": 24,
+            "source": "ya",
+            "start": 80.91250000000001,
+            "end": 81.0125,
+            "p": 0.0005567747211898677,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 80,
+            "line": 19,
+            "column": 1,
+            "source": "우린",
+            "start": 81.0325,
+            "end": 81.2125,
+            "p": 0.00039045473022270016,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 81,
+            "line": 19,
+            "column": 4,
+            "source": "전생에도",
+            "start": 81.2325,
+            "end": 81.5725,
+            "p": 0.03263405044708634,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 84,
+            "line": 20,
+            "column": 1,
+            "source": "아마",
+            "start": 82.19250000000001,
+            "end": 82.2525,
+            "p": 0.0013618161125729482,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 85,
+            "line": 20,
+            "column": 4,
+            "source": "다음",
+            "start": 82.2525,
+            "end": 82.47250000000001,
+            "p": 0.3695748980531789,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 93,
+            "line": 23,
+            "column": 1,
+            "source": "이",
+            "start": 90.7925,
+            "end": 90.8125,
+            "p": 0.005578125827014446,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 110,
+            "line": 27,
+            "column": 1,
+            "source": "I-I",
+            "start": 107.3725,
+            "end": 107.4325,
+            "p": 0.018794063478708267,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "하이픈으로 반복된 원문 조각의 발음 후보입니다. 실제 가창 발음·반복 경계 확인이 필요합니다."
+          },
+          {
+            "word_index": 113,
+            "line": 27,
+            "column": 14,
+            "source": "real",
+            "start": 107.8925,
+            "end": 107.9925,
+            "p": 0.036324547986623656,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 141,
+            "line": 32,
+            "column": 11,
+            "source": "lovers",
+            "start": 119.2325,
+            "end": 119.3525,
+            "p": 0.002994324366833704,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+          },
+          {
+            "word_index": 178,
+            "line": 39,
+            "column": 1,
+            "source": "우린",
+            "start": 141.7525,
+            "end": 141.9125,
+            "p": 0.30453575076535344,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 181,
+            "line": 39,
+            "column": 10,
+            "source": "baby",
+            "start": 143.4325,
+            "end": 145.4325,
+            "p": 0.2071301244868664,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+          },
+          {
+            "word_index": 194,
+            "line": 42,
+            "column": 13,
+            "source": "계속",
+            "start": 154.89249999999998,
+            "end": 155.0125,
+            "p": 0.02030977861431893,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 200,
+            "line": 43,
+            "column": 10,
+            "source": "우린",
+            "start": 158.11249999999998,
+            "end": 158.1925,
+            "p": 0.002845898961822968,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 201,
+            "line": 43,
+            "column": 13,
+            "source": "전생에도",
+            "start": 158.1925,
+            "end": 159.0725,
+            "p": 0.0021285781264547645,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 205,
+            "line": 44,
+            "column": 12,
+            "source": "아마",
+            "start": 159.99249999999998,
+            "end": 160.0725,
+            "p": 0.005730334106677522,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 233,
+            "line": 55,
+            "column": 1,
+            "source": "함께니까",
+            "start": 197.4525,
+            "end": 199.77249999999998,
+            "p": 0.28617550700172695,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 238,
+            "line": 57,
+            "column": 1,
+            "source": "이",
+            "start": 204.8525,
+            "end": 204.8725,
+            "p": 0.0008441362879239023,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 255,
+            "line": 63,
+            "column": 2,
+            "source": "DNA",
+            "start": 220.9525,
+            "end": 221.1325,
+            "p": 0.00771055044606328,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+          },
+          {
+            "word_index": 258,
+            "line": 66,
+            "column": 1,
+            "source": "우연이",
+            "start": 222.2325,
+            "end": 228.1525,
+            "p": 0.2967334361746907,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 260,
+            "line": 66,
+            "column": 10,
+            "source": "DNA",
+            "start": 234.33249999999998,
+            "end": 234.44761904761904,
+            "p": 0.012062378693372011,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+          }
+        ],
+        "unassigned_note_count": 59,
+        "compressed_attack_count": 56,
+        "continuation_note_count": 71,
+        "acoustic_accuracy": "NOT_VERIFIED",
+        "note_onsets_and_durations": "UNCHANGED_IN_MEMORY_NO_SVP_WRITE"
+      },
+      "path_score_cost_vs_unconstrained": 191.348909835855,
+      "hotspots": [
+        {
+          "word_index": 0,
+          "line": 1,
+          "column": 1,
+          "source": "첫눈에",
+          "baseline_start": 29.6325,
+          "candidate_start": 29.6325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 30.3925,
+          "candidate_end": 30.3925,
+          "baseline_p": 0.21905796609007666,
+          "candidate_p": 0.21905796609007666,
+          "baseline_note_indices_1based": [
+            1,
+            2,
+            3
+          ],
+          "candidate_note_indices_1based": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "word_index": 1,
+          "line": 1,
+          "column": 5,
+          "source": "널",
+          "baseline_start": 30.4925,
+          "candidate_start": 30.4925,
+          "start_delta_ms": 0.0,
+          "baseline_end": 30.6725,
+          "candidate_end": 30.6725,
+          "baseline_p": 0.236481284349793,
+          "candidate_p": 0.236481284349793,
+          "baseline_note_indices_1based": [
+            4
+          ],
+          "candidate_note_indices_1based": [
+            4
+          ]
+        },
+        {
+          "word_index": 2,
+          "line": 1,
+          "column": 7,
+          "source": "알아보게",
+          "baseline_start": 30.8325,
+          "candidate_start": 30.8325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 31.5325,
+          "candidate_end": 31.5325,
+          "baseline_p": 0.5271323389772858,
+          "candidate_p": 0.5271323389772858,
+          "baseline_note_indices_1based": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "candidate_note_indices_1based": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "word_index": 3,
+          "line": 1,
+          "column": 12,
+          "source": "됐어",
+          "baseline_start": 31.6525,
+          "candidate_start": 31.6525,
+          "start_delta_ms": 0.0,
+          "baseline_end": 33.212500000000006,
+          "candidate_end": 33.212500000000006,
+          "baseline_p": 0.212038720073906,
+          "candidate_p": 0.212038720073906,
+          "baseline_note_indices_1based": [
+            9,
+            10
+          ],
+          "candidate_note_indices_1based": [
+            9,
+            10
+          ]
+        },
+        {
+          "word_index": 4,
+          "line": 2,
+          "column": 1,
+          "source": "서롤",
+          "baseline_start": 33.4525,
+          "candidate_start": 33.4525,
+          "start_delta_ms": 0.0,
+          "baseline_end": 33.9125,
+          "candidate_end": 33.9125,
+          "baseline_p": 0.4291211321445492,
+          "candidate_p": 0.4291211321445492,
+          "baseline_note_indices_1based": [
+            13,
+            14
+          ],
+          "candidate_note_indices_1based": [
+            13,
+            14
+          ]
+        },
+        {
+          "word_index": 5,
+          "line": 2,
+          "column": 4,
+          "source": "불러왔던",
+          "baseline_start": 33.972500000000004,
+          "candidate_start": 33.972500000000004,
+          "start_delta_ms": 0.0,
+          "baseline_end": 34.8325,
+          "candidate_end": 34.8325,
+          "baseline_p": 0.3003386395648704,
+          "candidate_p": 0.3003386395648704,
+          "baseline_note_indices_1based": [
+            15,
+            16,
+            17,
+            18
+          ],
+          "candidate_note_indices_1based": [
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "word_index": 6,
+          "line": 2,
+          "column": 9,
+          "source": "것처럼",
+          "baseline_start": 34.9125,
+          "candidate_start": 34.9125,
+          "start_delta_ms": 0.0,
+          "baseline_end": 35.7325,
+          "candidate_end": 35.7325,
+          "baseline_p": 0.2780708662189268,
+          "candidate_p": 0.2780708662189268,
+          "baseline_note_indices_1based": [
+            19,
+            20,
+            21
+          ],
+          "candidate_note_indices_1based": [
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "word_index": 7,
+          "line": 3,
+          "column": 1,
+          "source": "내",
+          "baseline_start": 36.99250000000001,
+          "candidate_start": 36.99250000000001,
+          "start_delta_ms": 0.0,
+          "baseline_end": 37.0925,
+          "candidate_end": 37.0925,
+          "baseline_p": 0.21683790656970814,
+          "candidate_p": 0.21683790656970814,
+          "baseline_note_indices_1based": [
+            22
+          ],
+          "candidate_note_indices_1based": [
+            22
+          ]
+        },
+        {
+          "word_index": 8,
+          "line": 3,
+          "column": 3,
+          "source": "혈관",
+          "baseline_start": 37.1925,
+          "candidate_start": 37.1925,
+          "start_delta_ms": 0.0,
+          "baseline_end": 37.5125,
+          "candidate_end": 37.5125,
+          "baseline_p": 0.19391013299011522,
+          "candidate_p": 0.19391013299011522,
+          "baseline_note_indices_1based": [
+            23,
+            24
+          ],
+          "candidate_note_indices_1based": [
+            23,
+            24
+          ]
+        },
+        {
+          "word_index": 9,
+          "line": 3,
+          "column": 6,
+          "source": "속",
+          "baseline_start": 37.612500000000004,
+          "candidate_start": 37.612500000000004,
+          "start_delta_ms": 0.0,
+          "baseline_end": 37.81250000000001,
+          "candidate_end": 37.81250000000001,
+          "baseline_p": 0.46352726841966313,
+          "candidate_p": 0.46352726841966313,
+          "baseline_note_indices_1based": [
+            25
+          ],
+          "candidate_note_indices_1based": [
+            25
+          ]
+        },
+        {
+          "word_index": 10,
+          "line": 3,
+          "column": 8,
+          "source": "DNA가",
+          "baseline_start": 37.852500000000006,
+          "candidate_start": 37.852500000000006,
+          "start_delta_ms": 0.0,
+          "baseline_end": 38.67250000000001,
+          "candidate_end": 38.67250000000001,
+          "baseline_p": 0.48859390914440154,
+          "candidate_p": 0.48859390914440154,
+          "baseline_note_indices_1based": [
+            26,
+            27,
+            28,
+            29
+          ],
+          "candidate_note_indices_1based": [
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "word_index": 11,
+          "line": 3,
+          "column": 13,
+          "source": "말해줘",
+          "baseline_start": 38.792500000000004,
+          "candidate_start": 38.792500000000004,
+          "start_delta_ms": 0.0,
+          "baseline_end": 40.6325,
+          "candidate_end": 40.6325,
+          "baseline_p": 0.33467137682091563,
+          "candidate_p": 0.33467137682091563,
+          "baseline_note_indices_1based": [
+            30,
+            31,
+            32
+          ],
+          "candidate_note_indices_1based": [
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "word_index": 12,
+          "line": 4,
+          "column": 1,
+          "source": "내가",
+          "baseline_start": 40.6325,
+          "candidate_start": 40.6325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 40.81250000000001,
+          "candidate_end": 40.81250000000001,
+          "baseline_p": 0.02959619015455246,
+          "candidate_p": 0.02959619015455246,
+          "baseline_note_indices_1based": [
+            33
+          ],
+          "candidate_note_indices_1based": [
+            33
+          ]
+        },
+        {
+          "word_index": 13,
+          "line": 4,
+          "column": 4,
+          "source": "찾아",
+          "baseline_start": 40.892500000000005,
+          "candidate_start": 40.892500000000005,
+          "start_delta_ms": 0.0,
+          "baseline_end": 41.2725,
+          "candidate_end": 41.2725,
+          "baseline_p": 0.8253915160894394,
+          "candidate_p": 0.8253915160894394,
+          "baseline_note_indices_1based": [
+            34,
+            35
+          ],
+          "candidate_note_indices_1based": [
+            34,
+            35
+          ]
+        },
+        {
+          "word_index": 14,
+          "line": 4,
+          "column": 7,
+          "source": "헤매던",
+          "baseline_start": 41.352500000000006,
+          "candidate_start": 41.352500000000006,
+          "start_delta_ms": 0.0,
+          "baseline_end": 41.99250000000001,
+          "candidate_end": 41.99250000000001,
+          "baseline_p": 0.5262060426434295,
+          "candidate_p": 0.5262060426434295,
+          "baseline_note_indices_1based": [
+            36,
+            37,
+            38,
+            39
+          ],
+          "candidate_note_indices_1based": [
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "word_index": 15,
+          "line": 4,
+          "column": 11,
+          "source": "너라는",
+          "baseline_start": 42.032500000000006,
+          "candidate_start": 42.032500000000006,
+          "start_delta_ms": 0.0,
+          "baseline_end": 42.532500000000006,
+          "candidate_end": 42.532500000000006,
+          "baseline_p": 0.4621724262122168,
+          "candidate_p": 0.4621724262122168,
+          "baseline_note_indices_1based": [
+            40,
+            41
+          ],
+          "candidate_note_indices_1based": [
+            40,
+            41
+          ]
+        },
+        {
+          "word_index": 16,
+          "line": 4,
+          "column": 15,
+          "source": "걸",
+          "baseline_start": 42.6325,
+          "candidate_start": 42.6325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 42.99250000000001,
+          "candidate_end": 42.99250000000001,
+          "baseline_p": 0.30829664159728054,
+          "candidate_p": 0.30829664159728054,
+          "baseline_note_indices_1based": [
+            42
+          ],
+          "candidate_note_indices_1based": [
+            42
+          ]
+        },
+        {
+          "word_index": 93,
+          "line": 23,
+          "column": 1,
+          "source": "이",
+          "baseline_start": 91.9925,
+          "candidate_start": 90.7925,
+          "start_delta_ms": -1200.0000000000027,
+          "baseline_end": 92.0125,
+          "candidate_end": 90.8125,
+          "baseline_p": 0.018620025366544724,
+          "candidate_p": 0.005578125827014446,
+          "baseline_note_indices_1based": [
+            202
+          ],
+          "candidate_note_indices_1based": []
+        },
+        {
+          "word_index": 94,
+          "line": 23,
+          "column": 3,
+          "source": "모든",
+          "baseline_start": 92.0125,
+          "candidate_start": 91.9325,
+          "start_delta_ms": -79.9999999999983,
+          "baseline_end": 92.2925,
+          "candidate_end": 92.2925,
+          "baseline_p": 0.2724315974143489,
+          "candidate_p": 0.280031167116249,
+          "baseline_note_indices_1based": [
+            203
+          ],
+          "candidate_note_indices_1based": [
+            201,
+            202,
+            203
+          ]
+        },
+        {
+          "word_index": 95,
+          "line": 23,
+          "column": 6,
+          "source": "건",
+          "baseline_start": 92.3525,
+          "candidate_start": 92.3525,
+          "start_delta_ms": 0.0,
+          "baseline_end": 92.5325,
+          "candidate_end": 92.5325,
+          "baseline_p": 0.4056758723600069,
+          "candidate_p": 0.4056758723600069,
+          "baseline_note_indices_1based": [
+            204
+          ],
+          "candidate_note_indices_1based": [
+            204
+          ]
+        },
+        {
+          "word_index": 210,
+          "line": 46,
+          "column": 2,
+          "source": "DNA",
+          "baseline_start": 163.0325,
+          "candidate_start": 163.0325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 163.0925,
+          "candidate_end": 163.0925,
+          "baseline_p": 0.024843304403475486,
+          "candidate_p": 0.024843304403475486,
+          "baseline_note_indices_1based": [
+            449
+          ],
+          "candidate_note_indices_1based": [
+            449
+          ]
+        },
+        {
+          "word_index": 211,
+          "line": 47,
+          "column": 1,
+          "source": "이",
+          "baseline_start": 164.0125,
+          "candidate_start": 164.0125,
+          "start_delta_ms": 0.0,
+          "baseline_end": 164.0325,
+          "candidate_end": 164.0325,
+          "baseline_p": 0.09420201182365417,
+          "candidate_p": 0.09420201182365417,
+          "baseline_note_indices_1based": [
+            450
+          ],
+          "candidate_note_indices_1based": [
+            450
+          ]
+        },
+        {
+          "word_index": 212,
+          "line": 47,
+          "column": 3,
+          "source": "모든",
+          "baseline_start": 164.11249999999998,
+          "candidate_start": 164.11249999999998,
+          "start_delta_ms": 0.0,
+          "baseline_end": 167.99249999999998,
+          "candidate_end": 167.99249999999998,
+          "baseline_p": 0.017106180486734957,
+          "candidate_p": 0.017106180486734957,
+          "baseline_note_indices_1based": [
+            451
+          ],
+          "candidate_note_indices_1based": [
+            451
+          ]
+        },
+        {
+          "word_index": 213,
+          "line": 47,
+          "column": 6,
+          "source": "건",
+          "baseline_start": 167.99249999999998,
+          "candidate_start": 167.99249999999998,
+          "start_delta_ms": 0.0,
+          "baseline_end": 169.0325,
+          "candidate_end": 168.2125,
+          "baseline_p": 0.22113861283287406,
+          "candidate_p": 0.017808417207561433,
+          "baseline_note_indices_1based": [
+            455,
+            456,
+            457,
+            458
+          ],
+          "candidate_note_indices_1based": [
+            455,
+            456
+          ]
+        },
+        {
+          "word_index": 258,
+          "line": 66,
+          "column": 1,
+          "source": "우연이",
+          "baseline_start": 227.4525,
+          "candidate_start": 222.2325,
+          "start_delta_ms": -5219.999999999999,
+          "baseline_end": 228.1525,
+          "candidate_end": 228.1525,
+          "baseline_p": 0.30515881938238937,
+          "candidate_p": 0.2967334361746907,
+          "baseline_note_indices_1based": [
+            613,
+            614,
+            615
+          ],
+          "candidate_note_indices_1based": []
+        },
+        {
+          "word_index": 259,
+          "line": 66,
+          "column": 5,
+          "source": "아니니까",
+          "baseline_start": 228.39249999999998,
+          "candidate_start": 228.39249999999998,
+          "start_delta_ms": 0.0,
+          "baseline_end": 229.39249999999998,
+          "candidate_end": 229.39249999999998,
+          "baseline_p": 0.5093743659563188,
+          "candidate_p": 0.5093743659563188,
+          "baseline_note_indices_1based": [
+            616,
+            617,
+            618,
+            619,
+            620
+          ],
+          "candidate_note_indices_1based": [
+            616,
+            617,
+            618,
+            619,
+            620
+          ]
+        },
+        {
+          "word_index": 260,
+          "line": 66,
+          "column": 10,
+          "source": "DNA",
+          "baseline_start": 234.33249999999998,
+          "candidate_start": 234.33249999999998,
+          "start_delta_ms": 0.0,
+          "baseline_end": 234.44761904761904,
+          "candidate_end": 234.44761904761904,
+          "baseline_p": 0.012062378693372011,
+          "candidate_p": 0.012062378693372011,
+          "baseline_note_indices_1based": [],
+          "candidate_note_indices_1based": []
+        }
+      ]
+    },
+    "prior_1p0": {
+      "ctc": {
+        "status": "PASS",
+        "native_ctc_recurrence": "PASS",
+        "target_sequence": "PASS",
+        "backtrace_score": "PASS",
+        "all_target_states_observed": "PASS",
+        "constraint_occupancy": "PASS",
+        "path_log_probability": -6222.138708506107,
+        "seconds": 1.4151770000025863
+      },
+      "placement": {
+        "verification": {
+          "placed_words": 233,
+          "unplaced_words": 28,
+          "source_order": "PASS",
+          "pronunciation": "NOT_VERIFIED",
+          "placement_policy": "word_note_groups_v1",
+          "symbol_chains": "PASS",
+          "source_accounting": "PASS"
+        },
+        "candidate_parts": 621,
+        "unplaced_indices": [
+          21,
+          30,
+          36,
+          41,
+          55,
+          63,
+          72,
+          78,
+          79,
+          80,
+          81,
+          85,
+          93,
+          102,
+          110,
+          113,
+          141,
+          178,
+          181,
+          194,
+          200,
+          201,
+          205,
+          233,
+          253,
+          255,
+          258,
+          260
+        ],
+        "unplaced": [
+          {
+            "word_index": 21,
+            "line": 6,
+            "column": 1,
+            "source": "수학의",
+            "start": 44.3725,
+            "end": 44.712500000000006,
+            "p": 0.025852289907301644,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 30,
+            "line": 8,
+            "column": 9,
+            "source": "우주의",
+            "start": 49.7725,
+            "end": 49.8725,
+            "p": 0.0012144189124228433,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 36,
+            "line": 9,
+            "column": 16,
+            "source": "yuh",
+            "start": 53.352500000000006,
+            "end": 53.4125,
+            "p": 0.10881270102981944,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 41,
+            "line": 10,
+            "column": 13,
+            "source": "처",
+            "start": 55.17250000000001,
+            "end": 55.292500000000004,
+            "p": 0.11585008742016119,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 55,
+            "line": 14,
+            "column": 1,
+            "source": "이",
+            "start": 61.032500000000006,
+            "end": 61.0525,
+            "p": 0.0006080222083255649,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 63,
+            "line": 15,
+            "column": 10,
+            "source": "baby",
+            "start": 67.77250000000001,
+            "end": 69.63250000000001,
+            "p": 0.039123530325014144,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+          },
+          {
+            "word_index": 72,
+            "line": 17,
+            "column": 18,
+            "source": "계속",
+            "start": 76.27250000000001,
+            "end": 77.13250000000001,
+            "p": 0.0004903555951993136,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 78,
+            "line": 18,
+            "column": 21,
+            "source": "계속",
+            "start": 80.5125,
+            "end": 80.83250000000001,
+            "p": 0.0005203533655731007,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 79,
+            "line": 18,
+            "column": 24,
+            "source": "ya",
+            "start": 80.91250000000001,
+            "end": 81.0125,
+            "p": 0.0005567747211898677,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 80,
+            "line": 19,
+            "column": 1,
+            "source": "우린",
+            "start": 81.0325,
+            "end": 81.2125,
+            "p": 0.00039045473022270016,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 81,
+            "line": 19,
+            "column": 4,
+            "source": "전생에도",
+            "start": 81.2325,
+            "end": 81.5725,
+            "p": 0.03263405044708634,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 85,
+            "line": 20,
+            "column": 4,
+            "source": "다음",
+            "start": 82.2525,
+            "end": 82.77250000000001,
+            "p": 0.37585551463998856,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 93,
+            "line": 23,
+            "column": 1,
+            "source": "이",
+            "start": 91.13250000000001,
+            "end": 91.1525,
+            "p": 0.2627027630805969,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 102,
+            "line": 25,
+            "column": 14,
+            "source": "DNA",
+            "start": 103.4525,
+            "end": 105.55250000000001,
+            "p": 0.6177936544020971,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+          },
+          {
+            "word_index": 110,
+            "line": 27,
+            "column": 1,
+            "source": "I-I",
+            "start": 107.3725,
+            "end": 107.4325,
+            "p": 0.018794063478708267,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "하이픈으로 반복된 원문 조각의 발음 후보입니다. 실제 가창 발음·반복 경계 확인이 필요합니다."
+          },
+          {
+            "word_index": 113,
+            "line": 27,
+            "column": 14,
+            "source": "real",
+            "start": 107.8925,
+            "end": 107.9925,
+            "p": 0.036324547986623656,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+          },
+          {
+            "word_index": 141,
+            "line": 32,
+            "column": 11,
+            "source": "lovers",
+            "start": 119.2325,
+            "end": 119.3525,
+            "p": 0.002994324366833704,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+          },
+          {
+            "word_index": 178,
+            "line": 39,
+            "column": 1,
+            "source": "우린",
+            "start": 141.7525,
+            "end": 141.9125,
+            "p": 0.30453575076535344,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 181,
+            "line": 39,
+            "column": 10,
+            "source": "baby",
+            "start": 143.8725,
+            "end": 145.4325,
+            "p": 0.207773964619264,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+          },
+          {
+            "word_index": 194,
+            "line": 42,
+            "column": 13,
+            "source": "계속",
+            "start": 154.89249999999998,
+            "end": 155.0125,
+            "p": 0.02030977861431893,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 200,
+            "line": 43,
+            "column": 10,
+            "source": "우린",
+            "start": 158.11249999999998,
+            "end": 158.1925,
+            "p": 0.002845898961822968,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 201,
+            "line": 43,
+            "column": 13,
+            "source": "전생에도",
+            "start": 158.1925,
+            "end": 159.0725,
+            "p": 0.0021285781264547645,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 205,
+            "line": 44,
+            "column": 12,
+            "source": "아마",
+            "start": 159.99249999999998,
+            "end": 160.0725,
+            "p": 0.005730334106677522,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 233,
+            "line": 55,
+            "column": 1,
+            "source": "함께니까",
+            "start": 197.4525,
+            "end": 199.77249999999998,
+            "p": 0.28617550700172695,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 253,
+            "line": 62,
+            "column": 1,
+            "source": "우연이",
+            "start": 220.1525,
+            "end": 220.5725,
+            "p": 0.14963575369135165,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 255,
+            "line": 63,
+            "column": 2,
+            "source": "DNA",
+            "start": 220.9525,
+            "end": 221.1325,
+            "p": 0.00771055044606328,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+          },
+          {
+            "word_index": 258,
+            "line": 66,
+            "column": 1,
+            "source": "우연이",
+            "start": 222.2325,
+            "end": 228.1525,
+            "p": 0.2967334361746907,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+          },
+          {
+            "word_index": 260,
+            "line": 66,
+            "column": 10,
+            "source": "DNA",
+            "start": 234.33249999999998,
+            "end": 234.44761904761904,
+            "p": 0.012062378693372011,
+            "note_indices_0based": [],
+            "note_indices_1based": [],
+            "note_times": [],
+            "lyrics": [],
+            "unplaced_reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+          }
+        ],
+        "unassigned_note_count": 62,
+        "compressed_attack_count": 57,
+        "continuation_note_count": 73,
+        "acoustic_accuracy": "NOT_VERIFIED",
+        "note_onsets_and_durations": "UNCHANGED_IN_MEMORY_NO_SVP_WRITE"
+      },
+      "path_score_cost_vs_unconstrained": 133.2290835728054,
+      "hotspots": [
+        {
+          "word_index": 0,
+          "line": 1,
+          "column": 1,
+          "source": "첫눈에",
+          "baseline_start": 29.6325,
+          "candidate_start": 29.6325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 30.3925,
+          "candidate_end": 30.3925,
+          "baseline_p": 0.21905796609007666,
+          "candidate_p": 0.21905796609007666,
+          "baseline_note_indices_1based": [
+            1,
+            2,
+            3
+          ],
+          "candidate_note_indices_1based": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "word_index": 1,
+          "line": 1,
+          "column": 5,
+          "source": "널",
+          "baseline_start": 30.4925,
+          "candidate_start": 30.4925,
+          "start_delta_ms": 0.0,
+          "baseline_end": 30.6725,
+          "candidate_end": 30.6725,
+          "baseline_p": 0.236481284349793,
+          "candidate_p": 0.236481284349793,
+          "baseline_note_indices_1based": [
+            4
+          ],
+          "candidate_note_indices_1based": [
+            4
+          ]
+        },
+        {
+          "word_index": 2,
+          "line": 1,
+          "column": 7,
+          "source": "알아보게",
+          "baseline_start": 30.8325,
+          "candidate_start": 30.8325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 31.5325,
+          "candidate_end": 31.5325,
+          "baseline_p": 0.5271323389772858,
+          "candidate_p": 0.5271323389772858,
+          "baseline_note_indices_1based": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "candidate_note_indices_1based": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "word_index": 3,
+          "line": 1,
+          "column": 12,
+          "source": "됐어",
+          "baseline_start": 31.6525,
+          "candidate_start": 31.6525,
+          "start_delta_ms": 0.0,
+          "baseline_end": 33.212500000000006,
+          "candidate_end": 33.212500000000006,
+          "baseline_p": 0.212038720073906,
+          "candidate_p": 0.212038720073906,
+          "baseline_note_indices_1based": [
+            9,
+            10
+          ],
+          "candidate_note_indices_1based": [
+            9,
+            10
+          ]
+        },
+        {
+          "word_index": 4,
+          "line": 2,
+          "column": 1,
+          "source": "서롤",
+          "baseline_start": 33.4525,
+          "candidate_start": 33.4525,
+          "start_delta_ms": 0.0,
+          "baseline_end": 33.9125,
+          "candidate_end": 33.9125,
+          "baseline_p": 0.4291211321445492,
+          "candidate_p": 0.4291211321445492,
+          "baseline_note_indices_1based": [
+            13,
+            14
+          ],
+          "candidate_note_indices_1based": [
+            13,
+            14
+          ]
+        },
+        {
+          "word_index": 5,
+          "line": 2,
+          "column": 4,
+          "source": "불러왔던",
+          "baseline_start": 33.972500000000004,
+          "candidate_start": 33.972500000000004,
+          "start_delta_ms": 0.0,
+          "baseline_end": 34.8325,
+          "candidate_end": 34.8325,
+          "baseline_p": 0.3003386395648704,
+          "candidate_p": 0.3003386395648704,
+          "baseline_note_indices_1based": [
+            15,
+            16,
+            17,
+            18
+          ],
+          "candidate_note_indices_1based": [
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "word_index": 6,
+          "line": 2,
+          "column": 9,
+          "source": "것처럼",
+          "baseline_start": 34.9125,
+          "candidate_start": 34.9125,
+          "start_delta_ms": 0.0,
+          "baseline_end": 35.7325,
+          "candidate_end": 35.7325,
+          "baseline_p": 0.2780708662189268,
+          "candidate_p": 0.2780708662189268,
+          "baseline_note_indices_1based": [
+            19,
+            20,
+            21
+          ],
+          "candidate_note_indices_1based": [
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "word_index": 7,
+          "line": 3,
+          "column": 1,
+          "source": "내",
+          "baseline_start": 36.99250000000001,
+          "candidate_start": 36.99250000000001,
+          "start_delta_ms": 0.0,
+          "baseline_end": 37.0925,
+          "candidate_end": 37.0925,
+          "baseline_p": 0.21683790656970814,
+          "candidate_p": 0.21683790656970814,
+          "baseline_note_indices_1based": [
+            22
+          ],
+          "candidate_note_indices_1based": [
+            22
+          ]
+        },
+        {
+          "word_index": 8,
+          "line": 3,
+          "column": 3,
+          "source": "혈관",
+          "baseline_start": 37.1925,
+          "candidate_start": 37.1925,
+          "start_delta_ms": 0.0,
+          "baseline_end": 37.5125,
+          "candidate_end": 37.5125,
+          "baseline_p": 0.19391013299011522,
+          "candidate_p": 0.19391013299011522,
+          "baseline_note_indices_1based": [
+            23,
+            24
+          ],
+          "candidate_note_indices_1based": [
+            23,
+            24
+          ]
+        },
+        {
+          "word_index": 9,
+          "line": 3,
+          "column": 6,
+          "source": "속",
+          "baseline_start": 37.612500000000004,
+          "candidate_start": 37.612500000000004,
+          "start_delta_ms": 0.0,
+          "baseline_end": 37.81250000000001,
+          "candidate_end": 37.81250000000001,
+          "baseline_p": 0.46352726841966313,
+          "candidate_p": 0.46352726841966313,
+          "baseline_note_indices_1based": [
+            25
+          ],
+          "candidate_note_indices_1based": [
+            25
+          ]
+        },
+        {
+          "word_index": 10,
+          "line": 3,
+          "column": 8,
+          "source": "DNA가",
+          "baseline_start": 37.852500000000006,
+          "candidate_start": 37.852500000000006,
+          "start_delta_ms": 0.0,
+          "baseline_end": 38.67250000000001,
+          "candidate_end": 38.67250000000001,
+          "baseline_p": 0.48859390914440154,
+          "candidate_p": 0.48859390914440154,
+          "baseline_note_indices_1based": [
+            26,
+            27,
+            28,
+            29
+          ],
+          "candidate_note_indices_1based": [
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "word_index": 11,
+          "line": 3,
+          "column": 13,
+          "source": "말해줘",
+          "baseline_start": 38.792500000000004,
+          "candidate_start": 38.792500000000004,
+          "start_delta_ms": 0.0,
+          "baseline_end": 40.6325,
+          "candidate_end": 40.6325,
+          "baseline_p": 0.33467137682091563,
+          "candidate_p": 0.33467137682091563,
+          "baseline_note_indices_1based": [
+            30,
+            31,
+            32
+          ],
+          "candidate_note_indices_1based": [
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "word_index": 12,
+          "line": 4,
+          "column": 1,
+          "source": "내가",
+          "baseline_start": 40.6325,
+          "candidate_start": 40.6325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 40.81250000000001,
+          "candidate_end": 40.81250000000001,
+          "baseline_p": 0.02959619015455246,
+          "candidate_p": 0.02959619015455246,
+          "baseline_note_indices_1based": [
+            33
+          ],
+          "candidate_note_indices_1based": [
+            33
+          ]
+        },
+        {
+          "word_index": 13,
+          "line": 4,
+          "column": 4,
+          "source": "찾아",
+          "baseline_start": 40.892500000000005,
+          "candidate_start": 40.892500000000005,
+          "start_delta_ms": 0.0,
+          "baseline_end": 41.2725,
+          "candidate_end": 41.2725,
+          "baseline_p": 0.8253915160894394,
+          "candidate_p": 0.8253915160894394,
+          "baseline_note_indices_1based": [
+            34,
+            35
+          ],
+          "candidate_note_indices_1based": [
+            34,
+            35
+          ]
+        },
+        {
+          "word_index": 14,
+          "line": 4,
+          "column": 7,
+          "source": "헤매던",
+          "baseline_start": 41.352500000000006,
+          "candidate_start": 41.352500000000006,
+          "start_delta_ms": 0.0,
+          "baseline_end": 41.99250000000001,
+          "candidate_end": 41.99250000000001,
+          "baseline_p": 0.5262060426434295,
+          "candidate_p": 0.5262060426434295,
+          "baseline_note_indices_1based": [
+            36,
+            37,
+            38,
+            39
+          ],
+          "candidate_note_indices_1based": [
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "word_index": 15,
+          "line": 4,
+          "column": 11,
+          "source": "너라는",
+          "baseline_start": 42.032500000000006,
+          "candidate_start": 42.032500000000006,
+          "start_delta_ms": 0.0,
+          "baseline_end": 42.532500000000006,
+          "candidate_end": 42.532500000000006,
+          "baseline_p": 0.4621724262122168,
+          "candidate_p": 0.4621724262122168,
+          "baseline_note_indices_1based": [
+            40,
+            41
+          ],
+          "candidate_note_indices_1based": [
+            40,
+            41
+          ]
+        },
+        {
+          "word_index": 16,
+          "line": 4,
+          "column": 15,
+          "source": "걸",
+          "baseline_start": 42.6325,
+          "candidate_start": 42.6325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 42.99250000000001,
+          "candidate_end": 42.99250000000001,
+          "baseline_p": 0.30829664159728054,
+          "candidate_p": 0.30829664159728054,
+          "baseline_note_indices_1based": [
+            42
+          ],
+          "candidate_note_indices_1based": [
+            42
+          ]
+        },
+        {
+          "word_index": 93,
+          "line": 23,
+          "column": 1,
+          "source": "이",
+          "baseline_start": 91.9925,
+          "candidate_start": 91.13250000000001,
+          "start_delta_ms": -859.9999999999994,
+          "baseline_end": 92.0125,
+          "candidate_end": 91.1525,
+          "baseline_p": 0.018620025366544724,
+          "candidate_p": 0.2627027630805969,
+          "baseline_note_indices_1based": [
+            202
+          ],
+          "candidate_note_indices_1based": []
+        },
+        {
+          "word_index": 94,
+          "line": 23,
+          "column": 3,
+          "source": "모든",
+          "baseline_start": 92.0125,
+          "candidate_start": 91.9325,
+          "start_delta_ms": -79.9999999999983,
+          "baseline_end": 92.2925,
+          "candidate_end": 92.2925,
+          "baseline_p": 0.2724315974143489,
+          "candidate_p": 0.280031167116249,
+          "baseline_note_indices_1based": [
+            203
+          ],
+          "candidate_note_indices_1based": [
+            201,
+            202,
+            203
+          ]
+        },
+        {
+          "word_index": 95,
+          "line": 23,
+          "column": 6,
+          "source": "건",
+          "baseline_start": 92.3525,
+          "candidate_start": 92.3525,
+          "start_delta_ms": 0.0,
+          "baseline_end": 92.5325,
+          "candidate_end": 92.5325,
+          "baseline_p": 0.4056758723600069,
+          "candidate_p": 0.4056758723600069,
+          "baseline_note_indices_1based": [
+            204
+          ],
+          "candidate_note_indices_1based": [
+            204
+          ]
+        },
+        {
+          "word_index": 210,
+          "line": 46,
+          "column": 2,
+          "source": "DNA",
+          "baseline_start": 163.0325,
+          "candidate_start": 163.0325,
+          "start_delta_ms": 0.0,
+          "baseline_end": 163.0925,
+          "candidate_end": 163.0925,
+          "baseline_p": 0.024843304403475486,
+          "candidate_p": 0.024843304403475486,
+          "baseline_note_indices_1based": [
+            449
+          ],
+          "candidate_note_indices_1based": [
+            449
+          ]
+        },
+        {
+          "word_index": 211,
+          "line": 47,
+          "column": 1,
+          "source": "이",
+          "baseline_start": 164.0125,
+          "candidate_start": 164.0125,
+          "start_delta_ms": 0.0,
+          "baseline_end": 164.0325,
+          "candidate_end": 164.0325,
+          "baseline_p": 0.09420201182365417,
+          "candidate_p": 0.09420201182365417,
+          "baseline_note_indices_1based": [
+            450
+          ],
+          "candidate_note_indices_1based": [
+            450
+          ]
+        },
+        {
+          "word_index": 212,
+          "line": 47,
+          "column": 3,
+          "source": "모든",
+          "baseline_start": 164.11249999999998,
+          "candidate_start": 164.11249999999998,
+          "start_delta_ms": 0.0,
+          "baseline_end": 167.99249999999998,
+          "candidate_end": 167.99249999999998,
+          "baseline_p": 0.017106180486734957,
+          "candidate_p": 0.017106180486734957,
+          "baseline_note_indices_1based": [
+            451
+          ],
+          "candidate_note_indices_1based": [
+            451
+          ]
+        },
+        {
+          "word_index": 213,
+          "line": 47,
+          "column": 6,
+          "source": "건",
+          "baseline_start": 167.99249999999998,
+          "candidate_start": 167.99249999999998,
+          "start_delta_ms": 0.0,
+          "baseline_end": 169.0325,
+          "candidate_end": 169.0325,
+          "baseline_p": 0.22113861283287406,
+          "candidate_p": 0.22113861283287406,
+          "baseline_note_indices_1based": [
+            455,
+            456,
+            457,
+            458
+          ],
+          "candidate_note_indices_1based": [
+            455,
+            456,
+            457,
+            458
+          ]
+        },
+        {
+          "word_index": 258,
+          "line": 66,
+          "column": 1,
+          "source": "우연이",
+          "baseline_start": 227.4525,
+          "candidate_start": 222.2325,
+          "start_delta_ms": -5219.999999999999,
+          "baseline_end": 228.1525,
+          "candidate_end": 228.1525,
+          "baseline_p": 0.30515881938238937,
+          "candidate_p": 0.2967334361746907,
+          "baseline_note_indices_1based": [
+            613,
+            614,
+            615
+          ],
+          "candidate_note_indices_1based": []
+        },
+        {
+          "word_index": 259,
+          "line": 66,
+          "column": 5,
+          "source": "아니니까",
+          "baseline_start": 228.39249999999998,
+          "candidate_start": 228.39249999999998,
+          "start_delta_ms": 0.0,
+          "baseline_end": 229.39249999999998,
+          "candidate_end": 229.39249999999998,
+          "baseline_p": 0.5093743659563188,
+          "candidate_p": 0.5093743659563188,
+          "baseline_note_indices_1based": [
+            616,
+            617,
+            618,
+            619,
+            620
+          ],
+          "candidate_note_indices_1based": [
+            616,
+            617,
+            618,
+            619,
+            620
+          ]
+        },
+        {
+          "word_index": 260,
+          "line": 66,
+          "column": 10,
+          "source": "DNA",
+          "baseline_start": 234.33249999999998,
+          "candidate_start": 234.33249999999998,
+          "start_delta_ms": 0.0,
+          "baseline_end": 234.44761904761904,
+          "candidate_end": 234.44761904761904,
+          "baseline_p": 0.012062378693372011,
+          "candidate_p": 0.012062378693372011,
+          "baseline_note_indices_1based": [],
+          "candidate_note_indices_1based": []
+        }
+      ]
+    }
+  },
+  "production_cache_reference": {
+    "verification": {
+      "placed_words": 244,
+      "unplaced_words": 17,
+      "source_order": "PASS",
+      "pronunciation": "NOT_VERIFIED",
+      "placement_policy": "word_note_groups_v1",
+      "symbol_chains": "PASS",
+      "source_accounting": "PASS"
+    },
+    "candidate_parts": 621,
+    "unplaced_indices": [
+      17,
+      36,
+      41,
+      80,
+      87,
+      93,
+      94,
+      103,
+      111,
+      113,
+      141,
+      199,
+      205,
+      211,
+      216,
+      220,
+      238
+    ],
+    "unplaced": [
+      {
+        "word_index": 17,
+        "line": 5,
+        "column": 1,
+        "source": "우리",
+        "start": 42.2575,
+        "end": 42.3375,
+        "p": 0.27581,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 36,
+        "line": 9,
+        "column": 16,
+        "source": "yuh",
+        "start": 53.3775,
+        "end": 53.5775,
+        "p": 0.009028,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 41,
+        "line": 10,
+        "column": 13,
+        "source": "처",
+        "start": 55.1575,
+        "end": 55.3775,
+        "p": 0.046638,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 80,
+        "line": 19,
+        "column": 1,
+        "source": "우린",
+        "start": 78.9575,
+        "end": 79.0375,
+        "p": 0.025788,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 87,
+        "line": 20,
+        "column": 12,
+        "source": "아마",
+        "start": 84.39750000000001,
+        "end": 85.1575,
+        "p": 0.021901,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 93,
+        "line": 23,
+        "column": 1,
+        "source": "이",
+        "start": 88.8575,
+        "end": 88.8775,
+        "p": 0.007378,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 94,
+        "line": 23,
+        "column": 3,
+        "source": "모든",
+        "start": 88.89750000000001,
+        "end": 91.2175,
+        "p": 0.035464,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 103,
+        "line": 26,
+        "column": 1,
+        "source": "I",
+        "start": 103.73750000000001,
+        "end": 103.7575,
+        "p": 0.042497,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 111,
+        "line": 27,
+        "column": 5,
+        "source": "want",
+        "start": 107.4375,
+        "end": 107.57749999999999,
+        "p": 0.544102,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 113,
+        "line": 27,
+        "column": 14,
+        "source": "real",
+        "start": 107.89750000000001,
+        "end": 107.9975,
+        "p": 0.012899,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 141,
+        "line": 32,
+        "column": 11,
+        "source": "lovers",
+        "start": 119.2175,
+        "end": 119.35749999999999,
+        "p": 0.101857,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+      },
+      {
+        "word_index": 199,
+        "line": 43,
+        "column": 4,
+        "source": "전생에도",
+        "start": 156.9175,
+        "end": 157.2575,
+        "p": 0.04567,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 205,
+        "line": 44,
+        "column": 12,
+        "source": "아마",
+        "start": 159.9575,
+        "end": 160.07750000000001,
+        "p": 0.003681,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 211,
+        "line": 47,
+        "column": 1,
+        "source": "이",
+        "start": 164.13750000000002,
+        "end": 164.1575,
+        "p": 0.117154,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 216,
+        "line": 48,
+        "column": 2,
+        "source": "DNA",
+        "start": 172.5375,
+        "end": 174.0375,
+        "p": 0.002064,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 220,
+        "line": 49,
+        "column": 14,
+        "source": "DNA",
+        "start": 179.13750000000002,
+        "end": 182.0375,
+        "p": 0.010726,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 238,
+        "line": 57,
+        "column": 1,
+        "source": "이",
+        "start": 204.85750000000002,
+        "end": 204.8775,
+        "p": 0.000761,
+        "note_indices_0based": [],
+        "note_indices_1based": [],
+        "note_times": [],
+        "lyrics": [],
+        "unplaced_reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      }
+    ],
+    "unassigned_note_count": 28,
+    "compressed_attack_count": 52,
+    "continuation_note_count": 70,
+    "acoustic_accuracy": "NOT_VERIFIED",
+    "note_onsets_and_durations": "UNCHANGED_IN_MEMORY_NO_SVP_WRITE"
+  },
+  "seconds": 10.02428620000137,
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN",
+  "structure": {
+    "status": "NO_SPLIT_REQUIRED",
+    "scope": "Unique work script owns one controlled DP ablation and evidence delivery. Production policy/owners unchanged."
+  },
+  "conclusion": "Experimental constrained CTC candidates; missing counts and positive spans do not establish sung phonetic accuracy."
+}

@@ -1,0 +1,117 @@
+{
+  "verdict": "USEFUL_LOCAL_ONSET_CANDIDATES_NOT_A_WHOLE_SONG_SOLUTION",
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN",
+  "synthesis": "NOT_RUN",
+  "production_edits": false,
+  "svp_outputs": false,
+  "gpu_released": true,
+  "source_preservation": "All three supplied source SHA-256 values match at the start and end of both pilots.",
+  "model": {
+    "id": "hyyoka/wav2vec2-xlsr-korean-senior",
+    "revision": "9c00dc1ccac66c7486406bbd8ab89a92d38966f7",
+    "card_license": "apache-2.0",
+    "weight_bytes": 1262128689,
+    "weight_sha256": "4cd79adc748cb8b51c3fa6c65cfdafa69e9485549148f5d8c762a9cf273838d6",
+    "head_shape": [50, 1024],
+    "blank": 49,
+    "word_separator": 39,
+    "exact_source_hangul_occurrences": 518,
+    "exact_source_jamo_targets": 1258,
+    "exact_source_jamo_oov": [],
+    "unsupported_universal_jamo": ["ㄳ", "ㄽ", "ㄾ", "ㄿ"],
+    "latin_support": "NONE",
+    "notes": [
+      "Official card is explicitly Apache-2.0 and says further tuning on elderly conversational speech, not singing.",
+      "Its upstream fleek model has no model card or stated license in the inspected repository; production provenance review remains unresolved.",
+      "Official training source explicitly documents the duplicate pad issue and fixes training pad49/vocab50. Tokenizer added <pad>=52 is not the acoustic blank.",
+      "Only standard local Wav2Vec2ForCTC code and torch.load(weights_only=True) were executed; no downloaded Python or dependencies were installed."
+    ]
+  },
+  "first_two_lines": {
+    "source_window_s": [29.025, 36.5],
+    "source_word_indices": [0, 1, 2, 3, 4, 5, 6],
+    "native_word_starts_s": [29.6175, 30.4975, 30.7575, 31.6575, 33.3975, 33.9775, 34.8975],
+    "first_next_line_syllable": "Native candidate33.3975 is positive whereas phrase-Qwen dropped the syllable. That is structural validity, not verified correctness.",
+    "first_line_tail": "Native CTC ends word3 at32.0975, substantially before historical MMS33.2175 and score placeholder notes11-12 at32.900-33.515. Native CTC does not establish the held-vowel release.",
+    "greedy_target_jamo_edit_distance": 36,
+    "target_jamo_length": 55,
+    "limit": "Greedy output differs substantially from exact target spellings; forced positive spans do not prove correct phonetics."
+  },
+  "line23": {
+    "windows_s": [[90.0, 95.5], [91.5, 95.5]],
+    "first_word_start_s": [90.7525, 91.8925],
+    "first_word_sensitivity_s": 1.14,
+    "later_word_starts_wide_s": [91.8725, 92.3525, 92.7525, 93.5125],
+    "later_word_starts_tight_s": [92.0125, 92.3525, 92.7325, 93.5125],
+    "limit": "No first-word boundary is confirmed; tight crop may remove part of the intended phrase. Whisper90.24 is a coarse estimate, not truth."
+  },
+  "ending": {
+    "source_word_index": 260,
+    "source": "DNA",
+    "alias": {"D": "디", "N": "엔", "A": "에이"},
+    "alias_scope": "Explicit lexical pronunciation hypothesis stored only in sidecars; original source remains DNA. Each jamo span is measured by CTC, not evenly divided.",
+    "dna_only_start_s": {"crop229.9": 230.3725, "crop228.1": 228.2725},
+    "dna_only_limit": "Wide DNA-only target can absorb preceding Korean words and is not a fair standalone failure test.",
+    "fair_context_source_indices": [258, 259, 260],
+    "fair_context_windows_start_s": [227.8, 226.5],
+    "fair_context_dna_start_s": [230.3725, 230.3725],
+    "fair_context_dna_ctc_end_s": [231.2525, 231.2525],
+    "fair_context_alias_syllable_starts_s": [[230.3725, 230.5725, 230.8525, 231.0125], [230.3725, 230.4725, 230.8525, 231.0125]],
+    "low_score_alias_syllables": "Final two alias syllables have mean CTC observations approximately0.017-0.024. These are not calibrated accuracy probabilities.",
+    "cross_evidence": "Native start230.3725 is27.5ms before original note621 at230.4 and20ms before the Echora candidate230.3925. Agreement is a useful candidate, not ground truth or a reason to average times.",
+    "remaining": "Actual letter pronunciation, complete sustained release through score notes621-625, main/backing ownership, and rendered synthesis remain unverified."
+  },
+  "other_model_research": [
+    {
+      "id": "Kkonjeong/wav2vec2-base-korean",
+      "revision": "fa03d1a7138f1900131393cc7cb74f77926f177a",
+      "parameters": 94414776,
+      "weight_bytes": 377684952,
+      "license": "Model-card body explicitly says Apache2.0; HF license metadata is empty.",
+      "labels": "51 compatibility-jamo letters + space51 + UNK52 + PAD53; config includes added BOS/EOS54/55.",
+      "coverage": "Exact518 Korean syllables decompose to1258 labels with zero OOV; the51 jamo cover modern Hangul composition. No Latin labels.",
+      "downloaded": false,
+      "use": "Secondary Korean-only diagnostic candidate; not a fully mixed-text drop-in model."
+    },
+    {
+      "id": "kresnik/wav2vec2-large-xlsr-korean",
+      "revision": "629c9a3501c10ba128bf3fa1eebb12af3be03f61",
+      "parameters": 316673845,
+      "weight_bytes": 1266747952,
+      "license": "apache-2.0",
+      "labels": "1202 complete Hangul syllables plus delimiter859, UNK1203, blank/PAD1204.",
+      "coverage": "Exact supplied TXT has143 unique Hangul syllables; 멎 is unsupported. All Latin unsupported.",
+      "downloaded": false,
+      "use": "Korean subset only; exact supplied mixed source cannot be passed wholesale."
+    },
+    {
+      "id": "w11wo/wav2vec2-xls-r-300m-korean",
+      "revision": "eee56866fdf44037553ec973fd859f7f5f8ec483",
+      "license": "apache-2.0",
+      "coverage": "Same1205 base syllable-label limitation: 멎 OOV and Latin unsupported.",
+      "downloaded": false
+    },
+    {
+      "id": "anantoj/wav2vec2-xls-r-1b-korean",
+      "revision": "1ef4266ea08ffe9376cefdc0fe55e8bfaae69fcf",
+      "weight_bytes": 3856497393,
+      "license": "apache-2.0",
+      "coverage": "Same1205 base syllable-label limitation: 멎 OOV and Latin unsupported.",
+      "card_domain_result": "Card reports clean speech validation WER4.49%, but Robust Speech Dev WER82.07%; these are different domains, not directly comparable rankings.",
+      "downloaded": false,
+      "use": "Size alone gives no evidence of robust singing alignment improvement."
+    }
+  ],
+  "official_sources": [
+    "https://huggingface.co/hyyoka/wav2vec2-xlsr-korean-senior",
+    "https://huggingface.co/hyyoka/wav2vec2-xlsr-korean-senior/blob/9c00dc1ccac66c7486406bbd8ab89a92d38966f7/vocab.json",
+    "https://github.com/hyyoka/wav2vec2-korean-senior/blob/8da05974f5d23065949845b1178fa5fa3b2ba404/train.py",
+    "https://huggingface.co/Kkonjeong/wav2vec2-base-korean",
+    "https://huggingface.co/Kkonjeong/wav2vec2-base-korean/blob/fa03d1a7138f1900131393cc7cb74f77926f177a/vocab.json",
+    "https://huggingface.co/kresnik/wav2vec2-large-xlsr-korean",
+    "https://huggingface.co/w11wo/wav2vec2-xls-r-300m-korean",
+    "https://huggingface.co/anantoj/wav2vec2-xls-r-1b-korean"
+  ],
+  "next_decision": "No confirmed permissive Korean-native CTC inspected here directly supports the full supplied Korean-English source. Keep all source tokens accountable. Consider local native-jamo observations only as optional evidence; no production/default integration or normality claim is supported by this pilot alone. Stop model trials after the requested fair-context check."
+}

@@ -1,0 +1,1836 @@
+[
+  {
+    "word_index": 11,
+    "source": "말해줘",
+    "whisper_start": 38.46,
+    "target_state": 157,
+    "allowed_relative_frame_range": [
+      422,
+      521
+    ],
+    "allowed_absolute_frame_center_s": [
+      37.472500000000004,
+      39.4525
+    ]
+  },
+  {
+    "word_index": 12,
+    "source": "내가",
+    "whisper_start": 40.2,
+    "target_state": 177,
+    "allowed_relative_frame_range": [
+      509,
+      608
+    ],
+    "allowed_absolute_frame_center_s": [
+      39.212500000000006,
+      41.1925
+    ]
+  },
+  {
+    "word_index": 13,
+    "source": "찾아",
+    "whisper_start": 40.66,
+    "target_state": 187,
+    "allowed_relative_frame_range": [
+      532,
+      631
+    ],
+    "allowed_absolute_frame_center_s": [
+      39.67250000000001,
+      41.6525
+    ]
+  },
+  {
+    "word_index": 14,
+    "source": "헤매던",
+    "whisper_start": 41.02,
+    "target_state": 195,
+    "allowed_relative_frame_range": [
+      550,
+      649
+    ],
+    "allowed_absolute_frame_center_s": [
+      40.032500000000006,
+      42.0125
+    ]
+  },
+  {
+    "word_index": 32,
+    "source": "내게",
+    "whisper_start": 51.14,
+    "target_state": 433,
+    "allowed_relative_frame_range": [
+      1056,
+      1155
+    ],
+    "allowed_absolute_frame_center_s": [
+      50.1525,
+      52.13250000000001
+    ]
+  },
+  {
+    "word_index": 33,
+    "source": "주어진",
+    "whisper_start": 51.68,
+    "target_state": 443,
+    "allowed_relative_frame_range": [
+      1083,
+      1182
+    ],
+    "allowed_absolute_frame_center_s": [
+      50.6925,
+      52.67250000000001
+    ]
+  },
+  {
+    "word_index": 34,
+    "source": "운명의",
+    "whisper_start": 52.16,
+    "target_state": 457,
+    "allowed_relative_frame_range": [
+      1107,
+      1206
+    ],
+    "allowed_absolute_frame_center_s": [
+      51.17250000000001,
+      53.1525
+    ]
+  },
+  {
+    "word_index": 35,
+    "source": "증거",
+    "whisper_start": 52.6,
+    "target_state": 477,
+    "allowed_relative_frame_range": [
+      1129,
+      1228
+    ],
+    "allowed_absolute_frame_center_s": [
+      51.612500000000004,
+      53.5925
+    ]
+  },
+  {
+    "word_index": 37,
+    "source": "너는",
+    "whisper_start": 53.06,
+    "target_state": 499,
+    "allowed_relative_frame_range": [
+      1152,
+      1251
+    ],
+    "allowed_absolute_frame_center_s": [
+      52.072500000000005,
+      54.0525
+    ]
+  },
+  {
+    "word_index": 38,
+    "source": "내",
+    "whisper_start": 53.98,
+    "target_state": 513,
+    "allowed_relative_frame_range": [
+      1198,
+      1297
+    ],
+    "allowed_absolute_frame_center_s": [
+      52.99250000000001,
+      54.972500000000004
+    ]
+  },
+  {
+    "word_index": 39,
+    "source": "꿈의",
+    "whisper_start": 54.1,
+    "target_state": 519,
+    "allowed_relative_frame_range": [
+      1204,
+      1303
+    ],
+    "allowed_absolute_frame_center_s": [
+      53.112500000000004,
+      55.0925
+    ]
+  },
+  {
+    "word_index": 42,
+    "source": "Take",
+    "whisper_start": 55.34,
+    "target_state": 549,
+    "allowed_relative_frame_range": [
+      1266,
+      1365
+    ],
+    "allowed_absolute_frame_center_s": [
+      54.352500000000006,
+      56.3325
+    ]
+  },
+  {
+    "word_index": 43,
+    "source": "it",
+    "whisper_start": 55.72,
+    "target_state": 557,
+    "allowed_relative_frame_range": [
+      1285,
+      1384
+    ],
+    "allowed_absolute_frame_center_s": [
+      54.7325,
+      56.712500000000006
+    ]
+  },
+  {
+    "word_index": 44,
+    "source": "take",
+    "whisper_start": 55.92,
+    "target_state": 561,
+    "allowed_relative_frame_range": [
+      1295,
+      1394
+    ],
+    "allowed_absolute_frame_center_s": [
+      54.932500000000005,
+      56.9125
+    ]
+  },
+  {
+    "word_index": 45,
+    "source": "it",
+    "whisper_start": 56.22,
+    "target_state": 569,
+    "allowed_relative_frame_range": [
+      1310,
+      1409
+    ],
+    "allowed_absolute_frame_center_s": [
+      55.2325,
+      57.212500000000006
+    ]
+  },
+  {
+    "word_index": 46,
+    "source": "너에게",
+    "whisper_start": 56.42,
+    "target_state": 573,
+    "allowed_relative_frame_range": [
+      1320,
+      1419
+    ],
+    "allowed_absolute_frame_center_s": [
+      55.432500000000005,
+      57.4125
+    ]
+  },
+  {
+    "word_index": 47,
+    "source": "내민",
+    "whisper_start": 56.86,
+    "target_state": 585,
+    "allowed_relative_frame_range": [
+      1342,
+      1441
+    ],
+    "allowed_absolute_frame_center_s": [
+      55.8725,
+      57.852500000000006
+    ]
+  },
+  {
+    "word_index": 48,
+    "source": "내",
+    "whisper_start": 57.24,
+    "target_state": 597,
+    "allowed_relative_frame_range": [
+      1361,
+      1460
+    ],
+    "allowed_absolute_frame_center_s": [
+      56.252500000000005,
+      58.2325
+    ]
+  },
+  {
+    "word_index": 49,
+    "source": "손은",
+    "whisper_start": 57.38,
+    "target_state": 603,
+    "allowed_relative_frame_range": [
+      1368,
+      1467
+    ],
+    "allowed_absolute_frame_center_s": [
+      56.392500000000005,
+      58.3725
+    ]
+  },
+  {
+    "word_index": 50,
+    "source": "정해진",
+    "whisper_start": 57.74,
+    "target_state": 615,
+    "allowed_relative_frame_range": [
+      1386,
+      1485
+    ],
+    "allowed_absolute_frame_center_s": [
+      56.752500000000005,
+      58.7325
+    ]
+  },
+  {
+    "word_index": 51,
+    "source": "숙명",
+    "whisper_start": 58.18,
+    "target_state": 637,
+    "allowed_relative_frame_range": [
+      1408,
+      1507
+    ],
+    "allowed_absolute_frame_center_s": [
+      57.1925,
+      59.17250000000001
+    ]
+  },
+  {
+    "word_index": 52,
+    "source": "걱정하지",
+    "whisper_start": 58.66,
+    "target_state": 655,
+    "allowed_relative_frame_range": [
+      1432,
+      1531
+    ],
+    "allowed_absolute_frame_center_s": [
+      57.67250000000001,
+      59.6525
+    ]
+  },
+  {
+    "word_index": 53,
+    "source": "마",
+    "whisper_start": 59.08,
+    "target_state": 681,
+    "allowed_relative_frame_range": [
+      1453,
+      1552
+    ],
+    "allowed_absolute_frame_center_s": [
+      58.0925,
+      60.072500000000005
+    ]
+  },
+  {
+    "word_index": 54,
+    "source": "love",
+    "whisper_start": 59.38,
+    "target_state": 685,
+    "allowed_relative_frame_range": [
+      1468,
+      1567
+    ],
+    "allowed_absolute_frame_center_s": [
+      58.392500000000005,
+      60.3725
+    ]
+  },
+  {
+    "word_index": 55,
+    "source": "이",
+    "whisper_start": 60.92,
+    "target_state": 693,
+    "allowed_relative_frame_range": [
+      1545,
+      1644
+    ],
+    "allowed_absolute_frame_center_s": [
+      59.932500000000005,
+      61.9125
+    ]
+  },
+  {
+    "word_index": 56,
+    "source": "모든",
+    "whisper_start": 62.32,
+    "target_state": 695,
+    "allowed_relative_frame_range": [
+      1615,
+      1714
+    ],
+    "allowed_absolute_frame_center_s": [
+      61.3325,
+      63.31250000000001
+    ]
+  },
+  {
+    "word_index": 57,
+    "source": "건",
+    "whisper_start": 62.54,
+    "target_state": 707,
+    "allowed_relative_frame_range": [
+      1626,
+      1725
+    ],
+    "allowed_absolute_frame_center_s": [
+      61.5525,
+      63.532500000000006
+    ]
+  },
+  {
+    "word_index": 58,
+    "source": "우연이",
+    "whisper_start": 62.88,
+    "target_state": 715,
+    "allowed_relative_frame_range": [
+      1643,
+      1742
+    ],
+    "allowed_absolute_frame_center_s": [
+      61.892500000000005,
+      63.8725
+    ]
+  },
+  {
+    "word_index": 59,
+    "source": "아니니까",
+    "whisper_start": 63.8,
+    "target_state": 727,
+    "allowed_relative_frame_range": [
+      1689,
+      1788
+    ],
+    "allowed_absolute_frame_center_s": [
+      62.81250000000001,
+      64.7925
+    ]
+  },
+  {
+    "word_index": 60,
+    "source": "우린",
+    "whisper_start": 65.18,
+    "target_state": 743,
+    "allowed_relative_frame_range": [
+      1758,
+      1857
+    ],
+    "allowed_absolute_frame_center_s": [
+      64.19250000000001,
+      66.1725
+    ]
+  },
+  {
+    "word_index": 61,
+    "source": "완전",
+    "whisper_start": 66.22,
+    "target_state": 751,
+    "allowed_relative_frame_range": [
+      1810,
+      1909
+    ],
+    "allowed_absolute_frame_center_s": [
+      65.2325,
+      67.2125
+    ]
+  },
+  {
+    "word_index": 62,
+    "source": "달라",
+    "whisper_start": 66.5,
+    "target_state": 765,
+    "allowed_relative_frame_range": [
+      1824,
+      1923
+    ],
+    "allowed_absolute_frame_center_s": [
+      65.5125,
+      67.4925
+    ]
+  },
+  {
+    "word_index": 63,
+    "source": "baby",
+    "whisper_start": 67.1,
+    "target_state": 775,
+    "allowed_relative_frame_range": [
+      1854,
+      1953
+    ],
+    "allowed_absolute_frame_center_s": [
+      66.1125,
+      68.0925
+    ]
+  },
+  {
+    "word_index": 64,
+    "source": "운명을",
+    "whisper_start": 69.08,
+    "target_state": 783,
+    "allowed_relative_frame_range": [
+      1953,
+      2052
+    ],
+    "allowed_absolute_frame_center_s": [
+      68.0925,
+      70.0725
+    ]
+  },
+  {
+    "word_index": 66,
+    "source": "둘이니까",
+    "whisper_start": 71.2,
+    "target_state": 821,
+    "allowed_relative_frame_range": [
+      2059,
+      2158
+    ],
+    "allowed_absolute_frame_center_s": [
+      70.2125,
+      72.19250000000001
+    ]
+  },
+  {
+    "word_index": 67,
+    "source": "우주가",
+    "whisper_start": 72.92,
+    "target_state": 839,
+    "allowed_relative_frame_range": [
+      2145,
+      2244
+    ],
+    "allowed_absolute_frame_center_s": [
+      71.9325,
+      73.91250000000001
+    ]
+  },
+  {
+    "word_index": 68,
+    "source": "생긴",
+    "whisper_start": 73.9,
+    "target_state": 849,
+    "allowed_relative_frame_range": [
+      2194,
+      2293
+    ],
+    "allowed_absolute_frame_center_s": [
+      72.91250000000001,
+      74.8925
+    ]
+  },
+  {
+    "word_index": 73,
+    "source": "무한의",
+    "whisper_start": 76.8,
+    "target_state": 911,
+    "allowed_relative_frame_range": [
+      2339,
+      2438
+    ],
+    "allowed_absolute_frame_center_s": [
+      75.8125,
+      77.7925
+    ]
+  },
+  {
+    "word_index": 74,
+    "source": "세기를",
+    "whisper_start": 77.62,
+    "target_state": 925,
+    "allowed_relative_frame_range": [
+      2380,
+      2479
+    ],
+    "allowed_absolute_frame_center_s": [
+      76.63250000000001,
+      78.61250000000001
+    ]
+  },
+  {
+    "word_index": 75,
+    "source": "넘어서",
+    "whisper_start": 78.3,
+    "target_state": 941,
+    "allowed_relative_frame_range": [
+      2414,
+      2513
+    ],
+    "allowed_absolute_frame_center_s": [
+      77.3125,
+      79.2925
+    ]
+  },
+  {
+    "word_index": 86,
+    "source": "생에도",
+    "whisper_start": 81.8,
+    "target_state": 1079,
+    "allowed_relative_frame_range": [
+      2589,
+      2688
+    ],
+    "allowed_absolute_frame_center_s": [
+      80.8125,
+      82.7925
+    ]
+  },
+  {
+    "word_index": 87,
+    "source": "아마",
+    "whisper_start": 83.32,
+    "target_state": 1095,
+    "allowed_relative_frame_range": [
+      2665,
+      2764
+    ],
+    "allowed_absolute_frame_center_s": [
+      82.33250000000001,
+      84.3125
+    ]
+  },
+  {
+    "word_index": 89,
+    "source": "생에도",
+    "whisper_start": 83.6,
+    "target_state": 1111,
+    "allowed_relative_frame_range": [
+      2679,
+      2778
+    ],
+    "allowed_absolute_frame_center_s": [
+      82.61250000000001,
+      84.5925
+    ]
+  },
+  {
+    "word_index": 90,
+    "source": "영원히",
+    "whisper_start": 84.94,
+    "target_state": 1127,
+    "allowed_relative_frame_range": [
+      2746,
+      2845
+    ],
+    "allowed_absolute_frame_center_s": [
+      83.9525,
+      85.9325
+    ]
+  },
+  {
+    "word_index": 91,
+    "source": "함께니까",
+    "whisper_start": 86.02,
+    "target_state": 1149,
+    "allowed_relative_frame_range": [
+      2800,
+      2899
+    ],
+    "allowed_absolute_frame_center_s": [
+      85.0325,
+      87.0125
+    ]
+  },
+  {
+    "word_index": 93,
+    "source": "이",
+    "whisper_start": 90.24,
+    "target_state": 1177,
+    "allowed_relative_frame_range": [
+      3011,
+      3110
+    ],
+    "allowed_absolute_frame_center_s": [
+      89.2525,
+      91.2325
+    ]
+  },
+  {
+    "word_index": 94,
+    "source": "모든",
+    "whisper_start": 91.86,
+    "target_state": 1179,
+    "allowed_relative_frame_range": [
+      3092,
+      3191
+    ],
+    "allowed_absolute_frame_center_s": [
+      90.8725,
+      92.8525
+    ]
+  },
+  {
+    "word_index": 95,
+    "source": "건",
+    "whisper_start": 92.1,
+    "target_state": 1191,
+    "allowed_relative_frame_range": [
+      3104,
+      3203
+    ],
+    "allowed_absolute_frame_center_s": [
+      91.11250000000001,
+      93.0925
+    ]
+  },
+  {
+    "word_index": 96,
+    "source": "우연이",
+    "whisper_start": 92.4,
+    "target_state": 1199,
+    "allowed_relative_frame_range": [
+      3119,
+      3218
+    ],
+    "allowed_absolute_frame_center_s": [
+      91.41250000000001,
+      93.3925
+    ]
+  },
+  {
+    "word_index": 97,
+    "source": "아니니까",
+    "whisper_start": 93.36,
+    "target_state": 1211,
+    "allowed_relative_frame_range": [
+      3167,
+      3266
+    ],
+    "allowed_absolute_frame_center_s": [
+      92.3725,
+      94.3525
+    ]
+  },
+  {
+    "word_index": 101,
+    "source": "둘이니까",
+    "whisper_start": 100.74,
+    "target_state": 1271,
+    "allowed_relative_frame_range": [
+      3536,
+      3635
+    ],
+    "allowed_absolute_frame_center_s": [
+      99.75250000000001,
+      101.7325
+    ]
+  },
+  {
+    "word_index": 102,
+    "source": "DNA",
+    "whisper_start": 102.82,
+    "target_state": 1289,
+    "allowed_relative_frame_range": [
+      3640,
+      3739
+    ],
+    "allowed_absolute_frame_center_s": [
+      101.83250000000001,
+      103.8125
+    ]
+  },
+  {
+    "word_index": 103,
+    "source": "I",
+    "whisper_start": 104.7,
+    "target_state": 1295,
+    "allowed_relative_frame_range": [
+      3734,
+      3833
+    ],
+    "allowed_absolute_frame_center_s": [
+      103.7125,
+      105.69250000000001
+    ]
+  },
+  {
+    "word_index": 104,
+    "source": "want",
+    "whisper_start": 105.5,
+    "target_state": 1297,
+    "allowed_relative_frame_range": [
+      3774,
+      3873
+    ],
+    "allowed_absolute_frame_center_s": [
+      104.5125,
+      106.4925
+    ]
+  },
+  {
+    "word_index": 105,
+    "source": "it",
+    "whisper_start": 105.68,
+    "target_state": 1305,
+    "allowed_relative_frame_range": [
+      3783,
+      3882
+    ],
+    "allowed_absolute_frame_center_s": [
+      104.69250000000001,
+      106.6725
+    ]
+  },
+  {
+    "word_index": 111,
+    "source": "want",
+    "whisper_start": 107.32,
+    "target_state": 1345,
+    "allowed_relative_frame_range": [
+      3865,
+      3964
+    ],
+    "allowed_absolute_frame_center_s": [
+      106.33250000000001,
+      108.3125
+    ]
+  },
+  {
+    "word_index": 112,
+    "source": "it",
+    "whisper_start": 107.5,
+    "target_state": 1353,
+    "allowed_relative_frame_range": [
+      3874,
+      3973
+    ],
+    "allowed_absolute_frame_center_s": [
+      106.5125,
+      108.4925
+    ]
+  },
+  {
+    "word_index": 117,
+    "source": "난",
+    "whisper_start": 108.66,
+    "target_state": 1389,
+    "allowed_relative_frame_range": [
+      3932,
+      4031
+    ],
+    "allowed_absolute_frame_center_s": [
+      107.6725,
+      109.6525
+    ]
+  },
+  {
+    "word_index": 118,
+    "source": "너에게만",
+    "whisper_start": 108.74,
+    "target_state": 1395,
+    "allowed_relative_frame_range": [
+      3936,
+      4035
+    ],
+    "allowed_absolute_frame_center_s": [
+      107.75250000000001,
+      109.7325
+    ]
+  },
+  {
+    "word_index": 119,
+    "source": "집중해",
+    "whisper_start": 109.46,
+    "target_state": 1413,
+    "allowed_relative_frame_range": [
+      3972,
+      4071
+    ],
+    "allowed_absolute_frame_center_s": [
+      108.47250000000001,
+      110.4525
+    ]
+  },
+  {
+    "word_index": 124,
+    "source": "이끄네",
+    "whisper_start": 111.76,
+    "target_state": 1459,
+    "allowed_relative_frame_range": [
+      4087,
+      4186
+    ],
+    "allowed_absolute_frame_center_s": [
+      110.77250000000001,
+      112.75250000000001
+    ]
+  },
+  {
+    "word_index": 125,
+    "source": "태초의",
+    "whisper_start": 112.14,
+    "target_state": 1473,
+    "allowed_relative_frame_range": [
+      4106,
+      4205
+    ],
+    "allowed_absolute_frame_center_s": [
+      111.1525,
+      113.13250000000001
+    ]
+  },
+  {
+    "word_index": 129,
+    "source": "널",
+    "whisper_start": 113.98,
+    "target_state": 1503,
+    "allowed_relative_frame_range": [
+      4198,
+      4297
+    ],
+    "allowed_absolute_frame_center_s": [
+      112.9925,
+      114.97250000000001
+    ]
+  },
+  {
+    "word_index": 130,
+    "source": "원하는데",
+    "whisper_start": 114.46,
+    "target_state": 1511,
+    "allowed_relative_frame_range": [
+      4222,
+      4321
+    ],
+    "allowed_absolute_frame_center_s": [
+      113.47250000000001,
+      115.4525
+    ]
+  },
+  {
+    "word_index": 132,
+    "source": "이건",
+    "whisper_start": 115.58,
+    "target_state": 1551,
+    "allowed_relative_frame_range": [
+      4278,
+      4377
+    ],
+    "allowed_absolute_frame_center_s": [
+      114.5925,
+      116.5725
+    ]
+  },
+  {
+    "word_index": 133,
+    "source": "필연이야",
+    "whisper_start": 116.3,
+    "target_state": 1561,
+    "allowed_relative_frame_range": [
+      4314,
+      4413
+    ],
+    "allowed_absolute_frame_center_s": [
+      115.3125,
+      117.2925
+    ]
+  },
+  {
+    "word_index": 134,
+    "source": "I",
+    "whisper_start": 117.1,
+    "target_state": 1581,
+    "allowed_relative_frame_range": [
+      4354,
+      4453
+    ],
+    "allowed_absolute_frame_center_s": [
+      116.11250000000001,
+      118.0925
+    ]
+  },
+  {
+    "word_index": 139,
+    "source": "우리만이",
+    "whisper_start": 117.86,
+    "target_state": 1607,
+    "allowed_relative_frame_range": [
+      4392,
+      4491
+    ],
+    "allowed_absolute_frame_center_s": [
+      116.8725,
+      118.8525
+    ]
+  },
+  {
+    "word_index": 140,
+    "source": "true",
+    "whisper_start": 118.98,
+    "target_state": 1621,
+    "allowed_relative_frame_range": [
+      4448,
+      4547
+    ],
+    "allowed_absolute_frame_center_s": [
+      117.9925,
+      119.97250000000001
+    ]
+  },
+  {
+    "word_index": 143,
+    "source": "그녀를",
+    "whisper_start": 119.92,
+    "target_state": 1653,
+    "allowed_relative_frame_range": [
+      4495,
+      4594
+    ],
+    "allowed_absolute_frame_center_s": [
+      118.9325,
+      120.91250000000001
+    ]
+  },
+  {
+    "word_index": 144,
+    "source": "볼",
+    "whisper_start": 120.54,
+    "target_state": 1675,
+    "allowed_relative_frame_range": [
+      4526,
+      4625
+    ],
+    "allowed_absolute_frame_center_s": [
+      119.55250000000001,
+      121.5325
+    ]
+  },
+  {
+    "word_index": 145,
+    "source": "때마다",
+    "whisper_start": 120.72,
+    "target_state": 1681,
+    "allowed_relative_frame_range": [
+      4535,
+      4634
+    ],
+    "allowed_absolute_frame_center_s": [
+      119.7325,
+      121.7125
+    ]
+  },
+  {
+    "word_index": 147,
+    "source": "놀라",
+    "whisper_start": 122.66,
+    "target_state": 1719,
+    "allowed_relative_frame_range": [
+      4632,
+      4731
+    ],
+    "allowed_absolute_frame_center_s": [
+      121.6725,
+      123.6525
+    ]
+  },
+  {
+    "word_index": 148,
+    "source": "신기하게",
+    "whisper_start": 123.4,
+    "target_state": 1729,
+    "allowed_relative_frame_range": [
+      4669,
+      4768
+    ],
+    "allowed_absolute_frame_center_s": [
+      122.41250000000001,
+      124.39250000000001
+    ]
+  },
+  {
+    "word_index": 149,
+    "source": "자꾸만",
+    "whisper_start": 124.18,
+    "target_state": 1747,
+    "allowed_relative_frame_range": [
+      4708,
+      4807
+    ],
+    "allowed_absolute_frame_center_s": [
+      123.19250000000001,
+      125.1725
+    ]
+  },
+  {
+    "word_index": 150,
+    "source": "숨이",
+    "whisper_start": 124.9,
+    "target_state": 1763,
+    "allowed_relative_frame_range": [
+      4744,
+      4843
+    ],
+    "allowed_absolute_frame_center_s": [
+      123.91250000000001,
+      125.89250000000001
+    ]
+  },
+  {
+    "word_index": 151,
+    "source": "멎는",
+    "whisper_start": 125.3,
+    "target_state": 1771,
+    "allowed_relative_frame_range": [
+      4764,
+      4863
+    ],
+    "allowed_absolute_frame_center_s": [
+      124.3125,
+      126.2925
+    ]
+  },
+  {
+    "word_index": 152,
+    "source": "게",
+    "whisper_start": 125.56,
+    "target_state": 1787,
+    "allowed_relative_frame_range": [
+      4777,
+      4876
+    ],
+    "allowed_absolute_frame_center_s": [
+      124.5725,
+      126.55250000000001
+    ]
+  },
+  {
+    "word_index": 153,
+    "source": "참",
+    "whisper_start": 125.72,
+    "target_state": 1791,
+    "allowed_relative_frame_range": [
+      4785,
+      4884
+    ],
+    "allowed_absolute_frame_center_s": [
+      124.7325,
+      126.7125
+    ]
+  },
+  {
+    "word_index": 156,
+    "source": "이런",
+    "whisper_start": 126.9,
+    "target_state": 1825,
+    "allowed_relative_frame_range": [
+      4844,
+      4943
+    ],
+    "allowed_absolute_frame_center_s": [
+      125.91250000000001,
+      127.89250000000001
+    ]
+  },
+  {
+    "word_index": 157,
+    "source": "게",
+    "whisper_start": 127.16,
+    "target_state": 1835,
+    "allowed_relative_frame_range": [
+      4857,
+      4956
+    ],
+    "allowed_absolute_frame_center_s": [
+      126.1725,
+      128.1525
+    ]
+  },
+  {
+    "word_index": 158,
+    "source": "말로만",
+    "whisper_start": 127.44,
+    "target_state": 1839,
+    "allowed_relative_frame_range": [
+      4871,
+      4970
+    ],
+    "allowed_absolute_frame_center_s": [
+      126.4525,
+      128.4325
+    ]
+  },
+  {
+    "word_index": 159,
+    "source": "듣던",
+    "whisper_start": 127.98,
+    "target_state": 1855,
+    "allowed_relative_frame_range": [
+      4898,
+      4997
+    ],
+    "allowed_absolute_frame_center_s": [
+      126.9925,
+      128.9725
+    ]
+  },
+  {
+    "word_index": 172,
+    "source": "love",
+    "whisper_start": 135.1,
+    "target_state": 2045,
+    "allowed_relative_frame_range": [
+      5254,
+      5353
+    ],
+    "allowed_absolute_frame_center_s": [
+      134.11249999999998,
+      136.0925
+    ]
+  },
+  {
+    "word_index": 173,
+    "source": "이",
+    "whisper_start": 137.82,
+    "target_state": 2053,
+    "allowed_relative_frame_range": [
+      5390,
+      5489
+    ],
+    "allowed_absolute_frame_center_s": [
+      136.83249999999998,
+      138.8125
+    ]
+  },
+  {
+    "word_index": 174,
+    "source": "모든",
+    "whisper_start": 137.98,
+    "target_state": 2055,
+    "allowed_relative_frame_range": [
+      5398,
+      5497
+    ],
+    "allowed_absolute_frame_center_s": [
+      136.99249999999998,
+      138.9725
+    ]
+  },
+  {
+    "word_index": 175,
+    "source": "건",
+    "whisper_start": 138.22,
+    "target_state": 2067,
+    "allowed_relative_frame_range": [
+      5410,
+      5509
+    ],
+    "allowed_absolute_frame_center_s": [
+      137.2325,
+      139.2125
+    ]
+  },
+  {
+    "word_index": 176,
+    "source": "우연이",
+    "whisper_start": 138.56,
+    "target_state": 2075,
+    "allowed_relative_frame_range": [
+      5427,
+      5526
+    ],
+    "allowed_absolute_frame_center_s": [
+      137.5725,
+      139.55249999999998
+    ]
+  },
+  {
+    "word_index": 177,
+    "source": "아니니까",
+    "whisper_start": 139.48,
+    "target_state": 2087,
+    "allowed_relative_frame_range": [
+      5473,
+      5572
+    ],
+    "allowed_absolute_frame_center_s": [
+      138.49249999999998,
+      140.4725
+    ]
+  },
+  {
+    "word_index": 178,
+    "source": "우린",
+    "whisper_start": 141.6,
+    "target_state": 2103,
+    "allowed_relative_frame_range": [
+      5579,
+      5678
+    ],
+    "allowed_absolute_frame_center_s": [
+      140.61249999999998,
+      142.5925
+    ]
+  },
+  {
+    "word_index": 179,
+    "source": "완전",
+    "whisper_start": 141.9,
+    "target_state": 2111,
+    "allowed_relative_frame_range": [
+      5594,
+      5693
+    ],
+    "allowed_absolute_frame_center_s": [
+      140.9125,
+      142.89249999999998
+    ]
+  },
+  {
+    "word_index": 180,
+    "source": "달라",
+    "whisper_start": 142.12,
+    "target_state": 2125,
+    "allowed_relative_frame_range": [
+      5605,
+      5704
+    ],
+    "allowed_absolute_frame_center_s": [
+      141.1325,
+      143.11249999999998
+    ]
+  },
+  {
+    "word_index": 181,
+    "source": "baby",
+    "whisper_start": 142.88,
+    "target_state": 2135,
+    "allowed_relative_frame_range": [
+      5643,
+      5742
+    ],
+    "allowed_absolute_frame_center_s": [
+      141.89249999999998,
+      143.8725
+    ]
+  },
+  {
+    "word_index": 182,
+    "source": "운명을",
+    "whisper_start": 145.26,
+    "target_state": 2143,
+    "allowed_relative_frame_range": [
+      5762,
+      5861
+    ],
+    "allowed_absolute_frame_center_s": [
+      144.27249999999998,
+      146.2525
+    ]
+  },
+  {
+    "word_index": 184,
+    "source": "둘이니까",
+    "whisper_start": 146.98,
+    "target_state": 2181,
+    "allowed_relative_frame_range": [
+      5848,
+      5947
+    ],
+    "allowed_absolute_frame_center_s": [
+      145.99249999999998,
+      147.9725
+    ]
+  },
+  {
+    "word_index": 185,
+    "source": "우주가",
+    "whisper_start": 148.9,
+    "target_state": 2199,
+    "allowed_relative_frame_range": [
+      5944,
+      6043
+    ],
+    "allowed_absolute_frame_center_s": [
+      147.9125,
+      149.89249999999998
+    ]
+  },
+  {
+    "word_index": 186,
+    "source": "생긴",
+    "whisper_start": 149.54,
+    "target_state": 2209,
+    "allowed_relative_frame_range": [
+      5976,
+      6075
+    ],
+    "allowed_absolute_frame_center_s": [
+      148.55249999999998,
+      150.5325
+    ]
+  },
+  {
+    "word_index": 192,
+    "source": "세기를",
+    "whisper_start": 153.18,
+    "target_state": 2285,
+    "allowed_relative_frame_range": [
+      6158,
+      6257
+    ],
+    "allowed_absolute_frame_center_s": [
+      152.1925,
+      154.17249999999999
+    ]
+  },
+  {
+    "word_index": 193,
+    "source": "넘어서",
+    "whisper_start": 153.96,
+    "target_state": 2301,
+    "allowed_relative_frame_range": [
+      6197,
+      6296
+    ],
+    "allowed_absolute_frame_center_s": [
+      152.9725,
+      154.9525
+    ]
+  },
+  {
+    "word_index": 202,
+    "source": "아마",
+    "whisper_start": 158.98,
+    "target_state": 2423,
+    "allowed_relative_frame_range": [
+      6448,
+      6547
+    ],
+    "allowed_absolute_frame_center_s": [
+      157.99249999999998,
+      159.9725
+    ]
+  },
+  {
+    "word_index": 203,
+    "source": "다음",
+    "whisper_start": 159.12,
+    "target_state": 2429,
+    "allowed_relative_frame_range": [
+      6455,
+      6554
+    ],
+    "allowed_absolute_frame_center_s": [
+      158.1325,
+      160.11249999999998
+    ]
+  },
+  {
+    "word_index": 204,
+    "source": "생에도",
+    "whisper_start": 159.32,
+    "target_state": 2439,
+    "allowed_relative_frame_range": [
+      6465,
+      6564
+    ],
+    "allowed_absolute_frame_center_s": [
+      158.33249999999998,
+      160.3125
+    ]
+  },
+  {
+    "word_index": 214,
+    "source": "우연이",
+    "whisper_start": 168.08,
+    "target_state": 2559,
+    "allowed_relative_frame_range": [
+      6903,
+      7002
+    ],
+    "allowed_absolute_frame_center_s": [
+      167.0925,
+      169.0725
+    ]
+  },
+  {
+    "word_index": 215,
+    "source": "아니니까",
+    "whisper_start": 169.04,
+    "target_state": 2571,
+    "allowed_relative_frame_range": [
+      6951,
+      7050
+    ],
+    "allowed_absolute_frame_center_s": [
+      168.05249999999998,
+      170.0325
+    ]
+  },
+  {
+    "word_index": 217,
+    "source": "운명을",
+    "whisper_start": 171.18,
+    "target_state": 2593,
+    "allowed_relative_frame_range": [
+      7058,
+      7157
+    ],
+    "allowed_absolute_frame_center_s": [
+      170.1925,
+      172.17249999999999
+    ]
+  },
+  {
+    "word_index": 218,
+    "source": "찾아낸",
+    "whisper_start": 175.48,
+    "target_state": 2615,
+    "allowed_relative_frame_range": [
+      7273,
+      7372
+    ],
+    "allowed_absolute_frame_center_s": [
+      174.49249999999998,
+      176.4725
+    ]
+  },
+  {
+    "word_index": 219,
+    "source": "둘이니까",
+    "whisper_start": 176.48,
+    "target_state": 2631,
+    "allowed_relative_frame_range": [
+      7323,
+      7422
+    ],
+    "allowed_absolute_frame_center_s": [
+      175.49249999999998,
+      177.4725
+    ]
+  },
+  {
+    "word_index": 223,
+    "source": "운명을",
+    "whisper_start": 183.1,
+    "target_state": 2679,
+    "allowed_relative_frame_range": [
+      7654,
+      7753
+    ],
+    "allowed_absolute_frame_center_s": [
+      182.11249999999998,
+      184.0925
+    ]
+  },
+  {
+    "word_index": 224,
+    "source": "찾아낸",
+    "whisper_start": 186.58,
+    "target_state": 2701,
+    "allowed_relative_frame_range": [
+      7828,
+      7927
+    ],
+    "allowed_absolute_frame_center_s": [
+      185.5925,
+      187.5725
+    ]
+  },
+  {
+    "word_index": 225,
+    "source": "우리니까",
+    "whisper_start": 187.58,
+    "target_state": 2717,
+    "allowed_relative_frame_range": [
+      7878,
+      7977
+    ],
+    "allowed_absolute_frame_center_s": [
+      186.5925,
+      188.5725
+    ]
+  },
+  {
+    "word_index": 226,
+    "source": "후회하지",
+    "whisper_start": 189.12,
+    "target_state": 2733,
+    "allowed_relative_frame_range": [
+      7955,
+      8054
+    ],
+    "allowed_absolute_frame_center_s": [
+      188.1325,
+      190.11249999999998
+    ]
+  },
+  {
+    "word_index": 228,
+    "source": "baby",
+    "whisper_start": 191.2,
+    "target_state": 2759,
+    "allowed_relative_frame_range": [
+      8059,
+      8158
+    ],
+    "allowed_absolute_frame_center_s": [
+      190.2125,
+      192.1925
+    ]
+  },
+  {
+    "word_index": 229,
+    "source": "영원히",
+    "whisper_start": 193.08,
+    "target_state": 2767,
+    "allowed_relative_frame_range": [
+      8153,
+      8252
+    ],
+    "allowed_absolute_frame_center_s": [
+      192.0925,
+      194.0725
+    ]
+  },
+  {
+    "word_index": 230,
+    "source": "영원히",
+    "whisper_start": 193.94,
+    "target_state": 2789,
+    "allowed_relative_frame_range": [
+      8196,
+      8295
+    ],
+    "allowed_absolute_frame_center_s": [
+      192.9525,
+      194.9325
+    ]
+  },
+  {
+    "word_index": 231,
+    "source": "영원히",
+    "whisper_start": 195.0,
+    "target_state": 2811,
+    "allowed_relative_frame_range": [
+      8249,
+      8348
+    ],
+    "allowed_absolute_frame_center_s": [
+      194.0125,
+      195.9925
+    ]
+  },
+  {
+    "word_index": 232,
+    "source": "영원히",
+    "whisper_start": 195.88,
+    "target_state": 2833,
+    "allowed_relative_frame_range": [
+      8293,
+      8392
+    ],
+    "allowed_absolute_frame_center_s": [
+      194.89249999999998,
+      196.8725
+    ]
+  },
+  {
+    "word_index": 233,
+    "source": "함께니까",
+    "whisper_start": 196.92,
+    "target_state": 2855,
+    "allowed_relative_frame_range": [
+      8345,
+      8444
+    ],
+    "allowed_absolute_frame_center_s": [
+      195.9325,
+      197.9125
+    ]
+  },
+  {
+    "word_index": 234,
+    "source": "걱정하지",
+    "whisper_start": 199.9,
+    "target_state": 2877,
+    "allowed_relative_frame_range": [
+      8494,
+      8593
+    ],
+    "allowed_absolute_frame_center_s": [
+      198.9125,
+      200.89249999999998
+    ]
+  },
+  {
+    "word_index": 235,
+    "source": "마",
+    "whisper_start": 201.22,
+    "target_state": 2903,
+    "allowed_relative_frame_range": [
+      8560,
+      8659
+    ],
+    "allowed_absolute_frame_center_s": [
+      200.2325,
+      202.2125
+    ]
+  },
+  {
+    "word_index": 236,
+    "source": "love",
+    "whisper_start": 201.54,
+    "target_state": 2907,
+    "allowed_relative_frame_range": [
+      8576,
+      8675
+    ],
+    "allowed_absolute_frame_center_s": [
+      200.55249999999998,
+      202.5325
+    ]
+  },
+  {
+    "word_index": 241,
+    "source": "우연이",
+    "whisper_start": 205.02,
+    "target_state": 2949,
+    "allowed_relative_frame_range": [
+      8750,
+      8849
+    ],
+    "allowed_absolute_frame_center_s": [
+      204.0325,
+      206.0125
+    ]
+  },
+  {
+    "word_index": 242,
+    "source": "아니니까",
+    "whisper_start": 205.98,
+    "target_state": 2961,
+    "allowed_relative_frame_range": [
+      8798,
+      8897
+    ],
+    "allowed_absolute_frame_center_s": [
+      204.9925,
+      206.9725
+    ]
+  },
+  {
+    "word_index": 244,
+    "source": "완전",
+    "whisper_start": 208.26,
+    "target_state": 2985,
+    "allowed_relative_frame_range": [
+      8912,
+      9011
+    ],
+    "allowed_absolute_frame_center_s": [
+      207.27249999999998,
+      209.2525
+    ]
+  },
+  {
+    "word_index": 245,
+    "source": "달라",
+    "whisper_start": 208.58,
+    "target_state": 2999,
+    "allowed_relative_frame_range": [
+      8928,
+      9027
+    ],
+    "allowed_absolute_frame_center_s": [
+      207.5925,
+      209.5725
+    ]
+  },
+  {
+    "word_index": 247,
+    "source": "운명을",
+    "whisper_start": 211.78,
+    "target_state": 3017,
+    "allowed_relative_frame_range": [
+      9088,
+      9187
+    ],
+    "allowed_absolute_frame_center_s": [
+      210.7925,
+      212.77249999999998
+    ]
+  },
+  {
+    "word_index": 248,
+    "source": "찾아낸",
+    "whisper_start": 212.42,
+    "target_state": 3039,
+    "allowed_relative_frame_range": [
+      9120,
+      9219
+    ],
+    "allowed_absolute_frame_center_s": [
+      211.4325,
+      213.4125
+    ]
+  },
+  {
+    "word_index": 249,
+    "source": "둘이니까",
+    "whisper_start": 213.4,
+    "target_state": 3055,
+    "allowed_relative_frame_range": [
+      9169,
+      9268
+    ],
+    "allowed_absolute_frame_center_s": [
+      212.4125,
+      214.39249999999998
+    ]
+  },
+  {
+    "word_index": 251,
+    "source": "La-la-la-la-la",
+    "whisper_start": 216.38,
+    "target_state": 3079,
+    "allowed_relative_frame_range": [
+      9318,
+      9417
+    ],
+    "allowed_absolute_frame_center_s": [
+      215.39249999999998,
+      217.3725
+    ]
+  },
+  {
+    "word_index": 252,
+    "source": "La-la-la-la-la",
+    "whisper_start": 217.92,
+    "target_state": 3099,
+    "allowed_relative_frame_range": [
+      9395,
+      9494
+    ],
+    "allowed_absolute_frame_center_s": [
+      216.9325,
+      218.9125
+    ]
+  },
+  {
+    "word_index": 258,
+    "source": "우연이",
+    "whisper_start": 222.66,
+    "target_state": 3193,
+    "allowed_relative_frame_range": [
+      9632,
+      9731
+    ],
+    "allowed_absolute_frame_center_s": [
+      221.67249999999999,
+      223.6525
+    ]
+  },
+  {
+    "word_index": 259,
+    "source": "아니니까",
+    "whisper_start": 228.08,
+    "target_state": 3205,
+    "allowed_relative_frame_range": [
+      9903,
+      10002
+    ],
+    "allowed_absolute_frame_center_s": [
+      227.0925,
+      229.0725
+    ]
+  }
+]

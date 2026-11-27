@@ -1,0 +1,76 @@
+{
+  "timed_words": 57,
+  "unknown_words": 204,
+  "timed_range": [
+    30.72,
+    123.04
+  ],
+  "raw_units": 326,
+  "raw_single_hangul_units": 72,
+  "raw_multi_hangul_units": 199,
+  "raw_examples": [
+    {
+      "text": "첫눈",
+      "start_time": 29.6,
+      "end_time": 30.32
+    },
+    {
+      "text": "에",
+      "start_time": 30.4,
+      "end_time": 30.4
+    },
+    {
+      "text": "널",
+      "start_time": 30.4,
+      "end_time": 30.4
+    },
+    {
+      "text": "알아보",
+      "start_time": 30.72,
+      "end_time": 31.36
+    },
+    {
+      "text": "게",
+      "start_time": 31.44,
+      "end_time": 31.52
+    },
+    {
+      "text": "됐어",
+      "start_time": 31.52,
+      "end_time": 32.16
+    },
+    {
+      "text": "서롤",
+      "start_time": 32.88,
+      "end_time": 33.92
+    },
+    {
+      "text": "불러",
+      "start_time": 33.92,
+      "end_time": 34.24
+    },
+    {
+      "text": "왔던",
+      "start_time": 34.56,
+      "end_time": 34.88
+    },
+    {
+      "text": "것처럼",
+      "start_time": 34.88,
+      "end_time": 34.88
+    },
+    {
+      "text": "내",
+      "start_time": 34.96,
+      "end_time": 35.12
+    },
+    {
+      "text": "혈관",
+      "start_time": 35.12,
+      "end_time": 35.92
+    }
+  ],
+  "unknown_reasons": {
+    "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.": 204
+  }
+}
