@@ -14,12 +14,15 @@ class SessionRegistry:
         with self._lock:
             return self._states.setdefault(session_id, {'revision': 0, 'job_id': None})['revision']
 
-    def invalidate(self, session_id):
+    def invalidate(self, session_id, expected_revision=None):
         self.revision(session_id)
         with self._lock:
             state = self._states[session_id]
+            if expected_revision is not None and state['revision'] != expected_revision:
+                return False
             state['revision'] += 1
             state['job_id'] = None
+            return True
 
     def bind(self, session_id, job_id, expected_revision=None):
         self.revision(session_id)

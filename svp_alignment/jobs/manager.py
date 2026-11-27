@@ -438,8 +438,8 @@ class JobManager:
     def session_revision(self, session_id):
         return self.sessions.revision(session_id)
 
-    def invalidate_session(self, session_id):
-        self.sessions.invalidate(session_id)
+    def invalidate_session(self, session_id, expected_revision=None):
+        return self.sessions.invalidate(session_id, expected_revision)
 
     def bind_session(self, session_id, job_id, expected_revision=None):
         self._job(job_id)

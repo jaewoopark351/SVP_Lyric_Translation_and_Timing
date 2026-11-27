@@ -16,7 +16,7 @@ from .upload_callbacks import make_upload_callbacks, resolve_uploaded_inputs
 from .upload_callbacks import resolve_uploaded_svp
 from .track_callbacks import empty_track_controls, make_track_callbacks, update_track_visibility
 from .track_selection import RANGE_HEADERS, TRACK_MODES
-from .lyrics_preparation_callbacks import make_lyrics_preparation_callbacks
+from .lyrics_preparation_callbacks import EDITOR_EVENT_JS, make_lyrics_preparation_callbacks
 
 
 def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Blocks:
@@ -71,16 +71,19 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
             gr.Markdown('영어 기본 모델의 순차 분할에서는 WAV에서 더 부른 후렴을 찾아 '
                         '같은 TXT 구절을 반복 배치합니다. 반영된 행과 시각은 결과 검토에 표시됩니다.')
             with gr.Accordion('가사가 빠졌거나 반복이 다를 때 · 전곡 가사 검토', open=False):
-                gr.Markdown('음원에서 전곡 가사 후보를 만들 수 있습니다. 인식 오류·누락·반복을 수정하고 '
-                            '확정하면 그 가사로 배치합니다. 원본 TXT는 보존됩니다. '
-                            '전곡 후보는 Qwen ASR 모델을 사용하며 처음에는 모델을 내려받을 수 있습니다.')
-                preparation_token = gr.State(None)
-                preparation_button = gr.Button('음원에서 전곡 가사 후보 만들기', elem_id='prepare-lyrics')
+                gr.Markdown('원본 TXT를 불러와 단어나 반복을 고친 뒤 확정하세요. '
+                            '음원에서 전곡 가사 후보를 만들 때는 Qwen ASR 모델을 사용합니다.')
+                # Browser input events carry the version that was visible when
+                # they fired. A gr.State input would read the latest server value.
+                preparation_token = gr.Textbox(visible=False, interactive=False, elem_id='preparation-token')
+                with gr.Row():
+                    edit_uploaded = gr.Button('원본 TXT 불러와 수정', elem_id='edit-uploaded-lyrics')
+                    preparation_button = gr.Button('음원에서 전곡 가사 후보 만들기', elem_id='prepare-lyrics')
                 candidate_text = gr.Textbox(label='검토할 전곡 가사 · 직접 수정 가능', lines=14,
                                              elem_id='candidate-lyrics')
-                candidate_info = gr.Markdown('음원 후보 생성 대기', elem_id='candidate-info')
+                candidate_info = gr.Markdown('원본 TXT 또는 음원 후보를 선택하세요.', elem_id='candidate-info')
                 candidate_confirmed = gr.Checkbox(value=False,
-                    label='전곡 가사·반복을 검토하고 인식 오류를 수정했음', elem_id='candidate-confirmed')
+                    label='전곡 가사와 반복을 검토했음', elem_id='candidate-confirmed')
                 accept_lyrics = gr.Button('검토한 전곡 가사 확정', elem_id='accept-lyrics')
                 original_lyrics = gr.Button('원본 TXT 사용 · 후보 분석 취소', elem_id='original-lyrics')
                 preparation_status = gr.Markdown('현재 배치 기준: 업로드한 원본 TXT', elem_id='preparation-status')
@@ -239,14 +242,17 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
         job_state.change(track_callbacks["restore"], inputs=job_state, outputs=track_outputs,
                          queue=False, api_visibility="private", show_progress="hidden")
         inspect_button.click(callbacks["inspect"], inputs=[*paths, *filters, language, model, quality_filter, selection], outputs=outputs, **serial)
+        edit_uploaded.click(lyrics_callbacks['load_original'], inputs=paths,
+                            outputs=[*preparation_outputs, *outputs], **serial)
         preparation_button.click(lyrics_callbacks['prepare'], inputs=[*paths, language],
                                  outputs=[*preparation_outputs, *outputs], **serial)
         accept_lyrics.click(lyrics_callbacks['accept'],
                             inputs=[preparation_token, candidate_text, candidate_confirmed, *paths],
-                            outputs=[*preparation_outputs, *outputs], **serial)
-        candidate_text.input(lyrics_callbacks['edit'], inputs=preparation_token,
+                            outputs=[*preparation_outputs, *outputs], js=EDITOR_EVENT_JS, **serial)
+        candidate_text.input(lyrics_callbacks['edit'], inputs=[preparation_token, candidate_text],
                              outputs=[candidate_confirmed, preparation_status, *outputs],
-                             queue=False, api_visibility='private', show_progress='hidden')
+                             js=EDITOR_EVENT_JS, trigger_mode='always_last', queue=False,
+                             api_visibility='private', show_progress='hidden')
         original_lyrics.click(lyrics_callbacks['original'], outputs=[*preparation_outputs, *outputs],
                               queue=False, api_visibility='private', show_progress='hidden')
         run_button.click(callbacks["run"], inputs=bound_inputs, outputs=outputs, **serial)

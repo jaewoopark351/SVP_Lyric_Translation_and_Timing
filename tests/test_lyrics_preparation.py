@@ -1,8 +1,10 @@
 """Review missing source lyrics, persist lineage, then use the real job lifecycle."""
 
+from concurrent.futures import ThreadPoolExecutor
 import json
 from pathlib import Path
 import tempfile
+from threading import Event
 from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
@@ -134,6 +136,60 @@ class LyricsPreparationTests(unittest.TestCase):
                               cancelled=lambda: next(checks))
         self.assertEqual(self.paths, self.store.resolve('browser', self.paths))
 
+    def test_slow_accept_cannot_replace_a_newer_accepted_version(self):
+        token = self.prepared()['id']
+        entered, release = Event(), Event()
+        write = self.store._artifacts.write_accepted
+
+        def slow_first(folder, evidence, paths, original, text, count):
+            result = write(folder, evidence, paths, original, text, count)
+            if text == 'first':
+                entered.set()
+                if not release.wait(5):
+                    raise TimeoutError('first writer was not released')
+            return result
+
+        with patch.object(self.store._artifacts, 'write_accepted', side_effect=slow_first):
+            with ThreadPoolExecutor(max_workers=2) as pool:
+                old = pool.submit(self.store.accept, 'browser', token, self.paths, 'first', confirmed=True)
+                try:
+                    self.assertTrue(entered.wait(5))
+                    newer = pool.submit(self.store.accept, 'browser', token, self.paths, 'second', confirmed=True)
+                    latest = newer.result(timeout=5)
+                finally:
+                    release.set()
+                with self.assertRaisesRegex(ValueError, '변경'):
+                    old.result(timeout=5)
+        self.assertEqual(latest['path'], self.store.resolve('browser', self.paths)[1])
+        texts = {read_text(file) for file in self.store.storage.glob('*/accepted-*/lyrics.txt')}
+        self.assertEqual({'first', 'second'}, texts)
+
+    def test_view_changed_during_validation_discards_the_former_accepted_source(self):
+        accepted = self.accepted()
+        validate = self.store._artifacts.validate_accepted
+
+        def edit_while_validating(paths):
+            result = validate(paths)
+            self.store.edit('browser', accepted['view_token'], 'new text', browser_view=True)
+            return result
+
+        with patch.object(self.store._artifacts, 'validate_accepted', side_effect=edit_while_validating):
+            with self.assertRaisesRegex(ValueError, '선택이 변경'):
+                self.store.resolve('browser', self.paths)
+        self.assertEqual(self.paths, self.store.resolve('browser', self.paths))
+
+    def test_changed_job_revision_at_activation_keeps_prior_accepted_version(self):
+        previous = self.accepted('cat')
+        revision = self.manager.session_revision('browser')
+        self.manager.invalidate_session('browser')
+        self.manager.sessions.bind('browser', 'newer-job')
+        with self.assertRaises(InterruptedError):
+            self.store.accept('browser', previous['view_token'], self.paths, 'dog',
+                              confirmed=True, browser_view=True, commit_if_current=lambda:
+                              self.manager.invalidate_session('browser', expected_revision=revision))
+        self.assertEqual('newer-job', self.manager.current_session_job('browser'))
+        self.assertEqual(previous['path'], self.store.resolve('browser', self.paths)[1])
+
     def test_original_mutation_fails_lineage_validation(self):
         self.accepted()
         self.paths[1].write_text('changed', encoding='utf-8')
@@ -200,10 +256,52 @@ class LyricsPreparationTests(unittest.TestCase):
         accepted = callbacks['accept'](candidate[0], 'cat dog', True, *self.paths, request)
         self.assertIn('확정한 전곡', accepted[4])
         self.assertNotEqual(self.paths[1], self.store.resolve('browser', self.paths)[1])
-        edited = callbacks['edit'](candidate[0], request)
+        # A browser event retains the preparation version visible at dispatch.
+        self.assertNotEqual(candidate[0], accepted[0])
+        revision = self.manager.session_revision('browser')
+        for token, text in ((candidate[0], 'cat'), (candidate[0], 'cat d'),
+                            (accepted[0], 'cat dog')):
+            delayed = callbacks['edit'](token, text, request)
+            self.assertEqual(ordinary['skip_view'](), delayed[2:])
+            self.assertEqual(revision, self.manager.session_revision('browser'))
+            self.assertNotEqual(self.paths[1], self.store.resolve('browser', self.paths)[1])
+        edited = callbacks['edit'](accepted[0], 'cat', request)
         self.assertEqual(2 + OUTPUT_COUNT, len(edited))
         self.assertFalse(edited[0])
         self.assertEqual(self.paths, self.store.resolve('browser', self.paths))
+        # Returning to the previously confirmed spelling is still an edit.
+        callbacks['edit'](accepted[0], 'cat dog', request)
+        self.assertEqual(self.paths, self.store.resolve('browser', self.paths))
+
+    def test_keystrokes_in_flight_on_either_side_of_confirm_follow_browser_order(self):
+        request = SimpleNamespace(session_hash='browser')
+        ordinary = make_callbacks(self.manager)
+        callbacks = make_lyrics_preparation_callbacks(
+            self.manager, self.store, lambda *args: self.paths,
+            ordinary['reset_view'], ordinary['skip_view'])
+        prepared = callbacks['load_original'](*self.paths, request)
+        token = prepared[0]
+        callbacks['edit'](f'{token}@10', 'cat d', request)
+        accepted = callbacks['accept'](f'{token}@12', 'cat dog', True, *self.paths, request)
+        self.assertEqual({'__type__': 'update'}, accepted[1])  # Keep any newer typing on screen.
+        self.assertIn('확정한 전곡', accepted[4])
+        revision = self.manager.session_revision('browser')
+        self.manager.sessions.bind('browser', 'active-job')
+        # This keystroke was typed before the click, but arrived later.
+        callbacks['edit'](f'{token}@11', 'cat do', request)
+        self.assertEqual(revision, self.manager.session_revision('browser'))
+        self.assertEqual('active-job', self.manager.current_session_job('browser'))
+        self.assertNotEqual(self.paths[1], self.store.resolve('browser', self.paths)[1])
+        # This keystroke used the same displayed token after the click, before its response.
+        changed = callbacks['edit'](f'{token}@14', 'cat dogs', request)
+        self.assertFalse(changed[0])
+        self.assertEqual(self.paths, self.store.resolve('browser', self.paths))
+        self.assertIsNone(self.manager.current_session_job('browser'))
+        callbacks['accept'](f'{token}@13', 'old text', True, *self.paths, request)
+        self.assertEqual(self.paths, self.store.resolve('browser', self.paths))
+        confirmed = callbacks['accept'](f'{token}@15', 'cat dogs', True, *self.paths, request)
+        self.assertIn('확정한 전곡', confirmed[4])
+        self.assertEqual('cat dogs', read_text(self.store.resolve('browser', self.paths)[1]))
 
 
 if __name__ == '__main__':

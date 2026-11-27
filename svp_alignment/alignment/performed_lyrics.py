@@ -3,7 +3,14 @@
 from itertools import groupby
 import math
 
+from .source_lyrics import UPLOADED_TXT_REVIEW
+
 REPEAT_POLICY = 'observed-english-stanza-copies-v1'
+
+
+def allows_observed_repeats(review):
+    """An edited upload follows TXT placement. Reviewed ASR already describes the performance."""
+    return not review or (isinstance(review, dict) and review.get('source') == UPLOADED_TXT_REVIEW)
 
 
 def performed_words(original, plan, duration):

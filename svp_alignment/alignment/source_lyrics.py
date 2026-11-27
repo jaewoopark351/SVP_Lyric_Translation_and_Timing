@@ -4,6 +4,9 @@ import unicodedata
 from pathlib import Path
 
 
+UPLOADED_TXT_REVIEW = 'uploaded TXT + explicit text review'
+
+
 def _token_spans(text):
     index = 0
     while index < len(text):
@@ -23,13 +26,13 @@ def _token_spans(text):
         yield start, text[start:index]
 
 
-def parse_words(text):
+def parse_words(text, *, allow_empty=False):
     words = []
     for line, source in enumerate(text.splitlines(), 1):
         for start, token in _token_spans(source):
             words.append(dict(word_index=len(words), line=line,
                               column=start + 1, source=token))
-    if not words:
+    if not words and not allow_empty:
         raise ValueError('TXT에서 배치할 가사 단어를 찾을 수 없습니다.')
     return words
 

@@ -4,7 +4,7 @@ from bisect import bisect_left, bisect_right
 from collections import defaultdict
 from math import ceil, floor
 
-from ..alignment.performed_lyrics import REPEAT_POLICY, performed_words
+from ..alignment.performed_lyrics import REPEAT_POLICY, allows_observed_repeats, performed_words
 from ..alignment.source_lyrics import read_text
 from .ctc_decoding import decode_words
 from .model_catalog import ENGLISH_MODELS
@@ -13,7 +13,7 @@ from .waveform import FRAME_CENTER, FRAME_SAMPLES, MODEL_RATE
 
 
 def repeat_request(summary):
-    if (summary['model_id'] not in ENGLISH_MODELS or summary.get('lyrics_review')
+    if (summary['model_id'] not in ENGLISH_MODELS or not allows_observed_repeats(summary.get('lyrics_review'))
             or summary.get('language', 'auto') not in ('eng', 'auto')
             or summary.get('selection', {}).get('mode', 'sequence') != 'sequence'):
         return {}

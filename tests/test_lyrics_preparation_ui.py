@@ -26,11 +26,17 @@ class LyricsPreparationUiTests(unittest.TestCase):
         events = {event.fn.__name__: event for event in app.fns.values()}
         edit = events['edit']
         self.assertFalse(edit.queue)
+        self.assertEqual([components['preparation-token'], components['candidate-lyrics']], edit.inputs)
+        self.assertFalse(components['preparation-token'].stateful)
+        self.assertFalse(components['preparation-token'].visible)
         self.assertEqual(OUTPUT_COUNT + 2, len(edit.outputs))
         self.assertIs(components['candidate-confirmed'], edit.outputs[0])
         self.assertIs(components['preparation-status'], edit.outputs[1])
         dependencies = [event for event in app.config['dependencies'] if event['id'] == edit._id]
         self.assertEqual([(components['candidate-lyrics']._id, 'input')], dependencies[0]['targets'])
+        self.assertEqual('always_last', dependencies[0]['trigger_mode'])
+        self.assertTrue(dependencies[0]['js'])
+        self.assertEqual(dependencies[0]['js'], app.config['dependencies'][events['accept']._id]['js'])
         for kind in ('svp', 'txt', 'wav'):
             for action in ('upload', 'clear'):
                 event = events[f'{action}_{kind}']

@@ -5,6 +5,8 @@ import hashlib
 import json
 import math
 
+from .performed_lyrics import allows_observed_repeats
+
 
 SELECTION_SCHEMA = 1
 _MODES = frozenset({'sequence', 'parallel', 'independent'})
@@ -145,7 +147,7 @@ def performance_selection(document, summary, words, repeat_plan):
     selection = summary['selection']
     if repeat_plan is None:
         return selection
-    if selection['mode'] != 'sequence' or summary.get('lyrics_review'):
+    if selection['mode'] != 'sequence' or not allows_observed_repeats(summary.get('lyrics_review')):
         raise ValueError('확정 가사 또는 별도 성부 범위에 후렴 반복을 추가할 수 없습니다.')
     return normalize_selection(
         document, words, dict(mode='sequence', track_indices=selection['track_indices']),

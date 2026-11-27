@@ -7,9 +7,13 @@ import os
 from pathlib import Path
 from uuid import UUID, uuid4
 
-from ..alignment.source_lyrics import parse_words, read_text
+from ..alignment.source_lyrics import UPLOADED_TXT_REVIEW, parse_words, read_text
 from ..verification.lyrics_review import SCHEMA, reviewed_lyrics
 from ..verification.preservation import file_hash
+
+
+def _textarea_text(text):
+    return text.replace('\r\n', '\n').replace('\r', '\n')
 
 
 class LyricsPreparationArtifacts:
@@ -77,15 +81,19 @@ class LyricsPreparationArtifacts:
             stream.write(text)
             stream.flush()
             os.fsync(stream.fileno())
+        original_text = read_text(paths[1])
+        from_txt = evidence.get('source') == 'uploaded_txt'
+        initial_text = original_text if from_txt else evidence['reconciliation']['candidate_text']
         metadata = {
             'schema': SCHEMA, 'preparation_id': evidence['id'],
             'original_inputs': original_inputs,
-            'original_word_count': len(parse_words(read_text(paths[1]))),
+            'original_word_count': len(parse_words(original_text, allow_empty=from_txt)),
             'accepted_word_count': word_count, 'accepted_sha256': file_hash(accepted),
-            'candidate_edited': text != evidence['reconciliation']['candidate_text'],
+            'candidate_edited': _textarea_text(text) != _textarea_text(initial_text),
             'confirmation': 'explicit-text-review', 'confirmed': True,
             'confirmed_at': datetime.now(timezone.utc).isoformat(),
-            'source': 'ASR candidate + explicit text review',
+            'source': (UPLOADED_TXT_REVIEW if from_txt
+                       else 'ASR candidate + explicit text review'),
             'preparation_evidence': {'path': str(preparation_path),
                                      'sha256': file_hash(preparation_path)},
             'overall': 'NOT_VERIFIED',

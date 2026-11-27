@@ -3,6 +3,7 @@
 import json
 import math
 
+from ..alignment.source_lyrics import UPLOADED_TXT_REVIEW
 from ..audio.model_catalog import HEAVY_MODEL, QWEN_MODEL
 from .placement_quality import summarize_quality
 
@@ -187,6 +188,7 @@ def _lyrics_review_lines(review):
     original = review.get('original_inputs', [])
     original_txt = original[1] if len(original) > 1 else {}
     evidence = review.get('preparation_evidence', {})
+    initial = '원본 TXT' if review.get('source') == UPLOADED_TXT_REVIEW else 'ASR 후보'
     lines = ['', '## 사용자 검토로 확정한 가사 입력', '',
              f"- 확정 출처: {_cell(review.get('source', ''))}. "
              f"확정 방식: `{_cell(review.get('confirmation', ''))}`.",
@@ -194,11 +196,11 @@ def _lyrics_review_lines(review):
              f"사용자 검토·확정 TXT {review.get('accepted_word_count', '')}단어.",
              f"- 원본 TXT SHA-256: `{_cell(original_txt.get('sha256', ''))}`.",
              f"- 확정 TXT SHA-256: `{_cell(review.get('accepted_sha256', ''))}`.",
-             f"- ASR 후보를 사용자 편집: `{bool(review.get('candidate_edited'))}`. "
+             f"- {initial}를 사용자 편집: `{bool(review.get('candidate_edited'))}`. "
              f"명시적 텍스트 확인: `{bool(review.get('confirmed'))}`. "
              f"확정 시각: {_cell(review.get('confirmed_at', ''))}.",
              f"- 입력 검토 근거 SHA-256: `{_cell(evidence.get('sha256', ''))}`.",
-             '- ASR 후보를 사용자가 검토해 문자 내용을 확정한 이력입니다. '
+             f'- {initial}를 사용자가 검토해 문자 내용을 확정한 이력입니다. '
              '실제 가창·음절 시각·가사와 음원의 일치가 검증됐다는 뜻이 아닙니다. '
              '전체 가창 판정은 `NOT_VERIFIED`입니다.']
     for index, item in enumerate(original):
