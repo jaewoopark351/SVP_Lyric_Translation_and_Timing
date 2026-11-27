@@ -1,0 +1,140 @@
+{
+  "data": [
+    null,
+    null,
+    "",
+    "보컬 트랙을 확인했습니다. 대상 트랙과 처리 방식을 선택한 뒤 입력 검사를 실행하세요.",
+    "입력 검사 대기",
+    "결과 생성 대기",
+    {
+      "headers": [
+        "음표",
+        "트랙",
+        "트랙 이름",
+        "가사 흐름",
+        "성부",
+        "TXT 행",
+        "TXT 단어",
+        "원본 가사",
+        "수정 가사",
+        "원본 시작 (초)",
+        "수정 시작 (초)",
+        "원본 길이 (초)",
+        "수정 길이 (초)",
+        "시작 오차 전 (ms)",
+        "시작 오차 후 (ms)",
+        "종료 오차 전 (ms)",
+        "종료 오차 후 (ms)",
+        "상태",
+        "미확정 사유",
+        "시작 근거",
+        "종료 근거",
+        "음표 ID",
+        "배치 행동",
+        "검토 상태",
+        "기호 연결 위험"
+      ],
+      "data": [],
+      "metadata": null
+    },
+    {
+      "headers": [
+        "트랙",
+        "트랙 이름",
+        "가사 흐름",
+        "성부",
+        "TXT 행",
+        "행 내 위치",
+        "원문 단어",
+        "음표 번호",
+        "SVP 가사",
+        "음절",
+        "상태",
+        "미확정 사유",
+        "미확정 시작 (초)",
+        "미확정 끝 (초)",
+        "검토 상태",
+        "기호 연결 위험"
+      ],
+      "data": [],
+      "metadata": null
+    },
+    "",
+    null,
+    {
+      "interactive": false,
+      "__type__": "update"
+    },
+    {
+      "interactive": false,
+      "__type__": "update"
+    },
+    {
+      "interactive": false,
+      "__type__": "update"
+    },
+    null,
+    {
+      "__type__": "update"
+    },
+    {
+      "__type__": "update"
+    },
+    {
+      "__type__": "update"
+    },
+    {
+      "__type__": "update"
+    },
+    {
+      "__type__": "update"
+    },
+    {
+      "choices": [
+        [
+          "1. 제목 없는 트랙 · 음표 625개 · 29.775–233.720초",
+          0
+        ]
+      ],
+      "value": [
+        0
+      ],
+      "__type__": "update"
+    },
+    "sequence",
+    {
+      "visible": false,
+      "value": {
+        "headers": [
+          "트랙 번호",
+          "TXT 시작 행",
+          "TXT 마지막 행"
+        ],
+        "data": [
+          [
+            1,
+            null,
+            null
+          ]
+        ],
+        "metadata": null
+      },
+      "__type__": "update"
+    },
+    "**보컬 트랙 목록** · 화면 트랙 번호는 원본 순서입니다.\n\n- **1. 제목 없는 트랙** · 음표 625개 · 29.775–233.720초\n\n- Uploaded WAV timing is assumed to share the single linked audio reference origin; audio_offset is applied without loading that external audio.",
+    {
+      "track_indices": [
+        0
+      ],
+      "mode": "sequence",
+      "ranges": {}
+    }
+  ],
+  "is_generating": false,
+  "iterator": null,
+  "duration": 0.04709601402282715,
+  "average_duration": 0.04709601402282715,
+  "render_config": null,
+  "changed_state_ids": [],
+  "used_cache": null
+}

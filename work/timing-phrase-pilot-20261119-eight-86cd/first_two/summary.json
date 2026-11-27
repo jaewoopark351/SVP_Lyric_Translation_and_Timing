@@ -1,0 +1,47 @@
+{
+  "name": "first_two",
+  "variant": "broad",
+  "lines": [
+    1,
+    2
+  ],
+  "word_range": [
+    0,
+    6
+  ],
+  "crop_source_s": [
+    29.025,
+    36.5
+  ],
+  "expected_words": 7,
+  "expected_hangul_syllables": 19,
+  "model_input_units": 19,
+  "raw_units": 19,
+  "valid_raw_spans": 18,
+  "zero_spans": 1,
+  "raw_overlaps": 0,
+  "valid_words": 6,
+  "accepted_units": 17,
+  "full_qwen_valid_words": 2,
+  "map_failure": "",
+  "seconds": 16.297,
+  "zero_span_units": [
+    {
+      "text": "서",
+      "start_time": 3.12,
+      "end_time": 3.12,
+      "source_start_s": 32.144999999999996,
+      "source_end_s": 32.144999999999996
+    }
+  ],
+  "large_model_disagreements": [
+    {
+      "word_index": 3,
+      "source": "됐어",
+      "start_delta_s": -0.05250000000000199,
+      "end_delta_s": -1.0725000000000051
+    }
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

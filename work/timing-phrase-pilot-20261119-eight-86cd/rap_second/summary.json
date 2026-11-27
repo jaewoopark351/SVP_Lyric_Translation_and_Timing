@@ -1,0 +1,69 @@
+{
+  "name": "rap_second",
+  "variant": "broad",
+  "lines": [
+    33,
+    36
+  ],
+  "word_range": [
+    143,
+    169
+  ],
+  "crop_source_s": [
+    119.8,
+    134.0
+  ],
+  "expected_words": 27,
+  "expected_hangul_syllables": 62,
+  "model_input_units": 64,
+  "raw_units": 64,
+  "valid_raw_spans": 59,
+  "zero_spans": 5,
+  "raw_overlaps": 0,
+  "valid_words": 22,
+  "accepted_units": 51,
+  "full_qwen_valid_words": 0,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 0.123,
+  "zero_span_units": [
+    {
+      "text": "스",
+      "start_time": 2.08,
+      "end_time": 2.08,
+      "source_start_s": 121.88,
+      "source_end_s": 121.88
+    },
+    {
+      "text": "자",
+      "start_time": 4.8,
+      "end_time": 4.8,
+      "source_start_s": 124.6,
+      "source_end_s": 124.6
+    },
+    {
+      "text": "해",
+      "start_time": 6.56,
+      "end_time": 6.56,
+      "source_start_s": 126.36,
+      "source_end_s": 126.36
+    },
+    {
+      "text": "oh",
+      "start_time": 11.36,
+      "end_time": 11.36,
+      "source_start_s": 131.16,
+      "source_end_s": 131.16
+    },
+    {
+      "text": "yeah",
+      "start_time": 11.44,
+      "end_time": 11.44,
+      "source_start_s": 131.24,
+      "source_end_s": 131.24
+    }
+  ],
+  "large_model_disagreements": [],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

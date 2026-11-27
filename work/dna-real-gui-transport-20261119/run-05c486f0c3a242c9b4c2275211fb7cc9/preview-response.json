@@ -1,0 +1,23 @@
+{
+  "data": [
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\gradio-cache\\1b9a5806ddd3581ae6d58f779840223d24aecc01627ff5ec43832d04cd6cf1b3\\a7bacfb8ce9c4d6d9e6089814b2a4158.wav",
+      "url": "/gradio_api/file=C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\gradio-cache\\1b9a5806ddd3581ae6d58f779840223d24aecc01627ff5ec43832d04cd6cf1b3\\a7bacfb8ce9c4d6d9e6089814b2a4158.wav",
+      "size": null,
+      "orig_name": "a7bacfb8ce9c4d6d9e6089814b2a4158.wav",
+      "mime_type": null,
+      "is_stream": false,
+      "meta": {
+        "_type": "gradio.FileData"
+      }
+    },
+    "원본 보컬의 선택 구간입니다. 합성 결과가 아닙니다."
+  ],
+  "is_generating": false,
+  "iterator": null,
+  "duration": 0.18881607055664062,
+  "average_duration": 0.18881607055664062,
+  "render_config": null,
+  "changed_state_ids": [],
+  "used_cache": null
+}

@@ -1,0 +1,75 @@
+{
+  "scope": "Read-only acceptance targets for the supplied three DNA files and output 954ab50c-49ac-4000-af47-14b4c61537ca",
+  "status": "NOT_VERIFIED",
+  "reference_audio_sha256": "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3",
+  "do_not_use": "Sibling alternate-dry-stem audio-derived evidence does not describe the supplied Vocals WAV.",
+  "checks": [
+    {
+      "priority": "P0",
+      "target": "Exact inputs and physical note preservation",
+      "status": "PASS",
+      "evidence": "Actual source/output SVP parsed; 625 referenced vocal notes; all non-lyrics fields identical. Exact supplied Vocals WAV hash verified at analysis start and end. TXT ledger contains 66 lines and 261 source tokens."
+    },
+    {
+      "priority": "P0",
+      "target": "Global or local grid displacement",
+      "status": "NO_GLOBAL_SHIFT_EVIDENCE",
+      "evidence": "Independent supplied-WAV band spectral-flux support is maximal at 0 ms globally and in 8 of 10 sections; first rap and outro support +10 ms. Nearest flux peak signed median +2.415 ms, absolute p90 41.805 ms across 625 original note starts.",
+      "limit": "These are acoustic energy/attack observations, not sung phoneme identity or verified vocal accuracy. Do not retime all notes from CTC word starts."
+    },
+    {
+      "priority": "P0",
+      "target": "Source accounting and every unplaced token",
+      "status": "FAIL",
+      "evidence": "253/261 tokens placed, eight unplaced: zero-based indices 36, 41, 80, 94, 95, 111, 113, 216. No duplicate attack syllable IDs in the saved ledger. Every missing source token needs explicit acoustic/physical-note disposition; do not delete parenthesized echoes to improve counts."
+    },
+    {
+      "priority": "P0",
+      "target": "Unassigned original placeholder notes",
+      "status": "FAIL",
+      "evidence": "29 notes remain unchanged la, in 12 runs. Runs include notes 11-12 at 32.900-33.515, 200-201 at 91.695-92.015, 519-523 at 197.165-198.685, and 621-625 at 230.400-233.720. These require lyric/held-syllable ownership decisions on the supplied WAV before a normal-sounding export can be claimed."
+    },
+    {
+      "priority": "P0",
+      "target": "Phrase-local re-alignment on repeated hooks",
+      "status": "FAIL",
+      "evidence": "Line 23 loses source words 94 and 95, and line 47 spans the word 212 across 164.3375-167.9775. Repeated hook phrases must be bounded independently and compared with physical score runs. The supplied WAV has audible-energy evidence in these regions, unlike the alternate dry stem. Do not classify them as absent audio based on alternate input."
+    },
+    {
+      "priority": "P1",
+      "target": "First verse, lines 1-4",
+      "status": "PARTIAL",
+      "evidence": "First three lines now map 10/9/11 candidate attacks to 10/9/11 notes without compression. Line 4 maps 11 candidate syllables to eight notes with two compressed attacks. Check first-word syllables at notes 1-3, next word at note 4, the two leftover la notes 11-12, DNA-letter articulation, and line-4 compression with actual playback."
+    },
+    {
+      "priority": "P1",
+      "target": "Rap and parenthesized backing repeats",
+      "status": "FAIL",
+      "evidence": "44 source tokens are inside parentheses. Lines 18 and 20 map 16 and 14 candidate syllables onto 10 and eight notes; missing words include parenthesized yuh/echo and a main-line repeated token. Determine actual sequential/overlapping voice ownership rather than deleting or forcing repeats into the wrong note."
+    },
+    {
+      "priority": "P1",
+      "target": "Acronym and stutter pronunciation",
+      "status": "NOT_VERIFIED",
+      "evidence": "All twelve DNA-containing source tokens have explicit letter candidates, but several hooks still compress all three candidates into one note, one DNA token is unplaced, and mixed DNA plus Korean text uses raw letter fragments. I-I and La-la-la-la-la still rely on generic English spelling rules. Check actual Synthesizer V voice/dictionary behavior; CTC letter labels are not confirmed English or Korean letter-name phonemes."
+    },
+    {
+      "priority": "P1",
+      "target": "Final verse and outro, lines 59-66",
+      "status": "FAIL",
+      "evidence": "Line 66 maps ten candidate syllables onto six notes and leaves the final five notes as la. Last DNA source word is compressed onto note 620 at 229.440, while physical notes 621-625 continue through 233.720. The exact supplied WAV contains strong outro vocal energy; compare repeated phrase and letter attacks over the whole tail, not only the current CTC window ending 229.5775."
+    },
+    {
+      "priority": "P1",
+      "target": "Studio opening and actual Korean synthesis",
+      "status": "NOT_RUN",
+      "evidence": "Original referenced group database name/language/backend fields are blank and version is -2. The same blank values are preserved in output. A usable installed voice assignment and actual rendered playback must be observed separately from successful JSON parsing. Do not infer Korean synthesis support from the acoustic alignment model."
+    },
+    {
+      "priority": "P2",
+      "target": "Suspected TXT spelling or transcription differences",
+      "status": "UNKNOWN",
+      "evidence": "No actual lyric typo has been established from listening in this audit. Preserve every source word, its spelling, punctuation position, and repetition. Parentheses, I-I, mixed (DNA) plus particle, and hyphenated La runs are known parsing/pronunciation risks, not authorization to replace the supplied lyrics."
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "expected_syllables": 19,
+  "rows": [
+    {
+      "syllable_index": 0,
+      "text": "첫",
+      "qwen_crop_local": {
+        "text": "첫",
+        "start_time": 0.56,
+        "end_time": 0.96
+      },
+      "qwen_crop_source_start_s": 29.584999999999997,
+      "qwen_crop_source_end_s": 29.985,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "첫",
+        "start_time": 29.6,
+        "end_time": 29.92
+      },
+      "mms_source": {
+        "char_end": 4,
+        "char_start": 0,
+        "end": 29.917499999999997,
+        "normalized": "ceos",
+        "observation_method": "CTC",
+        "p": 0.153221,
+        "start": 29.6375,
+        "text": "첫"
+      },
+      "qwen_minus_mms_start_ms": -52.50000000000199,
+      "qwen_minus_mms_end_ms": 67.50000000000256
+    },
+    {
+      "syllable_index": 1,
+      "text": "눈",
+      "qwen_crop_local": {
+        "text": "눈",
+        "start_time": 0.96,
+        "end_time": 1.28
+      },
+      "qwen_crop_source_start_s": 29.985,
+      "qwen_crop_source_end_s": 30.305,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "눈",
+        "start_time": 30.0,
+        "end_time": 30.32
+      },
+      "mms_source": {
+        "char_end": 7,
+        "char_start": 4,
+        "end": 30.217499999999998,
+        "normalized": "nun",
+        "observation_method": "CTC",
+        "p": 0.278484,
+        "start": 30.0175,
+        "text": "눈"
+      },
+      "qwen_minus_mms_start_ms": -32.49999999999886,
+      "qwen_minus_mms_end_ms": 87.50000000000213
+    },
+    {
+      "syllable_index": 2,
+      "text": "에",
+      "qwen_crop_local": {
+        "text": "에",
+        "start_time": 1.28,
+        "end_time": 1.36
+      },
+      "qwen_crop_source_start_s": 30.305,
+      "qwen_crop_source_end_s": 30.384999999999998,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "에",
+        "start_time": 30.4,
+        "end_time": 30.4
+      },
+      "mms_source": {
+        "char_end": 8,
+        "char_start": 7,
+        "end": 30.2775,
+        "normalized": "e",
+        "observation_method": "CTC",
+        "p": 0.001686,
+        "start": 30.2575,
+        "text": "에"
+      },
+      "qwen_minus_mms_start_ms": 47.49999999999943,
+      "qwen_minus_mms_end_ms": 107.49999999999815
+    },
+    {
+      "syllable_index": 3,
+      "text": "널",
+      "qwen_crop_local": {
+        "text": "널",
+        "start_time": 1.44,
+        "end_time": 1.68
+      },
+      "qwen_crop_source_start_s": 30.465,
+      "qwen_crop_source_end_s": 30.705,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "널",
+        "start_time": 30.4,
+        "end_time": 30.4
+      },
+      "mms_source": {
+        "char_end": 4,
+        "char_start": 0,
+        "end": 30.6775,
+        "normalized": "neol",
+        "observation_method": "CTC",
+        "p": 0.279389,
+        "start": 30.2975,
+        "text": "널"
+      },
+      "qwen_minus_mms_start_ms": 167.50000000000043,
+      "qwen_minus_mms_end_ms": 27.499999999999858
+    },
+    {
+      "syllable_index": 4,
+      "text": "알",
+      "qwen_crop_local": {
+        "text": "알",
+        "start_time": 1.68,
+        "end_time": 1.92
+      },
+      "qwen_crop_source_start_s": 30.705,
+      "qwen_crop_source_end_s": 30.945,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "알",
+        "start_time": 30.64,
+        "end_time": 31.12
+      },
+      "mms_source": {
+        "char_end": 2,
+        "char_start": 0,
+        "end": 31.0175,
+        "normalized": "al",
+        "observation_method": "CTC",
+        "p": 0.497341,
+        "start": 30.8175,
+        "text": "알"
+      },
+      "qwen_minus_mms_start_ms": -112.50000000000071,
+      "qwen_minus_mms_end_ms": -72.49999999999801
+    },
+    {
+      "syllable_index": 5,
+      "text": "아",
+      "qwen_crop_local": {
+        "text": "아",
+        "start_time": 2.0,
+        "end_time": 2.16
+      },
+      "qwen_crop_source_start_s": 31.025,
+      "qwen_crop_source_end_s": 31.185,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "아",
+        "start_time": 31.12,
+        "end_time": 31.12
+      },
+      "mms_source": {
+        "char_end": 3,
+        "char_start": 2,
+        "end": 31.0775,
+        "normalized": "a",
+        "observation_method": "CTC",
+        "p": 0.939208,
+        "start": 31.057499999999997,
+        "text": "아"
+      },
+      "qwen_minus_mms_start_ms": -32.49999999999886,
+      "qwen_minus_mms_end_ms": 107.49999999999815
+    },
+    {
+      "syllable_index": 6,
+      "text": "보",
+      "qwen_crop_local": {
+        "text": "보",
+        "start_time": 2.16,
+        "end_time": 2.32
+      },
+      "qwen_crop_source_start_s": 31.185,
+      "qwen_crop_source_end_s": 31.345,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "보",
+        "start_time": 31.2,
+        "end_time": 31.36
+      },
+      "mms_source": {
+        "char_end": 5,
+        "char_start": 3,
+        "end": 31.2975,
+        "normalized": "bo",
+        "observation_method": "CTC",
+        "p": 0.479352,
+        "start": 31.1775,
+        "text": "보"
+      },
+      "qwen_minus_mms_start_ms": 7.500000000000284,
+      "qwen_minus_mms_end_ms": 47.49999999999943
+    },
+    {
+      "syllable_index": 7,
+      "text": "게",
+      "qwen_crop_local": {
+        "text": "게",
+        "start_time": 2.32,
+        "end_time": 2.56
+      },
+      "qwen_crop_source_start_s": 31.345,
+      "qwen_crop_source_end_s": 31.584999999999997,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "게",
+        "start_time": 31.44,
+        "end_time": 31.52
+      },
+      "mms_source": {
+        "char_end": 7,
+        "char_start": 5,
+        "end": 31.5175,
+        "normalized": "ge",
+        "observation_method": "CTC",
+        "p": 0.471071,
+        "start": 31.417499999999997,
+        "text": "게"
+      },
+      "qwen_minus_mms_start_ms": -72.49999999999801,
+      "qwen_minus_mms_end_ms": 67.499999999999
+    },
+    {
+      "syllable_index": 8,
+      "text": "됐",
+      "qwen_crop_local": {
+        "text": "됐",
+        "start_time": 2.56,
+        "end_time": 3.04
+      },
+      "qwen_crop_source_start_s": 31.584999999999997,
+      "qwen_crop_source_end_s": 32.065,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "됐",
+        "start_time": 31.52,
+        "end_time": 31.68
+      },
+      "mms_source": {
+        "char_end": 6,
+        "char_start": 0,
+        "end": 32.0175,
+        "normalized": "dwaiss",
+        "observation_method": "CTC",
+        "p": 0.312962,
+        "start": 31.6375,
+        "text": "됐"
+      },
+      "qwen_minus_mms_start_ms": -52.50000000000199,
+      "qwen_minus_mms_end_ms": 47.49999999999943
+    },
+    {
+      "syllable_index": 9,
+      "text": "어",
+      "qwen_crop_local": {
+        "text": "어",
+        "start_time": 3.04,
+        "end_time": 3.12
+      },
+      "qwen_crop_source_start_s": 32.065,
+      "qwen_crop_source_end_s": 32.144999999999996,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "어",
+        "start_time": 32.08,
+        "end_time": 32.16
+      },
+      "mms_source": {
+        "char_end": 8,
+        "char_start": 6,
+        "end": 33.2175,
+        "normalized": "eo",
+        "observation_method": "CTC",
+        "p": 0.013055,
+        "start": 32.1175,
+        "text": "어"
+      },
+      "qwen_minus_mms_start_ms": -52.50000000000199,
+      "qwen_minus_mms_end_ms": -1072.500000000005
+    },
+    {
+      "syllable_index": 10,
+      "text": "서",
+      "qwen_crop_local": {
+        "text": "서",
+        "start_time": 3.12,
+        "end_time": 3.12
+      },
+      "qwen_crop_source_start_s": 32.144999999999996,
+      "qwen_crop_source_end_s": 32.144999999999996,
+      "qwen_crop_positive_duration": false,
+      "qwen_whole_raw": {
+        "text": "서",
+        "start_time": 32.16,
+        "end_time": 32.16
+      },
+      "mms_source": {
+        "char_end": 3,
+        "char_start": 0,
+        "end": 33.5975,
+        "normalized": "seo",
+        "observation_method": "CTC",
+        "p": 0.648676,
+        "start": 33.4375,
+        "text": "서"
+      },
+      "qwen_minus_mms_start_ms": -1292.500000000004,
+      "qwen_minus_mms_end_ms": -1452.5000000000005
+    },
+    {
+      "syllable_index": 11,
+      "text": "롤",
+      "qwen_crop_local": {
+        "text": "롤",
+        "start_time": 3.84,
+        "end_time": 4.88
+      },
+      "qwen_crop_source_start_s": 32.864999999999995,
+      "qwen_crop_source_end_s": 33.905,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "롤",
+        "start_time": 33.76,
+        "end_time": 33.92
+      },
+      "mms_source": {
+        "char_end": 6,
+        "char_start": 3,
+        "end": 33.9175,
+        "normalized": "rol",
+        "observation_method": "CTC",
+        "p": 0.356074,
+        "start": 33.7375,
+        "text": "롤"
+      },
+      "qwen_minus_mms_start_ms": -872.5000000000023,
+      "qwen_minus_mms_end_ms": -12.499999999995737
+    },
+    {
+      "syllable_index": 12,
+      "text": "불",
+      "qwen_crop_local": {
+        "text": "불",
+        "start_time": 4.96,
+        "end_time": 5.12
+      },
+      "qwen_crop_source_start_s": 33.985,
+      "qwen_crop_source_end_s": 34.144999999999996,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "불",
+        "start_time": 33.92,
+        "end_time": 34.24
+      },
+      "mms_source": {
+        "char_end": 3,
+        "char_start": 0,
+        "end": 34.1575,
+        "normalized": "bul",
+        "observation_method": "CTC",
+        "p": 0.695764,
+        "start": 33.9775,
+        "text": "불"
+      },
+      "qwen_minus_mms_start_ms": 7.500000000000284,
+      "qwen_minus_mms_end_ms": -12.500000000002842
+    },
+    {
+      "syllable_index": 13,
+      "text": "러",
+      "qwen_crop_local": {
+        "text": "러",
+        "start_time": 5.12,
+        "end_time": 5.28
+      },
+      "qwen_crop_source_start_s": 34.144999999999996,
+      "qwen_crop_source_end_s": 34.305,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "러",
+        "start_time": 34.24,
+        "end_time": 34.24
+      },
+      "mms_source": {
+        "char_end": 6,
+        "char_start": 3,
+        "end": 34.2175,
+        "normalized": "reo",
+        "observation_method": "CTC",
+        "p": 0.125775,
+        "start": 34.1575,
+        "text": "러"
+      },
+      "qwen_minus_mms_start_ms": -12.500000000002842,
+      "qwen_minus_mms_end_ms": 87.49999999999858
+    },
+    {
+      "syllable_index": 14,
+      "text": "왔",
+      "qwen_crop_local": {
+        "text": "왔",
+        "start_time": 5.28,
+        "end_time": 5.6
+      },
+      "qwen_crop_source_start_s": 34.305,
+      "qwen_crop_source_end_s": 34.625,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "왔",
+        "start_time": 34.24,
+        "end_time": 34.56
+      },
+      "mms_source": {
+        "char_end": 10,
+        "char_start": 6,
+        "end": 34.5775,
+        "normalized": "wass",
+        "observation_method": "CTC",
+        "p": 0.295637,
+        "start": 34.2575,
+        "text": "왔"
+      },
+      "qwen_minus_mms_start_ms": 47.49999999999943,
+      "qwen_minus_mms_end_ms": 47.49999999999943
+    },
+    {
+      "syllable_index": 15,
+      "text": "던",
+      "qwen_crop_local": {
+        "text": "던",
+        "start_time": 5.6,
+        "end_time": 5.84
+      },
+      "qwen_crop_source_start_s": 34.625,
+      "qwen_crop_source_end_s": 34.864999999999995,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "던",
+        "start_time": 34.64,
+        "end_time": 34.88
+      },
+      "mms_source": {
+        "char_end": 14,
+        "char_start": 10,
+        "end": 34.8375,
+        "normalized": "deon",
+        "observation_method": "CTC",
+        "p": 0.288638,
+        "start": 34.637499999999996,
+        "text": "던"
+      },
+      "qwen_minus_mms_start_ms": -12.499999999995737,
+      "qwen_minus_mms_end_ms": 27.499999999996305
+    },
+    {
+      "syllable_index": 16,
+      "text": "것",
+      "qwen_crop_local": {
+        "text": "것",
+        "start_time": 5.84,
+        "end_time": 6.0
+      },
+      "qwen_crop_source_start_s": 34.864999999999995,
+      "qwen_crop_source_end_s": 35.025,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "것",
+        "start_time": 34.88,
+        "end_time": 35.04
+      },
+      "mms_source": {
+        "char_end": 4,
+        "char_start": 0,
+        "end": 35.0175,
+        "normalized": "geos",
+        "observation_method": "CTC",
+        "p": 0.176133,
+        "start": 34.8575,
+        "text": "것"
+      },
+      "qwen_minus_mms_start_ms": 7.499999999993179,
+      "qwen_minus_mms_end_ms": 7.500000000000284
+    },
+    {
+      "syllable_index": 17,
+      "text": "처",
+      "qwen_crop_local": {
+        "text": "처",
+        "start_time": 6.0,
+        "end_time": 6.16
+      },
+      "qwen_crop_source_start_s": 35.025,
+      "qwen_crop_source_end_s": 35.185,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "처",
+        "start_time": 35.04,
+        "end_time": 35.2
+      },
+      "mms_source": {
+        "char_end": 7,
+        "char_start": 4,
+        "end": 35.1975,
+        "normalized": "ceo",
+        "observation_method": "CTC",
+        "p": 0.375516,
+        "start": 35.0775,
+        "text": "처"
+      },
+      "qwen_minus_mms_start_ms": -52.50000000000199,
+      "qwen_minus_mms_end_ms": -12.499999999995737
+    },
+    {
+      "syllable_index": 18,
+      "text": "럼",
+      "qwen_crop_local": {
+        "text": "럼",
+        "start_time": 6.16,
+        "end_time": 6.72
+      },
+      "qwen_crop_source_start_s": 35.185,
+      "qwen_crop_source_end_s": 35.745,
+      "qwen_crop_positive_duration": true,
+      "qwen_whole_raw": {
+        "text": "럼",
+        "start_time": 35.2,
+        "end_time": 35.28
+      },
+      "mms_source": {
+        "char_end": 11,
+        "char_start": 7,
+        "end": 35.7375,
+        "normalized": "reom",
+        "observation_method": "CTC",
+        "p": 0.414412,
+        "start": 35.2575,
+        "text": "럼"
+      },
+      "qwen_minus_mms_start_ms": -72.49999999999801,
+      "qwen_minus_mms_end_ms": 7.500000000000284
+    }
+  ],
+  "comparison_type": "model disagreement, not timing error",
+  "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\timing-phrase-pilot-20261119-qwen-exact-518f\\audio\\attempt-35fab2765a0e43e9af52b6990894b2de\\qwen-observations.json",
+  "actual_offset_s": 29.025,
+  "mms_valid_words_same_text": 7,
+  "mms_observed_syllables_same_text": 19,
+  "manual_listening": "NOT_RUN",
+  "accuracy": "NOT_VERIFIED",
+  "production_structure": "OUT_OF_SCOPE"
+}

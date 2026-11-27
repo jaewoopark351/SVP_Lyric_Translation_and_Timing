@@ -1,0 +1,3926 @@
+[
+  {
+    "name": "echora_phonetic_score_window",
+    "placed_words": 241,
+    "expected_words": 261,
+    "unplaced": [
+      {
+        "word_index": 19,
+        "source": "우리",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 23,
+        "source": "수학의",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 36,
+        "source": "yuh",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 41,
+        "source": "처",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 72,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 79,
+        "source": "ya",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 82,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 83,
+        "source": "전생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 87,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 88,
+        "source": "다음",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 89,
+        "source": "생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 98,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 109,
+        "source": "love",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 113,
+        "source": "real",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 200,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 201,
+        "source": "전생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 205,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 206,
+        "source": "다음",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 210,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 255,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      }
+    ],
+    "compressed_notes": 36,
+    "sustains": 71,
+    "unassigned_notes": 16,
+    "median_abs_word_head_model_delta_ms": 62.499999999992895,
+    "word_head_model_delta_over_200ms": 11,
+    "dna_candidates": [
+      {
+        "word_index": 10,
+        "source": "DNA가",
+        "start": 37.892500000000005,
+        "end": 38.792500000000004,
+        "p": 0.26941607859916983,
+        "units": [
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 37.892500000000005,
+            "end": 38.49250000000001,
+            "p": 0.09254862313779692,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "가",
+            "label": "ga",
+            "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+            "start": 38.49250000000001,
+            "end": 38.792500000000004,
+            "p": 0.5347172617912292,
+            "char_start": 3,
+            "char_end": 5,
+            "text": "가",
+            "normalized": "ga",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "word_index": 92,
+        "source": "DNA",
+        "start": 88.1725,
+        "end": 92.0125,
+        "p": 0.19144364322225252,
+        "units": [
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 88.1725,
+            "end": 92.0125,
+            "p": 0.19144364322225252,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          197,
+          198,
+          199,
+          200
+        ]
+      },
+      {
+        "word_index": 98,
+        "source": "DNA",
+        "start": 95.5125,
+        "end": 95.5725,
+        "p": 0.05526651752491792,
+        "units": [
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 95.5125,
+            "end": 95.5725,
+            "p": 0.05526651752491792,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 102,
+        "source": "DNA",
+        "start": 102.9325,
+        "end": 103.8925,
+        "p": 0.33955064912637073,
+        "units": [
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 102.9325,
+            "end": 103.8925,
+            "p": 0.33955064912637073,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          227,
+          228,
+          229
+        ]
+      },
+      {
+        "word_index": 126,
+        "source": "DNA",
+        "start": 112.7925,
+        "end": 113.11250000000001,
+        "p": 0.20635791992147764,
+        "units": [
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 112.7925,
+            "end": 113.11250000000001,
+            "p": 0.20635791992147764,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          259
+        ]
+      },
+      {
+        "word_index": 127,
+        "source": "DNA",
+        "start": 113.11250000000001,
+        "end": 113.8925,
+        "p": 0.2914911210536957,
+        "units": [
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 113.11250000000001,
+            "end": 113.8925,
+            "p": 0.2914911210536957,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          260,
+          261,
+          262
+        ]
+      },
+      {
+        "word_index": 210,
+        "source": "DNA",
+        "start": 163.9325,
+        "end": 167.55249999999998,
+        "p": 0.06332055587942402,
+        "units": [
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 163.9325,
+            "end": 167.55249999999998,
+            "p": 0.06332055587942402,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 216,
+        "source": "DNA",
+        "start": 171.33249999999998,
+        "end": 175.0125,
+        "p": 0.03480236356457075,
+        "units": [
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 171.33249999999998,
+            "end": 175.0125,
+            "p": 0.03480236356457075,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          464,
+          465,
+          466
+        ]
+      },
+      {
+        "word_index": 220,
+        "source": "DNA",
+        "start": 178.67249999999999,
+        "end": 179.61249999999998,
+        "p": 0.2431982159614563,
+        "units": [
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 178.67249999999999,
+            "end": 179.61249999999998,
+            "p": 0.2431982159614563,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          477,
+          478,
+          479
+        ]
+      },
+      {
+        "word_index": 250,
+        "source": "DNA",
+        "start": 215.6325,
+        "end": 216.5725,
+        "p": 0.2240572820107142,
+        "units": [
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 215.6325,
+            "end": 216.5725,
+            "p": 0.2240572820107142,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          574,
+          575,
+          576,
+          577
+        ]
+      },
+      {
+        "word_index": 255,
+        "source": "DNA",
+        "start": 222.7525,
+        "end": 222.8125,
+        "p": 0.09616735965634386,
+        "units": [
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 222.7525,
+            "end": 222.8125,
+            "p": 0.09616735965634386,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 260,
+        "source": "DNA",
+        "start": 230.39249999999998,
+        "end": 231.1925,
+        "p": 0.041777102276682854,
+        "units": [
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 230.39249999999998,
+            "end": 231.1925,
+            "p": 0.041777102276682854,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          620,
+          621,
+          622
+        ]
+      }
+    ],
+    "last_word": {
+      "source": "DNA",
+      "start": 230.39249999999998,
+      "end": 231.1925,
+      "p": 0.041777102276682854
+    },
+    "accuracy": "NOT_VERIFIED",
+    "interpretation": "Placement structure and model residuals, not heard timing accuracy"
+  },
+  {
+    "name": "echora_orthographic_score_window",
+    "placed_words": 241,
+    "expected_words": 261,
+    "unplaced": [
+      {
+        "word_index": 19,
+        "source": "우리",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 23,
+        "source": "수학의",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 36,
+        "source": "yuh",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 41,
+        "source": "처",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 72,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 79,
+        "source": "ya",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 82,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 83,
+        "source": "전생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 87,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 88,
+        "source": "다음",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 89,
+        "source": "생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 98,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 109,
+        "source": "love",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 113,
+        "source": "real",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 200,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 201,
+        "source": "전생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 205,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 206,
+        "source": "다음",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 210,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 255,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      }
+    ],
+    "compressed_notes": 37,
+    "sustains": 72,
+    "unassigned_notes": 16,
+    "median_abs_word_head_model_delta_ms": 62.499999999992895,
+    "word_head_model_delta_over_200ms": 11,
+    "dna_candidates": [
+      {
+        "word_index": 10,
+        "source": "DNA가",
+        "start": 38.17250000000001,
+        "end": 38.792500000000004,
+        "p": 0.30521611555013806,
+        "units": [
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 38.17250000000001,
+            "end": 38.49250000000001,
+            "p": 0.15221535138941059,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "가",
+            "label": "ga",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 38.49250000000001,
+            "end": 38.792500000000004,
+            "p": 0.5347172617912292,
+            "char_start": 3,
+            "char_end": 5,
+            "text": "가",
+            "normalized": "ga",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "word_index": 92,
+        "source": "DNA",
+        "start": 88.1725,
+        "end": 92.0125,
+        "p": 0.19144364322225252,
+        "units": [
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 88.1725,
+            "end": 92.0125,
+            "p": 0.19144364322225252,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          197,
+          198,
+          199,
+          200
+        ]
+      },
+      {
+        "word_index": 98,
+        "source": "DNA",
+        "start": 95.5125,
+        "end": 95.5725,
+        "p": 0.05526651752491792,
+        "units": [
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 95.5125,
+            "end": 95.5725,
+            "p": 0.05526651752491792,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 102,
+        "source": "DNA",
+        "start": 102.9325,
+        "end": 103.8925,
+        "p": 0.33955064912637073,
+        "units": [
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 102.9325,
+            "end": 103.8925,
+            "p": 0.33955064912637073,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          227,
+          228,
+          229
+        ]
+      },
+      {
+        "word_index": 126,
+        "source": "DNA",
+        "start": 112.7925,
+        "end": 113.11250000000001,
+        "p": 0.20635791992147764,
+        "units": [
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 112.7925,
+            "end": 113.11250000000001,
+            "p": 0.20635791992147764,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          259
+        ]
+      },
+      {
+        "word_index": 127,
+        "source": "DNA",
+        "start": 113.11250000000001,
+        "end": 113.8925,
+        "p": 0.2914911210536957,
+        "units": [
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 113.11250000000001,
+            "end": 113.8925,
+            "p": 0.2914911210536957,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          260,
+          261,
+          262
+        ]
+      },
+      {
+        "word_index": 210,
+        "source": "DNA",
+        "start": 163.9325,
+        "end": 167.55249999999998,
+        "p": 0.06332055587942402,
+        "units": [
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 163.9325,
+            "end": 167.55249999999998,
+            "p": 0.06332055587942402,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 216,
+        "source": "DNA",
+        "start": 171.33249999999998,
+        "end": 175.0125,
+        "p": 0.03480236356457075,
+        "units": [
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 171.33249999999998,
+            "end": 175.0125,
+            "p": 0.03480236356457075,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          464,
+          465,
+          466
+        ]
+      },
+      {
+        "word_index": 220,
+        "source": "DNA",
+        "start": 178.67249999999999,
+        "end": 179.61249999999998,
+        "p": 0.2431982159614563,
+        "units": [
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 178.67249999999999,
+            "end": 179.61249999999998,
+            "p": 0.2431982159614563,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          477,
+          478,
+          479
+        ]
+      },
+      {
+        "word_index": 250,
+        "source": "DNA",
+        "start": 215.6325,
+        "end": 216.5725,
+        "p": 0.2240572820107142,
+        "units": [
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 215.6325,
+            "end": 216.5725,
+            "p": 0.2240572820107142,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          574,
+          575,
+          576,
+          577
+        ]
+      },
+      {
+        "word_index": 255,
+        "source": "DNA",
+        "start": 222.7525,
+        "end": 222.8125,
+        "p": 0.09616735965634386,
+        "units": [
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 222.7525,
+            "end": 222.8125,
+            "p": 0.09616735965634386,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 260,
+        "source": "DNA",
+        "start": 230.39249999999998,
+        "end": 231.1925,
+        "p": 0.041777102276682854,
+        "units": [
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 230.39249999999998,
+            "end": 231.1925,
+            "p": 0.041777102276682854,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          620,
+          621,
+          622
+        ]
+      }
+    ],
+    "last_word": {
+      "source": "DNA",
+      "start": 230.39249999999998,
+      "end": 231.1925,
+      "p": 0.041777102276682854
+    },
+    "accuracy": "NOT_VERIFIED",
+    "interpretation": "Placement structure and model residuals, not heard timing accuracy"
+  },
+  {
+    "name": "mms_phonetic_score_window",
+    "placed_words": 239,
+    "expected_words": 261,
+    "unplaced": [
+      {
+        "word_index": 36,
+        "source": "yuh",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 41,
+        "source": "처",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 72,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 78,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 82,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 88,
+        "source": "다음",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 89,
+        "source": "생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 93,
+        "source": "이",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 102,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 110,
+        "source": "I-I",
+        "reason": "하이픈으로 반복된 원문 조각의 발음 후보입니다. 실제 가창 발음·반복 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 113,
+        "source": "real",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 126,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 141,
+        "source": "lovers",
+        "reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+      },
+      {
+        "word_index": 146,
+        "source": "소스라치게",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 150,
+        "source": "숨이",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 195,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 196,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 198,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 205,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 216,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 255,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 260,
+        "source": "DNA",
+        "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+      }
+    ],
+    "compressed_notes": 54,
+    "sustains": 90,
+    "unassigned_notes": 31,
+    "median_abs_word_head_model_delta_ms": 42.49999929140813,
+    "word_head_model_delta_over_200ms": 8,
+    "dna_candidates": [
+      {
+        "word_index": 10,
+        "source": "DNA가",
+        "start": 37.852500000000006,
+        "end": 38.67250000000001,
+        "p": 0.4885939106345177,
+        "units": [
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 37.852500000000006,
+            "end": 38.4525,
+            "p": 0.29308205594619113,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "가",
+            "label": "ga",
+            "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+            "start": 38.572500000000005,
+            "end": 38.67250000000001,
+            "p": 0.7818616926670074,
+            "char_start": 3,
+            "char_end": 5,
+            "text": "가",
+            "normalized": "ga",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "word_index": 92,
+        "source": "DNA",
+        "start": 88.19250000000001,
+        "end": 88.77250000000001,
+        "p": 0.12886662843326727,
+        "units": [
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 88.19250000000001,
+            "end": 88.77250000000001,
+            "p": 0.12886662843326727,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          197,
+          198
+        ]
+      },
+      {
+        "word_index": 98,
+        "source": "DNA",
+        "start": 99.27250000000001,
+        "end": 99.33250000000001,
+        "p": 0.006945377691105629,
+        "units": [
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 99.27250000000001,
+            "end": 99.33250000000001,
+            "p": 0.006945377691105629,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          216
+        ]
+      },
+      {
+        "word_index": 102,
+        "source": "DNA",
+        "start": 103.4525,
+        "end": 105.55250000000001,
+        "p": 0.6177936537812153,
+        "units": [
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 103.4525,
+            "end": 105.55250000000001,
+            "p": 0.6177936537812153,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 126,
+        "source": "DNA",
+        "start": 112.83250000000001,
+        "end": 112.8925,
+        "p": 0.022813256112082552,
+        "units": [
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 112.83250000000001,
+            "end": 112.8925,
+            "p": 0.022813256112082552,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 127,
+        "source": "DNA",
+        "start": 112.8925,
+        "end": 112.9925,
+        "p": 0.14112683989029998,
+        "units": [
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 112.8925,
+            "end": 112.9925,
+            "p": 0.14112683989029998,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          259
+        ]
+      },
+      {
+        "word_index": 210,
+        "source": "DNA",
+        "start": 163.0325,
+        "end": 163.0925,
+        "p": 0.024843303161712054,
+        "units": [
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 163.0325,
+            "end": 163.0925,
+            "p": 0.024843303161712054,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          448
+        ]
+      },
+      {
+        "word_index": 216,
+        "source": "DNA",
+        "start": 170.4125,
+        "end": 172.5125,
+        "p": 0.004296575440093875,
+        "units": [
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 170.4125,
+            "end": 172.5125,
+            "p": 0.004296575440093875,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 220,
+        "source": "DNA",
+        "start": 178.6525,
+        "end": 179.27249999999998,
+        "p": 0.3257325937350591,
+        "units": [
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 178.6525,
+            "end": 179.27249999999998,
+            "p": 0.3257325937350591,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          477,
+          478,
+          479
+        ]
+      },
+      {
+        "word_index": 250,
+        "source": "DNA",
+        "start": 215.61249999999998,
+        "end": 216.83249999999998,
+        "p": 0.015298427237818638,
+        "units": [
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 215.61249999999998,
+            "end": 216.83249999999998,
+            "p": 0.015298427237818638,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          574,
+          575,
+          576,
+          577,
+          578
+        ]
+      },
+      {
+        "word_index": 255,
+        "source": "DNA",
+        "start": 221.9525,
+        "end": 222.0125,
+        "p": 0.09906869256519713,
+        "units": [
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 221.9525,
+            "end": 222.0125,
+            "p": 0.09906869256519713,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 260,
+        "source": "DNA",
+        "start": 234.33249999999998,
+        "end": 234.44761904761904,
+        "p": 0.012062378770982226,
+        "units": [
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "LATIN_SPELLING",
+            "start": 234.33249999999998,
+            "end": 234.44761904761904,
+            "p": 0.012062378770982226,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      }
+    ],
+    "last_word": {
+      "source": "DNA",
+      "start": 234.33249999999998,
+      "end": 234.44761904761904,
+      "p": 0.012062378770982226
+    },
+    "accuracy": "NOT_VERIFIED",
+    "interpretation": "Placement structure and model residuals, not heard timing accuracy"
+  },
+  {
+    "name": "mms_orthographic_score_window",
+    "placed_words": 240,
+    "expected_words": 261,
+    "unplaced": [
+      {
+        "word_index": 21,
+        "source": "수학의",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 30,
+        "source": "우주의",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 36,
+        "source": "yuh",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 41,
+        "source": "처",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 82,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 87,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 90,
+        "source": "영원히",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 91,
+        "source": "함께니까",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 103,
+        "source": "I",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 106,
+        "source": "this",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 111,
+        "source": "want",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 113,
+        "source": "real",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 141,
+        "source": "lovers",
+        "reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+      },
+      {
+        "word_index": 149,
+        "source": "자꾸만",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 178,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 194,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 200,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 201,
+        "source": "전생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 205,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 216,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 260,
+        "source": "DNA",
+        "reason": "모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다."
+      }
+    ],
+    "compressed_notes": 66,
+    "sustains": 99,
+    "unassigned_notes": 35,
+    "median_abs_word_head_model_delta_ms": 42.49999929137971,
+    "word_head_model_delta_over_200ms": 8,
+    "dna_candidates": [
+      {
+        "word_index": 10,
+        "source": "DNA가",
+        "start": 37.852500000000006,
+        "end": 38.67250000000001,
+        "p": 0.4885939106345177,
+        "units": [
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 37.852500000000006,
+            "end": 38.4525,
+            "p": 0.29308205594619113,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "가",
+            "label": "ga",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 38.572500000000005,
+            "end": 38.67250000000001,
+            "p": 0.7818616926670074,
+            "char_start": 3,
+            "char_end": 5,
+            "text": "가",
+            "normalized": "ga",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "word_index": 92,
+        "source": "DNA",
+        "start": 91.91250000000001,
+        "end": 91.97250000000001,
+        "p": 0.0476690250604103,
+        "units": [
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 91.91250000000001,
+            "end": 91.97250000000001,
+            "p": 0.0476690250604103,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          199,
+          200
+        ]
+      },
+      {
+        "word_index": 98,
+        "source": "DNA",
+        "start": 99.27250000000001,
+        "end": 99.33250000000001,
+        "p": 0.006945377691105629,
+        "units": [
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 99.27250000000001,
+            "end": 99.33250000000001,
+            "p": 0.006945377691105629,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          216
+        ]
+      },
+      {
+        "word_index": 102,
+        "source": "DNA",
+        "start": 102.97250000000001,
+        "end": 103.0725,
+        "p": 0.05560699351675188,
+        "units": [
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 102.97250000000001,
+            "end": 103.0725,
+            "p": 0.05560699351675188,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          227
+        ]
+      },
+      {
+        "word_index": 126,
+        "source": "DNA",
+        "start": 112.6725,
+        "end": 112.75250000000001,
+        "p": 0.07882136816624552,
+        "units": [
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 112.6725,
+            "end": 112.75250000000001,
+            "p": 0.07882136816624552,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          258
+        ]
+      },
+      {
+        "word_index": 127,
+        "source": "DNA",
+        "start": 112.8925,
+        "end": 112.9925,
+        "p": 0.14112683989029998,
+        "units": [
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 112.8925,
+            "end": 112.9925,
+            "p": 0.14112683989029998,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          259
+        ]
+      },
+      {
+        "word_index": 210,
+        "source": "DNA",
+        "start": 163.0325,
+        "end": 163.0925,
+        "p": 0.024843303161712054,
+        "units": [
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 163.0325,
+            "end": 163.0925,
+            "p": 0.024843303161712054,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          448
+        ]
+      },
+      {
+        "word_index": 216,
+        "source": "DNA",
+        "start": 170.4125,
+        "end": 172.5125,
+        "p": 0.004296575440093875,
+        "units": [
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 170.4125,
+            "end": 172.5125,
+            "p": 0.004296575440093875,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      },
+      {
+        "word_index": 220,
+        "source": "DNA",
+        "start": 178.6525,
+        "end": 179.27249999999998,
+        "p": 0.3257325937350591,
+        "units": [
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 178.6525,
+            "end": 179.27249999999998,
+            "p": 0.3257325937350591,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          477,
+          478,
+          479
+        ]
+      },
+      {
+        "word_index": 250,
+        "source": "DNA",
+        "start": 215.61249999999998,
+        "end": 216.83249999999998,
+        "p": 0.015298427237818638,
+        "units": [
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 215.61249999999998,
+            "end": 216.83249999999998,
+            "p": 0.015298427237818638,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          574,
+          575,
+          576,
+          577,
+          578
+        ]
+      },
+      {
+        "word_index": 255,
+        "source": "DNA",
+        "start": 221.2525,
+        "end": 221.67249999999999,
+        "p": 0.21777004965891442,
+        "units": [
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 221.2525,
+            "end": 221.67249999999999,
+            "p": 0.21777004965891442,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          593,
+          594
+        ]
+      },
+      {
+        "word_index": 260,
+        "source": "DNA",
+        "start": 234.33249999999998,
+        "end": 234.44761904761904,
+        "p": 0.012062378770982226,
+        "units": [
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 3,
+            "source_text": "DNA",
+            "label": "dna",
+            "basis": "UROMAN_SOURCE_UNIT_ORTHOGRAPHY_ABLATION",
+            "start": 234.33249999999998,
+            "end": 234.44761904761904,
+            "p": 0.012062378770982226,
+            "char_start": 0,
+            "char_end": 3,
+            "text": "DNA",
+            "normalized": "dna",
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      }
+    ],
+    "last_word": {
+      "source": "DNA",
+      "start": 234.33249999999998,
+      "end": 234.44761904761904,
+      "p": 0.012062378770982226
+    },
+    "accuracy": "NOT_VERIFIED",
+    "interpretation": "Placement structure and model residuals, not heard timing accuracy"
+  },
+  {
+    "name": "echora_dna_letter_names_score_window",
+    "placed_words": 244,
+    "expected_words": 261,
+    "unplaced": [
+      {
+        "word_index": 19,
+        "source": "우리",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 23,
+        "source": "수학의",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 36,
+        "source": "yuh",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 41,
+        "source": "처",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 72,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 79,
+        "source": "ya",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 82,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 83,
+        "source": "전생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 87,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 88,
+        "source": "다음",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 89,
+        "source": "생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 109,
+        "source": "love",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 113,
+        "source": "real",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 200,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 201,
+        "source": "전생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 205,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 206,
+        "source": "다음",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      }
+    ],
+    "compressed_notes": 36,
+    "sustains": 67,
+    "unassigned_notes": 12,
+    "median_abs_word_head_model_delta_ms": 64.99999999999062,
+    "word_head_model_delta_over_200ms": 10,
+    "dna_candidates": [
+      {
+        "word_index": 10,
+        "source": "DNA가",
+        "start": 37.81250000000001,
+        "end": 38.792500000000004,
+        "p": 0.48479871268500574,
+        "units": [
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 37.81250000000001,
+            "end": 38.112500000000004,
+            "p": 0.3099009796278551,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 38.112500000000004,
+            "end": 38.432500000000005,
+            "p": 0.6286624073982239,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 38.432500000000005,
+            "end": 38.5525,
+            "p": 0.3703965665772557,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "가",
+            "label": "ga",
+            "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+            "text": "가",
+            "normalized": "ga",
+            "start": 38.5525,
+            "end": 38.792500000000004,
+            "p": 0.6302348971366882,
+            "char_start": 6,
+            "char_end": 8,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "word_index": 92,
+        "source": "DNA",
+        "start": 88.1725,
+        "end": 91.9925,
+        "p": 0.11973978610088427,
+        "units": [
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 88.1725,
+            "end": 88.4525,
+            "p": 0.0715742725878954,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 88.6525,
+            "end": 91.9525,
+            "p": 0.2562100701034069,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 91.9525,
+            "end": 91.9925,
+            "p": 0.031435015611350536,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          197,
+          198,
+          199
+        ]
+      },
+      {
+        "word_index": 98,
+        "source": "DNA",
+        "start": 95.3925,
+        "end": 95.7125,
+        "p": 0.10607893206179142,
+        "units": [
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 95.3925,
+            "end": 95.63250000000001,
+            "p": 0.13178829289972782,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 95.63250000000001,
+            "end": 95.6725,
+            "p": 0.0656709149479866,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 95.6725,
+            "end": 95.7125,
+            "p": 0.12077758833765984,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          213
+        ]
+      },
+      {
+        "word_index": 102,
+        "source": "DNA",
+        "start": 102.9325,
+        "end": 105.41250000000001,
+        "p": 0.3985741212964058,
+        "units": [
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 102.9325,
+            "end": 103.0325,
+            "p": 0.2389112040400505,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 103.0325,
+            "end": 103.69250000000001,
+            "p": 0.5605556666851044,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 103.69250000000001,
+            "end": 105.41250000000001,
+            "p": 0.3962554931640625,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          227,
+          228,
+          229
+        ]
+      },
+      {
+        "word_index": 126,
+        "source": "DNA",
+        "start": 112.7925,
+        "end": 113.77250000000001,
+        "p": 0.395695973187685,
+        "units": [
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 112.7925,
+            "end": 113.0725,
+            "p": 0.5078171491622925,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 113.0725,
+            "end": 113.5925,
+            "p": 0.5268333852291107,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 113.5925,
+            "end": 113.77250000000001,
+            "p": 0.15243738517165184,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          259,
+          260,
+          261
+        ]
+      },
+      {
+        "word_index": 127,
+        "source": "DNA",
+        "start": 113.77250000000001,
+        "end": 113.9525,
+        "p": 0.16645907796919346,
+        "units": [
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 113.77250000000001,
+            "end": 113.8725,
+            "p": 0.2325618788599968,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 113.8725,
+            "end": 113.91250000000001,
+            "p": 0.09073248319327831,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 113.91250000000001,
+            "end": 113.9525,
+            "p": 0.17608287185430527,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          262,
+          263
+        ]
+      },
+      {
+        "word_index": 210,
+        "source": "DNA",
+        "start": 167.5125,
+        "end": 167.6325,
+        "p": 0.22723962230763087,
+        "units": [
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 167.5125,
+            "end": 167.55249999999998,
+            "p": 0.26003978739026934,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 167.55249999999998,
+            "end": 167.5925,
+            "p": 0.129428893327713,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 167.5925,
+            "end": 167.6325,
+            "p": 0.2922501862049103,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          451
+        ]
+      },
+      {
+        "word_index": 216,
+        "source": "DNA",
+        "start": 171.33249999999998,
+        "end": 175.0325,
+        "p": 0.06591138041888674,
+        "units": [
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 171.33249999999998,
+            "end": 171.5925,
+            "p": 0.03747873567044735,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 174.9525,
+            "end": 174.99249999999998,
+            "p": 0.06864906288683414,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 174.99249999999998,
+            "end": 175.0325,
+            "p": 0.09160634269937873,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          464,
+          465
+        ]
+      },
+      {
+        "word_index": 220,
+        "source": "DNA",
+        "start": 178.6525,
+        "end": 179.55249999999998,
+        "p": 0.13992515912589928,
+        "units": [
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 178.6525,
+            "end": 178.6925,
+            "p": 0.1354078825097531,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 178.6925,
+            "end": 179.5125,
+            "p": 0.22907087206840515,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 179.5125,
+            "end": 179.55249999999998,
+            "p": 0.055296722799539566,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          477,
+          478,
+          479
+        ]
+      },
+      {
+        "word_index": 250,
+        "source": "DNA",
+        "start": 215.5925,
+        "end": 216.5725,
+        "p": 0.34359513719876605,
+        "units": [
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 215.5925,
+            "end": 215.8525,
+            "p": 0.35847480595111847,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 215.8525,
+            "end": 216.2525,
+            "p": 0.4414464235305786,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 216.2525,
+            "end": 216.5725,
+            "p": 0.23086418211460114,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          574,
+          575,
+          576,
+          577
+        ]
+      },
+      {
+        "word_index": 255,
+        "source": "DNA",
+        "start": 223.0325,
+        "end": 223.2325,
+        "p": 0.006375004653818905,
+        "units": [
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 223.0325,
+            "end": 223.1325,
+            "p": 0.00532879214733839,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 223.1325,
+            "end": 223.17249999999999,
+            "p": 0.0075981589034199715,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 223.1925,
+            "end": 223.2325,
+            "p": 0.006198062910698354,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          597,
+          598,
+          599,
+          600
+        ]
+      },
+      {
+        "word_index": 260,
+        "source": "DNA",
+        "start": 230.39249999999998,
+        "end": 231.17249999999999,
+        "p": 0.016189214463035267,
+        "units": [
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 230.39249999999998,
+            "end": 230.5125,
+            "p": 0.011553940130397677,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 230.5125,
+            "end": 230.8725,
+            "p": 0.015128661878407001,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 231.11249999999998,
+            "end": 231.17249999999999,
+            "p": 0.021885041380301118,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          620,
+          621,
+          622
+        ]
+      }
+    ],
+    "last_word": {
+      "source": "DNA",
+      "start": 230.39249999999998,
+      "end": 231.17249999999999,
+      "p": 0.016189214463035267
+    },
+    "accuracy": "NOT_VERIFIED",
+    "interpretation": "Placement structure and model residuals, not heard timing accuracy"
+  },
+  {
+    "name": "mms_dna_letter_names_score_window",
+    "placed_words": 243,
+    "expected_words": 261,
+    "unplaced": [
+      {
+        "word_index": 36,
+        "source": "yuh",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 41,
+        "source": "처",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 72,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 78,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 82,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 88,
+        "source": "다음",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 89,
+        "source": "생에도",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 93,
+        "source": "이",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 110,
+        "source": "I-I",
+        "reason": "하이픈으로 반복된 원문 조각의 발음 후보입니다. 실제 가창 발음·반복 경계 확인이 필요합니다."
+      },
+      {
+        "word_index": 113,
+        "source": "real",
+        "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 141,
+        "source": "lovers",
+        "reason": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다."
+      },
+      {
+        "word_index": 146,
+        "source": "소스라치게",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 150,
+        "source": "숨이",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 195,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 196,
+        "source": "계속",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 198,
+        "source": "우린",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 205,
+        "source": "아마",
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+      },
+      {
+        "word_index": 260,
+        "source": "DNA",
+        "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다. 문자 대응이 없어 단어 관측 범위만 사용합니다. 개별 음절 시각을 보간하지 않습니다."
+      }
+    ],
+    "compressed_notes": 56,
+    "sustains": 87,
+    "unassigned_notes": 26,
+    "median_abs_word_head_model_delta_ms": 42.49999929137971,
+    "word_head_model_delta_over_200ms": 7,
+    "dna_candidates": [
+      {
+        "word_index": 10,
+        "source": "DNA가",
+        "start": 37.852500000000006,
+        "end": 38.67250000000001,
+        "p": 0.5011097526876256,
+        "units": [
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 37.852500000000006,
+            "end": 37.972500000000004,
+            "p": 0.27698519080877304,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 38.1925,
+            "end": 38.3725,
+            "p": 0.6370651721954346,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 38.432500000000005,
+            "end": 38.5125,
+            "p": 0.3085269550792873,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 10,
+            "line": 3,
+            "source_word": "DNA가",
+            "source_start": 3,
+            "source_end": 4,
+            "source_text": "가",
+            "label": "ga",
+            "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+            "text": "가",
+            "normalized": "ga",
+            "start": 38.572500000000005,
+            "end": 38.67250000000001,
+            "p": 0.7818616926670074,
+            "char_start": 6,
+            "char_end": 8,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "word_index": 92,
+        "source": "DNA",
+        "start": 88.19250000000001,
+        "end": 90.8125,
+        "p": 0.1579632811093082,
+        "units": [
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 88.19250000000001,
+            "end": 88.3125,
+            "p": 0.42447464913129807,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 88.4525,
+            "end": 88.69250000000001,
+            "p": 0.033401492051780224,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 92,
+            "line": 22,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 88.7525,
+            "end": 90.8125,
+            "p": 0.01601370214484632,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          197,
+          198
+        ]
+      },
+      {
+        "word_index": 98,
+        "source": "DNA",
+        "start": 99.27250000000001,
+        "end": 99.47250000000001,
+        "p": 0.11856289530017723,
+        "units": [
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 99.27250000000001,
+            "end": 99.3525,
+            "p": 0.0959152802824974,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 99.3925,
+            "end": 99.4325,
+            "p": 0.2573820482939482,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 98,
+            "line": 24,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 99.4325,
+            "end": 99.47250000000001,
+            "p": 0.0023913573240861297,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          216
+        ]
+      },
+      {
+        "word_index": 102,
+        "source": "DNA",
+        "start": 102.97250000000001,
+        "end": 103.77250000000001,
+        "p": 0.32686405008037883,
+        "units": [
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 102.97250000000001,
+            "end": 103.0725,
+            "p": 0.1717059127986431,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 103.25250000000001,
+            "end": 103.3525,
+            "p": 0.4230107516050339,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 102,
+            "line": 25,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 103.5325,
+            "end": 103.77250000000001,
+            "p": 0.38587548583745956,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          227,
+          228,
+          229
+        ]
+      },
+      {
+        "word_index": 126,
+        "source": "DNA",
+        "start": 112.6725,
+        "end": 112.8925,
+        "p": 0.12552259582056044,
+        "units": [
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 112.6725,
+            "end": 112.7125,
+            "p": 0.0010048281983472407,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 112.7325,
+            "end": 112.8125,
+            "p": 0.37435021105920896,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 126,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 112.8125,
+            "end": 112.8925,
+            "p": 0.0012127482041250914,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          258,
+          259,
+          260
+        ]
+      },
+      {
+        "word_index": 127,
+        "source": "DNA",
+        "start": 112.8925,
+        "end": 113.9325,
+        "p": 0.4214160181581974,
+        "units": [
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 112.8925,
+            "end": 112.9925,
+            "p": 0.6010313034057617,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 113.19250000000001,
+            "end": 113.3925,
+            "p": 0.5915380120277405,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 127,
+            "line": 30,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 113.4525,
+            "end": 113.9325,
+            "p": 0.07167873904109001,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          261,
+          262,
+          263
+        ]
+      },
+      {
+        "word_index": 210,
+        "source": "DNA",
+        "start": 163.9325,
+        "end": 164.5725,
+        "p": 0.03084538069864114,
+        "units": [
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 163.9325,
+            "end": 164.0325,
+            "p": 0.0507832714356482,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 164.1325,
+            "end": 164.3525,
+            "p": 0.02088099531829357,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 210,
+            "line": 46,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 164.4525,
+            "end": 164.5725,
+            "p": 0.02087187534198165,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          449,
+          450
+        ]
+      },
+      {
+        "word_index": 216,
+        "source": "DNA",
+        "start": 170.4125,
+        "end": 171.3725,
+        "p": 0.004648307299551864,
+        "units": [
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 170.4125,
+            "end": 170.4725,
+            "p": 0.0015572545817121863,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 170.4725,
+            "end": 170.5925,
+            "p": 0.005891557433642447,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 216,
+            "line": 48,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 171.11249999999998,
+            "end": 171.3725,
+            "p": 0.00649610988330096,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          463
+        ]
+      },
+      {
+        "word_index": 220,
+        "source": "DNA",
+        "start": 178.6525,
+        "end": 179.5325,
+        "p": 0.19719434630436203,
+        "units": [
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 178.6525,
+            "end": 178.77249999999998,
+            "p": 0.13967544585466385,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 178.9525,
+            "end": 179.0725,
+            "p": 0.28735962323844433,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 220,
+            "line": 49,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 179.2525,
+            "end": 179.5325,
+            "p": 0.16454796981997788,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          477,
+          478,
+          479
+        ]
+      },
+      {
+        "word_index": 250,
+        "source": "DNA",
+        "start": 215.61249999999998,
+        "end": 216.6525,
+        "p": 0.017502372376232717,
+        "units": [
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 215.61249999999998,
+            "end": 215.7325,
+            "p": 0.009093176340684295,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 215.89249999999998,
+            "end": 215.9925,
+            "p": 0.01947123371064663,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 250,
+            "line": 59,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 216.1525,
+            "end": 216.6525,
+            "p": 0.02394270707736723,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          574,
+          575,
+          576,
+          577,
+          578
+        ]
+      },
+      {
+        "word_index": 255,
+        "source": "DNA",
+        "start": 221.2525,
+        "end": 221.77249999999998,
+        "p": 0.2605813182114313,
+        "units": [
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 221.2525,
+            "end": 221.3725,
+            "p": 0.22480879351496696,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 221.4725,
+            "end": 221.5925,
+            "p": 0.33563712798058987,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 255,
+            "line": 63,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 221.6525,
+            "end": 221.77249999999998,
+            "p": 0.22129803313873708,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": [
+          593,
+          594
+        ]
+      },
+      {
+        "word_index": 260,
+        "source": "DNA",
+        "start": 234.0125,
+        "end": 234.4125,
+        "p": 0.009493586607277393,
+        "units": [
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 0,
+            "source_end": 1,
+            "source_text": "D",
+            "label": "di",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "D",
+            "normalized": "di",
+            "start": 234.0125,
+            "end": 234.1325,
+            "p": 0.005613523535430431,
+            "char_start": 0,
+            "char_end": 2,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 1,
+            "source_end": 2,
+            "source_text": "N",
+            "label": "en",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "N",
+            "normalized": "en",
+            "start": 234.1325,
+            "end": 234.1925,
+            "p": 0.012121189385652542,
+            "char_start": 2,
+            "char_end": 4,
+            "observation_method": "CTC"
+          },
+          {
+            "global_word_index": 260,
+            "line": 66,
+            "source_word": "DNA",
+            "source_start": 2,
+            "source_end": 3,
+            "source_text": "A",
+            "label": "ei",
+            "basis": "EXPLICIT_DNA_LETTER_NAME_ALIAS_UNVERIFIED",
+            "text": "A",
+            "normalized": "ei",
+            "start": 234.3725,
+            "end": 234.4125,
+            "p": 0.010746046900749207,
+            "char_start": 4,
+            "char_end": 6,
+            "observation_method": "CTC"
+          }
+        ],
+        "notes": []
+      }
+    ],
+    "last_word": {
+      "source": "DNA",
+      "start": 234.0125,
+      "end": 234.4125,
+      "p": 0.009493586607277393
+    },
+    "accuracy": "NOT_VERIFIED",
+    "interpretation": "Placement structure and model residuals, not heard timing accuracy"
+  }
+]

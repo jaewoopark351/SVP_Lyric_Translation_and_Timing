@@ -1,0 +1,2500 @@
+{
+  "words": [
+    {
+      "word_index": 0,
+      "line": 26,
+      "column": 1,
+      "source": "I",
+      "global_word_index": 103,
+      "normalized": "i",
+      "status": "AUTO",
+      "reason": "",
+      "start": 0.0,
+      "end": 0.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "i",
+          "start": 0.0,
+          "end": 0.24
+        }
+      ]
+    },
+    {
+      "word_index": 1,
+      "line": 26,
+      "column": 3,
+      "source": "want",
+      "global_word_index": 104,
+      "normalized": "want",
+      "status": "AUTO",
+      "reason": "",
+      "start": 2.0,
+      "end": 2.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "want",
+          "start": 2.0,
+          "end": 2.24
+        }
+      ]
+    },
+    {
+      "word_index": 2,
+      "line": 26,
+      "column": 8,
+      "source": "it",
+      "global_word_index": 105,
+      "normalized": "it",
+      "status": "AUTO",
+      "reason": "",
+      "start": 2.4,
+      "end": 2.64,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "it",
+          "start": 2.4,
+          "end": 2.64
+        }
+      ]
+    },
+    {
+      "word_index": 3,
+      "line": 26,
+      "column": 12,
+      "source": "this",
+      "global_word_index": 106,
+      "normalized": "this",
+      "status": "AUTO",
+      "reason": "",
+      "start": 2.64,
+      "end": 2.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "this",
+          "start": 2.64,
+          "end": 2.88
+        }
+      ]
+    },
+    {
+      "word_index": 4,
+      "line": 26,
+      "column": 17,
+      "source": "love",
+      "global_word_index": 107,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": "",
+      "start": 2.88,
+      "end": 3.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 2.88,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "word_index": 5,
+      "line": 26,
+      "column": 23,
+      "source": "this",
+      "global_word_index": 108,
+      "normalized": "this",
+      "status": "AUTO",
+      "reason": "",
+      "start": 3.12,
+      "end": 3.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "this",
+          "start": 3.12,
+          "end": 3.36
+        }
+      ]
+    },
+    {
+      "word_index": 6,
+      "line": 26,
+      "column": 28,
+      "source": "love",
+      "global_word_index": 109,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": "",
+      "start": 3.36,
+      "end": 3.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 3.36,
+          "end": 3.68
+        }
+      ]
+    },
+    {
+      "word_index": 7,
+      "line": 27,
+      "column": 1,
+      "source": "I-I",
+      "global_word_index": 110,
+      "normalized": "ii",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 8,
+      "line": 27,
+      "column": 5,
+      "source": "want",
+      "global_word_index": 111,
+      "normalized": "want",
+      "status": "AUTO",
+      "reason": "",
+      "start": 3.84,
+      "end": 4.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "want",
+          "start": 3.84,
+          "end": 4.08
+        }
+      ]
+    },
+    {
+      "word_index": 9,
+      "line": 27,
+      "column": 10,
+      "source": "it",
+      "global_word_index": 112,
+      "normalized": "it",
+      "status": "AUTO",
+      "reason": "",
+      "start": 4.08,
+      "end": 4.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "it",
+          "start": 4.08,
+          "end": 4.16
+        }
+      ]
+    },
+    {
+      "word_index": 10,
+      "line": 27,
+      "column": 14,
+      "source": "real",
+      "global_word_index": 113,
+      "normalized": "real",
+      "status": "AUTO",
+      "reason": "",
+      "start": 4.48,
+      "end": 4.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "real",
+          "start": 4.48,
+          "end": 4.72
+        }
+      ]
+    },
+    {
+      "word_index": 11,
+      "line": 27,
+      "column": 19,
+      "source": "love",
+      "global_word_index": 114,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": "",
+      "start": 4.72,
+      "end": 4.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 4.72,
+          "end": 4.96
+        }
+      ]
+    },
+    {
+      "word_index": 12,
+      "line": 27,
+      "column": 25,
+      "source": "real",
+      "global_word_index": 115,
+      "normalized": "real",
+      "status": "AUTO",
+      "reason": "",
+      "start": 4.96,
+      "end": 5.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "real",
+          "start": 4.96,
+          "end": 5.12
+        }
+      ]
+    },
+    {
+      "word_index": 13,
+      "line": 27,
+      "column": 30,
+      "source": "love",
+      "global_word_index": 116,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": "",
+      "start": 5.44,
+      "end": 5.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 5.44,
+          "end": 5.52
+        }
+      ]
+    },
+    {
+      "word_index": 14,
+      "line": 28,
+      "column": 1,
+      "source": "난",
+      "global_word_index": 117,
+      "normalized": "난",
+      "status": "AUTO",
+      "reason": "",
+      "start": 5.542,
+      "end": 5.565,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "난",
+          "start": 5.542,
+          "end": 5.565
+        }
+      ]
+    },
+    {
+      "word_index": 15,
+      "line": 28,
+      "column": 3,
+      "source": "너에게만",
+      "global_word_index": 118,
+      "normalized": "너에게만",
+      "status": "AUTO",
+      "reason": "",
+      "start": 5.588,
+      "end": 6.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "너",
+          "start": 5.588,
+          "end": 5.611
+        },
+        {
+          "text": "에",
+          "start": 5.634,
+          "end": 5.657
+        },
+        {
+          "text": "게",
+          "start": 5.68,
+          "end": 5.84
+        },
+        {
+          "text": "만",
+          "start": 6.08,
+          "end": 6.24
+        }
+      ]
+    },
+    {
+      "word_index": 16,
+      "line": 28,
+      "column": 8,
+      "source": "집중해",
+      "global_word_index": 119,
+      "normalized": "집중해",
+      "status": "AUTO",
+      "reason": "",
+      "start": 6.24,
+      "end": 6.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "집",
+          "start": 6.24,
+          "end": 6.4
+        },
+        {
+          "text": "중",
+          "start": 6.56,
+          "end": 6.64
+        },
+        {
+          "text": "해",
+          "start": 6.64,
+          "end": 6.72
+        }
+      ]
+    },
+    {
+      "word_index": 17,
+      "line": 29,
+      "column": 1,
+      "source": "좀",
+      "global_word_index": 120,
+      "normalized": "좀",
+      "status": "AUTO",
+      "reason": "",
+      "start": 6.96,
+      "end": 7.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "좀",
+          "start": 6.96,
+          "end": 7.2
+        }
+      ]
+    },
+    {
+      "word_index": 18,
+      "line": 29,
+      "column": 3,
+      "source": "더",
+      "global_word_index": 121,
+      "normalized": "더",
+      "status": "AUTO",
+      "reason": "",
+      "start": 7.2,
+      "end": 7.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "더",
+          "start": 7.2,
+          "end": 7.36
+        }
+      ]
+    },
+    {
+      "word_index": 19,
+      "line": 29,
+      "column": 5,
+      "source": "세게",
+      "global_word_index": 122,
+      "normalized": "세게",
+      "status": "AUTO",
+      "reason": "",
+      "start": 7.36,
+      "end": 7.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "세",
+          "start": 7.36,
+          "end": 7.52
+        },
+        {
+          "text": "게",
+          "start": 7.52,
+          "end": 7.68
+        }
+      ]
+    },
+    {
+      "word_index": 20,
+      "line": 29,
+      "column": 8,
+      "source": "날",
+      "global_word_index": 123,
+      "normalized": "날",
+      "status": "AUTO",
+      "reason": "",
+      "start": 7.92,
+      "end": 8.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "날",
+          "start": 7.92,
+          "end": 8.16
+        }
+      ]
+    },
+    {
+      "word_index": 21,
+      "line": 29,
+      "column": 10,
+      "source": "이끄네",
+      "global_word_index": 124,
+      "normalized": "이끄네",
+      "status": "AUTO",
+      "reason": "",
+      "start": 8.16,
+      "end": 8.64,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "이",
+          "start": 8.16,
+          "end": 8.32
+        },
+        {
+          "text": "끄",
+          "start": 8.32,
+          "end": 8.48
+        },
+        {
+          "text": "네",
+          "start": 8.48,
+          "end": 8.64
+        }
+      ]
+    },
+    {
+      "word_index": 22,
+      "line": 30,
+      "column": 1,
+      "source": "태초의",
+      "global_word_index": 125,
+      "normalized": "태초의",
+      "status": "AUTO",
+      "reason": "",
+      "start": 8.64,
+      "end": 9.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "태",
+          "start": 8.64,
+          "end": 8.8
+        },
+        {
+          "text": "초",
+          "start": 8.8,
+          "end": 9.12
+        },
+        {
+          "text": "의",
+          "start": 9.12,
+          "end": 9.28
+        }
+      ]
+    },
+    {
+      "word_index": 23,
+      "line": 30,
+      "column": 5,
+      "source": "DNA",
+      "global_word_index": 126,
+      "normalized": "dna",
+      "status": "AUTO",
+      "reason": "",
+      "start": 9.28,
+      "end": 10.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 9.28,
+          "end": 10.24
+        }
+      ]
+    },
+    {
+      "word_index": 24,
+      "line": 30,
+      "column": 10,
+      "source": "DNA",
+      "global_word_index": 127,
+      "normalized": "dna",
+      "status": "AUTO",
+      "reason": "",
+      "start": 10.32,
+      "end": 11.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 10.32,
+          "end": 11.04
+        }
+      ]
+    },
+    {
+      "word_index": 25,
+      "line": 30,
+      "column": 14,
+      "source": "가",
+      "global_word_index": 128,
+      "normalized": "가",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 26,
+      "line": 30,
+      "column": 16,
+      "source": "널",
+      "global_word_index": 129,
+      "normalized": "널",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 27,
+      "line": 30,
+      "column": 18,
+      "source": "원하는데",
+      "global_word_index": 130,
+      "normalized": "원하는데",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 28,
+      "line": 30,
+      "column": 24,
+      "source": "하는데",
+      "global_word_index": 131,
+      "normalized": "하는데",
+      "status": "AUTO",
+      "reason": "",
+      "start": 12.08,
+      "end": 12.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "하",
+          "start": 12.08,
+          "end": 12.32
+        },
+        {
+          "text": "는",
+          "start": 12.32,
+          "end": 12.56
+        },
+        {
+          "text": "데",
+          "start": 12.56,
+          "end": 12.8
+        }
+      ]
+    },
+    {
+      "word_index": 29,
+      "line": 31,
+      "column": 1,
+      "source": "이건",
+      "global_word_index": 132,
+      "normalized": "이건",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 30,
+      "line": 31,
+      "column": 4,
+      "source": "필연이야",
+      "global_word_index": 133,
+      "normalized": "필연이야",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 31,
+      "line": 31,
+      "column": 9,
+      "source": "I",
+      "global_word_index": 134,
+      "normalized": "i",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 32,
+      "line": 31,
+      "column": 11,
+      "source": "love",
+      "global_word_index": 135,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": "",
+      "start": 14.16,
+      "end": 14.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 14.16,
+          "end": 14.24
+        }
+      ]
+    },
+    {
+      "word_index": 33,
+      "line": 31,
+      "column": 16,
+      "source": "us",
+      "global_word_index": 136,
+      "normalized": "us",
+      "status": "AUTO",
+      "reason": "",
+      "start": 14.24,
+      "end": 14.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "us",
+          "start": 14.24,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "word_index": 34,
+      "line": 31,
+      "column": 20,
+      "source": "love",
+      "global_word_index": 137,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": "",
+      "start": 14.4,
+      "end": 14.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 14.4,
+          "end": 14.72
+        }
+      ]
+    },
+    {
+      "word_index": 35,
+      "line": 31,
+      "column": 25,
+      "source": "us",
+      "global_word_index": 138,
+      "normalized": "us",
+      "status": "AUTO",
+      "reason": "",
+      "start": 14.72,
+      "end": 14.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "us",
+          "start": 14.72,
+          "end": 14.88
+        }
+      ]
+    },
+    {
+      "word_index": 36,
+      "line": 32,
+      "column": 1,
+      "source": "우리만이",
+      "global_word_index": 139,
+      "normalized": "우리만이",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 37,
+      "line": 32,
+      "column": 6,
+      "source": "true",
+      "global_word_index": 140,
+      "normalized": "true",
+      "status": "AUTO",
+      "reason": "",
+      "start": 15.44,
+      "end": 15.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "true",
+          "start": 15.44,
+          "end": 15.76
+        }
+      ]
+    },
+    {
+      "word_index": 38,
+      "line": 32,
+      "column": 11,
+      "source": "lovers",
+      "global_word_index": 141,
+      "normalized": "lovers",
+      "status": "AUTO",
+      "reason": "",
+      "start": 15.76,
+      "end": 16.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "lovers",
+          "start": 15.76,
+          "end": 16.32
+        }
+      ]
+    },
+    {
+      "word_index": 39,
+      "line": 32,
+      "column": 19,
+      "source": "lovers",
+      "global_word_index": 142,
+      "normalized": "lovers",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    }
+  ],
+  "word_rows_source_time": [
+    {
+      "global_word_index": 103,
+      "line": 26,
+      "source": "I",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 103.55,
+      "phrase_end_s": 103.78999999999999,
+      "phrase_units": [
+        {
+          "text": "i",
+          "start": 103.55,
+          "end": 103.78999999999999
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 103.941,
+      "full_qwen_end_s": 104.73,
+      "mms_start_s": 103.73750000000001,
+      "mms_end_s": 103.7575,
+      "mms_p": 0.042497,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 104,
+      "line": 26,
+      "source": "want",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 105.55,
+      "phrase_end_s": 105.78999999999999,
+      "phrase_units": [
+        {
+          "text": "want",
+          "start": 105.55,
+          "end": 105.78999999999999
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 105.52,
+      "full_qwen_end_s": 105.76,
+      "mms_start_s": 105.5975,
+      "mms_end_s": 105.7575,
+      "mms_p": 0.40469,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 105,
+      "line": 26,
+      "source": "it",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 105.95,
+      "phrase_end_s": 106.19,
+      "phrase_units": [
+        {
+          "text": "it",
+          "start": 105.95,
+          "end": 106.19
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 105.76,
+      "full_qwen_end_s": 105.92,
+      "mms_start_s": 106.01750000000001,
+      "mms_end_s": 106.0975,
+      "mms_p": 0.127821,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 106,
+      "line": 26,
+      "source": "this",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 106.19,
+      "phrase_end_s": 106.42999999999999,
+      "phrase_units": [
+        {
+          "text": "this",
+          "start": 106.19,
+          "end": 106.42999999999999
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 105.92,
+      "full_qwen_end_s": 106.48,
+      "mms_start_s": 106.17750000000001,
+      "mms_end_s": 106.4375,
+      "mms_p": 0.225912,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 107,
+      "line": 26,
+      "source": "love",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 106.42999999999999,
+      "phrase_end_s": 106.67,
+      "phrase_units": [
+        {
+          "text": "love",
+          "start": 106.42999999999999,
+          "end": 106.67
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 106.48,
+      "full_qwen_end_s": 106.72,
+      "mms_start_s": 106.47749999999999,
+      "mms_end_s": 106.6575,
+      "mms_p": 0.005662,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 108,
+      "line": 26,
+      "source": "this",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 106.67,
+      "phrase_end_s": 106.91,
+      "phrase_units": [
+        {
+          "text": "this",
+          "start": 106.67,
+          "end": 106.91
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 106.72,
+      "full_qwen_end_s": 106.88,
+      "mms_start_s": 106.6575,
+      "mms_end_s": 106.91749999999999,
+      "mms_p": 0.074208,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 109,
+      "line": 26,
+      "source": "love",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 106.91,
+      "phrase_end_s": 107.23,
+      "phrase_units": [
+        {
+          "text": "love",
+          "start": 106.91,
+          "end": 107.23
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 106.96,
+      "full_qwen_end_s": 107.12,
+      "mms_start_s": 106.91749999999999,
+      "mms_end_s": 107.0375,
+      "mms_p": 0.001224,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 110,
+      "line": 27,
+      "source": "I-I",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 107.35749999999999,
+      "mms_end_s": 107.41749999999999,
+      "mms_p": 0.081312,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 111,
+      "line": 27,
+      "source": "want",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 107.39,
+      "phrase_end_s": 107.63,
+      "phrase_units": [
+        {
+          "text": "want",
+          "start": 107.39,
+          "end": 107.63
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 107.4375,
+      "mms_end_s": 107.57749999999999,
+      "mms_p": 0.544102,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 112,
+      "line": 27,
+      "source": "it",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 107.63,
+      "phrase_end_s": 107.71,
+      "phrase_units": [
+        {
+          "text": "it",
+          "start": 107.63,
+          "end": 107.71
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 107.85749999999999,
+      "mms_end_s": 107.89750000000001,
+      "mms_p": 0.051595,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 113,
+      "line": 27,
+      "source": "real",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 108.03,
+      "phrase_end_s": 108.27,
+      "phrase_units": [
+        {
+          "text": "real",
+          "start": 108.03,
+          "end": 108.27
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 107.89750000000001,
+      "mms_end_s": 107.9975,
+      "mms_p": 0.012899,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 114,
+      "line": 27,
+      "source": "love",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 108.27,
+      "phrase_end_s": 108.50999999999999,
+      "phrase_units": [
+        {
+          "text": "love",
+          "start": 108.27,
+          "end": 108.50999999999999
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 108.0375,
+      "mms_end_s": 108.1175,
+      "mms_p": 0.253063,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 115,
+      "line": 27,
+      "source": "real",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 108.50999999999999,
+      "phrase_end_s": 108.67,
+      "phrase_units": [
+        {
+          "text": "real",
+          "start": 108.50999999999999,
+          "end": 108.67
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 108.13749999999999,
+      "mms_end_s": 108.2175,
+      "mms_p": 0.013264,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 116,
+      "line": 27,
+      "source": "love",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 108.99,
+      "phrase_end_s": 109.07,
+      "phrase_units": [
+        {
+          "text": "love",
+          "start": 108.99,
+          "end": 109.07
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 108.2575,
+      "mms_end_s": 108.7175,
+      "mms_p": 0.280648,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 117,
+      "line": 28,
+      "source": "난",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 109.092,
+      "phrase_end_s": 109.115,
+      "phrase_units": [
+        {
+          "text": "난",
+          "start": 109.092,
+          "end": 109.115
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 108.7175,
+      "mms_end_s": 108.91749999999999,
+      "mms_p": 0.727024,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 108.91749999999999,
+          "normalized": "nan",
+          "observation_method": "CTC",
+          "p": 0.727024,
+          "start": 108.7175,
+          "text": "난"
+        }
+      ]
+    },
+    {
+      "global_word_index": 118,
+      "line": 28,
+      "source": "너에게만",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 109.13799999999999,
+      "phrase_end_s": 109.78999999999999,
+      "phrase_units": [
+        {
+          "text": "너",
+          "start": 109.13799999999999,
+          "end": 109.161
+        },
+        {
+          "text": "에",
+          "start": 109.184,
+          "end": 109.207
+        },
+        {
+          "text": "게",
+          "start": 109.22999999999999,
+          "end": 109.39
+        },
+        {
+          "text": "만",
+          "start": 109.63,
+          "end": 109.78999999999999
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 108.95750000000001,
+      "mms_end_s": 109.8375,
+      "mms_p": 0.753777,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 109.0575,
+          "normalized": "neo",
+          "observation_method": "CTC",
+          "p": 0.604221,
+          "start": 108.95750000000001,
+          "text": "너"
+        },
+        {
+          "char_end": 4,
+          "char_start": 3,
+          "end": 109.2175,
+          "normalized": "e",
+          "observation_method": "CTC",
+          "p": 0.131723,
+          "start": 109.19749999999999,
+          "text": "에"
+        },
+        {
+          "char_end": 6,
+          "char_start": 4,
+          "end": 109.35749999999999,
+          "normalized": "ge",
+          "observation_method": "CTC",
+          "p": 0.972461,
+          "start": 109.2775,
+          "text": "게"
+        },
+        {
+          "char_end": 9,
+          "char_start": 6,
+          "end": 109.8375,
+          "normalized": "man",
+          "observation_method": "CTC",
+          "p": 0.964894,
+          "start": 109.63749999999999,
+          "text": "만"
+        }
+      ]
+    },
+    {
+      "global_word_index": 119,
+      "line": 28,
+      "source": "집중해",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 109.78999999999999,
+      "phrase_end_s": 110.27,
+      "phrase_units": [
+        {
+          "text": "집",
+          "start": 109.78999999999999,
+          "end": 109.95
+        },
+        {
+          "text": "중",
+          "start": 110.11,
+          "end": 110.19
+        },
+        {
+          "text": "해",
+          "start": 110.19,
+          "end": 110.27
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 109.8775,
+      "mms_end_s": 110.2775,
+      "mms_p": 0.442083,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 110.0575,
+          "normalized": "jib",
+          "observation_method": "CTC",
+          "p": 0.520783,
+          "start": 109.8775,
+          "text": "집"
+        },
+        {
+          "char_end": 7,
+          "char_start": 3,
+          "end": 110.2175,
+          "normalized": "jung",
+          "observation_method": "CTC",
+          "p": 0.519086,
+          "start": 110.07749999999999,
+          "text": "중"
+        },
+        {
+          "char_end": 10,
+          "char_start": 7,
+          "end": 110.2775,
+          "normalized": "hae",
+          "observation_method": "CTC",
+          "p": 0.260714,
+          "start": 110.2175,
+          "text": "해"
+        }
+      ]
+    },
+    {
+      "global_word_index": 120,
+      "line": 29,
+      "source": "좀",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 110.50999999999999,
+      "phrase_end_s": 110.75,
+      "phrase_units": [
+        {
+          "text": "좀",
+          "start": 110.50999999999999,
+          "end": 110.75
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 110.5575,
+      "mms_end_s": 110.7775,
+      "mms_p": 0.740685,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 110.7775,
+          "normalized": "jom",
+          "observation_method": "CTC",
+          "p": 0.740685,
+          "start": 110.5575,
+          "text": "좀"
+        }
+      ]
+    },
+    {
+      "global_word_index": 121,
+      "line": 29,
+      "source": "더",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 110.75,
+      "phrase_end_s": 110.91,
+      "phrase_units": [
+        {
+          "text": "더",
+          "start": 110.75,
+          "end": 110.91
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 110.8,
+      "full_qwen_end_s": 110.96,
+      "mms_start_s": 110.8175,
+      "mms_end_s": 110.89750000000001,
+      "mms_p": 0.369509,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 110.89750000000001,
+          "normalized": "deo",
+          "observation_method": "CTC",
+          "p": 0.369509,
+          "start": 110.8175,
+          "text": "더"
+        }
+      ]
+    },
+    {
+      "global_word_index": 122,
+      "line": 29,
+      "source": "세게",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 110.91,
+      "phrase_end_s": 111.22999999999999,
+      "phrase_units": [
+        {
+          "text": "세",
+          "start": 110.91,
+          "end": 111.07
+        },
+        {
+          "text": "게",
+          "start": 111.07,
+          "end": 111.22999999999999
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 110.96,
+      "full_qwen_end_s": 111.28,
+      "mms_start_s": 110.9975,
+      "mms_end_s": 111.19749999999999,
+      "mms_p": 0.71362,
+      "mms_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 111.0975,
+          "normalized": "se",
+          "observation_method": "CTC",
+          "p": 0.655517,
+          "start": 110.9975,
+          "text": "세"
+        },
+        {
+          "char_end": 4,
+          "char_start": 2,
+          "end": 111.19749999999999,
+          "normalized": "ge",
+          "observation_method": "CTC",
+          "p": 0.771724,
+          "start": 111.13749999999999,
+          "text": "게"
+        }
+      ]
+    },
+    {
+      "global_word_index": 123,
+      "line": 29,
+      "source": "날",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 111.47,
+      "phrase_end_s": 111.71,
+      "phrase_units": [
+        {
+          "text": "날",
+          "start": 111.47,
+          "end": 111.71
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 111.28,
+      "full_qwen_end_s": 111.76,
+      "mms_start_s": 111.51750000000001,
+      "mms_end_s": 111.7575,
+      "mms_p": 0.616649,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 111.7575,
+          "normalized": "nal",
+          "observation_method": "CTC",
+          "p": 0.616649,
+          "start": 111.51750000000001,
+          "text": "날"
+        }
+      ]
+    },
+    {
+      "global_word_index": 124,
+      "line": 29,
+      "source": "이끄네",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 111.71,
+      "phrase_end_s": 112.19,
+      "phrase_units": [
+        {
+          "text": "이",
+          "start": 111.71,
+          "end": 111.87
+        },
+        {
+          "text": "끄",
+          "start": 111.87,
+          "end": 112.03
+        },
+        {
+          "text": "네",
+          "start": 112.03,
+          "end": 112.19
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 111.76,
+      "full_qwen_end_s": 112.16,
+      "mms_start_s": 111.79749999999999,
+      "mms_end_s": 112.1175,
+      "mms_p": 0.124647,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 111.8175,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.161645,
+          "start": 111.79749999999999,
+          "text": "이"
+        },
+        {
+          "char_end": 5,
+          "char_start": 1,
+          "end": 112.0575,
+          "normalized": "ggeu",
+          "observation_method": "CTC",
+          "p": 0.02366,
+          "start": 111.8375,
+          "text": "끄"
+        },
+        {
+          "char_end": 7,
+          "char_start": 5,
+          "end": 112.1175,
+          "normalized": "ne",
+          "observation_method": "CTC",
+          "p": 0.308123,
+          "start": 112.0575,
+          "text": "네"
+        }
+      ]
+    },
+    {
+      "global_word_index": 125,
+      "line": 30,
+      "source": "태초의",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 112.19,
+      "phrase_end_s": 112.83,
+      "phrase_units": [
+        {
+          "text": "태",
+          "start": 112.19,
+          "end": 112.35
+        },
+        {
+          "text": "초",
+          "start": 112.35,
+          "end": 112.67
+        },
+        {
+          "text": "의",
+          "start": 112.67,
+          "end": 112.83
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 112.16,
+      "full_qwen_end_s": 112.8,
+      "mms_start_s": 112.19749999999999,
+      "mms_end_s": 112.7575,
+      "mms_p": 0.46651,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 112.4375,
+          "normalized": "tae",
+          "observation_method": "CTC",
+          "p": 0.573052,
+          "start": 112.19749999999999,
+          "text": "태"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 112.5575,
+          "normalized": "co",
+          "observation_method": "CTC",
+          "p": 0.766924,
+          "start": 112.4375,
+          "text": "초"
+        },
+        {
+          "char_end": 7,
+          "char_start": 5,
+          "end": 112.7575,
+          "normalized": "yi",
+          "observation_method": "CTC",
+          "p": 0.006284,
+          "start": 112.67750000000001,
+          "text": "의"
+        }
+      ]
+    },
+    {
+      "global_word_index": 126,
+      "line": 30,
+      "source": "DNA",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 112.83,
+      "phrase_end_s": 113.78999999999999,
+      "phrase_units": [
+        {
+          "text": "dna",
+          "start": 112.83,
+          "end": 113.78999999999999
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 112.88,
+      "full_qwen_end_s": 113.84,
+      "mms_start_s": 112.8175,
+      "mms_end_s": 112.8775,
+      "mms_p": 0.015835,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 127,
+      "line": 30,
+      "source": "DNA",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 113.87,
+      "phrase_end_s": 114.59,
+      "phrase_units": [
+        {
+          "text": "dna",
+          "start": 113.87,
+          "end": 114.59
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 112.8775,
+      "mms_end_s": 113.45750000000001,
+      "mms_p": 0.311597,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 128,
+      "line": 30,
+      "source": "가",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 114.08,
+      "full_qwen_end_s": 114.32,
+      "mms_start_s": 114.0375,
+      "mms_end_s": 114.1575,
+      "mms_p": 0.226984,
+      "mms_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 114.1575,
+          "normalized": "ga",
+          "observation_method": "CTC",
+          "p": 0.226984,
+          "start": 114.0375,
+          "text": "가"
+        }
+      ]
+    },
+    {
+      "global_word_index": 129,
+      "line": 30,
+      "source": "널",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 114.573,
+      "full_qwen_end_s": 114.826,
+      "mms_start_s": 114.2575,
+      "mms_end_s": 114.3775,
+      "mms_p": 0.091939,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 114.3775,
+          "normalized": "neol",
+          "observation_method": "CTC",
+          "p": 0.091939,
+          "start": 114.2575,
+          "text": "널"
+        }
+      ]
+    },
+    {
+      "global_word_index": 130,
+      "line": 30,
+      "source": "원하는데",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 114.51750000000001,
+      "mms_end_s": 115.29749999999999,
+      "mms_p": 0.281817,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 114.67750000000001,
+          "normalized": "weon",
+          "observation_method": "CTC",
+          "p": 0.298887,
+          "start": 114.51750000000001,
+          "text": "원"
+        },
+        {
+          "char_end": 6,
+          "char_start": 4,
+          "end": 114.8375,
+          "normalized": "ha",
+          "observation_method": "CTC",
+          "p": 0.328374,
+          "start": 114.73750000000001,
+          "text": "하"
+        },
+        {
+          "char_end": 10,
+          "char_start": 6,
+          "end": 115.0975,
+          "normalized": "neun",
+          "observation_method": "CTC",
+          "p": 0.126419,
+          "start": 114.95750000000001,
+          "text": "는"
+        },
+        {
+          "char_end": 12,
+          "char_start": 10,
+          "end": 115.29749999999999,
+          "normalized": "de",
+          "observation_method": "CTC",
+          "p": 0.511916,
+          "start": 115.19749999999999,
+          "text": "데"
+        }
+      ]
+    },
+    {
+      "global_word_index": 131,
+      "line": 30,
+      "source": "하는데",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 115.63,
+      "phrase_end_s": 116.35,
+      "phrase_units": [
+        {
+          "text": "하",
+          "start": 115.63,
+          "end": 115.87
+        },
+        {
+          "text": "는",
+          "start": 115.87,
+          "end": 116.11
+        },
+        {
+          "text": "데",
+          "start": 116.11,
+          "end": 116.35
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 115.41749999999999,
+      "mms_end_s": 116.3375,
+      "mms_p": 0.111726,
+      "mms_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 115.45750000000001,
+          "normalized": "ha",
+          "observation_method": "CTC",
+          "p": 0.01265,
+          "start": 115.41749999999999,
+          "text": "하"
+        },
+        {
+          "char_end": 6,
+          "char_start": 2,
+          "end": 116.29749999999999,
+          "normalized": "neun",
+          "observation_method": "CTC",
+          "p": 0.216852,
+          "start": 115.45750000000001,
+          "text": "는"
+        },
+        {
+          "char_end": 8,
+          "char_start": 6,
+          "end": 116.3375,
+          "normalized": "de",
+          "observation_method": "CTC",
+          "p": 0.000552,
+          "start": 116.29749999999999,
+          "text": "데"
+        }
+      ]
+    },
+    {
+      "global_word_index": 132,
+      "line": 31,
+      "source": "이건",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 116.3375,
+      "mms_end_s": 116.47749999999999,
+      "mms_p": 0.430316,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 116.35749999999999,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.001672,
+          "start": 116.3375,
+          "text": "이"
+        },
+        {
+          "char_end": 5,
+          "char_start": 1,
+          "end": 116.47749999999999,
+          "normalized": "geon",
+          "observation_method": "CTC",
+          "p": 0.537478,
+          "start": 116.35749999999999,
+          "text": "건"
+        }
+      ]
+    },
+    {
+      "global_word_index": 133,
+      "line": 31,
+      "source": "필연이야",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 116.512,
+      "full_qwen_end_s": 118.08,
+      "mms_start_s": 116.5575,
+      "mms_end_s": 117.1575,
+      "mms_p": 0.529208,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 116.7175,
+          "normalized": "pil",
+          "observation_method": "CTC",
+          "p": 0.327954,
+          "start": 116.5575,
+          "text": "필"
+        },
+        {
+          "char_end": 7,
+          "char_start": 3,
+          "end": 116.95750000000001,
+          "normalized": "yeon",
+          "observation_method": "CTC",
+          "p": 0.583918,
+          "start": 116.7575,
+          "text": "연"
+        },
+        {
+          "char_end": 8,
+          "char_start": 7,
+          "end": 117.01750000000001,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.639824,
+          "start": 116.9975,
+          "text": "이"
+        },
+        {
+          "char_end": 10,
+          "char_start": 8,
+          "end": 117.1575,
+          "normalized": "ya",
+          "observation_method": "CTC",
+          "p": 0.66636,
+          "start": 117.0975,
+          "text": "야"
+        }
+      ]
+    },
+    {
+      "global_word_index": 134,
+      "line": 31,
+      "source": "I",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 117.3175,
+      "mms_end_s": 117.3375,
+      "mms_p": 0.002258,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 135,
+      "line": 31,
+      "source": "love",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 117.71,
+      "phrase_end_s": 117.78999999999999,
+      "phrase_units": [
+        {
+          "text": "love",
+          "start": 117.71,
+          "end": 117.78999999999999
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 117.51750000000001,
+      "mms_end_s": 117.79749999999999,
+      "mms_p": 0.642239,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 136,
+      "line": 31,
+      "source": "us",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 117.78999999999999,
+      "phrase_end_s": 117.95,
+      "phrase_units": [
+        {
+          "text": "us",
+          "start": 117.78999999999999,
+          "end": 117.95
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 117.79749999999999,
+      "mms_end_s": 117.8775,
+      "mms_p": 0.47511,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 137,
+      "line": 31,
+      "source": "love",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 117.95,
+      "phrase_end_s": 118.27,
+      "phrase_units": [
+        {
+          "text": "love",
+          "start": 117.95,
+          "end": 118.27
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 118.08,
+      "full_qwen_end_s": 118.16,
+      "mms_start_s": 118.2575,
+      "mms_end_s": 118.3375,
+      "mms_p": 0.011302,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 138,
+      "line": 31,
+      "source": "us",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 118.27,
+      "phrase_end_s": 118.42999999999999,
+      "phrase_units": [
+        {
+          "text": "us",
+          "start": 118.27,
+          "end": 118.42999999999999
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 118.16,
+      "full_qwen_end_s": 118.48,
+      "mms_start_s": 118.3375,
+      "mms_end_s": 118.3775,
+      "mms_p": 0.003975,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 139,
+      "line": 32,
+      "source": "우리만이",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 118.48,
+      "full_qwen_end_s": 140.72,
+      "mms_start_s": 118.4975,
+      "mms_end_s": 119.01750000000001,
+      "mms_p": 0.65153,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 118.51750000000001,
+          "normalized": "u",
+          "observation_method": "CTC",
+          "p": 0.047905,
+          "start": 118.4975,
+          "text": "우"
+        },
+        {
+          "char_end": 3,
+          "char_start": 1,
+          "end": 118.7175,
+          "normalized": "ri",
+          "observation_method": "CTC",
+          "p": 0.504529,
+          "start": 118.63749999999999,
+          "text": "리"
+        },
+        {
+          "char_end": 6,
+          "char_start": 3,
+          "end": 118.95750000000001,
+          "normalized": "man",
+          "observation_method": "CTC",
+          "p": 0.977536,
+          "start": 118.7775,
+          "text": "만"
+        },
+        {
+          "char_end": 7,
+          "char_start": 6,
+          "end": 119.01750000000001,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.571141,
+          "start": 118.9975,
+          "text": "이"
+        }
+      ]
+    },
+    {
+      "global_word_index": 140,
+      "line": 32,
+      "source": "true",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 118.99,
+      "phrase_end_s": 119.31,
+      "phrase_units": [
+        {
+          "text": "true",
+          "start": 118.99,
+          "end": 119.31
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 119.07749999999999,
+      "mms_end_s": 119.19749999999999,
+      "mms_p": 0.114854,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 141,
+      "line": 32,
+      "source": "lovers",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 119.31,
+      "phrase_end_s": 119.87,
+      "phrase_units": [
+        {
+          "text": "lovers",
+          "start": 119.31,
+          "end": 119.87
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 119.2175,
+      "mms_end_s": 119.35749999999999,
+      "mms_p": 0.101857,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 142,
+      "line": 32,
+      "source": "lovers",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 119.35749999999999,
+      "mms_end_s": 119.69749999999999,
+      "mms_p": 0.597186,
+      "mms_units": []
+    }
+  ],
+  "disagreements": [
+    {
+      "word_index": 103,
+      "source": "I",
+      "start_delta_s": -0.1875000000000142,
+      "end_delta_s": 0.03249999999999886
+    },
+    {
+      "word_index": 104,
+      "source": "want",
+      "start_delta_s": -0.04749999999999943,
+      "end_delta_s": 0.03249999999999886
+    },
+    {
+      "word_index": 105,
+      "source": "it",
+      "start_delta_s": -0.06750000000000966,
+      "end_delta_s": 0.09250000000000114
+    },
+    {
+      "word_index": 106,
+      "source": "this",
+      "start_delta_s": 0.012499999999988631,
+      "end_delta_s": -0.00750000000000739
+    },
+    {
+      "word_index": 107,
+      "source": "love",
+      "start_delta_s": -0.04749999999999943,
+      "end_delta_s": 0.012500000000002842
+    },
+    {
+      "word_index": 108,
+      "source": "this",
+      "start_delta_s": 0.012500000000002842,
+      "end_delta_s": -0.007499999999993179
+    },
+    {
+      "word_index": 109,
+      "source": "love",
+      "start_delta_s": -0.007499999999993179,
+      "end_delta_s": 0.19250000000000966
+    },
+    {
+      "word_index": 111,
+      "source": "want",
+      "start_delta_s": -0.04749999999999943,
+      "end_delta_s": 0.052500000000009095
+    },
+    {
+      "word_index": 112,
+      "source": "it",
+      "start_delta_s": -0.22749999999999204,
+      "end_delta_s": -0.1875000000000142
+    },
+    {
+      "word_index": 113,
+      "source": "real",
+      "start_delta_s": 0.13249999999999318,
+      "end_delta_s": 0.27249999999999375
+    },
+    {
+      "word_index": 114,
+      "source": "love",
+      "start_delta_s": 0.2325000000000017,
+      "end_delta_s": 0.3924999999999841
+    },
+    {
+      "word_index": 115,
+      "source": "real",
+      "start_delta_s": 0.3725000000000023,
+      "end_delta_s": 0.45250000000000057
+    },
+    {
+      "word_index": 116,
+      "source": "love",
+      "start_delta_s": 0.7325000000000017,
+      "end_delta_s": 0.35249999999999204
+    },
+    {
+      "word_index": 117,
+      "source": "난",
+      "start_delta_s": 0.3744999999999976,
+      "end_delta_s": 0.19750000000000512
+    },
+    {
+      "word_index": 118,
+      "source": "너에게만",
+      "start_delta_s": 0.1804999999999808,
+      "end_delta_s": -0.04750000000001364
+    },
+    {
+      "word_index": 119,
+      "source": "집중해",
+      "start_delta_s": -0.08750000000000568,
+      "end_delta_s": -0.00750000000000739
+    },
+    {
+      "word_index": 120,
+      "source": "좀",
+      "start_delta_s": -0.04750000000001364,
+      "end_delta_s": -0.02750000000000341
+    },
+    {
+      "word_index": 121,
+      "source": "더",
+      "start_delta_s": -0.06749999999999545,
+      "end_delta_s": 0.012499999999988631
+    },
+    {
+      "word_index": 122,
+      "source": "세게",
+      "start_delta_s": -0.08750000000000568,
+      "end_delta_s": 0.03249999999999886
+    },
+    {
+      "word_index": 123,
+      "source": "날",
+      "start_delta_s": -0.04750000000001364,
+      "end_delta_s": -0.04749999999999943
+    },
+    {
+      "word_index": 124,
+      "source": "이끄네",
+      "start_delta_s": -0.08749999999999147,
+      "end_delta_s": 0.0724999999999909
+    },
+    {
+      "word_index": 125,
+      "source": "태초의",
+      "start_delta_s": -0.007499999999993179,
+      "end_delta_s": 0.07250000000000512
+    },
+    {
+      "word_index": 126,
+      "source": "DNA",
+      "start_delta_s": 0.012500000000002842,
+      "end_delta_s": 0.9124999999999943
+    },
+    {
+      "word_index": 127,
+      "source": "DNA",
+      "start_delta_s": 0.9925000000000068,
+      "end_delta_s": 1.1324999999999932
+    },
+    {
+      "word_index": 131,
+      "source": "하는데",
+      "start_delta_s": 0.21250000000000568,
+      "end_delta_s": 0.012499999999988631
+    },
+    {
+      "word_index": 135,
+      "source": "love",
+      "start_delta_s": 0.19249999999998124,
+      "end_delta_s": -0.007499999999993179
+    },
+    {
+      "word_index": 136,
+      "source": "us",
+      "start_delta_s": -0.007499999999993179,
+      "end_delta_s": 0.07250000000000512
+    },
+    {
+      "word_index": 137,
+      "source": "love",
+      "start_delta_s": -0.30749999999999034,
+      "end_delta_s": -0.06750000000000966
+    },
+    {
+      "word_index": 138,
+      "source": "us",
+      "start_delta_s": -0.06750000000000966,
+      "end_delta_s": 0.052499999999994884
+    },
+    {
+      "word_index": 140,
+      "source": "true",
+      "start_delta_s": -0.08749999999999147,
+      "end_delta_s": 0.11250000000001137
+    },
+    {
+      "word_index": 141,
+      "source": "lovers",
+      "start_delta_s": 0.09250000000000114,
+      "end_delta_s": 0.512500000000017
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "stage": "begin",
+    "elapsed_s": 0.001,
+    "run_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-98f294d294b547caad1c852b633e3923",
+    "source_hashes": "PASS"
+  },
+  {
+    "stage": "multipart_upload",
+    "elapsed_s": 0.83,
+    "http_status": 200,
+    "files": [
+      "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-98f294d294b547caad1c852b633e3923\\gradio-cache\\647935a2a746ec6487c25f35d4ad3bfbf97995e60ea8fe4f65f253982a12113e\\BTS (방탄소년단) DNA 여자 커버.svp",
+      "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-98f294d294b547caad1c852b633e3923\\gradio-cache\\38243cd7a1daa199069e29dffdffbd776facc6eeca678a7d2b050e980f585c85\\BTS (방탄소년단) DNA 가사.txt",
+      "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-98f294d294b547caad1c852b633e3923\\gradio-cache\\32a05584361a41efc2586ff9c6c2846db640923bfaf49c71ee38d5def800b5a2\\1_BTS (방탄소년단) DNA_(Vocals).wav"
+    ],
+    "hash_check": "PASS"
+  },
+  {
+    "stage": "upload_store_callbacks",
+    "elapsed_s": 1.287,
+    "managed_immutable_copies": "PASS"
+  },
+  {
+    "stage": "failure",
+    "elapsed_s": 1.366,
+    "error": "AssertionError('보컬 트랙을 확인했습니다. 대상 트랙과 처리 방식을 선택한 뒤 입력 검사를 실행하세요.')"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "production_files": [
+    "svp_alignment/alignment/general_lyrics.py",
+    "svp_alignment/verification/multitrack.py"
+  ],
+  "new_test_files": [
+    "tests/test_repeated_lyrics.py",
+    "tests/test_multitrack_repeat_compatibility.py"
+  ],
+  "focused_tests": {
+    "count": 22,
+    "result": "PASS",
+    "seconds": 0.065
+  },
+  "direct_caller_regressions": {
+    "count": 94,
+    "result": "PASS",
+    "seconds": 0.15
+  },
+  "diff_check": "PASS",
+  "original_inputs_modified": false,
+  "model_inference": "NOT_RUN",
+  "public_api_and_schema": "UNCHANGED",
+  "structure_review": [
+    {
+      "before_owner": "alignment/general_lyrics.py source_syllable_parts/_parts",
+      "responsibility": "Exact source-preserving spelling/pronunciation candidate policy",
+      "after_owner": "svp_alignment/alignment/general_lyrics.py",
+      "state_write_lifetime": "Pure calculations; no mutable resource or file-writing ownership added",
+      "callers_compatibility": "Existing matching and render callers unchanged; repeated source segments plus DNA and ordinary compounds tested",
+      "status": "NO_SPLIT_REQUIRED"
+    },
+    {
+      "before_owner": "verification/multitrack.py _source_contract/_source_syllables",
+      "responsibility": "Validate historical source metadata against exact source positions and current contracts",
+      "after_owner": "svp_alignment/verification/multitrack.py",
+      "state_write_lifetime": "Validation only; historical ledgers and note ownership are not mutated",
+      "callers_compatibility": "Same verify_tracks signature/schema; exact old I-I/La source contracts accepted with old basis only; tampered/current-basis legacy shapes rejected",
+      "status": "NO_SPLIT_REQUIRED"
+    }
+  ]
+}

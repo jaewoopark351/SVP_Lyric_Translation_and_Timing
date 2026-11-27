@@ -1,0 +1,436 @@
+{
+  "job_id": "0b25462f-2205-4913-8bf5-a7da7aa51b92",
+  "files": [
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT_LYRICS_FILLED.svp",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Note comparison.csv",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Lyric verification.csv",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Verification.md"
+  ],
+  "artifact_hashes": {
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT_LYRICS_FILLED.svp": "903b63624461f8fb4c72678be14a14bd9eacae3e9ed76d7755ece294387d9b8c",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Note comparison.csv": "836d9f70587ffd4d6f15c81c7aed417a4a9b0fe0ee6f3e9bee8457b0625abe3a",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Lyric verification.csv": "9e9284a9f1c1f16f4ecebd0bfdda6d5297b96e9a55b0b6aff2546e19278dc912",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Verification.md": "5980452c2b26a42e613e71cf6791dcb6edcdefde675faa727a04b40f5a243f07"
+  },
+  "status": "COMPLETED",
+  "stage": "부분 초안 저장 완료",
+  "publication": "PARTIAL_REVIEW_DRAFT",
+  "normality": "FAIL",
+  "overall": "NOT_VERIFIED",
+  "user_confirmed": false,
+  "summary": {
+    "note_count": 625,
+    "word_count": 261,
+    "unknown_notes": 624,
+    "unknown_words": 260,
+    "unplaced_words": 17,
+    "parse": "PASS",
+    "preservation": "PASS",
+    "operation": "lyrics_only",
+    "lyrics_only_preservation": "PASS",
+    "timing": "UNCHANGED",
+    "model_choice": "auto",
+    "model_id": "MMS_FA",
+    "analysis": "CACHED",
+    "fresh_analysis": "NOT_RUN",
+    "provenance": {
+      "method": "CTC_FORCED_ALIGNMENT",
+      "model_id": "MMS_FA",
+      "model_choice": "auto",
+      "model_sha256": "20ef12963ab4924bef49ac4fc7f58ad5da2ee43b2c11bc8c853c9b90ecdbc680",
+      "wav_sha256": "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3",
+      "text_sha256": "4a88727ca64e412303f4bb341deaf5533dd2c3921d12a1cc2d63a3636ee366a1",
+      "request_signature": "5b8925b646f17515cf90ec69d052c02633b3d903cbc5fb3ccc946c3b75c5e202",
+      "language": "auto",
+      "versions": {
+        "torch": "2.8.0+cu128",
+        "torchaudio": "2.8.0+cu128",
+        "uroman": "1.3.1.1"
+      },
+      "settings": {
+        "algorithm_version": 2,
+        "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+        "chunk_frames": 650,
+        "context_frames": 150,
+        "frame_center": 200,
+        "frame_samples": 320,
+        "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+        "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+        "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+        "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+        "receptive_samples": 400,
+        "sample_rate": 16000
+      },
+      "audio": {
+        "duration": 234.44761904761904,
+        "sample_rate": 44100,
+        "channels": 2,
+        "frames": 10339140,
+        "subtype": "PCM_16",
+        "model_sample_rate": 16000
+      },
+      "device": "cuda:0",
+      "cache_reused": true,
+      "listening": "NOT_RUN",
+      "overall": "NOT_VERIFIED",
+      "word_count": 261,
+      "unsupported_words": 0,
+      "observation_window": {
+        "policy": "mms-source-sample-window-v1",
+        "basis": "original-score-search-window",
+        "requested": {
+          "start_s": 29.025,
+          "end_s": 234.44761904761904
+        },
+        "sample_rate": 16000,
+        "source_sample_count": 3751162,
+        "start_sample": 464400,
+        "stop_sample": 3751162,
+        "applied_offset_s": 29.025,
+        "duration_s": 205.42261904761904,
+        "end_s": 234.44761904761904
+      },
+      "korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+      "observed_syllable_count": 521,
+      "placement_policy": "multi_track_flows_v1",
+      "selection_signature": "66d3cd6db8502a095eb660b2a5860fa30baec6a6d445d54f7bbaaa8dcb9549da",
+      "symbol_chains": "PASS",
+      "source_accounting": "PASS",
+      "review_edit_count": 4,
+      "original_source_job": "822e2818-39a7-47ae-bee6-c57c8c7ed6c3",
+      "fresh_inference_for_this_job": "NOT_RUN",
+      "agent_model_review": {
+        "actor": "agent",
+        "user_confirmed": false,
+        "publication": "PARTIAL_REVIEW_DRAFT",
+        "normality": "FAIL",
+        "original_source_job": "822e2818-39a7-47ae-bee6-c57c8c7ed6c3",
+        "evidence": [
+          {
+            "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-jamo-pilot-20261120-hyyoka-38a1\\ending_context\\raw.json",
+            "sha256": "da4827b763a4fe32bcb434bc1db858201b59a6a3d37c9e631559c6be8a32d0d6"
+          },
+          {
+            "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-jamo-pilot-20261120-hyyoka-38a1\\ending_context_wide\\raw.json",
+            "sha256": "43e45a088d40d2b93800b9b609a060af192ebf296267ec12d9cac70b9139a85b"
+          },
+          {
+            "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-jamo-pilot-20261120-hyyoka-38a1\\context-summary.json",
+            "sha256": "18d1e8bbc44fab479a48f1f6af90221bf09dc8e1e043113cfd4529e20dc48f19"
+          },
+          {
+            "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-jamo-pilot-20261120-hyyoka-38a1\\input-contract.json",
+            "sha256": "87955f01e996807677c4600f271248652f91ce103bc0194a92a57af4ba23bd43"
+          },
+          {
+            "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-tail-native-candidate-20261120\\score-dtw-summary.json",
+            "sha256": "9459f5c6fa34fb44ed08ccd43dd9cfbf8117e95df0ef428f9dd8afb8efba8439"
+          }
+        ],
+        "deterministic_native_derivation": [
+          {
+            "source_word_index": 260,
+            "source_char_start": 0,
+            "native_text": "디",
+            "primary_measured_onset_s": 230.3725,
+            "secondary_measured_onset_s": 230.3725,
+            "original_note_number": 621,
+            "original_note_start_s": 230.3999999992914,
+            "absolute_difference_ms": 27.49999929139335,
+            "second_best_difference_ms": 222.49999929138653,
+            "primary_ctc_p": 0.24768086906988174,
+            "status": "UNCONFIRMED_MODEL_CANDIDATE"
+          },
+          {
+            "source_word_index": 260,
+            "source_char_start": 1,
+            "native_text": "엔",
+            "primary_measured_onset_s": 230.57250000000002,
+            "secondary_measured_onset_s": 230.4725,
+            "original_note_number": 622,
+            "original_note_start_s": 230.5949999992914,
+            "absolute_difference_ms": 22.499999291369477,
+            "second_best_difference_ms": 172.5000007086237,
+            "primary_ctc_p": 0.21820951675969505,
+            "status": "UNCONFIRMED_MODEL_CANDIDATE"
+          },
+          {
+            "source_word_index": 260,
+            "source_char_start": 2,
+            "native_text": "에",
+            "primary_measured_onset_s": 230.85250000000002,
+            "secondary_measured_onset_s": 230.8525,
+            "original_note_number": 623,
+            "original_note_start_s": 230.85499999929138,
+            "absolute_difference_ms": 2.499999291359245,
+            "second_best_difference_ms": 257.50000070863166,
+            "primary_ctc_p": 0.017144846846349537,
+            "status": "UNCONFIRMED_MODEL_CANDIDATE"
+          }
+        ],
+        "purpose": "Relocate source260 DNA from note620 to621-625 and retain note620 as previous-word continuation candidate.",
+        "interpretation": "The primary native Korean fair-context source260 D/N/A candidates independently choose original notes621/622/623 by nearest onset. The second native context agrees on D/A but has a100ms N shift. Original-score/WAV-only DTW is separate nonlexical recurrence evidence. No candidate is listened ground truth.",
+        "limitations": "17 source words remain unplaced; other phrase drifts and original placeholder notes remain. D/N/A boundaries and especially held-vowel notes624/625 are unconfirmed. Word257/258/259 heads are untouched.",
+        "original_mms_observations_unchanged": true,
+        "original_mms_result": {
+          "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\work\\gradio\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\audio\\result.json",
+          "sha256": "cf85ccc4704225f326f5b504694ab4314a182a9f92e68ade93a620d752fce4f4"
+        },
+        "original_model_provenance": {
+          "method": "CTC_FORCED_ALIGNMENT",
+          "model_id": "MMS_FA",
+          "model_choice": "auto",
+          "model_sha256": "20ef12963ab4924bef49ac4fc7f58ad5da2ee43b2c11bc8c853c9b90ecdbc680",
+          "wav_sha256": "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3",
+          "text_sha256": "4a88727ca64e412303f4bb341deaf5533dd2c3921d12a1cc2d63a3636ee366a1",
+          "request_signature": "5b8925b646f17515cf90ec69d052c02633b3d903cbc5fb3ccc946c3b75c5e202",
+          "language": "auto",
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "torchaudio": "2.8.0+cu128",
+            "uroman": "1.3.1.1"
+          },
+          "settings": {
+            "algorithm_version": 2,
+            "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+            "chunk_frames": 650,
+            "context_frames": 150,
+            "frame_center": 200,
+            "frame_samples": 320,
+            "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+            "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+            "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+            "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+            "receptive_samples": 400,
+            "sample_rate": 16000
+          },
+          "audio": {
+            "duration": 234.44761904761904,
+            "sample_rate": 44100,
+            "channels": 2,
+            "frames": 10339140,
+            "subtype": "PCM_16",
+            "model_sample_rate": 16000
+          },
+          "device": "cuda:0",
+          "cache_reused": false,
+          "listening": "NOT_RUN",
+          "overall": "NOT_VERIFIED",
+          "word_count": 261,
+          "unsupported_words": 0,
+          "observation_window": {
+            "policy": "mms-source-sample-window-v1",
+            "basis": "original-score-search-window",
+            "requested": {
+              "start_s": 29.025,
+              "end_s": 234.44761904761904
+            },
+            "sample_rate": 16000,
+            "source_sample_count": 3751162,
+            "start_sample": 464400,
+            "stop_sample": 3751162,
+            "applied_offset_s": 29.025,
+            "duration_s": 205.42261904761904,
+            "end_s": 234.44761904761904
+          },
+          "korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+          "observed_syllable_count": 521,
+          "placement_policy": "multi_track_flows_v1",
+          "selection_signature": "66d3cd6db8502a095eb660b2a5860fa30baec6a6d445d54f7bbaaa8dcb9549da",
+          "symbol_chains": "PASS",
+          "source_accounting": "PASS",
+          "review_edit_count": 0
+        },
+        "observations_policy": "No native-model or DTW time or confidence is inserted into the saved MMS word/syllable observations.",
+        "note_timing": "UNCHANGED",
+        "original_score_note_start_s": [
+          230.4,
+          230.595,
+          230.855,
+          231.305,
+          231.89
+        ],
+        "confirmed_flags_policy": "All four existing correction API edits use confirmed=False; no USER_CONFIRMED status."
+      }
+    },
+    "placement_policy": "multi_track_flows_v1",
+    "draft_revision": 0,
+    "quality_known": true,
+    "unresolved_notes": 23,
+    "review_required_notes": 601,
+    "confirmed_notes": 0,
+    "symbol_risks": 0,
+    "placement_complete": false,
+    "listening": "NOT_RUN",
+    "studio": "NOT_RUN",
+    "synthesis": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "source_word_count": 261,
+    "placement_word_count": 261,
+    "selected_track_count": 1,
+    "track_mode": "sequence"
+  },
+  "previous_job": "822e2818-39a7-47ae-bee6-c57c8c7ed6c3",
+  "original_source_paths": [
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 여자 커버.svp",
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 가사.txt",
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\1_BTS (방탄소년단) DNA_(Vocals).wav"
+  ],
+  "input_hashes": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "source_inputs_unchanged": true,
+  "managed_inputs_unchanged": true,
+  "previous_artifacts_unchanged": true,
+  "previous_experimental_job_unchanged": true,
+  "protected_file_hashes": {
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\outputs\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\BTS (방탄소년단) DNA 여자 커버_LYRICS_FILLED.svp": "d061e8766734915cc19e9c9ffe07e778b6759d48790b54f1fb2adb67f67a1496",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\outputs\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\BTS (방탄소년단) DNA 여자 커버 - Note comparison.csv": "ad0c8a701d745b1ba52c1741ab698fb3c6e7305eb7dfd702cda5ebaf8f3011de",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\outputs\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\BTS (방탄소년단) DNA 여자 커버 - Lyric verification.csv": "1b667808fa9b84820fc2f0eb14bb3dc08ae8d02e9775dd56e621dbd29da509a7",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\outputs\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\BTS (방탄소년단) DNA 여자 커버 - Verification.md": "1f7b15d73523cd9fbb68f5684bb9634564be36dc2dd8acc907ac79f91a25b9f6",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\work\\gradio\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\draft\\BTS (방탄소년단) DNA 여자 커버_LYRICS_FILLED.svp": "d061e8766734915cc19e9c9ffe07e778b6759d48790b54f1fb2adb67f67a1496",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\work\\gradio\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\draft\\BTS (방탄소년단) DNA 여자 커버 - Note comparison.csv": "ad0c8a701d745b1ba52c1741ab698fb3c6e7305eb7dfd702cda5ebaf8f3011de",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\work\\gradio\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\draft\\BTS (방탄소년단) DNA 여자 커버 - Lyric verification.csv": "1b667808fa9b84820fc2f0eb14bb3dc08ae8d02e9775dd56e621dbd29da509a7",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\work\\gradio\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\draft\\BTS (방탄소년단) DNA 여자 커버 - Verification.md": "1f7b15d73523cd9fbb68f5684bb9634564be36dc2dd8acc907ac79f91a25b9f6",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\work\\gradio\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\draft\\review-context.json": "eedf78510fe37142dd2a6c20f8f3c5605bfbc9920c35d56de0f6ffee72ebcc9e",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\work\\gradio\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\manifest.json": "249c303a6c813b3dc8c6cc64a9554e500927dad60847a00aae18e26490b794e0",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\test-project\\work\\gradio\\822e2818-39a7-47ae-bee6-c57c8c7ed6c3\\audio\\result.json": "cf85ccc4704225f326f5b504694ab4314a182a9f92e68ade93a620d752fce4f4",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT - Lyric verification.csv": "94bb4ca4bfdeb6b1cf67cb20cad804bcbc9006fbcf466e7cf7dda952138cb6eb",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT - Note comparison.csv": "91fc3b2508f9c23fc9535ffd1c124e70290cd803cc4d849569b00235007dff63",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT - Verification.md": "2b8eb465fcd07f3c9f6f24ed1e1bebc0f283ec80f43f00d77e4df5e619ac1c68",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT_LYRICS_FILLED.svp": "903b63624461f8fb4c72678be14a14bd9eacae3e9ed76d7755ece294387d9b8c",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\draft\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT - Lyric verification.csv": "94bb4ca4bfdeb6b1cf67cb20cad804bcbc9006fbcf466e7cf7dda952138cb6eb",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\draft\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT - Note comparison.csv": "91fc3b2508f9c23fc9535ffd1c124e70290cd803cc4d849569b00235007dff63",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\draft\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT - Verification.md": "2b8eb465fcd07f3c9f6f24ed1e1bebc0f283ec80f43f00d77e4df5e619ac1c68",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\draft\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT_LYRICS_FILLED.svp": "903b63624461f8fb4c72678be14a14bd9eacae3e9ed76d7755ece294387d9b8c",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\draft\\review-context.json": "bee0e6aec03a402b07fecce08a22729085d5f7b045893184341fe19121b8e975",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\manifest.json": "9558bd5b3e9c066b459ad4807e97fe48688a5a10dbea41b147275fd90971dd31"
+  },
+  "original_mms_observations_unchanged": true,
+  "cached_syllable_evidence_sha256": "035cc714d92f22a1c3ea87a0e0576cbb4127074d1f6d8189ef21dd1f36caddad",
+  "all625_notes_order_and_non_lyrics_fields_preserved": true,
+  "full_project_non_lyrics_comparison": "PASS",
+  "suffix_preserved": true,
+  "all261_source_words_ledger": "PASS",
+  "semantic_verification": {
+    "placed_words": 244,
+    "unplaced_words": 17,
+    "source_tokens": 261,
+    "lane_source_tokens": 261,
+    "intentional_reuses": 0,
+    "outside_source_words": [],
+    "source_order": "PASS",
+    "source_accounting": "PASS",
+    "symbol_chains": "PASS",
+    "pronunciation": "NOT_VERIFIED",
+    "placement_policy": "multi_track_flows_v1",
+    "lanes": [
+      {
+        "lane_id": "flow-1:sequence",
+        "flow_id": "flow-1",
+        "placed_words": 244,
+        "unplaced_words": 17,
+        "source_order": "PASS",
+        "pronunciation": "NOT_VERIFIED",
+        "placement_policy": "word_note_groups_v1",
+        "symbol_chains": "PASS",
+        "source_accounting": "PASS"
+      }
+    ]
+  },
+  "parse": "PASS",
+  "root_job_manager_recovery": "PASS",
+  "full4artifact_roundtrip": "PASS",
+  "source_order": "PASS",
+  "symbol_risks": 0,
+  "confirmed_notes": 0,
+  "changed_note_numbers": [
+    620,
+    621,
+    622,
+    623,
+    624,
+    625
+  ],
+  "previous_unassigned": 28,
+  "candidate_unassigned": 23,
+  "unplaced_words": 17,
+  "word257_258_259_heads_unchanged": true,
+  "review_edits": [
+    {
+      "note_number": 621,
+      "action": "WORD_START",
+      "word_index": 260,
+      "end_note_number": 625,
+      "confirmed": false
+    },
+    {
+      "note_number": 622,
+      "action": "NEXT_SYLLABLE",
+      "word_index": 260,
+      "syllable_index": 1,
+      "confirmed": false
+    },
+    {
+      "note_number": 623,
+      "action": "NEXT_SYLLABLE",
+      "word_index": 260,
+      "syllable_index": 2,
+      "confirmed": false
+    },
+    {
+      "note_number": 620,
+      "action": "SUSTAIN",
+      "word_index": 259,
+      "confirmed": false
+    }
+  ],
+  "deterministic_native_derivation": [
+    {
+      "source_word_index": 260,
+      "source_char_start": 0,
+      "native_text": "디",
+      "primary_measured_onset_s": 230.3725,
+      "secondary_measured_onset_s": 230.3725,
+      "original_note_number": 621,
+      "original_note_start_s": 230.3999999992914,
+      "absolute_difference_ms": 27.49999929139335,
+      "second_best_difference_ms": 222.49999929138653,
+      "primary_ctc_p": 0.24768086906988174,
+      "status": "UNCONFIRMED_MODEL_CANDIDATE"
+    },
+    {
+      "source_word_index": 260,
+      "source_char_start": 1,
+      "native_text": "엔",
+      "primary_measured_onset_s": 230.57250000000002,
+      "secondary_measured_onset_s": 230.4725,
+      "original_note_number": 622,
+      "original_note_start_s": 230.5949999992914,
+      "absolute_difference_ms": 22.499999291369477,
+      "second_best_difference_ms": 172.5000007086237,
+      "primary_ctc_p": 0.21820951675969505,
+      "status": "UNCONFIRMED_MODEL_CANDIDATE"
+    },
+    {
+      "source_word_index": 260,
+      "source_char_start": 2,
+      "native_text": "에",
+      "primary_measured_onset_s": 230.85250000000002,
+      "secondary_measured_onset_s": 230.8525,
+      "original_note_number": 623,
+      "original_note_start_s": 230.85499999929138,
+      "absolute_difference_ms": 2.499999291359245,
+      "second_best_difference_ms": 257.50000070863166,
+      "primary_ctc_p": 0.017144846846349537,
+      "status": "UNCONFIRMED_MODEL_CANDIDATE"
+    }
+  ],
+  "actual_studio_open": "NOT_RUN_USER_ESC_STOPPED",
+  "synthesis": "NOT_RUN",
+  "listening": "NOT_RUN",
+  "responsibility": "NO_SPLIT_REQUIRED: standalone publication of an existing-policy review draft; no production edits.",
+  "seconds": 10.60033160000603
+}

@@ -1,0 +1,34 @@
+{
+  "first_line": 46,
+  "last_line": 46,
+  "word_indices": [
+    210
+  ],
+  "words": [
+    {
+      "word_index": 210,
+      "line": 46,
+      "column": 2,
+      "source": "DNA",
+      "global_word_index": 210
+    }
+  ],
+  "normalized_words": [
+    {
+      "word_index": 0,
+      "line": 46,
+      "column": 2,
+      "source": "DNA",
+      "global_word_index": 210,
+      "normalized": "dna",
+      "status": "AUTO",
+      "reason": ""
+    }
+  ],
+  "model_text": "dna",
+  "source_start_sample": 2603480,
+  "source_stop_sample": 2629400,
+  "offset_s": 162.7175,
+  "duration_s": 1.62,
+  "variant": "single_line"
+}

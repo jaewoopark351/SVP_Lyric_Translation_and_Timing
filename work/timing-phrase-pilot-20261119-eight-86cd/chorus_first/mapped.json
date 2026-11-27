@@ -1,0 +1,1242 @@
+{
+  "words": [
+    {
+      "word_index": 0,
+      "line": 13,
+      "column": 1,
+      "source": "걱정하지",
+      "global_word_index": 52,
+      "normalized": "걱정하지",
+      "status": "AUTO",
+      "reason": "",
+      "start": 0.0,
+      "end": 0.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "걱",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "text": "정",
+          "start": 0.48,
+          "end": 0.56
+        },
+        {
+          "text": "하",
+          "start": 0.56,
+          "end": 0.72
+        },
+        {
+          "text": "지",
+          "start": 0.72,
+          "end": 0.8
+        }
+      ]
+    },
+    {
+      "word_index": 1,
+      "line": 13,
+      "column": 6,
+      "source": "마",
+      "global_word_index": 53,
+      "normalized": "마",
+      "status": "AUTO",
+      "reason": "",
+      "start": 0.8,
+      "end": 0.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "마",
+          "start": 0.8,
+          "end": 0.96
+        }
+      ]
+    },
+    {
+      "word_index": 2,
+      "line": 13,
+      "column": 8,
+      "source": "love",
+      "global_word_index": 54,
+      "normalized": "love",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 3,
+      "line": 14,
+      "column": 1,
+      "source": "이",
+      "global_word_index": 55,
+      "normalized": "이",
+      "status": "AUTO",
+      "reason": "",
+      "start": 0.96,
+      "end": 4.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "이",
+          "start": 0.96,
+          "end": 4.0
+        }
+      ]
+    },
+    {
+      "word_index": 4,
+      "line": 14,
+      "column": 3,
+      "source": "모든",
+      "global_word_index": 56,
+      "normalized": "모든",
+      "status": "AUTO",
+      "reason": "",
+      "start": 4.0,
+      "end": 4.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "모",
+          "start": 4.0,
+          "end": 4.16
+        },
+        {
+          "text": "든",
+          "start": 4.16,
+          "end": 4.4
+        }
+      ]
+    },
+    {
+      "word_index": 5,
+      "line": 14,
+      "column": 6,
+      "source": "건",
+      "global_word_index": 57,
+      "normalized": "건",
+      "status": "AUTO",
+      "reason": "",
+      "start": 4.4,
+      "end": 4.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "건",
+          "start": 4.4,
+          "end": 4.56
+        }
+      ]
+    },
+    {
+      "word_index": 6,
+      "line": 14,
+      "column": 8,
+      "source": "우연이",
+      "global_word_index": 58,
+      "normalized": "우연이",
+      "status": "AUTO",
+      "reason": "",
+      "start": 4.56,
+      "end": 5.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 4.56,
+          "end": 4.96
+        },
+        {
+          "text": "연",
+          "start": 4.96,
+          "end": 5.36
+        },
+        {
+          "text": "이",
+          "start": 5.36,
+          "end": 5.52
+        }
+      ]
+    },
+    {
+      "word_index": 7,
+      "line": 14,
+      "column": 12,
+      "source": "아니니까",
+      "global_word_index": 59,
+      "normalized": "아니니까",
+      "status": "AUTO",
+      "reason": "",
+      "start": 5.6,
+      "end": 7.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "아",
+          "start": 5.6,
+          "end": 5.92
+        },
+        {
+          "text": "니",
+          "start": 5.92,
+          "end": 6.4
+        },
+        {
+          "text": "니",
+          "start": 6.4,
+          "end": 6.48
+        },
+        {
+          "text": "까",
+          "start": 6.48,
+          "end": 7.2
+        }
+      ]
+    },
+    {
+      "word_index": 8,
+      "line": 15,
+      "column": 1,
+      "source": "우린",
+      "global_word_index": 60,
+      "normalized": "우린",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 9,
+      "line": 15,
+      "column": 4,
+      "source": "완전",
+      "global_word_index": 61,
+      "normalized": "완전",
+      "status": "AUTO",
+      "reason": "",
+      "start": 7.84,
+      "end": 8.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "완",
+          "start": 7.84,
+          "end": 8.08
+        },
+        {
+          "text": "전",
+          "start": 8.08,
+          "end": 8.24
+        }
+      ]
+    },
+    {
+      "word_index": 10,
+      "line": 15,
+      "column": 7,
+      "source": "달라",
+      "global_word_index": 62,
+      "normalized": "달라",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 11,
+      "line": 15,
+      "column": 10,
+      "source": "baby",
+      "global_word_index": 63,
+      "normalized": "baby",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 12,
+      "line": 16,
+      "column": 1,
+      "source": "운명을",
+      "global_word_index": 64,
+      "normalized": "운명을",
+      "status": "AUTO",
+      "reason": "",
+      "start": 11.44,
+      "end": 11.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "운",
+          "start": 11.44,
+          "end": 11.52
+        },
+        {
+          "text": "명",
+          "start": 11.52,
+          "end": 11.76
+        },
+        {
+          "text": "을",
+          "start": 11.84,
+          "end": 11.92
+        }
+      ]
+    },
+    {
+      "word_index": 13,
+      "line": 16,
+      "column": 5,
+      "source": "찾아낸",
+      "global_word_index": 65,
+      "normalized": "찾아낸",
+      "status": "AUTO",
+      "reason": "",
+      "start": 12.0,
+      "end": 12.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "찾",
+          "start": 12.0,
+          "end": 12.16
+        },
+        {
+          "text": "아",
+          "start": 12.16,
+          "end": 12.32
+        },
+        {
+          "text": "낸",
+          "start": 12.72,
+          "end": 12.96
+        }
+      ]
+    },
+    {
+      "word_index": 14,
+      "line": 16,
+      "column": 9,
+      "source": "둘이니까",
+      "global_word_index": 66,
+      "normalized": "둘이니까",
+      "status": "AUTO",
+      "reason": "",
+      "start": 12.96,
+      "end": 14.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "둘",
+          "start": 12.96,
+          "end": 13.12
+        },
+        {
+          "text": "이",
+          "start": 13.44,
+          "end": 13.6
+        },
+        {
+          "text": "니",
+          "start": 13.6,
+          "end": 13.84
+        },
+        {
+          "text": "까",
+          "start": 13.84,
+          "end": 14.48
+        }
+      ]
+    }
+  ],
+  "word_rows_source_time": [
+    {
+      "global_word_index": 52,
+      "line": 13,
+      "source": "걱정하지",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 58.4,
+      "phrase_end_s": 59.199999999999996,
+      "phrase_units": [
+        {
+          "text": "걱",
+          "start": 58.4,
+          "end": 58.879999999999995
+        },
+        {
+          "text": "정",
+          "start": 58.879999999999995,
+          "end": 58.96
+        },
+        {
+          "text": "하",
+          "start": 58.96,
+          "end": 59.12
+        },
+        {
+          "text": "지",
+          "start": 59.12,
+          "end": 59.199999999999996
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 58.72,
+      "full_qwen_end_s": 59.2,
+      "mms_start_s": 58.7175,
+      "mms_end_s": 59.2375,
+      "mms_p": 0.145192,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 58.7975,
+          "normalized": "geog",
+          "observation_method": "CTC",
+          "p": 0.000361,
+          "start": 58.7175,
+          "text": "걱"
+        },
+        {
+          "char_end": 9,
+          "char_start": 4,
+          "end": 58.9775,
+          "normalized": "jeong",
+          "observation_method": "CTC",
+          "p": 0.194815,
+          "start": 58.817499999999995,
+          "text": "정"
+        },
+        {
+          "char_end": 11,
+          "char_start": 9,
+          "end": 59.0175,
+          "normalized": "ha",
+          "observation_method": "CTC",
+          "p": 0.256077,
+          "start": 58.9775,
+          "text": "하"
+        },
+        {
+          "char_end": 13,
+          "char_start": 11,
+          "end": 59.2375,
+          "normalized": "ji",
+          "observation_method": "CTC",
+          "p": 0.199912,
+          "start": 59.1375,
+          "text": "지"
+        }
+      ]
+    },
+    {
+      "global_word_index": 53,
+      "line": 13,
+      "source": "마",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 59.199999999999996,
+      "phrase_end_s": 59.36,
+      "phrase_units": [
+        {
+          "text": "마",
+          "start": 59.199999999999996,
+          "end": 59.36
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 59.2,
+      "full_qwen_end_s": 59.28,
+      "mms_start_s": 59.3775,
+      "mms_end_s": 59.4975,
+      "mms_p": 0.684943,
+      "mms_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 59.4975,
+          "normalized": "ma",
+          "observation_method": "CTC",
+          "p": 0.684943,
+          "start": 59.3775,
+          "text": "마"
+        }
+      ]
+    },
+    {
+      "global_word_index": 54,
+      "line": 13,
+      "source": "love",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 59.6,
+      "full_qwen_end_s": 59.76,
+      "mms_start_s": 60.0575,
+      "mms_end_s": 61.3775,
+      "mms_p": 0.028954,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 55,
+      "line": 14,
+      "source": "이",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 59.36,
+      "phrase_end_s": 62.4,
+      "phrase_units": [
+        {
+          "text": "이",
+          "start": 59.36,
+          "end": 62.4
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 62.3775,
+      "mms_end_s": 62.3975,
+      "mms_p": 0.587725,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 62.3975,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.587725,
+          "start": 62.3775,
+          "text": "이"
+        }
+      ]
+    },
+    {
+      "global_word_index": 56,
+      "line": 14,
+      "source": "모든",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 62.4,
+      "phrase_end_s": 62.8,
+      "phrase_units": [
+        {
+          "text": "모",
+          "start": 62.4,
+          "end": 62.56
+        },
+        {
+          "text": "든",
+          "start": 62.56,
+          "end": 62.8
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 62.4,
+      "full_qwen_end_s": 62.8,
+      "mms_start_s": 62.457499999999996,
+      "mms_end_s": 62.7375,
+      "mms_p": 0.358885,
+      "mms_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 62.5175,
+          "normalized": "mo",
+          "observation_method": "CTC",
+          "p": 0.648748,
+          "start": 62.457499999999996,
+          "text": "모"
+        },
+        {
+          "char_end": 6,
+          "char_start": 2,
+          "end": 62.7375,
+          "normalized": "deun",
+          "observation_method": "CTC",
+          "p": 0.213954,
+          "start": 62.5775,
+          "text": "든"
+        }
+      ]
+    },
+    {
+      "global_word_index": 57,
+      "line": 14,
+      "source": "건",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 62.8,
+      "phrase_end_s": 62.96,
+      "phrase_units": [
+        {
+          "text": "건",
+          "start": 62.8,
+          "end": 62.96
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 62.94,
+      "full_qwen_end_s": 63.08,
+      "mms_start_s": 62.817499999999995,
+      "mms_end_s": 62.9775,
+      "mms_p": 0.429186,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 62.9775,
+          "normalized": "geon",
+          "observation_method": "CTC",
+          "p": 0.429186,
+          "start": 62.817499999999995,
+          "text": "건"
+        }
+      ]
+    },
+    {
+      "global_word_index": 58,
+      "line": 14,
+      "source": "우연이",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 62.96,
+      "phrase_end_s": 63.92,
+      "phrase_units": [
+        {
+          "text": "우",
+          "start": 62.96,
+          "end": 63.36
+        },
+        {
+          "text": "연",
+          "start": 63.36,
+          "end": 63.76
+        },
+        {
+          "text": "이",
+          "start": 63.76,
+          "end": 63.92
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 63.22,
+      "full_qwen_end_s": 64.88,
+      "mms_start_s": 63.1175,
+      "mms_end_s": 63.8575,
+      "mms_p": 0.47298,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 63.137499999999996,
+          "normalized": "u",
+          "observation_method": "CTC",
+          "p": 0.399083,
+          "start": 63.1175,
+          "text": "우"
+        },
+        {
+          "char_end": 5,
+          "char_start": 1,
+          "end": 63.7975,
+          "normalized": "yeon",
+          "observation_method": "CTC",
+          "p": 0.448918,
+          "start": 63.4175,
+          "text": "연"
+        },
+        {
+          "char_end": 6,
+          "char_start": 5,
+          "end": 63.8575,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.643123,
+          "start": 63.8375,
+          "text": "이"
+        }
+      ]
+    },
+    {
+      "global_word_index": 59,
+      "line": 14,
+      "source": "아니니까",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 64.0,
+      "phrase_end_s": 65.6,
+      "phrase_units": [
+        {
+          "text": "아",
+          "start": 64.0,
+          "end": 64.32
+        },
+        {
+          "text": "니",
+          "start": 64.32,
+          "end": 64.8
+        },
+        {
+          "text": "니",
+          "start": 64.8,
+          "end": 64.88
+        },
+        {
+          "text": "까",
+          "start": 64.88,
+          "end": 65.6
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 64.0575,
+      "mms_end_s": 65.0375,
+      "mms_p": 0.485655,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 64.0775,
+          "normalized": "a",
+          "observation_method": "CTC",
+          "p": 0.772404,
+          "start": 64.0575,
+          "text": "아"
+        },
+        {
+          "char_end": 3,
+          "char_start": 1,
+          "end": 64.4575,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.605534,
+          "start": 64.3375,
+          "text": "니"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 64.7775,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.612135,
+          "start": 64.69749999999999,
+          "text": "니"
+        },
+        {
+          "char_end": 8,
+          "char_start": 5,
+          "end": 65.0375,
+          "normalized": "gga",
+          "observation_method": "CTC",
+          "p": 0.225833,
+          "start": 64.8775,
+          "text": "까"
+        }
+      ]
+    },
+    {
+      "global_word_index": 60,
+      "line": 15,
+      "source": "우린",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 66.0975,
+      "mms_end_s": 66.2775,
+      "mms_p": 0.404775,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 66.1175,
+          "normalized": "u",
+          "observation_method": "CTC",
+          "p": 0.385276,
+          "start": 66.0975,
+          "text": "우"
+        },
+        {
+          "char_end": 4,
+          "char_start": 1,
+          "end": 66.2775,
+          "normalized": "rin",
+          "observation_method": "CTC",
+          "p": 0.411275,
+          "start": 66.1575,
+          "text": "린"
+        }
+      ]
+    },
+    {
+      "global_word_index": 61,
+      "line": 15,
+      "source": "완전",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 66.24,
+      "phrase_end_s": 66.64,
+      "phrase_units": [
+        {
+          "text": "완",
+          "start": 66.24,
+          "end": 66.48
+        },
+        {
+          "text": "전",
+          "start": 66.48,
+          "end": 66.64
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 66.2975,
+      "mms_end_s": 66.67750000000001,
+      "mms_p": 0.498103,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 66.4575,
+          "normalized": "wan",
+          "observation_method": "CTC",
+          "p": 0.611332,
+          "start": 66.2975,
+          "text": "완"
+        },
+        {
+          "char_end": 7,
+          "char_start": 3,
+          "end": 66.67750000000001,
+          "normalized": "jeon",
+          "observation_method": "CTC",
+          "p": 0.413181,
+          "start": 66.5175,
+          "text": "전"
+        }
+      ]
+    },
+    {
+      "global_word_index": 62,
+      "line": 15,
+      "source": "달라",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 66.72,
+      "full_qwen_end_s": 66.88,
+      "mms_start_s": 66.7375,
+      "mms_end_s": 67.5775,
+      "mms_p": 0.24386,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 67.3375,
+          "normalized": "dal",
+          "observation_method": "CTC",
+          "p": 0.247073,
+          "start": 66.7375,
+          "text": "달"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 67.5775,
+          "normalized": "ra",
+          "observation_method": "CTC",
+          "p": 0.239041,
+          "start": 67.4375,
+          "text": "라"
+        }
+      ]
+    },
+    {
+      "global_word_index": 63,
+      "line": 15,
+      "source": "baby",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 66.88,
+      "full_qwen_end_s": 67.76,
+      "mms_start_s": 68.3575,
+      "mms_end_s": 68.8775,
+      "mms_p": 0.172346,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 64,
+      "line": 16,
+      "source": "운명을",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 69.84,
+      "phrase_end_s": 70.32,
+      "phrase_units": [
+        {
+          "text": "운",
+          "start": 69.84,
+          "end": 69.92
+        },
+        {
+          "text": "명",
+          "start": 69.92,
+          "end": 70.16
+        },
+        {
+          "text": "을",
+          "start": 70.24,
+          "end": 70.32
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 69.7975,
+      "mms_end_s": 70.3375,
+      "mms_p": 0.103391,
+      "mms_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 69.89750000000001,
+          "normalized": "un",
+          "observation_method": "CTC",
+          "p": 0.017952,
+          "start": 69.7975,
+          "text": "운"
+        },
+        {
+          "char_end": 8,
+          "char_start": 2,
+          "end": 70.2375,
+          "normalized": "myeong",
+          "observation_method": "CTC",
+          "p": 0.149749,
+          "start": 69.97749999999999,
+          "text": "명"
+        },
+        {
+          "char_end": 11,
+          "char_start": 8,
+          "end": 70.3375,
+          "normalized": "eul",
+          "observation_method": "CTC",
+          "p": 0.067634,
+          "start": 70.2575,
+          "text": "을"
+        }
+      ]
+    },
+    {
+      "global_word_index": 65,
+      "line": 16,
+      "source": "찾아낸",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 70.4,
+      "phrase_end_s": 71.36,
+      "phrase_units": [
+        {
+          "text": "찾",
+          "start": 70.4,
+          "end": 70.56
+        },
+        {
+          "text": "아",
+          "start": 70.56,
+          "end": 70.72
+        },
+        {
+          "text": "낸",
+          "start": 71.12,
+          "end": 71.36
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 68.466,
+      "full_qwen_end_s": 68.8,
+      "mms_start_s": 70.41749999999999,
+      "mms_end_s": 71.3175,
+      "mms_p": 0.497418,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 70.8375,
+          "normalized": "caj",
+          "observation_method": "CTC",
+          "p": 0.619449,
+          "start": 70.41749999999999,
+          "text": "찾"
+        },
+        {
+          "char_end": 4,
+          "char_start": 3,
+          "end": 70.9575,
+          "normalized": "a",
+          "observation_method": "CTC",
+          "p": 0.631169,
+          "start": 70.9375,
+          "text": "아"
+        },
+        {
+          "char_end": 8,
+          "char_start": 4,
+          "end": 71.3175,
+          "normalized": "naen",
+          "observation_method": "CTC",
+          "p": 0.372456,
+          "start": 71.13749999999999,
+          "text": "낸"
+        }
+      ]
+    },
+    {
+      "global_word_index": 66,
+      "line": 16,
+      "source": "둘이니까",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 71.36,
+      "phrase_end_s": 72.88,
+      "phrase_units": [
+        {
+          "text": "둘",
+          "start": 71.36,
+          "end": 71.52
+        },
+        {
+          "text": "이",
+          "start": 71.84,
+          "end": 72.0
+        },
+        {
+          "text": "니",
+          "start": 72.0,
+          "end": 72.24
+        },
+        {
+          "text": "까",
+          "start": 72.24,
+          "end": 72.88
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 71.3775,
+      "mms_end_s": 72.4575,
+      "mms_p": 0.205237,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 71.5975,
+          "normalized": "dul",
+          "observation_method": "CTC",
+          "p": 0.183221,
+          "start": 71.3775,
+          "text": "둘"
+        },
+        {
+          "char_end": 4,
+          "char_start": 3,
+          "end": 71.8575,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.291722,
+          "start": 71.8375,
+          "text": "이"
+        },
+        {
+          "char_end": 6,
+          "char_start": 4,
+          "end": 72.1575,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.304843,
+          "start": 72.0575,
+          "text": "니"
+        },
+        {
+          "char_end": 9,
+          "char_start": 6,
+          "end": 72.4575,
+          "normalized": "gga",
+          "observation_method": "CTC",
+          "p": 0.132022,
+          "start": 72.2375,
+          "text": "까"
+        }
+      ]
+    }
+  ],
+  "disagreements": [
+    {
+      "word_index": 52,
+      "source": "걱정하지",
+      "start_delta_s": -0.31750000000000256,
+      "end_delta_s": -0.03750000000000142
+    },
+    {
+      "word_index": 53,
+      "source": "마",
+      "start_delta_s": -0.177500000000002,
+      "end_delta_s": -0.13750000000000284
+    },
+    {
+      "word_index": 55,
+      "source": "이",
+      "start_delta_s": -3.0174999999999983,
+      "end_delta_s": 0.0024999999999977263
+    },
+    {
+      "word_index": 56,
+      "source": "모든",
+      "start_delta_s": -0.05749999999999744,
+      "end_delta_s": 0.0625
+    },
+    {
+      "word_index": 57,
+      "source": "건",
+      "start_delta_s": -0.017499999999998295,
+      "end_delta_s": -0.017499999999998295
+    },
+    {
+      "word_index": 58,
+      "source": "우연이",
+      "start_delta_s": -0.15749999999999886,
+      "end_delta_s": 0.0625
+    },
+    {
+      "word_index": 59,
+      "source": "아니니까",
+      "start_delta_s": -0.05750000000000455,
+      "end_delta_s": 0.5625
+    },
+    {
+      "word_index": 61,
+      "source": "완전",
+      "start_delta_s": -0.05750000000000455,
+      "end_delta_s": -0.037500000000008527
+    },
+    {
+      "word_index": 64,
+      "source": "운명을",
+      "start_delta_s": 0.04250000000000398,
+      "end_delta_s": -0.017500000000012506
+    },
+    {
+      "word_index": 65,
+      "source": "찾아낸",
+      "start_delta_s": -0.017499999999984084,
+      "end_delta_s": 0.04250000000000398
+    },
+    {
+      "word_index": 66,
+      "source": "둘이니까",
+      "start_delta_s": -0.017499999999998295,
+      "end_delta_s": 0.42249999999999943
+    }
+  ]
+}

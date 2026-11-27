@@ -1,0 +1,84 @@
+{
+  "created_utc": "2026-11-19T15:29:11.373245+00:00",
+  "job_id": "0b25462f-2205-4913-8bf5-a7da7aa51b92",
+  "files": [
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT_LYRICS_FILLED.svp",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Note comparison.csv",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Lyric verification.csv",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Verification.md"
+  ],
+  "artifact_hashes": {
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT_LYRICS_FILLED.svp": "903b63624461f8fb4c72678be14a14bd9eacae3e9ed76d7755ece294387d9b8c",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Note comparison.csv": "836d9f70587ffd4d6f15c81c7aed417a4a9b0fe0ee6f3e9bee8457b0625abe3a",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Lyric verification.csv": "9e9284a9f1c1f16f4ecebd0bfdda6d5297b96e9a55b0b6aff2546e19278dc912",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Verification.md": "5980452c2b26a42e613e71cf6791dcb6edcdefde675faa727a04b40f5a243f07"
+  },
+  "source_hashes": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "originals_and_previous_results_preserved": "PASS",
+  "independent_full_project_non_lyrics_comparison": "PASS",
+  "note_count": 625,
+  "changed_lyrics_from_original": 585,
+  "tail_lyrics": [
+    {
+      "note": 620,
+      "lyrics": "-"
+    },
+    {
+      "note": 621,
+      "lyrics": "DNA"
+    },
+    {
+      "note": 622,
+      "lyrics": "+"
+    },
+    {
+      "note": 623,
+      "lyrics": "+"
+    },
+    {
+      "note": 624,
+      "lyrics": "-"
+    },
+    {
+      "note": 625,
+      "lyrics": "-"
+    }
+  ],
+  "source_word_count": 261,
+  "placed_words": 244,
+  "unplaced_words": 17,
+  "unassigned_notes": 23,
+  "musical_normality": "FAIL",
+  "overall": "NOT_VERIFIED",
+  "publication": "PARTIAL_REVIEW_DRAFT",
+  "user_confirmed_notes": 0,
+  "symbol_risks": 0,
+  "whole_suite": {
+    "status": "PASS",
+    "passed": 389,
+    "seconds": 101.808,
+    "log": "work\\dna-end-to-end-20261119\\post-review-summary-full-tests.log",
+    "sha256": "90ec84110a26e2794be6e833826f5b49de34d16088c0d0bd36be666539f571c9"
+  },
+  "syntax": {
+    "status": "PASS",
+    "files": 84
+  },
+  "git_diff_check": "PASS",
+  "production_code_sha256": "642b59d0c030cb417ad006e3885e0dab7abfba8c4e20525b394ad193accbcad6",
+  "gui": "http://127.0.0.1:28674/",
+  "gui_http": "PASS",
+  "root_recovery": "PASS",
+  "new_acoustic_inference_in_published_job": "NOT_RUN_REUSED_ORIGINAL_MMS",
+  "last_word_review_basis": "Native Korean CTC fair contexts and independent original-score/WAV recurrence; measured boundaries retained separately from MMS.",
+  "listening": "NOT_RUN_AUDIO_INPUT_UNAVAILABLE",
+  "studio_latest": "NOT_RUN_USER_STOPPED_COMPUTER_USE",
+  "synthesis": "NOT_RUN",
+  "remaining": "Unplaced source tokens, unresolved original placeholders, overlapping vocal ownership and held-vowel release need review. Original voice assignment is empty.",
+  "structure": "COMPLETE",
+  "details": "work\\dna-tail-native-candidate-20261120\\result.json"
+}

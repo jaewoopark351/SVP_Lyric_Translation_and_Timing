@@ -1,0 +1,663 @@
+{
+  "status": "UNKNOWN",
+  "source_tokens": 12,
+  "placed": 11,
+  "unplaced": 1,
+  "assigned_notes": 26,
+  "actions": {
+    "WORD_START": 11,
+    "CONTINUE": 14,
+    "TEXT_FRAGMENT": 1
+  },
+  "finding": "Every DNA Latin run becomes one spelling candidate under the vowel-run heuristic. Mixed source word 10 has separate D/N/A model source units, but source_syllable_parts collapses them into DNA before layout. Placed standalone DNA tokens have no NEXT_SYLLABLE actions; multiple owned notes become sustains.",
+  "cautions": [
+    "Observed CTC character labels D/N/A are not verified letter-name phonemes. Actual singing may use English or Korean letter names; listening and voice dictionary behavior are unverified.",
+    "No automatic + or Hangul phonetic spelling is justified solely by these labels."
+  ],
+  "detail": [
+    {
+      "word_index": 10,
+      "line": "3",
+      "source": "DNA가",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ],
+          [
+            3,
+            4,
+            "가"
+          ]
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        "HANGUL_MIXED_SCRIPT_ORTHOGRAPHY"
+      ],
+      "word_model_start": 37.8575,
+      "word_model_end": 38.677499999999995,
+      "word_p": 0.585744,
+      "observed_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 37.8775,
+          "normalized": "d",
+          "observation_method": "CTC",
+          "p": 0.149572,
+          "start": 37.8575,
+          "text": "D"
+        },
+        {
+          "char_end": 2,
+          "char_start": 1,
+          "end": 38.3775,
+          "normalized": "n",
+          "observation_method": "CTC",
+          "p": 0.863505,
+          "start": 38.3575,
+          "text": "N"
+        },
+        {
+          "char_end": 3,
+          "char_start": 2,
+          "end": 38.457499999999996,
+          "normalized": "a",
+          "observation_method": "CTC",
+          "p": 0.037232,
+          "start": 38.4375,
+          "text": "A"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 38.677499999999995,
+          "normalized": "ga",
+          "observation_method": "CTC",
+          "p": 0.939207,
+          "start": 38.5775,
+          "text": "가"
+        }
+      ],
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "26",
+          "old_lyrics": "la",
+          "new_lyrics": "DNA",
+          "pitch": "49",
+          "new_start_s": "37.895",
+          "new_end_s": "38.145",
+          "placement_action": "WORD_START",
+          "syllable_ids": "23",
+          "waveform_start_s": "37.8575"
+        },
+        {
+          "note": "27",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "52",
+          "new_start_s": "38.145",
+          "new_end_s": "38.385",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "23",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "28",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "52",
+          "new_start_s": "38.385",
+          "new_end_s": "38.585",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "23",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "29",
+          "old_lyrics": "la",
+          "new_lyrics": "가",
+          "pitch": "54",
+          "new_start_s": "38.585",
+          "new_end_s": "38.82",
+          "placement_action": "TEXT_FRAGMENT",
+          "syllable_ids": "24",
+          "waveform_start_s": "38.5775"
+        }
+      ]
+    },
+    {
+      "word_index": 92,
+      "line": "22",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 88.19749999999999,
+      "word_model_end": 88.7775,
+      "word_p": 0.069971,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "198",
+          "old_lyrics": "la",
+          "new_lyrics": "DNA",
+          "pitch": "59",
+          "new_start_s": "88.255",
+          "new_end_s": "88.7",
+          "placement_action": "WORD_START",
+          "syllable_ids": "209",
+          "waveform_start_s": "88.19749999999999"
+        }
+      ]
+    },
+    {
+      "word_index": 98,
+      "line": "24",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 99.2775,
+      "word_model_end": 99.35749999999999,
+      "word_p": 0.134854,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "217",
+          "old_lyrics": "la",
+          "new_lyrics": "DNA",
+          "pitch": "61",
+          "new_start_s": "99.31",
+          "new_end_s": "99.525",
+          "placement_action": "WORD_START",
+          "syllable_ids": "221",
+          "waveform_start_s": "99.2775"
+        }
+      ]
+    },
+    {
+      "word_index": 102,
+      "line": "25",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 102.97749999999999,
+      "word_model_end": 103.5575,
+      "word_p": 0.484415,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "228",
+          "old_lyrics": "la",
+          "new_lyrics": "DNA",
+          "pitch": "59",
+          "new_start_s": "103.01",
+          "new_end_s": "103.205",
+          "placement_action": "WORD_START",
+          "syllable_ids": "232",
+          "waveform_start_s": "102.97749999999999"
+        },
+        {
+          "note": "229",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "59",
+          "new_start_s": "103.205",
+          "new_end_s": "103.455",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "232",
+          "waveform_start_s": ""
+        }
+      ]
+    },
+    {
+      "word_index": 126,
+      "line": "30",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 112.8175,
+      "word_model_end": 112.8775,
+      "word_p": 0.015835,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "259",
+          "old_lyrics": "la",
+          "new_lyrics": "DNA",
+          "pitch": "59",
+          "new_start_s": "112.69",
+          "new_end_s": "112.93",
+          "placement_action": "WORD_START",
+          "syllable_ids": "266",
+          "waveform_start_s": "112.8175"
+        }
+      ]
+    },
+    {
+      "word_index": 127,
+      "line": "30",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 112.8775,
+      "word_model_end": 113.45750000000001,
+      "word_p": 0.311597,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "260",
+          "old_lyrics": "la",
+          "new_lyrics": "DNA",
+          "pitch": "59",
+          "new_start_s": "112.93",
+          "new_end_s": "113.135",
+          "placement_action": "WORD_START",
+          "syllable_ids": "267",
+          "waveform_start_s": "112.8775"
+        },
+        {
+          "note": "261",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "61",
+          "new_start_s": "113.135",
+          "new_end_s": "113.38",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "267",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "262",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "61",
+          "new_start_s": "113.38",
+          "new_end_s": "113.585",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "267",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "263",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "59",
+          "new_start_s": "113.585",
+          "new_end_s": "113.875",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "267",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "264",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "61",
+          "new_start_s": "113.875",
+          "new_end_s": "114.07",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "267",
+          "waveform_start_s": ""
+        }
+      ]
+    },
+    {
+      "word_index": 210,
+      "line": "46",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 163.0175,
+      "word_model_end": 164.0375,
+      "word_p": 0.026441,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "449",
+          "old_lyrics": "-",
+          "new_lyrics": "DNA",
+          "pitch": "61",
+          "new_start_s": "162.98",
+          "new_end_s": "163.535",
+          "placement_action": "WORD_START",
+          "syllable_ids": "458",
+          "waveform_start_s": "163.0175"
+        }
+      ]
+    },
+    {
+      "word_index": 216,
+      "line": "48",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 172.5375,
+      "word_model_end": 174.0375,
+      "word_p": 0.002064,
+      "observed_units": null,
+      "placement_state": "UNPLACED",
+      "notes": []
+    },
+    {
+      "word_index": 220,
+      "line": "49",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 179.13750000000002,
+      "word_model_end": 182.0375,
+      "word_p": 0.010726,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "480",
+          "old_lyrics": "la",
+          "new_lyrics": "DNA",
+          "pitch": "61",
+          "new_start_s": "179.175",
+          "new_end_s": "179.65",
+          "placement_action": "WORD_START",
+          "syllable_ids": "481",
+          "waveform_start_s": "179.13750000000002"
+        }
+      ]
+    },
+    {
+      "word_index": 250,
+      "line": "59",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 215.63750000000002,
+      "word_model_end": 216.1775,
+      "word_p": 0.286403,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "575",
+          "old_lyrics": "la",
+          "new_lyrics": "DNA",
+          "pitch": "59",
+          "new_start_s": "215.64",
+          "new_end_s": "215.84",
+          "placement_action": "WORD_START",
+          "syllable_ids": "559",
+          "waveform_start_s": "215.63750000000002"
+        },
+        {
+          "note": "576",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "59",
+          "new_start_s": "215.84",
+          "new_end_s": "216.085",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "559",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "577",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "61",
+          "new_start_s": "216.085",
+          "new_end_s": "216.325",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "559",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "578",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "61",
+          "new_start_s": "216.325",
+          "new_end_s": "216.745",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "559",
+          "waveform_start_s": ""
+        }
+      ]
+    },
+    {
+      "word_index": 255,
+      "line": "63",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 223.4575,
+      "word_model_end": 224.19750000000002,
+      "word_p": 0.004527,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "600",
+          "old_lyrics": "la",
+          "new_lyrics": "DNA",
+          "pitch": "49",
+          "new_start_s": "223.475",
+          "new_end_s": "223.925",
+          "placement_action": "WORD_START",
+          "syllable_ids": "577",
+          "waveform_start_s": "223.4575"
+        },
+        {
+          "note": "601",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "61",
+          "new_start_s": "223.925",
+          "new_end_s": "224.12",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "577",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "602",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "61",
+          "new_start_s": "224.12",
+          "new_end_s": "224.355",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "577",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "603",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "61",
+          "new_start_s": "224.355",
+          "new_end_s": "224.585",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "577",
+          "waveform_start_s": ""
+        },
+        {
+          "note": "604",
+          "old_lyrics": "la",
+          "new_lyrics": "-",
+          "pitch": "61",
+          "new_start_s": "224.585",
+          "new_end_s": "224.81",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "577",
+          "waveform_start_s": ""
+        }
+      ]
+    },
+    {
+      "word_index": 260,
+      "line": "66",
+      "source": "DNA",
+      "parts": [
+        [
+          [
+            0,
+            3,
+            "dna"
+          ]
+        ],
+        [
+          0,
+          3
+        ],
+        "ORTHOGRAPHIC_ESTIMATE"
+      ],
+      "word_model_start": 229.41750000000002,
+      "word_model_end": 229.57750000000001,
+      "word_p": 0.053091,
+      "observed_units": null,
+      "placement_state": "PLACED",
+      "notes": [
+        {
+          "note": "620",
+          "old_lyrics": "-",
+          "new_lyrics": "DNA",
+          "pitch": "61",
+          "new_start_s": "229.44",
+          "new_end_s": "229.9",
+          "placement_action": "WORD_START",
+          "syllable_ids": "595",
+          "waveform_start_s": "229.41750000000002"
+        }
+      ]
+    }
+  ]
+}

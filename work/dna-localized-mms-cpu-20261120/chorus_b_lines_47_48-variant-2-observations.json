@@ -1,0 +1,514 @@
+{
+  "descriptor": {
+    "requested_start_s": 167.3,
+    "requested_end_s": 174.8,
+    "first_frame": 8365,
+    "stop_frame": 8740,
+    "applied_offset_s": 167.3,
+    "duration_s": 7.5,
+    "first_frame_center_s": 167.3125,
+    "last_frame_center_s": 174.7925,
+    "frames": 375,
+    "frame_end_clipping": "decode_words clips only at requested local end"
+  },
+  "words": [
+    {
+      "word_index": 0,
+      "line": 47,
+      "column": 1,
+      "source": "이",
+      "normalized": "i",
+      "status": "AUTO",
+      "reason": "",
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized_start": 0,
+          "normalized_end": 1,
+          "normalized": "i"
+        }
+      ],
+      "global_word_index": 211,
+      "start": 167.6125,
+      "end": 167.63250000000002,
+      "p": 0.016304,
+      "chars": [
+        {
+          "char": "i",
+          "label": "i",
+          "start": 167.6125,
+          "end": 167.63250000000002,
+          "p": 0.016304
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "이",
+          "start": 167.6125,
+          "end": 167.63250000000002,
+          "p": 0.016304,
+          "char_start": 0,
+          "char_end": 1,
+          "normalized": "i",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "word_index": 1,
+      "line": 47,
+      "column": 3,
+      "source": "모든",
+      "normalized": "modeun",
+      "status": "AUTO",
+      "reason": "",
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized_start": 0,
+          "normalized_end": 2,
+          "normalized": "mo"
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized_start": 2,
+          "normalized_end": 6,
+          "normalized": "deun"
+        }
+      ],
+      "global_word_index": 212,
+      "start": 167.69250000000002,
+      "end": 167.9925,
+      "p": 0.013269,
+      "chars": [
+        {
+          "char": "m",
+          "label": "m",
+          "start": 167.69250000000002,
+          "end": 167.7125,
+          "p": 0.002473
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 167.73250000000002,
+          "end": 167.7525,
+          "p": 0.003532
+        },
+        {
+          "char": "d",
+          "label": "d",
+          "start": 167.8125,
+          "end": 167.8325,
+          "p": 0.026546
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 167.8925,
+          "end": 167.91250000000002,
+          "p": 0.010738
+        },
+        {
+          "char": "u",
+          "label": "u",
+          "start": 167.95250000000001,
+          "end": 167.97250000000003,
+          "p": 0.000429
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 167.97250000000003,
+          "end": 167.9925,
+          "p": 0.035894
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "모",
+          "start": 167.69250000000002,
+          "end": 167.7525,
+          "p": 0.003002,
+          "char_start": 0,
+          "char_end": 2,
+          "normalized": "mo",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "든",
+          "start": 167.8125,
+          "end": 167.9925,
+          "p": 0.018402,
+          "char_start": 2,
+          "char_end": 6,
+          "normalized": "deun",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "word_index": 2,
+      "line": 47,
+      "column": 6,
+      "source": "건",
+      "normalized": "geon",
+      "status": "AUTO",
+      "reason": "",
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized_start": 0,
+          "normalized_end": 4,
+          "normalized": "geon"
+        }
+      ],
+      "global_word_index": 213,
+      "start": 167.9925,
+      "end": 169.0325,
+      "p": 0.221139,
+      "chars": [
+        {
+          "char": "g",
+          "label": "g",
+          "start": 167.9925,
+          "end": 168.01250000000002,
+          "p": 0.023384
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 168.1125,
+          "end": 168.13250000000002,
+          "p": 0.0041
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 168.35250000000002,
+          "end": 168.3725,
+          "p": 0.002088
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 169.01250000000002,
+          "end": 169.0325,
+          "p": 0.854983
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "건",
+          "start": 167.9925,
+          "end": 169.0325,
+          "p": 0.221139,
+          "char_start": 0,
+          "char_end": 4,
+          "normalized": "geon",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "word_index": 3,
+      "line": 47,
+      "column": 8,
+      "source": "우연이",
+      "normalized": "uyeoni",
+      "status": "AUTO",
+      "reason": "",
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized_start": 0,
+          "normalized_end": 1,
+          "normalized": "u"
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized_start": 1,
+          "normalized_end": 5,
+          "normalized": "yeon"
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized_start": 5,
+          "normalized_end": 6,
+          "normalized": "i"
+        }
+      ],
+      "global_word_index": 214,
+      "start": 169.07250000000002,
+      "end": 169.7125,
+      "p": 0.345268,
+      "chars": [
+        {
+          "char": "u",
+          "label": "u",
+          "start": 169.07250000000002,
+          "end": 169.0925,
+          "p": 0.013296
+        },
+        {
+          "char": "y",
+          "label": "y",
+          "start": 169.2125,
+          "end": 169.23250000000002,
+          "p": 0.839741
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 169.3125,
+          "end": 169.3325,
+          "p": 0.052656
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 169.45250000000001,
+          "end": 169.47250000000003,
+          "p": 0.014545
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 169.5925,
+          "end": 169.6125,
+          "p": 0.596427
+        },
+        {
+          "char": "i",
+          "label": "i",
+          "start": 169.69250000000002,
+          "end": 169.7125,
+          "p": 0.554944
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 169.07250000000002,
+          "end": 169.0925,
+          "p": 0.013296,
+          "char_start": 0,
+          "char_end": 1,
+          "normalized": "u",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "연",
+          "start": 169.2125,
+          "end": 169.6125,
+          "p": 0.375842,
+          "char_start": 1,
+          "char_end": 5,
+          "normalized": "yeon",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "이",
+          "start": 169.69250000000002,
+          "end": 169.7125,
+          "p": 0.554944,
+          "char_start": 5,
+          "char_end": 6,
+          "normalized": "i",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "word_index": 4,
+      "line": 47,
+      "column": 12,
+      "source": "아니니까",
+      "normalized": "aninigga",
+      "status": "AUTO",
+      "reason": "",
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized_start": 0,
+          "normalized_end": 1,
+          "normalized": "a"
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized_start": 1,
+          "normalized_end": 3,
+          "normalized": "ni"
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized_start": 3,
+          "normalized_end": 5,
+          "normalized": "ni"
+        },
+        {
+          "source_start": 3,
+          "source_end": 4,
+          "normalized_start": 5,
+          "normalized_end": 8,
+          "normalized": "gga"
+        }
+      ],
+      "global_word_index": 215,
+      "start": 169.79250000000002,
+      "end": 170.2725,
+      "p": 0.214494,
+      "chars": [
+        {
+          "char": "a",
+          "label": "a",
+          "start": 169.79250000000002,
+          "end": 169.8125,
+          "p": 0.000405
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 169.8125,
+          "end": 169.8325,
+          "p": 0.019177
+        },
+        {
+          "char": "i",
+          "label": "i",
+          "start": 169.8325,
+          "end": 169.85250000000002,
+          "p": 0.071512
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 169.9325,
+          "end": 169.95250000000001,
+          "p": 0.825679
+        },
+        {
+          "char": "i",
+          "label": "i",
+          "start": 170.01250000000002,
+          "end": 170.0325,
+          "p": 0.391277
+        },
+        {
+          "char": "g",
+          "label": "g",
+          "start": 170.13250000000002,
+          "end": 170.1525,
+          "p": 0.001913
+        },
+        {
+          "char": "g",
+          "label": "g",
+          "start": 170.1725,
+          "end": 170.19250000000002,
+          "p": 0.007742
+        },
+        {
+          "char": "a",
+          "label": "a",
+          "start": 170.2525,
+          "end": 170.2725,
+          "p": 0.398245
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "아",
+          "start": 169.79250000000002,
+          "end": 169.8125,
+          "p": 0.000405,
+          "char_start": 0,
+          "char_end": 1,
+          "normalized": "a",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "니",
+          "start": 169.8125,
+          "end": 169.85250000000002,
+          "p": 0.045345,
+          "char_start": 1,
+          "char_end": 3,
+          "normalized": "ni",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "니",
+          "start": 169.9325,
+          "end": 170.0325,
+          "p": 0.608478,
+          "char_start": 3,
+          "char_end": 5,
+          "normalized": "ni",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "까",
+          "start": 170.13250000000002,
+          "end": 170.2725,
+          "p": 0.135967,
+          "char_start": 5,
+          "char_end": 8,
+          "normalized": "gga",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "word_index": 5,
+      "line": 48,
+      "column": 2,
+      "source": "DNA",
+      "normalized": "dna",
+      "status": "AUTO",
+      "reason": "",
+      "global_word_index": 216,
+      "start": 170.41250000000002,
+      "end": 172.51250000000002,
+      "p": 0.004297,
+      "chars": [
+        {
+          "char": "d",
+          "label": "d",
+          "start": 170.41250000000002,
+          "end": 170.4325,
+          "p": 0.00055
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 170.57250000000002,
+          "end": 170.5925,
+          "p": 0.00942
+        },
+        {
+          "char": "a",
+          "label": "a",
+          "start": 172.4925,
+          "end": 172.51250000000002,
+          "p": 0.00292
+        }
+      ]
+    }
+  ]
+}

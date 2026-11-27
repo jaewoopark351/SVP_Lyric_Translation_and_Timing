@@ -1,0 +1,62 @@
+{
+  "name": "drop_second_line_49",
+  "variant": "single_line",
+  "lines": [
+    49,
+    49
+  ],
+  "word_range": [
+    217,
+    220
+  ],
+  "crop_source_s": [
+    174.7175,
+    182.2
+  ],
+  "expected_words": 4,
+  "expected_hangul_syllables": 10,
+  "model_input_units": 11,
+  "raw_units": 11,
+  "valid_raw_spans": 8,
+  "zero_spans": 3,
+  "raw_overlaps": 0,
+  "valid_words": 1,
+  "accepted_units": 1,
+  "full_qwen_valid_words": 0,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 0.127,
+  "zero_span_units": [
+    {
+      "text": "운",
+      "start_time": 0.24,
+      "end_time": 0.24,
+      "source_start_s": 174.9575,
+      "source_end_s": 174.9575
+    },
+    {
+      "text": "아",
+      "start_time": 1.04,
+      "end_time": 1.04,
+      "source_start_s": 175.7575,
+      "source_end_s": 175.7575
+    },
+    {
+      "text": "이",
+      "start_time": 2.0,
+      "end_time": 2.0,
+      "source_start_s": 176.7175,
+      "source_end_s": 176.7175
+    }
+  ],
+  "large_model_disagreements": [
+    {
+      "word_index": 220,
+      "source": "DNA",
+      "start_delta_s": -0.5000000000000284,
+      "end_delta_s": -2.519999999999982
+    }
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

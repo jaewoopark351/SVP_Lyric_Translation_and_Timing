@@ -1,0 +1,87 @@
+{
+  "source_paths": [
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 여자 커버.svp",
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 가사.txt",
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\1_BTS (방탄소년단) DNA_(Vocals).wav"
+  ],
+  "input_hashes": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "source_audio": {
+    "duration": 234.44761904761904,
+    "sample_rate": 44100,
+    "channels": 2,
+    "frames": 10339140,
+    "subtype": "PCM_16",
+    "model_sample_rate": 16000
+  },
+  "mms_cache_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-mms-20261119\\audio\\result.json",
+  "global_qwen_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-revised-20261119\\audio\\result.json",
+  "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+  "model_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\models\\qwen\\1c85775dfe71a2a90e6aeea682c6eb9df3d8848b",
+  "model_sha256": "45c4a57b2f9cbaea7344d0363e47fdb2e15dde660a6f6f2ac34961d3a2054fa8",
+  "segmentation": "MMS coarse line windows; not listening verified",
+  "normalization": "existing qwen_alignment_text Hangul syllable spaces",
+  "planned_phrases": [
+    [
+      "first_two",
+      1,
+      2,
+      29.025,
+      36.5
+    ],
+    [
+      "rap_first",
+      5,
+      12,
+      42.0,
+      58.9
+    ],
+    [
+      "chorus_first",
+      13,
+      16,
+      58.4,
+      73.0
+    ],
+    [
+      "drop_first",
+      22,
+      25,
+      87.75,
+      103.65
+    ],
+    [
+      "mixed_second_verse",
+      26,
+      32,
+      103.55,
+      120.0
+    ],
+    [
+      "rap_second",
+      33,
+      36,
+      119.8,
+      134.0
+    ],
+    [
+      "drop_second",
+      46,
+      49,
+      162.5,
+      182.2
+    ],
+    [
+      "ending",
+      60,
+      66,
+      216.4,
+      230.4
+    ]
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

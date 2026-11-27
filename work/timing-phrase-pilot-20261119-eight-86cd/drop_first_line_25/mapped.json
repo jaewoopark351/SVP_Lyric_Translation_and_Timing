@@ -1,0 +1,275 @@
+{
+  "words": [
+    {
+      "word_index": 0,
+      "line": 25,
+      "column": 1,
+      "source": "운명을",
+      "global_word_index": 99,
+      "normalized": "운명을",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 1,
+      "line": 25,
+      "column": 5,
+      "source": "찾아낸",
+      "global_word_index": 100,
+      "normalized": "찾아낸",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 2,
+      "line": 25,
+      "column": 9,
+      "source": "둘이니까",
+      "global_word_index": 101,
+      "normalized": "둘이니까",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 3,
+      "line": 25,
+      "column": 14,
+      "source": "DNA",
+      "global_word_index": 102,
+      "normalized": "dna",
+      "status": "AUTO",
+      "reason": "",
+      "start": 3.92,
+      "end": 4.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 3.92,
+          "end": 4.4
+        }
+      ]
+    }
+  ],
+  "word_rows_source_time": [
+    {
+      "global_word_index": 99,
+      "line": 25,
+      "source": "운명을",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 99.35749999999999,
+      "mms_end_s": 99.89750000000001,
+      "mms_p": 0.115535,
+      "mms_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 99.4375,
+          "normalized": "un",
+          "observation_method": "CTC",
+          "p": 0.124531,
+          "start": 99.35749999999999,
+          "text": "운"
+        },
+        {
+          "char_end": 8,
+          "char_start": 2,
+          "end": 99.7575,
+          "normalized": "myeong",
+          "observation_method": "CTC",
+          "p": 0.169381,
+          "start": 99.4375,
+          "text": "명"
+        },
+        {
+          "char_end": 11,
+          "char_start": 8,
+          "end": 99.89750000000001,
+          "normalized": "eul",
+          "observation_method": "CTC",
+          "p": 0.001846,
+          "start": 99.7575,
+          "text": "을"
+        }
+      ]
+    },
+    {
+      "global_word_index": 100,
+      "line": 25,
+      "source": "찾아낸",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 99.95750000000001,
+      "mms_end_s": 100.85749999999999,
+      "mms_p": 0.523754,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 100.3775,
+          "normalized": "caj",
+          "observation_method": "CTC",
+          "p": 0.619806,
+          "start": 99.95750000000001,
+          "text": "찾"
+        },
+        {
+          "char_end": 4,
+          "char_start": 3,
+          "end": 100.4975,
+          "normalized": "a",
+          "observation_method": "CTC",
+          "p": 0.687339,
+          "start": 100.47749999999999,
+          "text": "아"
+        },
+        {
+          "char_end": 8,
+          "char_start": 4,
+          "end": 100.85749999999999,
+          "normalized": "naen",
+          "observation_method": "CTC",
+          "p": 0.410819,
+          "start": 100.69749999999999,
+          "text": "낸"
+        }
+      ]
+    },
+    {
+      "global_word_index": 101,
+      "line": 25,
+      "source": "둘이니까",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 96.048,
+      "full_qwen_end_s": 101.573,
+      "mms_start_s": 100.91749999999999,
+      "mms_end_s": 101.95750000000001,
+      "mms_p": 0.289392,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 101.2775,
+          "normalized": "dul",
+          "observation_method": "CTC",
+          "p": 0.094421,
+          "start": 100.91749999999999,
+          "text": "둘"
+        },
+        {
+          "char_end": 4,
+          "char_start": 3,
+          "end": 101.3775,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.357973,
+          "start": 101.35749999999999,
+          "text": "이"
+        },
+        {
+          "char_end": 6,
+          "char_start": 4,
+          "end": 101.69749999999999,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.670193,
+          "start": 101.5975,
+          "text": "니"
+        },
+        {
+          "char_end": 9,
+          "char_start": 6,
+          "end": 101.95750000000001,
+          "normalized": "gga",
+          "observation_method": "CTC",
+          "p": 0.207634,
+          "start": 101.7175,
+          "text": "까"
+        }
+      ]
+    },
+    {
+      "global_word_index": 102,
+      "line": 25,
+      "source": "DNA",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 102.9775,
+      "phrase_end_s": 103.45750000000001,
+      "phrase_units": [
+        {
+          "text": "dna",
+          "start": 102.9775,
+          "end": 103.45750000000001
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 102.362,
+      "full_qwen_end_s": 103.152,
+      "mms_start_s": 102.97749999999999,
+      "mms_end_s": 103.5575,
+      "mms_p": 0.484415,
+      "mms_units": []
+    }
+  ],
+  "disagreements": [
+    {
+      "word_index": 102,
+      "source": "DNA",
+      "start_delta_s": 1.4210854715202004e-14,
+      "end_delta_s": -0.09999999999999432
+    }
+  ]
+}

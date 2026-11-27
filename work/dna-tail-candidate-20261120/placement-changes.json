@@ -1,0 +1,240 @@
+[
+  {
+    "note": 620,
+    "start_s": 229.4399999992914,
+    "end_s": 229.8999999992914,
+    "before": {
+      "action": "WORD_START",
+      "word_index": 260,
+      "syllable_ids": [
+        618,
+        619,
+        620
+      ],
+      "owner_note": 619,
+      "representation": "TEXT_FRAGMENTS",
+      "source_start": 0,
+      "source_end": 3,
+      "source_text": "DNA",
+      "text": "DNA",
+      "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다. CTC 평균 점수가 0.55 미만입니다. 점수는 발음 정확도의 확률이 아닙니다. 추정한 여러 음절을 기존 음표에 압축했습니다. 원문 조각의 실제 가창·발음을 확인해야 합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 619
+    },
+    "after": {
+      "action": "CONTINUE",
+      "word_index": 259,
+      "syllable_ids": [
+        617
+      ],
+      "owner_note": 618,
+      "representation": "TEXT_FRAGMENTS",
+      "source_start": 3,
+      "source_end": 4,
+      "source_text": "까",
+      "text": "-",
+      "reason": "에이전트의 검토 초안입니다. 앞 원문 단어의 기존 시작은 유지하고 이 음표를 앞 음절 지속 후보로 연결했습니다. 해당 단어의 시작·지속 종료·실제 가창은 미확인입니다. 사용자가 확인한 결과가 아닙니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 619
+    }
+  },
+  {
+    "note": 621,
+    "start_s": 230.3999999992914,
+    "end_s": 230.5949999992914,
+    "before": {
+      "action": "UNASSIGNED_ORIGINAL",
+      "word_index": null,
+      "syllable_ids": [],
+      "owner_note": null,
+      "representation": "ORIGINAL",
+      "source_start": null,
+      "source_end": null,
+      "source_text": "",
+      "text": "la",
+      "reason": "다음 원문 토큰 시작 또는 미확인 토큰 경계를 넘어 지속음을 제안하지 않습니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 620
+    },
+    "after": {
+      "action": "WORD_START",
+      "word_index": 260,
+      "syllable_ids": [
+        618
+      ],
+      "owner_note": 620,
+      "representation": "WORD_PLUS",
+      "source_start": 0,
+      "source_end": 1,
+      "source_text": "D",
+      "text": "DNA",
+      "reason": "에이전트가 독립 한국어 자모 CTC 두 문맥·Echora·음향 DTW의 공통 시작 후보를 근거로 제안한 마지막 DNA 배치입니다. D/N/A 경계·실제 가창은 미확인이고 사용자 확인이 아닙니다. 기존 MMS 관측 시각과 원본 음표 시각은 유지합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 620
+    }
+  },
+  {
+    "note": 622,
+    "start_s": 230.5949999992914,
+    "end_s": 230.85499999929138,
+    "before": {
+      "action": "UNASSIGNED_ORIGINAL",
+      "word_index": null,
+      "syllable_ids": [],
+      "owner_note": null,
+      "representation": "ORIGINAL",
+      "source_start": null,
+      "source_end": null,
+      "source_text": "",
+      "text": "la",
+      "reason": "TXT와 안전하게 대응하지 못해 원래 가사·시각을 유지합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 621
+    },
+    "after": {
+      "action": "NEXT_SYLLABLE",
+      "word_index": 260,
+      "syllable_ids": [
+        619
+      ],
+      "owner_note": 620,
+      "representation": "WORD_PLUS",
+      "source_start": 1,
+      "source_end": 2,
+      "source_text": "N",
+      "text": "+",
+      "reason": "에이전트가 독립 한국어 자모 CTC 두 문맥·Echora·음향 DTW의 공통 시작 후보를 근거로 제안한 마지막 DNA 배치입니다. D/N/A 경계·실제 가창은 미확인이고 사용자 확인이 아닙니다. 기존 MMS 관측 시각과 원본 음표 시각은 유지합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 621
+    }
+  },
+  {
+    "note": 623,
+    "start_s": 230.85499999929138,
+    "end_s": 231.3049999992914,
+    "before": {
+      "action": "UNASSIGNED_ORIGINAL",
+      "word_index": null,
+      "syllable_ids": [],
+      "owner_note": null,
+      "representation": "ORIGINAL",
+      "source_start": null,
+      "source_end": null,
+      "source_text": "",
+      "text": "la",
+      "reason": "TXT와 안전하게 대응하지 못해 원래 가사·시각을 유지합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 622
+    },
+    "after": {
+      "action": "NEXT_SYLLABLE",
+      "word_index": 260,
+      "syllable_ids": [
+        620
+      ],
+      "owner_note": 620,
+      "representation": "WORD_PLUS",
+      "source_start": 2,
+      "source_end": 3,
+      "source_text": "A",
+      "text": "+",
+      "reason": "에이전트가 독립 한국어 자모 CTC 두 문맥·Echora·음향 DTW의 공통 시작 후보를 근거로 제안한 마지막 DNA 배치입니다. D/N/A 경계·실제 가창은 미확인이고 사용자 확인이 아닙니다. 기존 MMS 관측 시각과 원본 음표 시각은 유지합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 622
+    }
+  },
+  {
+    "note": 624,
+    "start_s": 231.3049999992914,
+    "end_s": 231.88999999929138,
+    "before": {
+      "action": "UNASSIGNED_ORIGINAL",
+      "word_index": null,
+      "syllable_ids": [],
+      "owner_note": null,
+      "representation": "ORIGINAL",
+      "source_start": null,
+      "source_end": null,
+      "source_text": "",
+      "text": "la",
+      "reason": "TXT와 안전하게 대응하지 못해 원래 가사·시각을 유지합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 623
+    },
+    "after": {
+      "action": "CONTINUE",
+      "word_index": 260,
+      "syllable_ids": [
+        620
+      ],
+      "owner_note": 622,
+      "representation": "WORD_PLUS",
+      "source_start": 2,
+      "source_end": 3,
+      "source_text": "A",
+      "text": "-",
+      "reason": "에이전트의 마지막 A 지속음 후보입니다. 모델 간 공통 시작 후보는 있으나 이 긴 꼬리의 실제 발음·종료는 검증하지 않았습니다. UNKNOWN/NEEDS_REVIEW이며 사용자가 확인한 결과가 아닙니다. 기존 MMS 관측 시각과 원본 음표 시각은 유지합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 623
+    }
+  },
+  {
+    "note": 625,
+    "start_s": 231.88999999929138,
+    "end_s": 233.7199999992914,
+    "before": {
+      "action": "UNASSIGNED_ORIGINAL",
+      "word_index": null,
+      "syllable_ids": [],
+      "owner_note": null,
+      "representation": "ORIGINAL",
+      "source_start": null,
+      "source_end": null,
+      "source_text": "",
+      "text": "la",
+      "reason": "TXT와 안전하게 대응하지 못해 원래 가사·시각을 유지합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 624
+    },
+    "after": {
+      "action": "CONTINUE",
+      "word_index": 260,
+      "syllable_ids": [
+        620
+      ],
+      "owner_note": 622,
+      "representation": "WORD_PLUS",
+      "source_start": 2,
+      "source_end": 3,
+      "source_text": "A",
+      "text": "-",
+      "reason": "에이전트의 마지막 A 지속음 후보입니다. 모델 간 공통 시작 후보는 있으나 이 긴 꼬리의 실제 발음·종료는 검증하지 않았습니다. UNKNOWN/NEEDS_REVIEW이며 사용자가 확인한 결과가 아닙니다. 기존 MMS 관측 시각과 원본 음표 시각은 유지합니다.",
+      "review_status": "NEEDS_REVIEW",
+      "lane_id": "flow-1:sequence",
+      "flow_id": "flow-1",
+      "local_note_index": 624
+    }
+  }
+]

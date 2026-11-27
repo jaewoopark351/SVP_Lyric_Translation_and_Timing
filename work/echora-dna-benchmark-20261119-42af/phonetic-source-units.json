@@ -1,0 +1,5912 @@
+[
+  {
+    "global_word_index": 0,
+    "line": 1,
+    "source_word": "첫눈에",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "첫",
+    "label": "cheon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 0,
+    "line": 1,
+    "source_word": "첫눈에",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "눈",
+    "label": "nu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 0,
+    "line": 1,
+    "source_word": "첫눈에",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "에",
+    "label": "ne",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 1,
+    "line": 1,
+    "source_word": "널",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "널",
+    "label": "neol",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 2,
+    "line": 1,
+    "source_word": "알아보게",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "알",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 2,
+    "line": 1,
+    "source_word": "알아보게",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ra",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 2,
+    "line": 1,
+    "source_word": "알아보게",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "보",
+    "label": "bo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 2,
+    "line": 1,
+    "source_word": "알아보게",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "게",
+    "label": "ge",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 3,
+    "line": 1,
+    "source_word": "됐어",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "됐",
+    "label": "dwae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 3,
+    "line": 1,
+    "source_word": "됐어",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "어",
+    "label": "sseo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 4,
+    "line": 2,
+    "source_word": "서롤",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "서",
+    "label": "seo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 4,
+    "line": 2,
+    "source_word": "서롤",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "롤",
+    "label": "rol",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 5,
+    "line": 2,
+    "source_word": "불러왔던",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "불",
+    "label": "bul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 5,
+    "line": 2,
+    "source_word": "불러왔던",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "러",
+    "label": "leo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 5,
+    "line": 2,
+    "source_word": "불러왔던",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "왔",
+    "label": "wat",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 5,
+    "line": 2,
+    "source_word": "불러왔던",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "던",
+    "label": "tteon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 6,
+    "line": 2,
+    "source_word": "것처럼",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "것",
+    "label": "geot",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 6,
+    "line": 2,
+    "source_word": "것처럼",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "처",
+    "label": "cheo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 6,
+    "line": 2,
+    "source_word": "것처럼",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "럼",
+    "label": "reom",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 7,
+    "line": 3,
+    "source_word": "내",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "내",
+    "label": "nae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 8,
+    "line": 3,
+    "source_word": "혈관",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "혈",
+    "label": "hyeol",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 8,
+    "line": 3,
+    "source_word": "혈관",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "관",
+    "label": "gwan",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 9,
+    "line": 3,
+    "source_word": "속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 10,
+    "line": 3,
+    "source_word": "DNA가",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 10,
+    "line": 3,
+    "source_word": "DNA가",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "가",
+    "label": "ga",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 11,
+    "line": 3,
+    "source_word": "말해줘",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "말",
+    "label": "mal",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 11,
+    "line": 3,
+    "source_word": "말해줘",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "해",
+    "label": "hae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 11,
+    "line": 3,
+    "source_word": "말해줘",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "줘",
+    "label": "jwo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 12,
+    "line": 4,
+    "source_word": "내가",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "내",
+    "label": "nae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 12,
+    "line": 4,
+    "source_word": "내가",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "가",
+    "label": "ga",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 13,
+    "line": 4,
+    "source_word": "찾아",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "찾",
+    "label": "cha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 13,
+    "line": 4,
+    "source_word": "찾아",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ja",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 14,
+    "line": 4,
+    "source_word": "헤매던",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "헤",
+    "label": "he",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 14,
+    "line": 4,
+    "source_word": "헤매던",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "매",
+    "label": "mae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 14,
+    "line": 4,
+    "source_word": "헤매던",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "던",
+    "label": "deon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 15,
+    "line": 4,
+    "source_word": "너라는",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "너",
+    "label": "neo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 15,
+    "line": 4,
+    "source_word": "너라는",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "라",
+    "label": "ra",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 15,
+    "line": 4,
+    "source_word": "너라는",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "는",
+    "label": "neun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 16,
+    "line": 4,
+    "source_word": "걸",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "걸",
+    "label": "geol",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 17,
+    "line": 5,
+    "source_word": "우리",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 17,
+    "line": 5,
+    "source_word": "우리",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "리",
+    "label": "ri",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 18,
+    "line": 5,
+    "source_word": "만남은",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "만",
+    "label": "man",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 18,
+    "line": 5,
+    "source_word": "만남은",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "남",
+    "label": "na",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 18,
+    "line": 5,
+    "source_word": "만남은",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "은",
+    "label": "meun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 19,
+    "line": 5,
+    "source_word": "우리",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 19,
+    "line": 5,
+    "source_word": "우리",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "리",
+    "label": "ri",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 20,
+    "line": 5,
+    "source_word": "만남은",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "만",
+    "label": "man",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 20,
+    "line": 5,
+    "source_word": "만남은",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "남",
+    "label": "na",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 20,
+    "line": 5,
+    "source_word": "만남은",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "은",
+    "label": "meun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 21,
+    "line": 6,
+    "source_word": "수학의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "수",
+    "label": "su",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 21,
+    "line": 6,
+    "source_word": "수학의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "학",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 21,
+    "line": 6,
+    "source_word": "수학의",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "의",
+    "label": "gui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 22,
+    "line": 6,
+    "source_word": "공식",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "공",
+    "label": "gong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 22,
+    "line": 6,
+    "source_word": "공식",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "식",
+    "label": "sik",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 23,
+    "line": 6,
+    "source_word": "수학의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "수",
+    "label": "su",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 23,
+    "line": 6,
+    "source_word": "수학의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "학",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 23,
+    "line": 6,
+    "source_word": "수학의",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "의",
+    "label": "gui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 24,
+    "line": 6,
+    "source_word": "공식",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "공",
+    "label": "gong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 24,
+    "line": 6,
+    "source_word": "공식",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "식",
+    "label": "sik",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 25,
+    "line": 7,
+    "source_word": "종교의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "종",
+    "label": "jong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 25,
+    "line": 7,
+    "source_word": "종교의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "교",
+    "label": "gyo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 25,
+    "line": 7,
+    "source_word": "종교의",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "의",
+    "label": "ui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 26,
+    "line": 7,
+    "source_word": "율법",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "율",
+    "label": "yul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 26,
+    "line": 7,
+    "source_word": "율법",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "법",
+    "label": "beop",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 27,
+    "line": 7,
+    "source_word": "율법",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "율",
+    "label": "yul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 27,
+    "line": 7,
+    "source_word": "율법",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "법",
+    "label": "beop",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 28,
+    "line": 8,
+    "source_word": "우주의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 28,
+    "line": 8,
+    "source_word": "우주의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "주",
+    "label": "ju",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 28,
+    "line": 8,
+    "source_word": "우주의",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "의",
+    "label": "ui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 29,
+    "line": 8,
+    "source_word": "섭리",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "섭",
+    "label": "seom",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 29,
+    "line": 8,
+    "source_word": "섭리",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "리",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 30,
+    "line": 8,
+    "source_word": "우주의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 30,
+    "line": 8,
+    "source_word": "우주의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "주",
+    "label": "ju",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 30,
+    "line": 8,
+    "source_word": "우주의",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "의",
+    "label": "ui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 31,
+    "line": 8,
+    "source_word": "섭리",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "섭",
+    "label": "seom",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 31,
+    "line": 8,
+    "source_word": "섭리",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "리",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 32,
+    "line": 9,
+    "source_word": "내게",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "내",
+    "label": "nae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 32,
+    "line": 9,
+    "source_word": "내게",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "게",
+    "label": "ge",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 33,
+    "line": 9,
+    "source_word": "주어진",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "주",
+    "label": "ju",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 33,
+    "line": 9,
+    "source_word": "주어진",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "어",
+    "label": "eo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 33,
+    "line": 9,
+    "source_word": "주어진",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "진",
+    "label": "jin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 34,
+    "line": 9,
+    "source_word": "운명의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "운",
+    "label": "un",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 34,
+    "line": 9,
+    "source_word": "운명의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "명",
+    "label": "myeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 34,
+    "line": 9,
+    "source_word": "운명의",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "의",
+    "label": "ui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 35,
+    "line": 9,
+    "source_word": "증거",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "증",
+    "label": "jeung",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 35,
+    "line": 9,
+    "source_word": "증거",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "거",
+    "label": "geo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 36,
+    "line": 9,
+    "source_word": "yuh",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "yuh",
+    "label": "yuh",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 37,
+    "line": 10,
+    "source_word": "너는",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "너",
+    "label": "neo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 37,
+    "line": 10,
+    "source_word": "너는",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "는",
+    "label": "neun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 38,
+    "line": 10,
+    "source_word": "내",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "내",
+    "label": "nae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 39,
+    "line": 10,
+    "source_word": "꿈의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "꿈",
+    "label": "kku",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 39,
+    "line": 10,
+    "source_word": "꿈의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "의",
+    "label": "mui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 40,
+    "line": 10,
+    "source_word": "출처",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "출",
+    "label": "chul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 40,
+    "line": 10,
+    "source_word": "출처",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "처",
+    "label": "cheo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 41,
+    "line": 10,
+    "source_word": "처",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "처",
+    "label": "cheo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 42,
+    "line": 11,
+    "source_word": "Take",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "Take",
+    "label": "take",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 43,
+    "line": 11,
+    "source_word": "it",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "it",
+    "label": "it",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 44,
+    "line": 11,
+    "source_word": "take",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "take",
+    "label": "take",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 45,
+    "line": 11,
+    "source_word": "it",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "it",
+    "label": "it",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 46,
+    "line": 12,
+    "source_word": "너에게",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "너",
+    "label": "neo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 46,
+    "line": 12,
+    "source_word": "너에게",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 46,
+    "line": 12,
+    "source_word": "너에게",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "게",
+    "label": "ge",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 47,
+    "line": 12,
+    "source_word": "내민",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "내",
+    "label": "nae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 47,
+    "line": 12,
+    "source_word": "내민",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "민",
+    "label": "min",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 48,
+    "line": 12,
+    "source_word": "내",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "내",
+    "label": "nae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 49,
+    "line": 12,
+    "source_word": "손은",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "손",
+    "label": "so",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 49,
+    "line": 12,
+    "source_word": "손은",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "은",
+    "label": "neun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 50,
+    "line": 12,
+    "source_word": "정해진",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "정",
+    "label": "jeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 50,
+    "line": 12,
+    "source_word": "정해진",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "해",
+    "label": "hae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 50,
+    "line": 12,
+    "source_word": "정해진",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "진",
+    "label": "jin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 51,
+    "line": 12,
+    "source_word": "숙명",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "숙",
+    "label": "sung",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 51,
+    "line": 12,
+    "source_word": "숙명",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "명",
+    "label": "myeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 52,
+    "line": 13,
+    "source_word": "걱정하지",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "걱",
+    "label": "geok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 52,
+    "line": 13,
+    "source_word": "걱정하지",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "정",
+    "label": "jjeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 52,
+    "line": 13,
+    "source_word": "걱정하지",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "하",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 52,
+    "line": 13,
+    "source_word": "걱정하지",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "지",
+    "label": "ji",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 53,
+    "line": 13,
+    "source_word": "마",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "마",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 54,
+    "line": 13,
+    "source_word": "love",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "love",
+    "label": "love",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 55,
+    "line": 14,
+    "source_word": "이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 56,
+    "line": 14,
+    "source_word": "모든",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "모",
+    "label": "mo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 56,
+    "line": 14,
+    "source_word": "모든",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "든",
+    "label": "deun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 57,
+    "line": 14,
+    "source_word": "건",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "건",
+    "label": "geon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 58,
+    "line": 14,
+    "source_word": "우연이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 58,
+    "line": 14,
+    "source_word": "우연이",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "연",
+    "label": "yeo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 58,
+    "line": 14,
+    "source_word": "우연이",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "이",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 59,
+    "line": 14,
+    "source_word": "아니니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 59,
+    "line": 14,
+    "source_word": "아니니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 59,
+    "line": 14,
+    "source_word": "아니니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 59,
+    "line": 14,
+    "source_word": "아니니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 60,
+    "line": 15,
+    "source_word": "우린",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 60,
+    "line": 15,
+    "source_word": "우린",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "린",
+    "label": "rin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 61,
+    "line": 15,
+    "source_word": "완전",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "완",
+    "label": "wan",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 61,
+    "line": 15,
+    "source_word": "완전",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "전",
+    "label": "jeon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 62,
+    "line": 15,
+    "source_word": "달라",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "달",
+    "label": "dal",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 62,
+    "line": 15,
+    "source_word": "달라",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "라",
+    "label": "la",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 63,
+    "line": 15,
+    "source_word": "baby",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "baby",
+    "label": "baby",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 64,
+    "line": 16,
+    "source_word": "운명을",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "운",
+    "label": "un",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 64,
+    "line": 16,
+    "source_word": "운명을",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "명",
+    "label": "myeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 64,
+    "line": 16,
+    "source_word": "운명을",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "을",
+    "label": "eul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 65,
+    "line": 16,
+    "source_word": "찾아낸",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "찾",
+    "label": "cha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 65,
+    "line": 16,
+    "source_word": "찾아낸",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ja",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 65,
+    "line": 16,
+    "source_word": "찾아낸",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "낸",
+    "label": "naen",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 66,
+    "line": 16,
+    "source_word": "둘이니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "둘",
+    "label": "du",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 66,
+    "line": 16,
+    "source_word": "둘이니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "이",
+    "label": "ri",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 66,
+    "line": 16,
+    "source_word": "둘이니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 66,
+    "line": 16,
+    "source_word": "둘이니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 67,
+    "line": 17,
+    "source_word": "우주가",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 67,
+    "line": 17,
+    "source_word": "우주가",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "주",
+    "label": "ju",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 67,
+    "line": 17,
+    "source_word": "우주가",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "가",
+    "label": "ga",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 68,
+    "line": 17,
+    "source_word": "생긴",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 68,
+    "line": 17,
+    "source_word": "생긴",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "긴",
+    "label": "gin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 69,
+    "line": 17,
+    "source_word": "그",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "그",
+    "label": "geu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 70,
+    "line": 17,
+    "source_word": "날부터",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "날",
+    "label": "nal",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 70,
+    "line": 17,
+    "source_word": "날부터",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "부",
+    "label": "bu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 70,
+    "line": 17,
+    "source_word": "날부터",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "터",
+    "label": "teo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 71,
+    "line": 17,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 71,
+    "line": 17,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 72,
+    "line": 17,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 72,
+    "line": 17,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 73,
+    "line": 18,
+    "source_word": "무한의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "무",
+    "label": "mu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 73,
+    "line": 18,
+    "source_word": "무한의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "한",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 73,
+    "line": 18,
+    "source_word": "무한의",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "의",
+    "label": "nui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 74,
+    "line": 18,
+    "source_word": "세기를",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "세",
+    "label": "se",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 74,
+    "line": 18,
+    "source_word": "세기를",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "기",
+    "label": "gi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 74,
+    "line": 18,
+    "source_word": "세기를",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "를",
+    "label": "reul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 75,
+    "line": 18,
+    "source_word": "넘어서",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "넘",
+    "label": "neo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 75,
+    "line": 18,
+    "source_word": "넘어서",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "어",
+    "label": "meo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 75,
+    "line": 18,
+    "source_word": "넘어서",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "서",
+    "label": "seo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 76,
+    "line": 18,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 76,
+    "line": 18,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 77,
+    "line": 18,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 77,
+    "line": 18,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 78,
+    "line": 18,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 78,
+    "line": 18,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 79,
+    "line": 18,
+    "source_word": "ya",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "ya",
+    "label": "ya",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 80,
+    "line": 19,
+    "source_word": "우린",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 80,
+    "line": 19,
+    "source_word": "우린",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "린",
+    "label": "rin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 81,
+    "line": 19,
+    "source_word": "전생에도",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "전",
+    "label": "jeon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 81,
+    "line": 19,
+    "source_word": "전생에도",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 81,
+    "line": 19,
+    "source_word": "전생에도",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 81,
+    "line": 19,
+    "source_word": "전생에도",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "도",
+    "label": "do",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 82,
+    "line": 19,
+    "source_word": "우린",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 82,
+    "line": 19,
+    "source_word": "우린",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "린",
+    "label": "rin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 83,
+    "line": 19,
+    "source_word": "전생에도",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "전",
+    "label": "jeon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 83,
+    "line": 19,
+    "source_word": "전생에도",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 83,
+    "line": 19,
+    "source_word": "전생에도",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 83,
+    "line": 19,
+    "source_word": "전생에도",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "도",
+    "label": "do",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 84,
+    "line": 20,
+    "source_word": "아마",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 84,
+    "line": 20,
+    "source_word": "아마",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "마",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 85,
+    "line": 20,
+    "source_word": "다음",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "다",
+    "label": "da",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 85,
+    "line": 20,
+    "source_word": "다음",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "음",
+    "label": "eum",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 86,
+    "line": 20,
+    "source_word": "생에도",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 86,
+    "line": 20,
+    "source_word": "생에도",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 86,
+    "line": 20,
+    "source_word": "생에도",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "도",
+    "label": "do",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 87,
+    "line": 20,
+    "source_word": "아마",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 87,
+    "line": 20,
+    "source_word": "아마",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "마",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 88,
+    "line": 20,
+    "source_word": "다음",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "다",
+    "label": "da",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 88,
+    "line": 20,
+    "source_word": "다음",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "음",
+    "label": "eum",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 89,
+    "line": 20,
+    "source_word": "생에도",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 89,
+    "line": 20,
+    "source_word": "생에도",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 89,
+    "line": 20,
+    "source_word": "생에도",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "도",
+    "label": "do",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 90,
+    "line": 21,
+    "source_word": "영원히",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "영",
+    "label": "yeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 90,
+    "line": 21,
+    "source_word": "영원히",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "원",
+    "label": "won",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 90,
+    "line": 21,
+    "source_word": "영원히",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "히",
+    "label": "hi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 91,
+    "line": 21,
+    "source_word": "함께니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "함",
+    "label": "ham",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 91,
+    "line": 21,
+    "source_word": "함께니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "께",
+    "label": "kke",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 91,
+    "line": 21,
+    "source_word": "함께니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 91,
+    "line": 21,
+    "source_word": "함께니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 92,
+    "line": 22,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 93,
+    "line": 23,
+    "source_word": "이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 94,
+    "line": 23,
+    "source_word": "모든",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "모",
+    "label": "mo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 94,
+    "line": 23,
+    "source_word": "모든",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "든",
+    "label": "deun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 95,
+    "line": 23,
+    "source_word": "건",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "건",
+    "label": "geon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 96,
+    "line": 23,
+    "source_word": "우연이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 96,
+    "line": 23,
+    "source_word": "우연이",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "연",
+    "label": "yeo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 96,
+    "line": 23,
+    "source_word": "우연이",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "이",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 97,
+    "line": 23,
+    "source_word": "아니니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 97,
+    "line": 23,
+    "source_word": "아니니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 97,
+    "line": 23,
+    "source_word": "아니니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 97,
+    "line": 23,
+    "source_word": "아니니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 98,
+    "line": 24,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 99,
+    "line": 25,
+    "source_word": "운명을",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "운",
+    "label": "un",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 99,
+    "line": 25,
+    "source_word": "운명을",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "명",
+    "label": "myeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 99,
+    "line": 25,
+    "source_word": "운명을",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "을",
+    "label": "eul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 100,
+    "line": 25,
+    "source_word": "찾아낸",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "찾",
+    "label": "cha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 100,
+    "line": 25,
+    "source_word": "찾아낸",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ja",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 100,
+    "line": 25,
+    "source_word": "찾아낸",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "낸",
+    "label": "naen",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 101,
+    "line": 25,
+    "source_word": "둘이니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "둘",
+    "label": "du",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 101,
+    "line": 25,
+    "source_word": "둘이니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "이",
+    "label": "ri",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 101,
+    "line": 25,
+    "source_word": "둘이니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 101,
+    "line": 25,
+    "source_word": "둘이니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 102,
+    "line": 25,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 103,
+    "line": 26,
+    "source_word": "I",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "I",
+    "label": "i",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 104,
+    "line": 26,
+    "source_word": "want",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "want",
+    "label": "want",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 105,
+    "line": 26,
+    "source_word": "it",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "it",
+    "label": "it",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 106,
+    "line": 26,
+    "source_word": "this",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "this",
+    "label": "this",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 107,
+    "line": 26,
+    "source_word": "love",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "love",
+    "label": "love",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 108,
+    "line": 26,
+    "source_word": "this",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "this",
+    "label": "this",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 109,
+    "line": 26,
+    "source_word": "love",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "love",
+    "label": "love",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 110,
+    "line": 27,
+    "source_word": "I-I",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "I-",
+    "label": "i",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 110,
+    "line": 27,
+    "source_word": "I-I",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "I",
+    "label": "i",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 111,
+    "line": 27,
+    "source_word": "want",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "want",
+    "label": "want",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 112,
+    "line": 27,
+    "source_word": "it",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "it",
+    "label": "it",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 113,
+    "line": 27,
+    "source_word": "real",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "real",
+    "label": "real",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 114,
+    "line": 27,
+    "source_word": "love",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "love",
+    "label": "love",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 115,
+    "line": 27,
+    "source_word": "real",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "real",
+    "label": "real",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 116,
+    "line": 27,
+    "source_word": "love",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "love",
+    "label": "love",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 117,
+    "line": 28,
+    "source_word": "난",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "난",
+    "label": "nan",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 118,
+    "line": 28,
+    "source_word": "너에게만",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "너",
+    "label": "neo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 118,
+    "line": 28,
+    "source_word": "너에게만",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 118,
+    "line": 28,
+    "source_word": "너에게만",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "게",
+    "label": "ge",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 118,
+    "line": 28,
+    "source_word": "너에게만",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "만",
+    "label": "man",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 119,
+    "line": 28,
+    "source_word": "집중해",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "집",
+    "label": "jip",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 119,
+    "line": 28,
+    "source_word": "집중해",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "중",
+    "label": "jjung",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 119,
+    "line": 28,
+    "source_word": "집중해",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "해",
+    "label": "hae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 120,
+    "line": 29,
+    "source_word": "좀",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "좀",
+    "label": "jom",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 121,
+    "line": 29,
+    "source_word": "더",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "더",
+    "label": "deo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 122,
+    "line": 29,
+    "source_word": "세게",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "세",
+    "label": "se",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 122,
+    "line": 29,
+    "source_word": "세게",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "게",
+    "label": "ge",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 123,
+    "line": 29,
+    "source_word": "날",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "날",
+    "label": "nal",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 124,
+    "line": 29,
+    "source_word": "이끄네",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 124,
+    "line": 29,
+    "source_word": "이끄네",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "끄",
+    "label": "kkeu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 124,
+    "line": 29,
+    "source_word": "이끄네",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "네",
+    "label": "ne",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 125,
+    "line": 30,
+    "source_word": "태초의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "태",
+    "label": "tae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 125,
+    "line": 30,
+    "source_word": "태초의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "초",
+    "label": "cho",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 125,
+    "line": 30,
+    "source_word": "태초의",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "의",
+    "label": "ui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 126,
+    "line": 30,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 127,
+    "line": 30,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 128,
+    "line": 30,
+    "source_word": "가",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "가",
+    "label": "ga",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 129,
+    "line": 30,
+    "source_word": "널",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "널",
+    "label": "neol",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 130,
+    "line": 30,
+    "source_word": "원하는데",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "원",
+    "label": "won",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 130,
+    "line": 30,
+    "source_word": "원하는데",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "하",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 130,
+    "line": 30,
+    "source_word": "원하는데",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "는",
+    "label": "neun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 130,
+    "line": 30,
+    "source_word": "원하는데",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "데",
+    "label": "de",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 131,
+    "line": 30,
+    "source_word": "하는데",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "하",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 131,
+    "line": 30,
+    "source_word": "하는데",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "는",
+    "label": "neun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 131,
+    "line": 30,
+    "source_word": "하는데",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "데",
+    "label": "de",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 132,
+    "line": 31,
+    "source_word": "이건",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 132,
+    "line": 31,
+    "source_word": "이건",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "건",
+    "label": "geon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 133,
+    "line": 31,
+    "source_word": "필연이야",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "필",
+    "label": "pi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 133,
+    "line": 31,
+    "source_word": "필연이야",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "연",
+    "label": "ryeo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 133,
+    "line": 31,
+    "source_word": "필연이야",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "이",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 133,
+    "line": 31,
+    "source_word": "필연이야",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "야",
+    "label": "ya",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 134,
+    "line": 31,
+    "source_word": "I",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "I",
+    "label": "i",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 135,
+    "line": 31,
+    "source_word": "love",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "love",
+    "label": "love",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 136,
+    "line": 31,
+    "source_word": "us",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "us",
+    "label": "us",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 137,
+    "line": 31,
+    "source_word": "love",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "love",
+    "label": "love",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 138,
+    "line": 31,
+    "source_word": "us",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "us",
+    "label": "us",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 139,
+    "line": 32,
+    "source_word": "우리만이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 139,
+    "line": 32,
+    "source_word": "우리만이",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "리",
+    "label": "ri",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 139,
+    "line": 32,
+    "source_word": "우리만이",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "만",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 139,
+    "line": 32,
+    "source_word": "우리만이",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "이",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 140,
+    "line": 32,
+    "source_word": "true",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "true",
+    "label": "true",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 141,
+    "line": 32,
+    "source_word": "lovers",
+    "source_start": 0,
+    "source_end": 6,
+    "source_text": "lovers",
+    "label": "lovers",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 142,
+    "line": 32,
+    "source_word": "lovers",
+    "source_start": 0,
+    "source_end": 6,
+    "source_text": "lovers",
+    "label": "lovers",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 143,
+    "line": 33,
+    "source_word": "그녀를",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "그",
+    "label": "geu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 143,
+    "line": 33,
+    "source_word": "그녀를",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "녀",
+    "label": "nyeo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 143,
+    "line": 33,
+    "source_word": "그녀를",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "를",
+    "label": "reul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 144,
+    "line": 33,
+    "source_word": "볼",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "볼",
+    "label": "bol",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 145,
+    "line": 33,
+    "source_word": "때마다",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "때",
+    "label": "ttae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 145,
+    "line": 33,
+    "source_word": "때마다",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "마",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 145,
+    "line": 33,
+    "source_word": "때마다",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "다",
+    "label": "da",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 146,
+    "line": 33,
+    "source_word": "소스라치게",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "소",
+    "label": "so",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 146,
+    "line": 33,
+    "source_word": "소스라치게",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "스",
+    "label": "seu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 146,
+    "line": 33,
+    "source_word": "소스라치게",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "라",
+    "label": "ra",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 146,
+    "line": 33,
+    "source_word": "소스라치게",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "치",
+    "label": "chi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 146,
+    "line": 33,
+    "source_word": "소스라치게",
+    "source_start": 4,
+    "source_end": 5,
+    "source_text": "게",
+    "label": "ge",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 147,
+    "line": 33,
+    "source_word": "놀라",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "놀",
+    "label": "nol",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 147,
+    "line": 33,
+    "source_word": "놀라",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "라",
+    "label": "la",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 148,
+    "line": 34,
+    "source_word": "신기하게",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "신",
+    "label": "sin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 148,
+    "line": 34,
+    "source_word": "신기하게",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "기",
+    "label": "gi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 148,
+    "line": 34,
+    "source_word": "신기하게",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "하",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 148,
+    "line": 34,
+    "source_word": "신기하게",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "게",
+    "label": "ge",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 149,
+    "line": 34,
+    "source_word": "자꾸만",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "자",
+    "label": "ja",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 149,
+    "line": 34,
+    "source_word": "자꾸만",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "꾸",
+    "label": "kku",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 149,
+    "line": 34,
+    "source_word": "자꾸만",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "만",
+    "label": "man",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 150,
+    "line": 34,
+    "source_word": "숨이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "숨",
+    "label": "su",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 150,
+    "line": 34,
+    "source_word": "숨이",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "이",
+    "label": "mi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 151,
+    "line": 34,
+    "source_word": "멎는",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "멎",
+    "label": "meon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 151,
+    "line": 34,
+    "source_word": "멎는",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "는",
+    "label": "neun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 152,
+    "line": 34,
+    "source_word": "게",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "게",
+    "label": "ge",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 153,
+    "line": 34,
+    "source_word": "참",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "참",
+    "label": "cham",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 154,
+    "line": 34,
+    "source_word": "이상해",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 154,
+    "line": 34,
+    "source_word": "이상해",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "상",
+    "label": "sang",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 154,
+    "line": 34,
+    "source_word": "이상해",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "해",
+    "label": "hae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 155,
+    "line": 34,
+    "source_word": "설마",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "설",
+    "label": "seol",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 155,
+    "line": 34,
+    "source_word": "설마",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "마",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 156,
+    "line": 35,
+    "source_word": "이런",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 156,
+    "line": 35,
+    "source_word": "이런",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "런",
+    "label": "reon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 157,
+    "line": 35,
+    "source_word": "게",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "게",
+    "label": "ge",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 158,
+    "line": 35,
+    "source_word": "말로만",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "말",
+    "label": "mal",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 158,
+    "line": 35,
+    "source_word": "말로만",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "로",
+    "label": "lo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 158,
+    "line": 35,
+    "source_word": "말로만",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "만",
+    "label": "man",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 159,
+    "line": 35,
+    "source_word": "듣던",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "듣",
+    "label": "deut",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 159,
+    "line": 35,
+    "source_word": "듣던",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "던",
+    "label": "tteon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 160,
+    "line": 35,
+    "source_word": "사랑이란",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "사",
+    "label": "sa",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 160,
+    "line": 35,
+    "source_word": "사랑이란",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "랑",
+    "label": "rang",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 160,
+    "line": 35,
+    "source_word": "사랑이란",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 160,
+    "line": 35,
+    "source_word": "사랑이란",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "란",
+    "label": "ran",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 161,
+    "line": 35,
+    "source_word": "감정일까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "감",
+    "label": "gam",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 161,
+    "line": 35,
+    "source_word": "감정일까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "정",
+    "label": "jeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 161,
+    "line": 35,
+    "source_word": "감정일까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "일",
+    "label": "il",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 161,
+    "line": 35,
+    "source_word": "감정일까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 162,
+    "line": 35,
+    "source_word": "Oh",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "Oh",
+    "label": "oh",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 163,
+    "line": 35,
+    "source_word": "yeah",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "yeah",
+    "label": "yeah",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 164,
+    "line": 36,
+    "source_word": "애초부터",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "애",
+    "label": "ae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 164,
+    "line": 36,
+    "source_word": "애초부터",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "초",
+    "label": "cho",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 164,
+    "line": 36,
+    "source_word": "애초부터",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "부",
+    "label": "bu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 164,
+    "line": 36,
+    "source_word": "애초부터",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "터",
+    "label": "teo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 165,
+    "line": 36,
+    "source_word": "내",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "내",
+    "label": "nae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 166,
+    "line": 36,
+    "source_word": "심장은",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "심",
+    "label": "sim",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 166,
+    "line": 36,
+    "source_word": "심장은",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "장",
+    "label": "jang",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 166,
+    "line": 36,
+    "source_word": "심장은",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "은",
+    "label": "eun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 167,
+    "line": 36,
+    "source_word": "널",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "널",
+    "label": "neol",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 168,
+    "line": 36,
+    "source_word": "향해",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "향",
+    "label": "hyang",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 168,
+    "line": 36,
+    "source_word": "향해",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "해",
+    "label": "hae",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 169,
+    "line": 36,
+    "source_word": "뛰니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "뛰",
+    "label": "ttwi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 169,
+    "line": 36,
+    "source_word": "뛰니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 169,
+    "line": 36,
+    "source_word": "뛰니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 170,
+    "line": 37,
+    "source_word": "걱정하지",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "걱",
+    "label": "geok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 170,
+    "line": 37,
+    "source_word": "걱정하지",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "정",
+    "label": "jjeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 170,
+    "line": 37,
+    "source_word": "걱정하지",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "하",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 170,
+    "line": 37,
+    "source_word": "걱정하지",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "지",
+    "label": "ji",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 171,
+    "line": 37,
+    "source_word": "마",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "마",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 172,
+    "line": 37,
+    "source_word": "love",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "love",
+    "label": "love",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 173,
+    "line": 38,
+    "source_word": "이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 174,
+    "line": 38,
+    "source_word": "모든",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "모",
+    "label": "mo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 174,
+    "line": 38,
+    "source_word": "모든",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "든",
+    "label": "deun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 175,
+    "line": 38,
+    "source_word": "건",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "건",
+    "label": "geon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 176,
+    "line": 38,
+    "source_word": "우연이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 176,
+    "line": 38,
+    "source_word": "우연이",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "연",
+    "label": "yeo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 176,
+    "line": 38,
+    "source_word": "우연이",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "이",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 177,
+    "line": 38,
+    "source_word": "아니니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 177,
+    "line": 38,
+    "source_word": "아니니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 177,
+    "line": 38,
+    "source_word": "아니니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 177,
+    "line": 38,
+    "source_word": "아니니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 178,
+    "line": 39,
+    "source_word": "우린",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 178,
+    "line": 39,
+    "source_word": "우린",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "린",
+    "label": "rin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 179,
+    "line": 39,
+    "source_word": "완전",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "완",
+    "label": "wan",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 179,
+    "line": 39,
+    "source_word": "완전",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "전",
+    "label": "jeon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 180,
+    "line": 39,
+    "source_word": "달라",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "달",
+    "label": "dal",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 180,
+    "line": 39,
+    "source_word": "달라",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "라",
+    "label": "la",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 181,
+    "line": 39,
+    "source_word": "baby",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "baby",
+    "label": "baby",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 182,
+    "line": 40,
+    "source_word": "운명을",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "운",
+    "label": "un",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 182,
+    "line": 40,
+    "source_word": "운명을",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "명",
+    "label": "myeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 182,
+    "line": 40,
+    "source_word": "운명을",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "을",
+    "label": "eul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 183,
+    "line": 40,
+    "source_word": "찾아낸",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "찾",
+    "label": "cha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 183,
+    "line": 40,
+    "source_word": "찾아낸",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ja",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 183,
+    "line": 40,
+    "source_word": "찾아낸",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "낸",
+    "label": "naen",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 184,
+    "line": 40,
+    "source_word": "둘이니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "둘",
+    "label": "du",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 184,
+    "line": 40,
+    "source_word": "둘이니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "이",
+    "label": "ri",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 184,
+    "line": 40,
+    "source_word": "둘이니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 184,
+    "line": 40,
+    "source_word": "둘이니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 185,
+    "line": 41,
+    "source_word": "우주가",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 185,
+    "line": 41,
+    "source_word": "우주가",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "주",
+    "label": "ju",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 185,
+    "line": 41,
+    "source_word": "우주가",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "가",
+    "label": "ga",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 186,
+    "line": 41,
+    "source_word": "생긴",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 186,
+    "line": 41,
+    "source_word": "생긴",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "긴",
+    "label": "gin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 187,
+    "line": 41,
+    "source_word": "그",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "그",
+    "label": "geu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 188,
+    "line": 41,
+    "source_word": "날부터",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "날",
+    "label": "nal",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 188,
+    "line": 41,
+    "source_word": "날부터",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "부",
+    "label": "bu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 188,
+    "line": 41,
+    "source_word": "날부터",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "터",
+    "label": "teo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 189,
+    "line": 41,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 189,
+    "line": 41,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 190,
+    "line": 41,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 190,
+    "line": 41,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 191,
+    "line": 42,
+    "source_word": "무한의",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "무",
+    "label": "mu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 191,
+    "line": 42,
+    "source_word": "무한의",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "한",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 191,
+    "line": 42,
+    "source_word": "무한의",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "의",
+    "label": "nui",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 192,
+    "line": 42,
+    "source_word": "세기를",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "세",
+    "label": "se",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 192,
+    "line": 42,
+    "source_word": "세기를",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "기",
+    "label": "gi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 192,
+    "line": 42,
+    "source_word": "세기를",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "를",
+    "label": "reul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 193,
+    "line": 42,
+    "source_word": "넘어서",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "넘",
+    "label": "neo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 193,
+    "line": 42,
+    "source_word": "넘어서",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "어",
+    "label": "meo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 193,
+    "line": 42,
+    "source_word": "넘어서",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "서",
+    "label": "seo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 194,
+    "line": 42,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 194,
+    "line": 42,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 195,
+    "line": 42,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 195,
+    "line": 42,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 196,
+    "line": 42,
+    "source_word": "계속",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "계",
+    "label": "gye",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 196,
+    "line": 42,
+    "source_word": "계속",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "속",
+    "label": "sok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 197,
+    "line": 42,
+    "source_word": "ya",
+    "source_start": 0,
+    "source_end": 2,
+    "source_text": "ya",
+    "label": "ya",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 198,
+    "line": 43,
+    "source_word": "우린",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 198,
+    "line": 43,
+    "source_word": "우린",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "린",
+    "label": "rin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 199,
+    "line": 43,
+    "source_word": "전생에도",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "전",
+    "label": "jeon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 199,
+    "line": 43,
+    "source_word": "전생에도",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 199,
+    "line": 43,
+    "source_word": "전생에도",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 199,
+    "line": 43,
+    "source_word": "전생에도",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "도",
+    "label": "do",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 200,
+    "line": 43,
+    "source_word": "우린",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 200,
+    "line": 43,
+    "source_word": "우린",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "린",
+    "label": "rin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 201,
+    "line": 43,
+    "source_word": "전생에도",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "전",
+    "label": "jeon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 201,
+    "line": 43,
+    "source_word": "전생에도",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 201,
+    "line": 43,
+    "source_word": "전생에도",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 201,
+    "line": 43,
+    "source_word": "전생에도",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "도",
+    "label": "do",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 202,
+    "line": 44,
+    "source_word": "아마",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 202,
+    "line": 44,
+    "source_word": "아마",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "마",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 203,
+    "line": 44,
+    "source_word": "다음",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "다",
+    "label": "da",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 203,
+    "line": 44,
+    "source_word": "다음",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "음",
+    "label": "eum",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 204,
+    "line": 44,
+    "source_word": "생에도",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 204,
+    "line": 44,
+    "source_word": "생에도",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 204,
+    "line": 44,
+    "source_word": "생에도",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "도",
+    "label": "do",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 205,
+    "line": 44,
+    "source_word": "아마",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 205,
+    "line": 44,
+    "source_word": "아마",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "마",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 206,
+    "line": 44,
+    "source_word": "다음",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "다",
+    "label": "da",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 206,
+    "line": 44,
+    "source_word": "다음",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "음",
+    "label": "eum",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 207,
+    "line": 44,
+    "source_word": "생에도",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "생",
+    "label": "saeng",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 207,
+    "line": 44,
+    "source_word": "생에도",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "에",
+    "label": "e",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 207,
+    "line": 44,
+    "source_word": "생에도",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "도",
+    "label": "do",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 208,
+    "line": 45,
+    "source_word": "영원히",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "영",
+    "label": "yeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 208,
+    "line": 45,
+    "source_word": "영원히",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "원",
+    "label": "won",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 208,
+    "line": 45,
+    "source_word": "영원히",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "히",
+    "label": "hi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 209,
+    "line": 45,
+    "source_word": "함께니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "함",
+    "label": "ham",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 209,
+    "line": 45,
+    "source_word": "함께니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "께",
+    "label": "kke",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 209,
+    "line": 45,
+    "source_word": "함께니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 209,
+    "line": 45,
+    "source_word": "함께니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 210,
+    "line": 46,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 211,
+    "line": 47,
+    "source_word": "이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 212,
+    "line": 47,
+    "source_word": "모든",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "모",
+    "label": "mo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 212,
+    "line": 47,
+    "source_word": "모든",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "든",
+    "label": "deun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 213,
+    "line": 47,
+    "source_word": "건",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "건",
+    "label": "geon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 214,
+    "line": 47,
+    "source_word": "우연이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 214,
+    "line": 47,
+    "source_word": "우연이",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "연",
+    "label": "yeo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 214,
+    "line": 47,
+    "source_word": "우연이",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "이",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 215,
+    "line": 47,
+    "source_word": "아니니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 215,
+    "line": 47,
+    "source_word": "아니니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 215,
+    "line": 47,
+    "source_word": "아니니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 215,
+    "line": 47,
+    "source_word": "아니니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 216,
+    "line": 48,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 217,
+    "line": 49,
+    "source_word": "운명을",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "운",
+    "label": "un",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 217,
+    "line": 49,
+    "source_word": "운명을",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "명",
+    "label": "myeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 217,
+    "line": 49,
+    "source_word": "운명을",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "을",
+    "label": "eul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 218,
+    "line": 49,
+    "source_word": "찾아낸",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "찾",
+    "label": "cha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 218,
+    "line": 49,
+    "source_word": "찾아낸",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ja",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 218,
+    "line": 49,
+    "source_word": "찾아낸",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "낸",
+    "label": "naen",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 219,
+    "line": 49,
+    "source_word": "둘이니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "둘",
+    "label": "du",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 219,
+    "line": 49,
+    "source_word": "둘이니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "이",
+    "label": "ri",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 219,
+    "line": 49,
+    "source_word": "둘이니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 219,
+    "line": 49,
+    "source_word": "둘이니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 220,
+    "line": 49,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 221,
+    "line": 50,
+    "source_word": "돌아보지",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "돌",
+    "label": "do",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 221,
+    "line": 50,
+    "source_word": "돌아보지",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ra",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 221,
+    "line": 50,
+    "source_word": "돌아보지",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "보",
+    "label": "bo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 221,
+    "line": 50,
+    "source_word": "돌아보지",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "지",
+    "label": "ji",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 222,
+    "line": 50,
+    "source_word": "말아",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "말",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 222,
+    "line": 50,
+    "source_word": "말아",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ra",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 223,
+    "line": 51,
+    "source_word": "운명을",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "운",
+    "label": "un",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 223,
+    "line": 51,
+    "source_word": "운명을",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "명",
+    "label": "myeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 223,
+    "line": 51,
+    "source_word": "운명을",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "을",
+    "label": "eul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 224,
+    "line": 51,
+    "source_word": "찾아낸",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "찾",
+    "label": "cha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 224,
+    "line": 51,
+    "source_word": "찾아낸",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ja",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 224,
+    "line": 51,
+    "source_word": "찾아낸",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "낸",
+    "label": "naen",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 225,
+    "line": 51,
+    "source_word": "우리니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 225,
+    "line": 51,
+    "source_word": "우리니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "리",
+    "label": "ri",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 225,
+    "line": 51,
+    "source_word": "우리니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 225,
+    "line": 51,
+    "source_word": "우리니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 226,
+    "line": 52,
+    "source_word": "후회하지",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "후",
+    "label": "hu",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 226,
+    "line": 52,
+    "source_word": "후회하지",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "회",
+    "label": "hoe",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 226,
+    "line": 52,
+    "source_word": "후회하지",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "하",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 226,
+    "line": 52,
+    "source_word": "후회하지",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "지",
+    "label": "ji",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 227,
+    "line": 52,
+    "source_word": "말아",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "말",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 227,
+    "line": 52,
+    "source_word": "말아",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ra",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 228,
+    "line": 52,
+    "source_word": "baby",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "baby",
+    "label": "baby",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 229,
+    "line": 53,
+    "source_word": "영원히",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "영",
+    "label": "yeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 229,
+    "line": 53,
+    "source_word": "영원히",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "원",
+    "label": "won",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 229,
+    "line": 53,
+    "source_word": "영원히",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "히",
+    "label": "hi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 230,
+    "line": 53,
+    "source_word": "영원히",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "영",
+    "label": "yeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 230,
+    "line": 53,
+    "source_word": "영원히",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "원",
+    "label": "won",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 230,
+    "line": 53,
+    "source_word": "영원히",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "히",
+    "label": "hi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 231,
+    "line": 54,
+    "source_word": "영원히",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "영",
+    "label": "yeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 231,
+    "line": 54,
+    "source_word": "영원히",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "원",
+    "label": "won",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 231,
+    "line": 54,
+    "source_word": "영원히",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "히",
+    "label": "hi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 232,
+    "line": 54,
+    "source_word": "영원히",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "영",
+    "label": "yeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 232,
+    "line": 54,
+    "source_word": "영원히",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "원",
+    "label": "won",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 232,
+    "line": 54,
+    "source_word": "영원히",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "히",
+    "label": "hi",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 233,
+    "line": 55,
+    "source_word": "함께니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "함",
+    "label": "ham",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 233,
+    "line": 55,
+    "source_word": "함께니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "께",
+    "label": "kke",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 233,
+    "line": 55,
+    "source_word": "함께니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 233,
+    "line": 55,
+    "source_word": "함께니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 234,
+    "line": 56,
+    "source_word": "걱정하지",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "걱",
+    "label": "geok",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 234,
+    "line": 56,
+    "source_word": "걱정하지",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "정",
+    "label": "jjeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 234,
+    "line": 56,
+    "source_word": "걱정하지",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "하",
+    "label": "ha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 234,
+    "line": 56,
+    "source_word": "걱정하지",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "지",
+    "label": "ji",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 235,
+    "line": 56,
+    "source_word": "마",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "마",
+    "label": "ma",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 236,
+    "line": 56,
+    "source_word": "love",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "love",
+    "label": "love",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 237,
+    "line": 56,
+    "source_word": "oh-whoa",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "oh-",
+    "label": "oh",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 237,
+    "line": 56,
+    "source_word": "oh-whoa",
+    "source_start": 3,
+    "source_end": 7,
+    "source_text": "whoa",
+    "label": "whoa",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 238,
+    "line": 57,
+    "source_word": "이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "이",
+    "label": "i",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 239,
+    "line": 57,
+    "source_word": "모든",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "모",
+    "label": "mo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 239,
+    "line": 57,
+    "source_word": "모든",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "든",
+    "label": "deun",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 240,
+    "line": 57,
+    "source_word": "건",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "건",
+    "label": "geon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 241,
+    "line": 57,
+    "source_word": "우연이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 241,
+    "line": 57,
+    "source_word": "우연이",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "연",
+    "label": "yeo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 241,
+    "line": 57,
+    "source_word": "우연이",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "이",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 242,
+    "line": 57,
+    "source_word": "아니니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 242,
+    "line": 57,
+    "source_word": "아니니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 242,
+    "line": 57,
+    "source_word": "아니니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 242,
+    "line": 57,
+    "source_word": "아니니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 243,
+    "line": 58,
+    "source_word": "우린",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 243,
+    "line": 58,
+    "source_word": "우린",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "린",
+    "label": "rin",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 244,
+    "line": 58,
+    "source_word": "완전",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "완",
+    "label": "wan",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 244,
+    "line": 58,
+    "source_word": "완전",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "전",
+    "label": "jeon",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 245,
+    "line": 58,
+    "source_word": "달라",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "달",
+    "label": "dal",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 245,
+    "line": 58,
+    "source_word": "달라",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "라",
+    "label": "la",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 246,
+    "line": 58,
+    "source_word": "baby",
+    "source_start": 0,
+    "source_end": 4,
+    "source_text": "baby",
+    "label": "baby",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 247,
+    "line": 59,
+    "source_word": "운명을",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "운",
+    "label": "un",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 247,
+    "line": 59,
+    "source_word": "운명을",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "명",
+    "label": "myeong",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 247,
+    "line": 59,
+    "source_word": "운명을",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "을",
+    "label": "eul",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 248,
+    "line": 59,
+    "source_word": "찾아낸",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "찾",
+    "label": "cha",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 248,
+    "line": 59,
+    "source_word": "찾아낸",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "아",
+    "label": "ja",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 248,
+    "line": 59,
+    "source_word": "찾아낸",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "낸",
+    "label": "naen",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 249,
+    "line": 59,
+    "source_word": "둘이니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "둘",
+    "label": "du",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 249,
+    "line": 59,
+    "source_word": "둘이니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "이",
+    "label": "ri",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 249,
+    "line": 59,
+    "source_word": "둘이니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 249,
+    "line": 59,
+    "source_word": "둘이니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 250,
+    "line": 59,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 251,
+    "line": 60,
+    "source_word": "La-la-la-la-la",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "La-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 251,
+    "line": 60,
+    "source_word": "La-la-la-la-la",
+    "source_start": 3,
+    "source_end": 6,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 251,
+    "line": 60,
+    "source_word": "La-la-la-la-la",
+    "source_start": 6,
+    "source_end": 9,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 251,
+    "line": 60,
+    "source_word": "La-la-la-la-la",
+    "source_start": 9,
+    "source_end": 12,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 251,
+    "line": 60,
+    "source_word": "La-la-la-la-la",
+    "source_start": 12,
+    "source_end": 14,
+    "source_text": "la",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 252,
+    "line": 61,
+    "source_word": "La-la-la-la-la",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "La-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 252,
+    "line": 61,
+    "source_word": "La-la-la-la-la",
+    "source_start": 3,
+    "source_end": 6,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 252,
+    "line": 61,
+    "source_word": "La-la-la-la-la",
+    "source_start": 6,
+    "source_end": 9,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 252,
+    "line": 61,
+    "source_word": "La-la-la-la-la",
+    "source_start": 9,
+    "source_end": 12,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 252,
+    "line": 61,
+    "source_word": "La-la-la-la-la",
+    "source_start": 12,
+    "source_end": 14,
+    "source_text": "la",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 253,
+    "line": 62,
+    "source_word": "우연이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 253,
+    "line": 62,
+    "source_word": "우연이",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "연",
+    "label": "yeo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 253,
+    "line": 62,
+    "source_word": "우연이",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "이",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 254,
+    "line": 62,
+    "source_word": "아니니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 254,
+    "line": 62,
+    "source_word": "아니니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 254,
+    "line": 62,
+    "source_word": "아니니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 254,
+    "line": 62,
+    "source_word": "아니니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 255,
+    "line": 63,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 256,
+    "line": 64,
+    "source_word": "La-la-la-la-la",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "La-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 256,
+    "line": 64,
+    "source_word": "La-la-la-la-la",
+    "source_start": 3,
+    "source_end": 6,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 256,
+    "line": 64,
+    "source_word": "La-la-la-la-la",
+    "source_start": 6,
+    "source_end": 9,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 256,
+    "line": 64,
+    "source_word": "La-la-la-la-la",
+    "source_start": 9,
+    "source_end": 12,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 256,
+    "line": 64,
+    "source_word": "La-la-la-la-la",
+    "source_start": 12,
+    "source_end": 14,
+    "source_text": "la",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 257,
+    "line": 65,
+    "source_word": "La-la-la-la-la",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "La-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 257,
+    "line": 65,
+    "source_word": "La-la-la-la-la",
+    "source_start": 3,
+    "source_end": 6,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 257,
+    "line": 65,
+    "source_word": "La-la-la-la-la",
+    "source_start": 6,
+    "source_end": 9,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 257,
+    "line": 65,
+    "source_word": "La-la-la-la-la",
+    "source_start": 9,
+    "source_end": 12,
+    "source_text": "la-",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 257,
+    "line": 65,
+    "source_word": "La-la-la-la-la",
+    "source_start": 12,
+    "source_end": 14,
+    "source_text": "la",
+    "label": "la",
+    "basis": "LATIN_SPELLING"
+  },
+  {
+    "global_word_index": 258,
+    "line": 66,
+    "source_word": "우연이",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "우",
+    "label": "u",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 258,
+    "line": 66,
+    "source_word": "우연이",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "연",
+    "label": "yeo",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 258,
+    "line": 66,
+    "source_word": "우연이",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "이",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 259,
+    "line": 66,
+    "source_word": "아니니까",
+    "source_start": 0,
+    "source_end": 1,
+    "source_text": "아",
+    "label": "a",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 259,
+    "line": 66,
+    "source_word": "아니니까",
+    "source_start": 1,
+    "source_end": 2,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 259,
+    "line": 66,
+    "source_word": "아니니까",
+    "source_start": 2,
+    "source_end": 3,
+    "source_text": "니",
+    "label": "ni",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 259,
+    "line": 66,
+    "source_word": "아니니까",
+    "source_start": 3,
+    "source_end": 4,
+    "source_text": "까",
+    "label": "kka",
+    "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL"
+  },
+  {
+    "global_word_index": 260,
+    "line": 66,
+    "source_word": "DNA",
+    "source_start": 0,
+    "source_end": 3,
+    "source_text": "DNA",
+    "label": "dna",
+    "basis": "LATIN_SPELLING"
+  }
+]

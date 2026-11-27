@@ -1,0 +1,129 @@
+{
+  "name": "drop_first",
+  "variant": "broad",
+  "lines": [
+    22,
+    25
+  ],
+  "word_range": [
+    92,
+    102
+  ],
+  "crop_source_s": [
+    87.75,
+    103.65
+  ],
+  "expected_words": 11,
+  "expected_hangul_syllables": 21,
+  "model_input_units": 24,
+  "raw_units": 24,
+  "valid_raw_spans": 14,
+  "zero_spans": 10,
+  "raw_overlaps": 0,
+  "valid_words": 5,
+  "accepted_units": 6,
+  "full_qwen_valid_words": 5,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 0.118,
+  "zero_span_units": [
+    {
+      "text": "dna",
+      "start_time": 0.0,
+      "end_time": 0.0,
+      "source_start_s": 87.75,
+      "source_end_s": 87.75
+    },
+    {
+      "text": "연",
+      "start_time": 5.2,
+      "end_time": 5.2,
+      "source_start_s": 92.95,
+      "source_end_s": 92.95
+    },
+    {
+      "text": "이",
+      "start_time": 5.76,
+      "end_time": 5.76,
+      "source_start_s": 93.51,
+      "source_end_s": 93.51
+    },
+    {
+      "text": "니",
+      "start_time": 6.64,
+      "end_time": 6.64,
+      "source_start_s": 94.39,
+      "source_end_s": 94.39
+    },
+    {
+      "text": "운",
+      "start_time": 12.16,
+      "end_time": 12.16,
+      "source_start_s": 99.91,
+      "source_end_s": 99.91
+    },
+    {
+      "text": "명",
+      "start_time": 12.16,
+      "end_time": 12.16,
+      "source_start_s": 99.91,
+      "source_end_s": 99.91
+    },
+    {
+      "text": "을",
+      "start_time": 12.16,
+      "end_time": 12.16,
+      "source_start_s": 99.91,
+      "source_end_s": 99.91
+    },
+    {
+      "text": "아",
+      "start_time": 12.32,
+      "end_time": 12.32,
+      "source_start_s": 100.07,
+      "source_end_s": 100.07
+    },
+    {
+      "text": "낸",
+      "start_time": 12.32,
+      "end_time": 12.32,
+      "source_start_s": 100.07,
+      "source_end_s": 100.07
+    },
+    {
+      "text": "둘",
+      "start_time": 13.28,
+      "end_time": 13.28,
+      "source_start_s": 101.03,
+      "source_end_s": 101.03
+    }
+  ],
+  "large_model_disagreements": [
+    {
+      "word_index": 93,
+      "source": "이",
+      "start_delta_s": 2.9724999999999966,
+      "end_delta_s": 3.112499999999997
+    },
+    {
+      "word_index": 94,
+      "source": "모든",
+      "start_delta_s": 3.092499999999987,
+      "end_delta_s": 1.0925000000000011
+    },
+    {
+      "word_index": 95,
+      "source": "건",
+      "start_delta_s": 1.052500000000009,
+      "end_delta_s": 0.9525000000000006
+    },
+    {
+      "word_index": 98,
+      "source": "DNA",
+      "start_delta_s": -0.00750000000000739,
+      "end_delta_s": 0.5525000000000091
+    }
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

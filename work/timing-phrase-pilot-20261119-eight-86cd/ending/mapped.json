@@ -1,0 +1,622 @@
+{
+  "words": [
+    {
+      "word_index": 0,
+      "line": 60,
+      "column": 1,
+      "source": "La-la-la-la-la",
+      "global_word_index": 251,
+      "normalized": "lalalalala",
+      "status": "AUTO",
+      "reason": "",
+      "start": 0.0,
+      "end": 2.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "lalalalala",
+          "start": 0.0,
+          "end": 2.4
+        }
+      ]
+    },
+    {
+      "word_index": 1,
+      "line": 61,
+      "column": 1,
+      "source": "La-la-la-la-la",
+      "global_word_index": 252,
+      "normalized": "lalalalala",
+      "status": "AUTO",
+      "reason": "",
+      "start": 2.4,
+      "end": 2.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "lalalalala",
+          "start": 2.4,
+          "end": 2.56
+        }
+      ]
+    },
+    {
+      "word_index": 2,
+      "line": 62,
+      "column": 1,
+      "source": "우연이",
+      "global_word_index": 253,
+      "normalized": "우연이",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 3,
+      "line": 62,
+      "column": 5,
+      "source": "아니니까",
+      "global_word_index": 254,
+      "normalized": "아니니까",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 4,
+      "line": 63,
+      "column": 2,
+      "source": "DNA",
+      "global_word_index": 255,
+      "normalized": "dna",
+      "status": "AUTO",
+      "reason": "",
+      "start": 4.8,
+      "end": 6.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 4.8,
+          "end": 6.4
+        }
+      ]
+    },
+    {
+      "word_index": 5,
+      "line": 64,
+      "column": 1,
+      "source": "La-la-la-la-la",
+      "global_word_index": 256,
+      "normalized": "lalalalala",
+      "status": "AUTO",
+      "reason": "",
+      "start": 7.04,
+      "end": 7.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "lalalalala",
+          "start": 7.04,
+          "end": 7.36
+        }
+      ]
+    },
+    {
+      "word_index": 6,
+      "line": 65,
+      "column": 1,
+      "source": "La-la-la-la-la",
+      "global_word_index": 257,
+      "normalized": "lalalalala",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 7,
+      "line": 66,
+      "column": 1,
+      "source": "우연이",
+      "global_word_index": 258,
+      "normalized": "우연이",
+      "status": "AUTO",
+      "reason": "",
+      "start": 11.04,
+      "end": 11.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "우",
+          "start": 11.04,
+          "end": 11.2
+        },
+        {
+          "text": "연",
+          "start": 11.28,
+          "end": 11.68
+        },
+        {
+          "text": "이",
+          "start": 11.68,
+          "end": 11.84
+        }
+      ]
+    },
+    {
+      "word_index": 8,
+      "line": 66,
+      "column": 5,
+      "source": "아니니까",
+      "global_word_index": 259,
+      "normalized": "아니니까",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 9,
+      "line": 66,
+      "column": 10,
+      "source": "DNA",
+      "global_word_index": 260,
+      "normalized": "dna",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    }
+  ],
+  "word_rows_source_time": [
+    {
+      "global_word_index": 251,
+      "line": 60,
+      "source": "La-la-la-la-la",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 216.4,
+      "phrase_end_s": 218.8,
+      "phrase_units": [
+        {
+          "text": "lalalalala",
+          "start": 216.4,
+          "end": 218.8
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 216.7375,
+      "mms_end_s": 217.7575,
+      "mms_p": 0.05739,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 252,
+      "line": 61,
+      "source": "La-la-la-la-la",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 218.8,
+      "phrase_end_s": 218.96,
+      "phrase_units": [
+        {
+          "text": "lalalalala",
+          "start": 218.8,
+          "end": 218.96
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 218.57750000000001,
+      "mms_end_s": 219.63750000000002,
+      "mms_p": 0.062896,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 253,
+      "line": 62,
+      "source": "우연이",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 220.0575,
+      "mms_end_s": 220.7775,
+      "mms_p": 0.561113,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 220.07750000000001,
+          "normalized": "u",
+          "observation_method": "CTC",
+          "p": 0.662198,
+          "start": 220.0575,
+          "text": "우"
+        },
+        {
+          "char_end": 5,
+          "char_start": 1,
+          "end": 220.69750000000002,
+          "normalized": "yeon",
+          "observation_method": "CTC",
+          "p": 0.506089,
+          "start": 220.3375,
+          "text": "연"
+        },
+        {
+          "char_end": 6,
+          "char_start": 5,
+          "end": 220.7775,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.680123,
+          "start": 220.7575,
+          "text": "이"
+        }
+      ]
+    },
+    {
+      "global_word_index": 254,
+      "line": 62,
+      "source": "아니니까",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 220.9975,
+      "mms_end_s": 221.9775,
+      "mms_p": 0.590726,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 221.0175,
+          "normalized": "a",
+          "observation_method": "CTC",
+          "p": 0.676193,
+          "start": 220.9975,
+          "text": "아"
+        },
+        {
+          "char_end": 3,
+          "char_start": 1,
+          "end": 221.3775,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.829817,
+          "start": 221.2575,
+          "text": "니"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 221.6775,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.785383,
+          "start": 221.57750000000001,
+          "text": "니"
+        },
+        {
+          "char_end": 8,
+          "char_start": 5,
+          "end": 221.9775,
+          "normalized": "gga",
+          "observation_method": "CTC",
+          "p": 0.27307,
+          "start": 221.8375,
+          "text": "까"
+        }
+      ]
+    },
+    {
+      "global_word_index": 255,
+      "line": 63,
+      "source": "DNA",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 221.20000000000002,
+      "phrase_end_s": 222.8,
+      "phrase_units": [
+        {
+          "text": "dna",
+          "start": 221.20000000000002,
+          "end": 222.8
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 223.4575,
+      "mms_end_s": 224.19750000000002,
+      "mms_p": 0.004527,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 256,
+      "line": 64,
+      "source": "La-la-la-la-la",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 223.44,
+      "phrase_end_s": 223.76000000000002,
+      "phrase_units": [
+        {
+          "text": "lalalalala",
+          "start": 223.44,
+          "end": 223.76000000000002
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 224.7975,
+      "mms_end_s": 226.7575,
+      "mms_p": 0.018325,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 257,
+      "line": 65,
+      "source": "La-la-la-la-la",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 226.8975,
+      "mms_end_s": 228.1575,
+      "mms_p": 0.067852,
+      "mms_units": []
+    },
+    {
+      "global_word_index": 258,
+      "line": 66,
+      "source": "우연이",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 227.44,
+      "phrase_end_s": 228.24,
+      "phrase_units": [
+        {
+          "text": "우",
+          "start": 227.44,
+          "end": 227.6
+        },
+        {
+          "text": "연",
+          "start": 227.68,
+          "end": 228.08
+        },
+        {
+          "text": "이",
+          "start": 228.08,
+          "end": 228.24
+        }
+      ],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 228.19750000000002,
+      "mms_end_s": 228.7575,
+      "mms_p": 0.287361,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 228.2175,
+          "normalized": "u",
+          "observation_method": "CTC",
+          "p": 0.00898,
+          "start": 228.19750000000002,
+          "text": "우"
+        },
+        {
+          "char_end": 5,
+          "char_start": 1,
+          "end": 228.6775,
+          "normalized": "yeon",
+          "observation_method": "CTC",
+          "p": 0.29798,
+          "start": 228.2975,
+          "text": "연"
+        },
+        {
+          "char_end": 6,
+          "char_start": 5,
+          "end": 228.7575,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.523268,
+          "start": 228.7375,
+          "text": "이"
+        }
+      ]
+    },
+    {
+      "global_word_index": 259,
+      "line": 66,
+      "source": "아니니까",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 228.8375,
+      "mms_end_s": 229.35750000000002,
+      "mms_p": 0.263131,
+      "mms_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 228.85750000000002,
+          "normalized": "a",
+          "observation_method": "CTC",
+          "p": 0.006931,
+          "start": 228.8375,
+          "text": "아"
+        },
+        {
+          "char_end": 3,
+          "char_start": 1,
+          "end": 229.0575,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.63806,
+          "start": 228.9575,
+          "text": "니"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 229.13750000000002,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.086084,
+          "start": 229.0575,
+          "text": "니"
+        },
+        {
+          "char_end": 8,
+          "char_start": 5,
+          "end": 229.35750000000002,
+          "normalized": "gga",
+          "observation_method": "CTC",
+          "p": 0.216611,
+          "start": 229.13750000000002,
+          "text": "까"
+        }
+      ]
+    },
+    {
+      "global_word_index": 260,
+      "line": 66,
+      "source": "DNA",
+      "phrase_status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "phrase_start_s": null,
+      "phrase_end_s": null,
+      "phrase_units": [],
+      "full_qwen_status": "UNKNOWN",
+      "full_qwen_start_s": null,
+      "full_qwen_end_s": null,
+      "mms_start_s": 229.41750000000002,
+      "mms_end_s": 229.57750000000001,
+      "mms_p": 0.053091,
+      "mms_units": []
+    }
+  ],
+  "disagreements": [
+    {
+      "word_index": 251,
+      "source": "La-la-la-la-la",
+      "start_delta_s": -0.3375000000000057,
+      "end_delta_s": 1.0425000000000182
+    },
+    {
+      "word_index": 252,
+      "source": "La-la-la-la-la",
+      "start_delta_s": 0.2224999999999966,
+      "end_delta_s": -0.6775000000000091
+    },
+    {
+      "word_index": 255,
+      "source": "DNA",
+      "start_delta_s": -2.257499999999993,
+      "end_delta_s": -1.397500000000008
+    },
+    {
+      "word_index": 256,
+      "source": "La-la-la-la-la",
+      "start_delta_s": -1.357500000000016,
+      "end_delta_s": -2.997499999999974
+    },
+    {
+      "word_index": 258,
+      "source": "우연이",
+      "start_delta_s": -0.7575000000000216,
+      "end_delta_s": -0.5174999999999841
+    }
+  ]
+}

@@ -1,0 +1,4244 @@
+{
+  "words": [
+    {
+      "word_index": 19,
+      "line": 5,
+      "column": 9,
+      "source": "우리",
+      "normalized": "uri",
+      "start": 43.9125,
+      "end": 44.112500000000004,
+      "p": 0.2722954625884692,
+      "chars": [
+        {
+          "char": "u",
+          "start": 43.9125,
+          "end": 43.932500000000005,
+          "p": 0.09243219345808029
+        },
+        {
+          "char": "r",
+          "start": 43.99250000000001,
+          "end": 44.0125,
+          "p": 0.23206761479377747
+        },
+        {
+          "char": "i",
+          "start": 44.0125,
+          "end": 44.112500000000004,
+          "p": 0.4923865795135498
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 19,
+          "line": 5,
+          "source_word": "우리",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "우",
+          "label": "u",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "우",
+          "normalized": "u",
+          "start": 43.9125,
+          "end": 43.932500000000005,
+          "p": 0.09243219345808029,
+          "char_start": 0,
+          "char_end": 1,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 19,
+          "line": 5,
+          "source_word": "우리",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "리",
+          "label": "ri",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "리",
+          "normalized": "ri",
+          "start": 43.99250000000001,
+          "end": 44.112500000000004,
+          "p": 0.36222709715366364,
+          "char_start": 1,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "u",
+          "normalized_start": 0,
+          "normalized_end": 1
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "ri",
+          "normalized_start": 1,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 19,
+      "stream": "background"
+    },
+    {
+      "word_index": 20,
+      "line": 5,
+      "column": 12,
+      "source": "만남은",
+      "normalized": "mannameun",
+      "start": 44.112500000000004,
+      "end": 44.932500000000005,
+      "p": 0.11764648898194234,
+      "chars": [
+        {
+          "char": "m",
+          "start": 44.112500000000004,
+          "end": 44.1325,
+          "p": 0.08053595572710037
+        },
+        {
+          "char": "a",
+          "start": 44.212500000000006,
+          "end": 44.2325,
+          "p": 0.21650151908397675
+        },
+        {
+          "char": "n",
+          "start": 44.31250000000001,
+          "end": 44.3325,
+          "p": 0.054177120327949524
+        },
+        {
+          "char": "n",
+          "start": 44.352500000000006,
+          "end": 44.3725,
+          "p": 0.076575867831707
+        },
+        {
+          "char": "a",
+          "start": 44.49250000000001,
+          "end": 44.5125,
+          "p": 0.22417977452278137
+        },
+        {
+          "char": "m",
+          "start": 44.852500000000006,
+          "end": 44.8725,
+          "p": 0.006214899010956287
+        },
+        {
+          "char": "e",
+          "start": 44.8725,
+          "end": 44.892500000000005,
+          "p": 0.172965869307518
+        },
+        {
+          "char": "u",
+          "start": 44.892500000000005,
+          "end": 44.9125,
+          "p": 0.21138834953308105
+        },
+        {
+          "char": "n",
+          "start": 44.9125,
+          "end": 44.932500000000005,
+          "p": 0.01627904549241066
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 20,
+          "line": 5,
+          "source_word": "만남은",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "만",
+          "label": "man",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "만",
+          "normalized": "man",
+          "start": 44.112500000000004,
+          "end": 44.3325,
+          "p": 0.11707153171300888,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 20,
+          "line": 5,
+          "source_word": "만남은",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "남",
+          "label": "na",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "남",
+          "normalized": "na",
+          "start": 44.352500000000006,
+          "end": 44.5125,
+          "p": 0.1503778211772442,
+          "char_start": 3,
+          "char_end": 5,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 20,
+          "line": 5,
+          "source_word": "만남은",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "은",
+          "label": "meun",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "은",
+          "normalized": "meun",
+          "start": 44.852500000000006,
+          "end": 44.932500000000005,
+          "p": 0.1017120408359915,
+          "char_start": 5,
+          "char_end": 9,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "man",
+          "normalized_start": 0,
+          "normalized_end": 3
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "na",
+          "normalized_start": 3,
+          "normalized_end": 5
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized": "meun",
+          "normalized_start": 5,
+          "normalized_end": 9
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 20,
+      "stream": "background"
+    },
+    {
+      "word_index": 23,
+      "line": 6,
+      "column": 9,
+      "source": "수학의",
+      "normalized": "suhagui",
+      "start": 44.932500000000005,
+      "end": 45.072500000000005,
+      "p": 0.07414818069498454,
+      "chars": [
+        {
+          "char": "s",
+          "start": 44.932500000000005,
+          "end": 44.9525,
+          "p": 0.0016875820001587272
+        },
+        {
+          "char": "u",
+          "start": 44.9525,
+          "end": 44.972500000000004,
+          "p": 0.14310482144355774
+        },
+        {
+          "char": "h",
+          "start": 44.972500000000004,
+          "end": 44.99250000000001,
+          "p": 0.008971339091658592
+        },
+        {
+          "char": "a",
+          "start": 44.99250000000001,
+          "end": 45.0125,
+          "p": 0.17504224181175232
+        },
+        {
+          "char": "g",
+          "start": 45.0125,
+          "end": 45.032500000000006,
+          "p": 0.0012750496389344335
+        },
+        {
+          "char": "u",
+          "start": 45.032500000000006,
+          "end": 45.0525,
+          "p": 0.09737233817577362
+        },
+        {
+          "char": "i",
+          "start": 45.0525,
+          "end": 45.072500000000005,
+          "p": 0.09158389270305634
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 23,
+          "line": 6,
+          "source_word": "수학의",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "수",
+          "label": "su",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "수",
+          "normalized": "su",
+          "start": 44.932500000000005,
+          "end": 44.972500000000004,
+          "p": 0.07239620172185823,
+          "char_start": 0,
+          "char_end": 2,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 23,
+          "line": 6,
+          "source_word": "수학의",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "학",
+          "label": "ha",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "학",
+          "normalized": "ha",
+          "start": 44.972500000000004,
+          "end": 45.0125,
+          "p": 0.09200679045170546,
+          "char_start": 2,
+          "char_end": 4,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 23,
+          "line": 6,
+          "source_word": "수학의",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "의",
+          "label": "gui",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "의",
+          "normalized": "gui",
+          "start": 45.0125,
+          "end": 45.072500000000005,
+          "p": 0.0634104268392548,
+          "char_start": 4,
+          "char_end": 7,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "su",
+          "normalized_start": 0,
+          "normalized_end": 2
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "ha",
+          "normalized_start": 2,
+          "normalized_end": 4
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized": "gui",
+          "normalized_start": 4,
+          "normalized_end": 7
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 23,
+      "stream": "background"
+    },
+    {
+      "word_index": 24,
+      "line": 6,
+      "column": 13,
+      "source": "공식",
+      "normalized": "gongsik",
+      "start": 45.9125,
+      "end": 46.572500000000005,
+      "p": 0.08294287812896073,
+      "chars": [
+        {
+          "char": "g",
+          "start": 45.9125,
+          "end": 45.932500000000005,
+          "p": 0.062185559421777725
+        },
+        {
+          "char": "o",
+          "start": 46.3325,
+          "end": 46.352500000000006,
+          "p": 0.10415943711996078
+        },
+        {
+          "char": "n",
+          "start": 46.392500000000005,
+          "end": 46.4125,
+          "p": 0.049397360533475876
+        },
+        {
+          "char": "g",
+          "start": 46.4125,
+          "end": 46.432500000000005,
+          "p": 0.003967999015003443
+        },
+        {
+          "char": "s",
+          "start": 46.432500000000005,
+          "end": 46.4525,
+          "p": 0.18612852692604065
+        },
+        {
+          "char": "i",
+          "start": 46.532500000000006,
+          "end": 46.5525,
+          "p": 0.1735077202320099
+        },
+        {
+          "char": "k",
+          "start": 46.5525,
+          "end": 46.572500000000005,
+          "p": 0.0012535436544567347
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 24,
+          "line": 6,
+          "source_word": "공식",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "공",
+          "label": "gong",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "공",
+          "normalized": "gong",
+          "start": 45.9125,
+          "end": 46.432500000000005,
+          "p": 0.05492758902255446,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 24,
+          "line": 6,
+          "source_word": "공식",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "식",
+          "label": "sik",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "식",
+          "normalized": "sik",
+          "start": 46.432500000000005,
+          "end": 46.572500000000005,
+          "p": 0.12029659693750243,
+          "char_start": 4,
+          "char_end": 7,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "gong",
+          "normalized_start": 0,
+          "normalized_end": 4
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "sik",
+          "normalized_start": 4,
+          "normalized_end": 7
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 24,
+      "stream": "background"
+    },
+    {
+      "word_index": 27,
+      "line": 7,
+      "column": 9,
+      "source": "율법",
+      "normalized": "yulbeop",
+      "start": 47.792500000000004,
+      "end": 49.4525,
+      "p": 0.0919404027517885,
+      "chars": [
+        {
+          "char": "y",
+          "start": 47.792500000000004,
+          "end": 47.81250000000001,
+          "p": 0.07336078584194183
+        },
+        {
+          "char": "u",
+          "start": 48.4125,
+          "end": 48.432500000000005,
+          "p": 0.1648993194103241
+        },
+        {
+          "char": "l",
+          "start": 48.472500000000004,
+          "end": 48.49250000000001,
+          "p": 0.0018836718518286943
+        },
+        {
+          "char": "b",
+          "start": 48.612500000000004,
+          "end": 48.63250000000001,
+          "p": 0.051621630787849426
+        },
+        {
+          "char": "e",
+          "start": 48.8725,
+          "end": 48.892500000000005,
+          "p": 0.12669920921325684
+        },
+        {
+          "char": "o",
+          "start": 49.4125,
+          "end": 49.432500000000005,
+          "p": 0.22353710234165192
+        },
+        {
+          "char": "p",
+          "start": 49.432500000000005,
+          "end": 49.4525,
+          "p": 0.0015810998156666756
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 27,
+          "line": 7,
+          "source_word": "율법",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "율",
+          "label": "yul",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "율",
+          "normalized": "yul",
+          "start": 47.792500000000004,
+          "end": 48.49250000000001,
+          "p": 0.08004792570136487,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 27,
+          "line": 7,
+          "source_word": "율법",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "법",
+          "label": "beop",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "법",
+          "normalized": "beop",
+          "start": 48.612500000000004,
+          "end": 49.4525,
+          "p": 0.10085976053960621,
+          "char_start": 3,
+          "char_end": 7,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "yul",
+          "normalized_start": 0,
+          "normalized_end": 3
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "beop",
+          "normalized_start": 3,
+          "normalized_end": 7
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 27,
+      "stream": "background"
+    },
+    {
+      "word_index": 30,
+      "line": 8,
+      "column": 9,
+      "source": "우주의",
+      "normalized": "ujuui",
+      "start": 49.472500000000004,
+      "end": 49.792500000000004,
+      "p": 0.10147761404514313,
+      "chars": [
+        {
+          "char": "u",
+          "start": 49.472500000000004,
+          "end": 49.49250000000001,
+          "p": 0.15329858660697937
+        },
+        {
+          "char": "j",
+          "start": 49.532500000000006,
+          "end": 49.5525,
+          "p": 0.09445488452911377
+        },
+        {
+          "char": "u",
+          "start": 49.63250000000001,
+          "end": 49.6525,
+          "p": 0.11268119513988495
+        },
+        {
+          "char": "u",
+          "start": 49.67250000000001,
+          "end": 49.6925,
+          "p": 0.08921533823013306
+        },
+        {
+          "char": "i",
+          "start": 49.7725,
+          "end": 49.792500000000004,
+          "p": 0.05773806571960449
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 30,
+          "line": 8,
+          "source_word": "우주의",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "우",
+          "label": "u",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "우",
+          "normalized": "u",
+          "start": 49.472500000000004,
+          "end": 49.49250000000001,
+          "p": 0.15329858660697937,
+          "char_start": 0,
+          "char_end": 1,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 30,
+          "line": 8,
+          "source_word": "우주의",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "주",
+          "label": "ju",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "주",
+          "normalized": "ju",
+          "start": 49.532500000000006,
+          "end": 49.6525,
+          "p": 0.10356803983449936,
+          "char_start": 1,
+          "char_end": 3,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 30,
+          "line": 8,
+          "source_word": "우주의",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "의",
+          "label": "ui",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "의",
+          "normalized": "ui",
+          "start": 49.67250000000001,
+          "end": 49.792500000000004,
+          "p": 0.07347670197486877,
+          "char_start": 3,
+          "char_end": 5,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "u",
+          "normalized_start": 0,
+          "normalized_end": 1
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "ju",
+          "normalized_start": 1,
+          "normalized_end": 3
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized": "ui",
+          "normalized_start": 3,
+          "normalized_end": 5
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 30,
+      "stream": "background"
+    },
+    {
+      "word_index": 31,
+      "line": 8,
+      "column": 13,
+      "source": "섭리",
+      "normalized": "seomni",
+      "start": 49.8725,
+      "end": 50.2725,
+      "p": 0.15812774561345577,
+      "chars": [
+        {
+          "char": "s",
+          "start": 49.8725,
+          "end": 49.892500000000005,
+          "p": 0.22144672274589539
+        },
+        {
+          "char": "e",
+          "start": 49.892500000000005,
+          "end": 49.9125,
+          "p": 0.15442462265491486
+        },
+        {
+          "char": "o",
+          "start": 50.032500000000006,
+          "end": 50.0525,
+          "p": 0.2580617070198059
+        },
+        {
+          "char": "m",
+          "start": 50.112500000000004,
+          "end": 50.13250000000001,
+          "p": 0.0706004723906517
+        },
+        {
+          "char": "n",
+          "start": 50.2325,
+          "end": 50.252500000000005,
+          "p": 0.017560791224241257
+        },
+        {
+          "char": "i",
+          "start": 50.252500000000005,
+          "end": 50.2725,
+          "p": 0.22667215764522552
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 31,
+          "line": 8,
+          "source_word": "섭리",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "섭",
+          "label": "seom",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "섭",
+          "normalized": "seom",
+          "start": 49.8725,
+          "end": 50.13250000000001,
+          "p": 0.17613338120281696,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 31,
+          "line": 8,
+          "source_word": "섭리",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "리",
+          "label": "ni",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "리",
+          "normalized": "ni",
+          "start": 50.2325,
+          "end": 50.2725,
+          "p": 0.12211647443473339,
+          "char_start": 4,
+          "char_end": 6,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "seom",
+          "normalized_start": 0,
+          "normalized_end": 4
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "ni",
+          "normalized_start": 4,
+          "normalized_end": 6
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 31,
+      "stream": "background"
+    },
+    {
+      "word_index": 36,
+      "line": 9,
+      "column": 16,
+      "source": "yuh",
+      "normalized": "yuh",
+      "start": 50.2725,
+      "end": 54.752500000000005,
+      "p": 0.04871072185536226,
+      "chars": [
+        {
+          "char": "y",
+          "start": 50.2725,
+          "end": 50.292500000000004,
+          "p": 0.014819879084825516
+        },
+        {
+          "char": "u",
+          "start": 52.31250000000001,
+          "end": 52.3325,
+          "p": 0.10467738658189774
+        },
+        {
+          "char": "h",
+          "start": 54.7325,
+          "end": 54.752500000000005,
+          "p": 0.026634899899363518
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 36,
+          "line": 9,
+          "source_word": "yuh",
+          "source_start": 0,
+          "source_end": 3,
+          "source_text": "yuh",
+          "label": "yuh",
+          "basis": "LATIN_SPELLING",
+          "text": "yuh",
+          "normalized": "yuh",
+          "start": 50.2725,
+          "end": 54.752500000000005,
+          "p": 0.04871072185536226,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 3,
+          "normalized": "yuh",
+          "normalized_start": 0,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 36,
+      "stream": "background"
+    },
+    {
+      "word_index": 41,
+      "line": 10,
+      "column": 13,
+      "source": "처",
+      "normalized": "cheo",
+      "start": 54.752500000000005,
+      "end": 57.932500000000005,
+      "p": 0.07584555633366108,
+      "chars": [
+        {
+          "char": "c",
+          "start": 54.752500000000005,
+          "end": 54.7725,
+          "p": 0.01466081291437149
+        },
+        {
+          "char": "h",
+          "start": 54.7725,
+          "end": 54.792500000000004,
+          "p": 0.07012591511011124
+        },
+        {
+          "char": "e",
+          "start": 57.8725,
+          "end": 57.892500000000005,
+          "p": 0.07486040145158768
+        },
+        {
+          "char": "o",
+          "start": 57.9125,
+          "end": 57.932500000000005,
+          "p": 0.1437350958585739
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 41,
+          "line": 10,
+          "source_word": "처",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "처",
+          "label": "cheo",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "처",
+          "normalized": "cheo",
+          "start": 54.752500000000005,
+          "end": 57.932500000000005,
+          "p": 0.07584555633366108,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "cheo",
+          "normalized_start": 0,
+          "normalized_end": 4
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 41,
+      "stream": "background"
+    },
+    {
+      "word_index": 72,
+      "line": 17,
+      "column": 18,
+      "source": "계속",
+      "normalized": "gyesok",
+      "start": 57.9525,
+      "end": 58.7325,
+      "p": 0.055679578334093094,
+      "chars": [
+        {
+          "char": "g",
+          "start": 57.9525,
+          "end": 57.972500000000004,
+          "p": 0.009383086115121841
+        },
+        {
+          "char": "y",
+          "start": 57.99250000000001,
+          "end": 58.0125,
+          "p": 0.0019193636253476143
+        },
+        {
+          "char": "e",
+          "start": 58.072500000000005,
+          "end": 58.0925,
+          "p": 0.10743671655654907
+        },
+        {
+          "char": "s",
+          "start": 58.2725,
+          "end": 58.292500000000004,
+          "p": 0.023989152163267136
+        },
+        {
+          "char": "o",
+          "start": 58.6525,
+          "end": 58.67250000000001,
+          "p": 0.18686054646968842
+        },
+        {
+          "char": "k",
+          "start": 58.712500000000006,
+          "end": 58.7325,
+          "p": 0.004488605074584484
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 72,
+          "line": 17,
+          "source_word": "계속",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "계",
+          "label": "gye",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "계",
+          "normalized": "gye",
+          "start": 57.9525,
+          "end": 58.0925,
+          "p": 0.039579722099006176,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 72,
+          "line": 17,
+          "source_word": "계속",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "속",
+          "label": "sok",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "속",
+          "normalized": "sok",
+          "start": 58.2725,
+          "end": 58.7325,
+          "p": 0.07177943456918001,
+          "char_start": 3,
+          "char_end": 6,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "gye",
+          "normalized_start": 0,
+          "normalized_end": 3
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "sok",
+          "normalized_start": 3,
+          "normalized_end": 6
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 72,
+      "stream": "background"
+    },
+    {
+      "word_index": 77,
+      "line": 18,
+      "column": 17,
+      "source": "계속",
+      "normalized": "gyesok",
+      "start": 58.932500000000005,
+      "end": 78.11250000000001,
+      "p": 0.08512779799639247,
+      "chars": [
+        {
+          "char": "g",
+          "start": 58.932500000000005,
+          "end": 58.9525,
+          "p": 0.015311989933252335
+        },
+        {
+          "char": "y",
+          "start": 59.972500000000004,
+          "end": 59.99250000000001,
+          "p": 0.03715980425477028
+        },
+        {
+          "char": "e",
+          "start": 60.81250000000001,
+          "end": 60.8325,
+          "p": 0.13742099702358246
+        },
+        {
+          "char": "s",
+          "start": 74.1725,
+          "end": 74.19250000000001,
+          "p": 0.015772076323628426
+        },
+        {
+          "char": "o",
+          "start": 77.2925,
+          "end": 77.3125,
+          "p": 0.3047695457935333
+        },
+        {
+          "char": "k",
+          "start": 78.0925,
+          "end": 78.11250000000001,
+          "p": 0.00033237464958801866
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 77,
+          "line": 18,
+          "source_word": "계속",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "계",
+          "label": "gye",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "계",
+          "normalized": "gye",
+          "start": 58.932500000000005,
+          "end": 60.8325,
+          "p": 0.06329759707053502,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 77,
+          "line": 18,
+          "source_word": "계속",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "속",
+          "label": "sok",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "속",
+          "normalized": "sok",
+          "start": 74.1725,
+          "end": 78.11250000000001,
+          "p": 0.10695799892224993,
+          "char_start": 3,
+          "char_end": 6,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "gye",
+          "normalized_start": 0,
+          "normalized_end": 3
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "sok",
+          "normalized_start": 3,
+          "normalized_end": 6
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 77,
+      "stream": "background"
+    },
+    {
+      "word_index": 78,
+      "line": 18,
+      "column": 21,
+      "source": "계속",
+      "normalized": "gyesok",
+      "start": 78.13250000000001,
+      "end": 80.05250000000001,
+      "p": 0.05576600675703958,
+      "chars": [
+        {
+          "char": "g",
+          "start": 78.13250000000001,
+          "end": 78.1525,
+          "p": 0.06462996453046799
+        },
+        {
+          "char": "y",
+          "start": 78.4925,
+          "end": 78.5125,
+          "p": 0.001574187888763845
+        },
+        {
+          "char": "e",
+          "start": 78.5125,
+          "end": 78.5325,
+          "p": 0.145555317401886
+        },
+        {
+          "char": "s",
+          "start": 79.6525,
+          "end": 79.6725,
+          "p": 0.08349933475255966
+        },
+        {
+          "char": "o",
+          "start": 79.9525,
+          "end": 79.97250000000001,
+          "p": 0.036462802439928055
+        },
+        {
+          "char": "k",
+          "start": 80.0325,
+          "end": 80.05250000000001,
+          "p": 0.0028744335286319256
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 78,
+          "line": 18,
+          "source_word": "계속",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "계",
+          "label": "gye",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "계",
+          "normalized": "gye",
+          "start": 78.13250000000001,
+          "end": 78.5325,
+          "p": 0.0705864899403726,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 78,
+          "line": 18,
+          "source_word": "계속",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "속",
+          "label": "sok",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "속",
+          "normalized": "sok",
+          "start": 79.6525,
+          "end": 80.05250000000001,
+          "p": 0.040945523573706545,
+          "char_start": 3,
+          "char_end": 6,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "gye",
+          "normalized_start": 0,
+          "normalized_end": 3
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "sok",
+          "normalized_start": 3,
+          "normalized_end": 6
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 78,
+      "stream": "background"
+    },
+    {
+      "word_index": 79,
+      "line": 18,
+      "column": 24,
+      "source": "ya",
+      "normalized": "ya",
+      "start": 80.05250000000001,
+      "end": 80.13250000000001,
+      "p": 0.008181674289517105,
+      "chars": [
+        {
+          "char": "y",
+          "start": 80.05250000000001,
+          "end": 80.0725,
+          "p": 0.0018741132225841284
+        },
+        {
+          "char": "a",
+          "start": 80.11250000000001,
+          "end": 80.13250000000001,
+          "p": 0.014489235356450081
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 79,
+          "line": 18,
+          "source_word": "ya",
+          "source_start": 0,
+          "source_end": 2,
+          "source_text": "ya",
+          "label": "ya",
+          "basis": "LATIN_SPELLING",
+          "text": "ya",
+          "normalized": "ya",
+          "start": 80.05250000000001,
+          "end": 80.13250000000001,
+          "p": 0.008181674289517105,
+          "char_start": 0,
+          "char_end": 2,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 2,
+          "normalized": "ya",
+          "normalized_start": 0,
+          "normalized_end": 2
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 79,
+      "stream": "background"
+    },
+    {
+      "word_index": 82,
+      "line": 19,
+      "column": 10,
+      "source": "우린",
+      "normalized": "urin",
+      "start": 81.5125,
+      "end": 81.7125,
+      "p": 0.15061591193079948,
+      "chars": [
+        {
+          "char": "u",
+          "start": 81.5125,
+          "end": 81.5325,
+          "p": 0.1566070020198822
+        },
+        {
+          "char": "r",
+          "start": 81.5725,
+          "end": 81.5925,
+          "p": 0.07315339893102646
+        },
+        {
+          "char": "i",
+          "start": 81.61250000000001,
+          "end": 81.63250000000001,
+          "p": 0.2949569523334503
+        },
+        {
+          "char": "n",
+          "start": 81.69250000000001,
+          "end": 81.7125,
+          "p": 0.07774629443883896
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 82,
+          "line": 19,
+          "source_word": "우린",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "우",
+          "label": "u",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "우",
+          "normalized": "u",
+          "start": 81.5125,
+          "end": 81.5325,
+          "p": 0.1566070020198822,
+          "char_start": 0,
+          "char_end": 1,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 82,
+          "line": 19,
+          "source_word": "우린",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "린",
+          "label": "rin",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "린",
+          "normalized": "rin",
+          "start": 81.5725,
+          "end": 81.7125,
+          "p": 0.14861888190110525,
+          "char_start": 1,
+          "char_end": 4,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "u",
+          "normalized_start": 0,
+          "normalized_end": 1
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "rin",
+          "normalized_start": 1,
+          "normalized_end": 4
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 82,
+      "stream": "background"
+    },
+    {
+      "word_index": 83,
+      "line": 19,
+      "column": 13,
+      "source": "전생에도",
+      "normalized": "jeonsaengedo",
+      "start": 81.7125,
+      "end": 83.4525,
+      "p": 0.05690983110495532,
+      "chars": [
+        {
+          "char": "j",
+          "start": 81.7125,
+          "end": 81.7325,
+          "p": 0.08189243078231812
+        },
+        {
+          "char": "e",
+          "start": 81.77250000000001,
+          "end": 81.7925,
+          "p": 0.040843237191438675
+        },
+        {
+          "char": "o",
+          "start": 82.69250000000001,
+          "end": 82.7125,
+          "p": 0.10489343851804733
+        },
+        {
+          "char": "n",
+          "start": 82.8925,
+          "end": 82.91250000000001,
+          "p": 0.002830148907378316
+        },
+        {
+          "char": "s",
+          "start": 82.91250000000001,
+          "end": 82.9325,
+          "p": 0.0037427523639053106
+        },
+        {
+          "char": "a",
+          "start": 83.3125,
+          "end": 83.33250000000001,
+          "p": 0.39113107323646545
+        },
+        {
+          "char": "e",
+          "start": 83.33250000000001,
+          "end": 83.3525,
+          "p": 0.012855544686317444
+        },
+        {
+          "char": "n",
+          "start": 83.3525,
+          "end": 83.3725,
+          "p": 0.006285049952566624
+        },
+        {
+          "char": "g",
+          "start": 83.3725,
+          "end": 83.3925,
+          "p": 0.0017525933217257261
+        },
+        {
+          "char": "e",
+          "start": 83.3925,
+          "end": 83.41250000000001,
+          "p": 0.010455451905727386
+        },
+        {
+          "char": "d",
+          "start": 83.41250000000001,
+          "end": 83.4325,
+          "p": 0.003306069876998663
+        },
+        {
+          "char": "o",
+          "start": 83.4325,
+          "end": 83.4525,
+          "p": 0.02293018251657486
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 83,
+          "line": 19,
+          "source_word": "전생에도",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "전",
+          "label": "jeon",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "전",
+          "normalized": "jeon",
+          "start": 81.7125,
+          "end": 82.91250000000001,
+          "p": 0.05761481384979561,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 83,
+          "line": 19,
+          "source_word": "전생에도",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "생",
+          "label": "saeng",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "생",
+          "normalized": "saeng",
+          "start": 82.91250000000001,
+          "end": 83.3925,
+          "p": 0.08315340271219611,
+          "char_start": 4,
+          "char_end": 9,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 83,
+          "line": 19,
+          "source_word": "전생에도",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "에",
+          "label": "e",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "에",
+          "normalized": "e",
+          "start": 83.3925,
+          "end": 83.41250000000001,
+          "p": 0.010455451905727386,
+          "char_start": 9,
+          "char_end": 10,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 83,
+          "line": 19,
+          "source_word": "전생에도",
+          "source_start": 3,
+          "source_end": 4,
+          "source_text": "도",
+          "label": "do",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "도",
+          "normalized": "do",
+          "start": 83.41250000000001,
+          "end": 83.4525,
+          "p": 0.013118126196786761,
+          "char_start": 10,
+          "char_end": 12,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "jeon",
+          "normalized_start": 0,
+          "normalized_end": 4
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "saeng",
+          "normalized_start": 4,
+          "normalized_end": 9
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized": "e",
+          "normalized_start": 9,
+          "normalized_end": 10
+        },
+        {
+          "source_start": 3,
+          "source_end": 4,
+          "normalized": "do",
+          "normalized_start": 10,
+          "normalized_end": 12
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 83,
+      "stream": "background"
+    },
+    {
+      "word_index": 87,
+      "line": 20,
+      "column": 12,
+      "source": "아마",
+      "normalized": "ama",
+      "start": 83.4525,
+      "end": 83.5125,
+      "p": 0.24889733145634332,
+      "chars": [
+        {
+          "char": "a",
+          "start": 83.4525,
+          "end": 83.47250000000001,
+          "p": 0.4095606505870819
+        },
+        {
+          "char": "m",
+          "start": 83.47250000000001,
+          "end": 83.4925,
+          "p": 0.06749900430440903
+        },
+        {
+          "char": "a",
+          "start": 83.4925,
+          "end": 83.5125,
+          "p": 0.26963233947753906
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 87,
+          "line": 20,
+          "source_word": "아마",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "아",
+          "label": "a",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "아",
+          "normalized": "a",
+          "start": 83.4525,
+          "end": 83.47250000000001,
+          "p": 0.4095606505870819,
+          "char_start": 0,
+          "char_end": 1,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 87,
+          "line": 20,
+          "source_word": "아마",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "마",
+          "label": "ma",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "마",
+          "normalized": "ma",
+          "start": 83.47250000000001,
+          "end": 83.5125,
+          "p": 0.16856567189097404,
+          "char_start": 1,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "a",
+          "normalized_start": 0,
+          "normalized_end": 1
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "ma",
+          "normalized_start": 1,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 87,
+      "stream": "background"
+    },
+    {
+      "word_index": 88,
+      "line": 20,
+      "column": 15,
+      "source": "다음",
+      "normalized": "daeum",
+      "start": 83.5125,
+      "end": 83.69250000000001,
+      "p": 0.07817866131663323,
+      "chars": [
+        {
+          "char": "d",
+          "start": 83.5125,
+          "end": 83.5325,
+          "p": 0.09199420362710953
+        },
+        {
+          "char": "a",
+          "start": 83.5325,
+          "end": 83.55250000000001,
+          "p": 0.12953826785087585
+        },
+        {
+          "char": "e",
+          "start": 83.55250000000001,
+          "end": 83.5725,
+          "p": 0.08556359261274338
+        },
+        {
+          "char": "u",
+          "start": 83.5925,
+          "end": 83.61250000000001,
+          "p": 0.01028234139084816
+        },
+        {
+          "char": "m",
+          "start": 83.6725,
+          "end": 83.69250000000001,
+          "p": 0.0735149011015892
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 88,
+          "line": 20,
+          "source_word": "다음",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "다",
+          "label": "da",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "다",
+          "normalized": "da",
+          "start": 83.5125,
+          "end": 83.55250000000001,
+          "p": 0.11076623573899269,
+          "char_start": 0,
+          "char_end": 2,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 88,
+          "line": 20,
+          "source_word": "다음",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "음",
+          "label": "eum",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "음",
+          "normalized": "eum",
+          "start": 83.55250000000001,
+          "end": 83.69250000000001,
+          "p": 0.05645361170172691,
+          "char_start": 2,
+          "char_end": 5,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "da",
+          "normalized_start": 0,
+          "normalized_end": 2
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "eum",
+          "normalized_start": 2,
+          "normalized_end": 5
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 88,
+      "stream": "background"
+    },
+    {
+      "word_index": 89,
+      "line": 20,
+      "column": 18,
+      "source": "생에도",
+      "normalized": "saengedo",
+      "start": 83.7525,
+      "end": 85.61250000000001,
+      "p": 0.18805896574849612,
+      "chars": [
+        {
+          "char": "s",
+          "start": 83.7525,
+          "end": 83.77250000000001,
+          "p": 0.12363994121551514
+        },
+        {
+          "char": "a",
+          "start": 84.6525,
+          "end": 84.6725,
+          "p": 0.06935080885887146
+        },
+        {
+          "char": "e",
+          "start": 85.19250000000001,
+          "end": 85.2525,
+          "p": 0.393963098526001
+        },
+        {
+          "char": "n",
+          "start": 85.3925,
+          "end": 85.47250000000001,
+          "p": 0.34222376346588135
+        },
+        {
+          "char": "g",
+          "start": 85.47250000000001,
+          "end": 85.4925,
+          "p": 0.20421770215034485
+        },
+        {
+          "char": "e",
+          "start": 85.5325,
+          "end": 85.55250000000001,
+          "p": 0.04702593758702278
+        },
+        {
+          "char": "d",
+          "start": 85.55250000000001,
+          "end": 85.5725,
+          "p": 8.739830809645355e-05
+        },
+        {
+          "char": "o",
+          "start": 85.5925,
+          "end": 85.61250000000001,
+          "p": 0.32396307587623596
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 89,
+          "line": 20,
+          "source_word": "생에도",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "생",
+          "label": "saeng",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "생",
+          "normalized": "saeng",
+          "start": 83.7525,
+          "end": 85.4925,
+          "p": 0.22667906284332276,
+          "char_start": 0,
+          "char_end": 5,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 89,
+          "line": 20,
+          "source_word": "생에도",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "에",
+          "label": "e",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "에",
+          "normalized": "e",
+          "start": 85.5325,
+          "end": 85.55250000000001,
+          "p": 0.04702593758702278,
+          "char_start": 5,
+          "char_end": 6,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 89,
+          "line": 20,
+          "source_word": "생에도",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "도",
+          "label": "do",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "도",
+          "normalized": "do",
+          "start": 85.55250000000001,
+          "end": 85.61250000000001,
+          "p": 0.1620252370921662,
+          "char_start": 6,
+          "char_end": 8,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "saeng",
+          "normalized_start": 0,
+          "normalized_end": 5
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "e",
+          "normalized_start": 5,
+          "normalized_end": 6
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized": "do",
+          "normalized_start": 6,
+          "normalized_end": 8
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 89,
+      "stream": "background"
+    },
+    {
+      "word_index": 92,
+      "line": 22,
+      "column": 2,
+      "source": "DNA",
+      "normalized": "dna",
+      "start": 88.1725,
+      "end": 95.27250000000001,
+      "p": 0.1129225028368334,
+      "chars": [
+        {
+          "char": "d",
+          "start": 88.1725,
+          "end": 88.19250000000001,
+          "p": 0.005235324148088694
+        },
+        {
+          "char": "n",
+          "start": 92.5125,
+          "end": 92.5325,
+          "p": 0.05579566955566406
+        },
+        {
+          "char": "a",
+          "start": 95.2525,
+          "end": 95.27250000000001,
+          "p": 0.27773651480674744
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 92,
+          "line": 22,
+          "source_word": "DNA",
+          "source_start": 0,
+          "source_end": 3,
+          "source_text": "DNA",
+          "label": "dna",
+          "basis": "LATIN_SPELLING",
+          "text": "DNA",
+          "normalized": "dna",
+          "start": 88.1725,
+          "end": 95.27250000000001,
+          "p": 0.1129225028368334,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 3,
+          "normalized": "dna",
+          "normalized_start": 0,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 92,
+      "stream": "background"
+    },
+    {
+      "word_index": 98,
+      "line": 24,
+      "column": 2,
+      "source": "DNA",
+      "normalized": "dna",
+      "start": 95.27250000000001,
+      "end": 95.3525,
+      "p": 0.08057087954754631,
+      "chars": [
+        {
+          "char": "d",
+          "start": 95.27250000000001,
+          "end": 95.2925,
+          "p": 0.0038543432019650936
+        },
+        {
+          "char": "n",
+          "start": 95.3125,
+          "end": 95.33250000000001,
+          "p": 0.008179262280464172
+        },
+        {
+          "char": "a",
+          "start": 95.33250000000001,
+          "end": 95.3525,
+          "p": 0.22967903316020966
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 98,
+          "line": 24,
+          "source_word": "DNA",
+          "source_start": 0,
+          "source_end": 3,
+          "source_text": "DNA",
+          "label": "dna",
+          "basis": "LATIN_SPELLING",
+          "text": "DNA",
+          "normalized": "dna",
+          "start": 95.27250000000001,
+          "end": 95.3525,
+          "p": 0.08057087954754631,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 3,
+          "normalized": "dna",
+          "normalized_start": 0,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 98,
+      "stream": "background"
+    },
+    {
+      "word_index": 108,
+      "line": 26,
+      "column": 23,
+      "source": "this",
+      "normalized": "this",
+      "start": 95.3725,
+      "end": 95.6725,
+      "p": 0.10847452189773321,
+      "chars": [
+        {
+          "char": "t",
+          "start": 95.3725,
+          "end": 95.3925,
+          "p": 0.06586255133152008
+        },
+        {
+          "char": "h",
+          "start": 95.4525,
+          "end": 95.47250000000001,
+          "p": 0.03759058937430382
+        },
+        {
+          "char": "i",
+          "start": 95.47250000000001,
+          "end": 95.4925,
+          "p": 0.19844871759414673
+        },
+        {
+          "char": "s",
+          "start": 95.6525,
+          "end": 95.6725,
+          "p": 0.13199622929096222
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 108,
+          "line": 26,
+          "source_word": "this",
+          "source_start": 0,
+          "source_end": 4,
+          "source_text": "this",
+          "label": "this",
+          "basis": "LATIN_SPELLING",
+          "text": "this",
+          "normalized": "this",
+          "start": 95.3725,
+          "end": 95.6725,
+          "p": 0.10847452189773321,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 4,
+          "normalized": "this",
+          "normalized_start": 0,
+          "normalized_end": 4
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 108,
+      "stream": "background"
+    },
+    {
+      "word_index": 109,
+      "line": 26,
+      "column": 28,
+      "source": "love",
+      "normalized": "love",
+      "start": 99.91250000000001,
+      "end": 106.7325,
+      "p": 0.11187118152156472,
+      "chars": [
+        {
+          "char": "l",
+          "start": 99.91250000000001,
+          "end": 99.9325,
+          "p": 0.0721307322382927
+        },
+        {
+          "char": "o",
+          "start": 106.63250000000001,
+          "end": 106.6525,
+          "p": 0.17560893297195435
+        },
+        {
+          "char": "v",
+          "start": 106.6525,
+          "end": 106.6725,
+          "p": 0.02166457660496235
+        },
+        {
+          "char": "e",
+          "start": 106.7125,
+          "end": 106.7325,
+          "p": 0.1780804842710495
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 109,
+          "line": 26,
+          "source_word": "love",
+          "source_start": 0,
+          "source_end": 4,
+          "source_text": "love",
+          "label": "love",
+          "basis": "LATIN_SPELLING",
+          "text": "love",
+          "normalized": "love",
+          "start": 99.91250000000001,
+          "end": 106.7325,
+          "p": 0.11187118152156472,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 4,
+          "normalized": "love",
+          "normalized_start": 0,
+          "normalized_end": 4
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 109,
+      "stream": "background"
+    },
+    {
+      "word_index": 115,
+      "line": 27,
+      "column": 25,
+      "source": "real",
+      "normalized": "real",
+      "start": 106.8125,
+      "end": 108.3525,
+      "p": 0.06907665985636413,
+      "chars": [
+        {
+          "char": "r",
+          "start": 106.8125,
+          "end": 106.83250000000001,
+          "p": 0.004458206705749035
+        },
+        {
+          "char": "e",
+          "start": 106.83250000000001,
+          "end": 106.8525,
+          "p": 0.1716068983078003
+        },
+        {
+          "char": "a",
+          "start": 106.91250000000001,
+          "end": 106.9325,
+          "p": 0.02536693960428238
+        },
+        {
+          "char": "l",
+          "start": 108.33250000000001,
+          "end": 108.3525,
+          "p": 0.07487459480762482
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 115,
+          "line": 27,
+          "source_word": "real",
+          "source_start": 0,
+          "source_end": 4,
+          "source_text": "real",
+          "label": "real",
+          "basis": "LATIN_SPELLING",
+          "text": "real",
+          "normalized": "real",
+          "start": 106.8125,
+          "end": 108.3525,
+          "p": 0.06907665985636413,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 4,
+          "normalized": "real",
+          "normalized_start": 0,
+          "normalized_end": 4
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 115,
+      "stream": "background"
+    },
+    {
+      "word_index": 116,
+      "line": 27,
+      "column": 30,
+      "source": "love",
+      "normalized": "love",
+      "start": 108.3725,
+      "end": 108.6725,
+      "p": 0.15149328112602234,
+      "chars": [
+        {
+          "char": "l",
+          "start": 108.3725,
+          "end": 108.3925,
+          "p": 0.07741939276456833
+        },
+        {
+          "char": "o",
+          "start": 108.4525,
+          "end": 108.47250000000001,
+          "p": 0.20694850385189056
+        },
+        {
+          "char": "v",
+          "start": 108.47250000000001,
+          "end": 108.4925,
+          "p": 0.057905010879039764
+        },
+        {
+          "char": "e",
+          "start": 108.6525,
+          "end": 108.6725,
+          "p": 0.2637002170085907
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 116,
+          "line": 27,
+          "source_word": "love",
+          "source_start": 0,
+          "source_end": 4,
+          "source_text": "love",
+          "label": "love",
+          "basis": "LATIN_SPELLING",
+          "text": "love",
+          "normalized": "love",
+          "start": 108.3725,
+          "end": 108.6725,
+          "p": 0.15149328112602234,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 4,
+          "normalized": "love",
+          "normalized_start": 0,
+          "normalized_end": 4
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 116,
+      "stream": "background"
+    },
+    {
+      "word_index": 127,
+      "line": 30,
+      "column": 10,
+      "source": "DNA",
+      "normalized": "dna",
+      "start": 108.6725,
+      "end": 108.91250000000001,
+      "p": 0.20203218267609677,
+      "chars": [
+        {
+          "char": "d",
+          "start": 108.6725,
+          "end": 108.69250000000001,
+          "p": 0.002145734615623951
+        },
+        {
+          "char": "n",
+          "start": 108.69250000000001,
+          "end": 108.7125,
+          "p": 0.181955024600029
+        },
+        {
+          "char": "a",
+          "start": 108.7125,
+          "end": 108.91250000000001,
+          "p": 0.42199578881263733
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 127,
+          "line": 30,
+          "source_word": "DNA",
+          "source_start": 0,
+          "source_end": 3,
+          "source_text": "DNA",
+          "label": "dna",
+          "basis": "LATIN_SPELLING",
+          "text": "DNA",
+          "normalized": "dna",
+          "start": 108.6725,
+          "end": 108.91250000000001,
+          "p": 0.20203218267609677,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 3,
+          "normalized": "dna",
+          "normalized_start": 0,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 127,
+      "stream": "background"
+    },
+    {
+      "word_index": 131,
+      "line": 30,
+      "column": 24,
+      "source": "하는데",
+      "normalized": "haneunde",
+      "start": 108.91250000000001,
+      "end": 116.25250000000001,
+      "p": 0.1564840185455978,
+      "chars": [
+        {
+          "char": "h",
+          "start": 108.91250000000001,
+          "end": 108.9325,
+          "p": 0.006407342851161957
+        },
+        {
+          "char": "a",
+          "start": 113.97250000000001,
+          "end": 114.2125,
+          "p": 0.5549573302268982
+        },
+        {
+          "char": "n",
+          "start": 114.2125,
+          "end": 114.2325,
+          "p": 0.049125105142593384
+        },
+        {
+          "char": "e",
+          "start": 114.2925,
+          "end": 114.3125,
+          "p": 0.3213891088962555
+        },
+        {
+          "char": "u",
+          "start": 115.05250000000001,
+          "end": 115.0725,
+          "p": 0.053462665528059006
+        },
+        {
+          "char": "n",
+          "start": 115.0925,
+          "end": 115.11250000000001,
+          "p": 0.050679296255111694
+        },
+        {
+          "char": "d",
+          "start": 115.1725,
+          "end": 115.19250000000001,
+          "p": 0.0493398979306221
+        },
+        {
+          "char": "e",
+          "start": 116.2325,
+          "end": 116.25250000000001,
+          "p": 0.1665114015340805
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 131,
+          "line": 30,
+          "source_word": "하는데",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "하",
+          "label": "ha",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "하",
+          "normalized": "ha",
+          "start": 108.91250000000001,
+          "end": 114.2125,
+          "p": 0.2806823365390301,
+          "char_start": 0,
+          "char_end": 2,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 131,
+          "line": 30,
+          "source_word": "하는데",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "는",
+          "label": "neun",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "는",
+          "normalized": "neun",
+          "start": 114.2125,
+          "end": 115.11250000000001,
+          "p": 0.1186640439555049,
+          "char_start": 2,
+          "char_end": 6,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 131,
+          "line": 30,
+          "source_word": "하는데",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "데",
+          "label": "de",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "데",
+          "normalized": "de",
+          "start": 115.1725,
+          "end": 116.25250000000001,
+          "p": 0.1079256497323513,
+          "char_start": 6,
+          "char_end": 8,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "ha",
+          "normalized_start": 0,
+          "normalized_end": 2
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "neun",
+          "normalized_start": 2,
+          "normalized_end": 6
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized": "de",
+          "normalized_start": 6,
+          "normalized_end": 8
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 131,
+      "stream": "background"
+    },
+    {
+      "word_index": 137,
+      "line": 31,
+      "column": 20,
+      "source": "love",
+      "normalized": "love",
+      "start": 116.25250000000001,
+      "end": 116.3725,
+      "p": 0.10947019825107418,
+      "chars": [
+        {
+          "char": "l",
+          "start": 116.25250000000001,
+          "end": 116.27250000000001,
+          "p": 0.0036763146053999662
+        },
+        {
+          "char": "o",
+          "start": 116.2925,
+          "end": 116.3125,
+          "p": 0.07470640540122986
+        },
+        {
+          "char": "v",
+          "start": 116.3125,
+          "end": 116.33250000000001,
+          "p": 0.0009968472877517343
+        },
+        {
+          "char": "e",
+          "start": 116.33250000000001,
+          "end": 116.3725,
+          "p": 0.35850122570991516
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 137,
+          "line": 31,
+          "source_word": "love",
+          "source_start": 0,
+          "source_end": 4,
+          "source_text": "love",
+          "label": "love",
+          "basis": "LATIN_SPELLING",
+          "text": "love",
+          "normalized": "love",
+          "start": 116.25250000000001,
+          "end": 116.3725,
+          "p": 0.10947019825107418,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 4,
+          "normalized": "love",
+          "normalized_start": 0,
+          "normalized_end": 4
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 137,
+      "stream": "background"
+    },
+    {
+      "word_index": 138,
+      "line": 31,
+      "column": 25,
+      "source": "us",
+      "normalized": "us",
+      "start": 116.3725,
+      "end": 116.41250000000001,
+      "p": 0.025220468931365758,
+      "chars": [
+        {
+          "char": "u",
+          "start": 116.3725,
+          "end": 116.3925,
+          "p": 0.04863624647259712
+        },
+        {
+          "char": "s",
+          "start": 116.3925,
+          "end": 116.41250000000001,
+          "p": 0.0018046913901343942
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 138,
+          "line": 31,
+          "source_word": "us",
+          "source_start": 0,
+          "source_end": 2,
+          "source_text": "us",
+          "label": "us",
+          "basis": "LATIN_SPELLING",
+          "text": "us",
+          "normalized": "us",
+          "start": 116.3725,
+          "end": 116.41250000000001,
+          "p": 0.025220468931365758,
+          "char_start": 0,
+          "char_end": 2,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 2,
+          "normalized": "us",
+          "normalized_start": 0,
+          "normalized_end": 2
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 138,
+      "stream": "background"
+    },
+    {
+      "word_index": 142,
+      "line": 32,
+      "column": 19,
+      "source": "lovers",
+      "normalized": "lovers",
+      "start": 116.41250000000001,
+      "end": 121.69250000000001,
+      "p": 0.14527636098985872,
+      "chars": [
+        {
+          "char": "l",
+          "start": 116.41250000000001,
+          "end": 116.4325,
+          "p": 0.002904279623180628
+        },
+        {
+          "char": "o",
+          "start": 116.4325,
+          "end": 116.4525,
+          "p": 0.19765041768550873
+        },
+        {
+          "char": "v",
+          "start": 117.6525,
+          "end": 117.6725,
+          "p": 0.005146397743374109
+        },
+        {
+          "char": "e",
+          "start": 120.0925,
+          "end": 120.11250000000001,
+          "p": 0.4932194948196411
+        },
+        {
+          "char": "r",
+          "start": 120.47250000000001,
+          "end": 120.4925,
+          "p": 0.08561962842941284
+        },
+        {
+          "char": "s",
+          "start": 121.6725,
+          "end": 121.69250000000001,
+          "p": 0.08711794763803482
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 142,
+          "line": 32,
+          "source_word": "lovers",
+          "source_start": 0,
+          "source_end": 6,
+          "source_text": "lovers",
+          "label": "lovers",
+          "basis": "LATIN_SPELLING",
+          "text": "lovers",
+          "normalized": "lovers",
+          "start": 116.41250000000001,
+          "end": 121.69250000000001,
+          "p": 0.14527636098985872,
+          "char_start": 0,
+          "char_end": 6,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 6,
+          "normalized": "lovers",
+          "normalized_start": 0,
+          "normalized_end": 6
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 142,
+      "stream": "background"
+    },
+    {
+      "word_index": 162,
+      "line": 35,
+      "column": 25,
+      "source": "Oh",
+      "normalized": "oh",
+      "start": 123.3525,
+      "end": 123.5125,
+      "p": 0.08123607560992241,
+      "chars": [
+        {
+          "char": "o",
+          "start": 123.3525,
+          "end": 123.3725,
+          "p": 0.06774844974279404
+        },
+        {
+          "char": "h",
+          "start": 123.4925,
+          "end": 123.5125,
+          "p": 0.09472370147705078
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 162,
+          "line": 35,
+          "source_word": "Oh",
+          "source_start": 0,
+          "source_end": 2,
+          "source_text": "Oh",
+          "label": "oh",
+          "basis": "LATIN_SPELLING",
+          "text": "Oh",
+          "normalized": "oh",
+          "start": 123.3525,
+          "end": 123.5125,
+          "p": 0.08123607560992241,
+          "char_start": 0,
+          "char_end": 2,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 2,
+          "normalized": "oh",
+          "normalized_start": 0,
+          "normalized_end": 2
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 162,
+      "stream": "background"
+    },
+    {
+      "word_index": 163,
+      "line": 35,
+      "column": 29,
+      "source": "yeah",
+      "normalized": "yeah",
+      "start": 123.5125,
+      "end": 123.5925,
+      "p": 0.08356850693235174,
+      "chars": [
+        {
+          "char": "y",
+          "start": 123.5125,
+          "end": 123.5325,
+          "p": 0.002814885461702943
+        },
+        {
+          "char": "e",
+          "start": 123.5325,
+          "end": 123.55250000000001,
+          "p": 0.17492495477199554
+        },
+        {
+          "char": "a",
+          "start": 123.55250000000001,
+          "end": 123.5725,
+          "p": 0.14416280388832092
+        },
+        {
+          "char": "h",
+          "start": 123.5725,
+          "end": 123.5925,
+          "p": 0.012371383607387543
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 163,
+          "line": 35,
+          "source_word": "yeah",
+          "source_start": 0,
+          "source_end": 4,
+          "source_text": "yeah",
+          "label": "yeah",
+          "basis": "LATIN_SPELLING",
+          "text": "yeah",
+          "normalized": "yeah",
+          "start": 123.5125,
+          "end": 123.5925,
+          "p": 0.08356850693235174,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 4,
+          "normalized": "yeah",
+          "normalized_start": 0,
+          "normalized_end": 4
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 163,
+      "stream": "background"
+    },
+    {
+      "word_index": 190,
+      "line": 41,
+      "column": 18,
+      "source": "계속",
+      "normalized": "gyesok",
+      "start": 123.7325,
+      "end": 126.9525,
+      "p": 0.05597025676009556,
+      "chars": [
+        {
+          "char": "g",
+          "start": 123.7325,
+          "end": 123.75250000000001,
+          "p": 0.1165553480386734
+        },
+        {
+          "char": "y",
+          "start": 124.3125,
+          "end": 124.33250000000001,
+          "p": 0.004221088252961636
+        },
+        {
+          "char": "e",
+          "start": 124.4325,
+          "end": 124.4525,
+          "p": 0.0573480948805809
+        },
+        {
+          "char": "s",
+          "start": 125.11250000000001,
+          "end": 125.13250000000001,
+          "p": 0.021839600056409836
+        },
+        {
+          "char": "o",
+          "start": 126.8725,
+          "end": 126.89250000000001,
+          "p": 0.13194423913955688
+        },
+        {
+          "char": "k",
+          "start": 126.9325,
+          "end": 126.9525,
+          "p": 0.00391317019239068
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 190,
+          "line": 41,
+          "source_word": "계속",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "계",
+          "label": "gye",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "계",
+          "normalized": "gye",
+          "start": 123.7325,
+          "end": 124.4525,
+          "p": 0.05937484372407198,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 190,
+          "line": 41,
+          "source_word": "계속",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "속",
+          "label": "sok",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "속",
+          "normalized": "sok",
+          "start": 125.11250000000001,
+          "end": 126.9525,
+          "p": 0.05256566979611913,
+          "char_start": 3,
+          "char_end": 6,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "gye",
+          "normalized_start": 0,
+          "normalized_end": 3
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "sok",
+          "normalized_start": 3,
+          "normalized_end": 6
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 190,
+      "stream": "background"
+    },
+    {
+      "word_index": 195,
+      "line": 42,
+      "column": 17,
+      "source": "계속",
+      "normalized": "gyesok",
+      "start": 127.39250000000001,
+      "end": 133.27249999999998,
+      "p": 0.07976082999569674,
+      "chars": [
+        {
+          "char": "g",
+          "start": 127.39250000000001,
+          "end": 127.41250000000001,
+          "p": 0.0756920874118805
+        },
+        {
+          "char": "y",
+          "start": 129.61249999999998,
+          "end": 129.6325,
+          "p": 0.0063890437595546246
+        },
+        {
+          "char": "e",
+          "start": 131.2325,
+          "end": 131.2525,
+          "p": 0.18375007808208466
+        },
+        {
+          "char": "s",
+          "start": 131.33249999999998,
+          "end": 131.3525,
+          "p": 0.03063780441880226
+        },
+        {
+          "char": "o",
+          "start": 131.4125,
+          "end": 131.4325,
+          "p": 0.16664820909500122
+        },
+        {
+          "char": "k",
+          "start": 133.2525,
+          "end": 133.27249999999998,
+          "p": 0.015447757206857204
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 195,
+          "line": 42,
+          "source_word": "계속",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "계",
+          "label": "gye",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "계",
+          "normalized": "gye",
+          "start": 127.39250000000001,
+          "end": 131.2525,
+          "p": 0.08861040308450659,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 195,
+          "line": 42,
+          "source_word": "계속",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "속",
+          "label": "sok",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "속",
+          "normalized": "sok",
+          "start": 131.33249999999998,
+          "end": 133.27249999999998,
+          "p": 0.07091125690688689,
+          "char_start": 3,
+          "char_end": 6,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "gye",
+          "normalized_start": 0,
+          "normalized_end": 3
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "sok",
+          "normalized_start": 3,
+          "normalized_end": 6
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 195,
+      "stream": "background"
+    },
+    {
+      "word_index": 196,
+      "line": 42,
+      "column": 21,
+      "source": "계속",
+      "normalized": "gyesok",
+      "start": 134.5925,
+      "end": 155.6925,
+      "p": 0.11009573051705956,
+      "chars": [
+        {
+          "char": "g",
+          "start": 134.5925,
+          "end": 134.61249999999998,
+          "p": 0.022831829264760017
+        },
+        {
+          "char": "y",
+          "start": 135.5925,
+          "end": 135.61249999999998,
+          "p": 0.12361173331737518
+        },
+        {
+          "char": "e",
+          "start": 136.4525,
+          "end": 136.4725,
+          "p": 0.10149558633565903
+        },
+        {
+          "char": "s",
+          "start": 149.83249999999998,
+          "end": 149.8525,
+          "p": 0.02632182091474533
+        },
+        {
+          "char": "o",
+          "start": 152.99249999999998,
+          "end": 153.0125,
+          "p": 0.3734874427318573
+        },
+        {
+          "char": "k",
+          "start": 155.67249999999999,
+          "end": 155.6925,
+          "p": 0.01282597053796053
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 196,
+          "line": 42,
+          "source_word": "계속",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "계",
+          "label": "gye",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "계",
+          "normalized": "gye",
+          "start": 134.5925,
+          "end": 136.4725,
+          "p": 0.08264638297259808,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 196,
+          "line": 42,
+          "source_word": "계속",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "속",
+          "label": "sok",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "속",
+          "normalized": "sok",
+          "start": 149.83249999999998,
+          "end": 155.6925,
+          "p": 0.13754507806152105,
+          "char_start": 3,
+          "char_end": 6,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "gye",
+          "normalized_start": 0,
+          "normalized_end": 3
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "sok",
+          "normalized_start": 3,
+          "normalized_end": 6
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 196,
+      "stream": "background"
+    },
+    {
+      "word_index": 197,
+      "line": 42,
+      "column": 24,
+      "source": "ya",
+      "normalized": "ya",
+      "start": 155.77249999999998,
+      "end": 156.2925,
+      "p": 0.016858149552717805,
+      "chars": [
+        {
+          "char": "y",
+          "start": 155.77249999999998,
+          "end": 155.7925,
+          "p": 0.006241452414542437
+        },
+        {
+          "char": "a",
+          "start": 156.27249999999998,
+          "end": 156.2925,
+          "p": 0.027474846690893173
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 197,
+          "line": 42,
+          "source_word": "ya",
+          "source_start": 0,
+          "source_end": 2,
+          "source_text": "ya",
+          "label": "ya",
+          "basis": "LATIN_SPELLING",
+          "text": "ya",
+          "normalized": "ya",
+          "start": 155.77249999999998,
+          "end": 156.2925,
+          "p": 0.016858149552717805,
+          "char_start": 0,
+          "char_end": 2,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 2,
+          "normalized": "ya",
+          "normalized_start": 0,
+          "normalized_end": 2
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 197,
+      "stream": "background"
+    },
+    {
+      "word_index": 200,
+      "line": 43,
+      "column": 10,
+      "source": "우린",
+      "normalized": "urin",
+      "start": 157.1925,
+      "end": 157.33249999999998,
+      "p": 0.1789988582022488,
+      "chars": [
+        {
+          "char": "u",
+          "start": 157.1925,
+          "end": 157.2125,
+          "p": 0.23635564744472504
+        },
+        {
+          "char": "r",
+          "start": 157.27249999999998,
+          "end": 157.2925,
+          "p": 0.08093477040529251
+        },
+        {
+          "char": "i",
+          "start": 157.2925,
+          "end": 157.3125,
+          "p": 0.37884408235549927
+        },
+        {
+          "char": "n",
+          "start": 157.3125,
+          "end": 157.33249999999998,
+          "p": 0.01986093260347843
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 200,
+          "line": 43,
+          "source_word": "우린",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "우",
+          "label": "u",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "우",
+          "normalized": "u",
+          "start": 157.1925,
+          "end": 157.2125,
+          "p": 0.23635564744472504,
+          "char_start": 0,
+          "char_end": 1,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 200,
+          "line": 43,
+          "source_word": "우린",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "린",
+          "label": "rin",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "린",
+          "normalized": "rin",
+          "start": 157.27249999999998,
+          "end": 157.33249999999998,
+          "p": 0.15987992845475674,
+          "char_start": 1,
+          "char_end": 4,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "u",
+          "normalized_start": 0,
+          "normalized_end": 1
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "rin",
+          "normalized_start": 1,
+          "normalized_end": 4
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 200,
+      "stream": "background"
+    },
+    {
+      "word_index": 201,
+      "line": 43,
+      "column": 13,
+      "source": "전생에도",
+      "normalized": "jeonsaengedo",
+      "start": 157.4125,
+      "end": 158.4525,
+      "p": 0.07234986211794119,
+      "chars": [
+        {
+          "char": "j",
+          "start": 157.4125,
+          "end": 157.4325,
+          "p": 0.0647149607539177
+        },
+        {
+          "char": "e",
+          "start": 158.2325,
+          "end": 158.2525,
+          "p": 0.07286243140697479
+        },
+        {
+          "char": "o",
+          "start": 158.2525,
+          "end": 158.27249999999998,
+          "p": 0.2042689472436905
+        },
+        {
+          "char": "n",
+          "start": 158.27249999999998,
+          "end": 158.2925,
+          "p": 0.007654830347746611
+        },
+        {
+          "char": "s",
+          "start": 158.2925,
+          "end": 158.3125,
+          "p": 0.0067455885000526905
+        },
+        {
+          "char": "a",
+          "start": 158.3125,
+          "end": 158.33249999999998,
+          "p": 0.0727836936712265
+        },
+        {
+          "char": "e",
+          "start": 158.33249999999998,
+          "end": 158.3525,
+          "p": 0.15891827642917633
+        },
+        {
+          "char": "n",
+          "start": 158.3525,
+          "end": 158.3725,
+          "p": 0.01070717815309763
+        },
+        {
+          "char": "g",
+          "start": 158.3725,
+          "end": 158.39249999999998,
+          "p": 0.004376419819891453
+        },
+        {
+          "char": "e",
+          "start": 158.39249999999998,
+          "end": 158.4125,
+          "p": 0.18174800276756287
+        },
+        {
+          "char": "d",
+          "start": 158.4125,
+          "end": 158.4325,
+          "p": 0.00552698690444231
+        },
+        {
+          "char": "o",
+          "start": 158.4325,
+          "end": 158.4525,
+          "p": 0.0778910294175148
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 201,
+          "line": 43,
+          "source_word": "전생에도",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "전",
+          "label": "jeon",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "전",
+          "normalized": "jeon",
+          "start": 157.4125,
+          "end": 158.2925,
+          "p": 0.0873752924380824,
+          "char_start": 0,
+          "char_end": 4,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 201,
+          "line": 43,
+          "source_word": "전생에도",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "생",
+          "label": "saeng",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "생",
+          "normalized": "saeng",
+          "start": 158.2925,
+          "end": 158.39249999999998,
+          "p": 0.05070623131468892,
+          "char_start": 4,
+          "char_end": 9,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 201,
+          "line": 43,
+          "source_word": "전생에도",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "에",
+          "label": "e",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "에",
+          "normalized": "e",
+          "start": 158.39249999999998,
+          "end": 158.4125,
+          "p": 0.18174800276756287,
+          "char_start": 9,
+          "char_end": 10,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 201,
+          "line": 43,
+          "source_word": "전생에도",
+          "source_start": 3,
+          "source_end": 4,
+          "source_text": "도",
+          "label": "do",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "도",
+          "normalized": "do",
+          "start": 158.4125,
+          "end": 158.4525,
+          "p": 0.041709008160978556,
+          "char_start": 10,
+          "char_end": 12,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "jeon",
+          "normalized_start": 0,
+          "normalized_end": 4
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "saeng",
+          "normalized_start": 4,
+          "normalized_end": 9
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized": "e",
+          "normalized_start": 9,
+          "normalized_end": 10
+        },
+        {
+          "source_start": 3,
+          "source_end": 4,
+          "normalized": "do",
+          "normalized_start": 10,
+          "normalized_end": 12
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 201,
+      "stream": "background"
+    },
+    {
+      "word_index": 205,
+      "line": 44,
+      "column": 12,
+      "source": "아마",
+      "normalized": "ama",
+      "start": 159.0125,
+      "end": 159.2325,
+      "p": 0.3531106909116109,
+      "chars": [
+        {
+          "char": "a",
+          "start": 159.0125,
+          "end": 159.11249999999998,
+          "p": 0.5057936906814575
+        },
+        {
+          "char": "m",
+          "start": 159.11249999999998,
+          "end": 159.1325,
+          "p": 0.10375234484672546
+        },
+        {
+          "char": "a",
+          "start": 159.1325,
+          "end": 159.2325,
+          "p": 0.4497860372066498
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 205,
+          "line": 44,
+          "source_word": "아마",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "아",
+          "label": "a",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "아",
+          "normalized": "a",
+          "start": 159.0125,
+          "end": 159.11249999999998,
+          "p": 0.5057936906814575,
+          "char_start": 0,
+          "char_end": 1,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 205,
+          "line": 44,
+          "source_word": "아마",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "마",
+          "label": "ma",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "마",
+          "normalized": "ma",
+          "start": 159.11249999999998,
+          "end": 159.2325,
+          "p": 0.2767691910266876,
+          "char_start": 1,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "a",
+          "normalized_start": 0,
+          "normalized_end": 1
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "ma",
+          "normalized_start": 1,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 205,
+      "stream": "background"
+    },
+    {
+      "word_index": 206,
+      "line": 44,
+      "column": 15,
+      "source": "다음",
+      "normalized": "daeum",
+      "start": 159.2325,
+      "end": 159.39249999999998,
+      "p": 0.11269535832107067,
+      "chars": [
+        {
+          "char": "d",
+          "start": 159.2325,
+          "end": 159.2525,
+          "p": 0.11520331352949142
+        },
+        {
+          "char": "a",
+          "start": 159.2525,
+          "end": 159.27249999999998,
+          "p": 0.3054165840148926
+        },
+        {
+          "char": "e",
+          "start": 159.27249999999998,
+          "end": 159.2925,
+          "p": 0.051530081778764725
+        },
+        {
+          "char": "u",
+          "start": 159.2925,
+          "end": 159.3125,
+          "p": 0.010740498080849648
+        },
+        {
+          "char": "m",
+          "start": 159.3725,
+          "end": 159.39249999999998,
+          "p": 0.08058631420135498
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 206,
+          "line": 44,
+          "source_word": "다음",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "다",
+          "label": "da",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "다",
+          "normalized": "da",
+          "start": 159.2325,
+          "end": 159.27249999999998,
+          "p": 0.210309948772192,
+          "char_start": 0,
+          "char_end": 2,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 206,
+          "line": 44,
+          "source_word": "다음",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "음",
+          "label": "eum",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "음",
+          "normalized": "eum",
+          "start": 159.27249999999998,
+          "end": 159.39249999999998,
+          "p": 0.047618964686989784,
+          "char_start": 2,
+          "char_end": 5,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "da",
+          "normalized_start": 0,
+          "normalized_end": 2
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "eum",
+          "normalized_start": 2,
+          "normalized_end": 5
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 206,
+      "stream": "background"
+    },
+    {
+      "word_index": 207,
+      "line": 44,
+      "column": 18,
+      "source": "생에도",
+      "normalized": "saengedo",
+      "start": 159.4525,
+      "end": 168.89249999999998,
+      "p": 0.20015208655968308,
+      "chars": [
+        {
+          "char": "s",
+          "start": 159.4525,
+          "end": 159.4725,
+          "p": 0.20754601061344147
+        },
+        {
+          "char": "a",
+          "start": 160.8725,
+          "end": 161.0925,
+          "p": 0.5158633589744568
+        },
+        {
+          "char": "e",
+          "start": 161.0925,
+          "end": 161.11249999999998,
+          "p": 0.011286171153187752
+        },
+        {
+          "char": "n",
+          "start": 161.11249999999998,
+          "end": 161.1925,
+          "p": 0.4029666781425476
+        },
+        {
+          "char": "g",
+          "start": 161.1925,
+          "end": 161.27249999999998,
+          "p": 0.3131183981895447
+        },
+        {
+          "char": "e",
+          "start": 161.27249999999998,
+          "end": 161.2925,
+          "p": 0.019158460199832916
+        },
+        {
+          "char": "d",
+          "start": 167.8125,
+          "end": 167.83249999999998,
+          "p": 0.01512950100004673
+        },
+        {
+          "char": "o",
+          "start": 168.8725,
+          "end": 168.89249999999998,
+          "p": 0.11614811420440674
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 207,
+          "line": 44,
+          "source_word": "생에도",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "생",
+          "label": "saeng",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "생",
+          "normalized": "saeng",
+          "start": 159.4525,
+          "end": 161.27249999999998,
+          "p": 0.29015612341463565,
+          "char_start": 0,
+          "char_end": 5,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 207,
+          "line": 44,
+          "source_word": "생에도",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "에",
+          "label": "e",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "에",
+          "normalized": "e",
+          "start": 161.27249999999998,
+          "end": 161.2925,
+          "p": 0.019158460199832916,
+          "char_start": 5,
+          "char_end": 6,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 207,
+          "line": 44,
+          "source_word": "생에도",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "도",
+          "label": "do",
+          "basis": "ECHORA_KOREAN_V1_PHONOLOGICAL_LABEL",
+          "text": "도",
+          "normalized": "do",
+          "start": 167.8125,
+          "end": 168.89249999999998,
+          "p": 0.06563880760222673,
+          "char_start": 6,
+          "char_end": 8,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 1,
+          "normalized": "saeng",
+          "normalized_start": 0,
+          "normalized_end": 5
+        },
+        {
+          "source_start": 1,
+          "source_end": 2,
+          "normalized": "e",
+          "normalized_start": 5,
+          "normalized_end": 6
+        },
+        {
+          "source_start": 2,
+          "source_end": 3,
+          "normalized": "do",
+          "normalized_start": 6,
+          "normalized_end": 8
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 207,
+      "stream": "background"
+    },
+    {
+      "word_index": 210,
+      "line": 46,
+      "column": 2,
+      "source": "DNA",
+      "normalized": "dna",
+      "start": 204.7125,
+      "end": 208.5725,
+      "p": 0.23680875450372696,
+      "chars": [
+        {
+          "char": "d",
+          "start": 204.7125,
+          "end": 204.7325,
+          "p": 0.05067618936300278
+        },
+        {
+          "char": "n",
+          "start": 204.8525,
+          "end": 204.8725,
+          "p": 0.19703370332717896
+        },
+        {
+          "char": "a",
+          "start": 208.4325,
+          "end": 208.5725,
+          "p": 0.46271637082099915
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 210,
+          "line": 46,
+          "source_word": "DNA",
+          "source_start": 0,
+          "source_end": 3,
+          "source_text": "DNA",
+          "label": "dna",
+          "basis": "LATIN_SPELLING",
+          "text": "DNA",
+          "normalized": "dna",
+          "start": 204.7125,
+          "end": 208.5725,
+          "p": 0.23680875450372696,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 3,
+          "normalized": "dna",
+          "normalized_start": 0,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 210,
+      "stream": "background"
+    },
+    {
+      "word_index": 216,
+      "line": 48,
+      "column": 2,
+      "source": "DNA",
+      "normalized": "dna",
+      "start": 208.89249999999998,
+      "end": 219.9525,
+      "p": 0.16907579203446707,
+      "chars": [
+        {
+          "char": "d",
+          "start": 208.89249999999998,
+          "end": 208.9125,
+          "p": 0.1589420586824417
+        },
+        {
+          "char": "n",
+          "start": 210.9125,
+          "end": 210.9325,
+          "p": 0.12878409028053284
+        },
+        {
+          "char": "a",
+          "start": 219.9325,
+          "end": 219.9525,
+          "p": 0.21950122714042664
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 216,
+          "line": 48,
+          "source_word": "DNA",
+          "source_start": 0,
+          "source_end": 3,
+          "source_text": "DNA",
+          "label": "dna",
+          "basis": "LATIN_SPELLING",
+          "text": "DNA",
+          "normalized": "dna",
+          "start": 208.89249999999998,
+          "end": 219.9525,
+          "p": 0.16907579203446707,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 3,
+          "normalized": "dna",
+          "normalized_start": 0,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 216,
+      "stream": "background"
+    },
+    {
+      "word_index": 237,
+      "line": 56,
+      "column": 14,
+      "source": "oh-whoa",
+      "normalized": "ohwhoa",
+      "start": 219.9525,
+      "end": 220.3525,
+      "p": 0.15440254939797646,
+      "chars": [
+        {
+          "char": "o",
+          "start": 219.9525,
+          "end": 220.2525,
+          "p": 0.5527278780937195
+        },
+        {
+          "char": "h",
+          "start": 220.2525,
+          "end": 220.27249999999998,
+          "p": 0.00851716473698616
+        },
+        {
+          "char": "w",
+          "start": 220.27249999999998,
+          "end": 220.2925,
+          "p": 0.0013788059586659074
+        },
+        {
+          "char": "h",
+          "start": 220.2925,
+          "end": 220.3125,
+          "p": 0.006034220103174448
+        },
+        {
+          "char": "o",
+          "start": 220.3125,
+          "end": 220.33249999999998,
+          "p": 0.32796511054039
+        },
+        {
+          "char": "a",
+          "start": 220.33249999999998,
+          "end": 220.3525,
+          "p": 0.029792116954922676
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 237,
+          "line": 56,
+          "source_word": "oh-whoa",
+          "source_start": 0,
+          "source_end": 3,
+          "source_text": "oh-",
+          "label": "oh",
+          "basis": "LATIN_SPELLING",
+          "text": "oh-",
+          "normalized": "oh",
+          "start": 219.9525,
+          "end": 220.27249999999998,
+          "p": 0.2806225214153528,
+          "char_start": 0,
+          "char_end": 2,
+          "observation_method": "CTC"
+        },
+        {
+          "global_word_index": 237,
+          "line": 56,
+          "source_word": "oh-whoa",
+          "source_start": 3,
+          "source_end": 7,
+          "source_text": "whoa",
+          "label": "whoa",
+          "basis": "LATIN_SPELLING",
+          "text": "whoa",
+          "normalized": "whoa",
+          "start": 220.27249999999998,
+          "end": 220.3525,
+          "p": 0.09129256338928826,
+          "char_start": 2,
+          "char_end": 6,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 3,
+          "normalized": "oh",
+          "normalized_start": 0,
+          "normalized_end": 2
+        },
+        {
+          "source_start": 3,
+          "source_end": 7,
+          "normalized": "whoa",
+          "normalized_start": 2,
+          "normalized_end": 6
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 237,
+      "stream": "background"
+    },
+    {
+      "word_index": 255,
+      "line": 63,
+      "column": 2,
+      "source": "DNA",
+      "normalized": "dna",
+      "start": 220.3525,
+      "end": 227.33249999999998,
+      "p": 0.12756946702332547,
+      "chars": [
+        {
+          "char": "d",
+          "start": 220.3525,
+          "end": 220.3725,
+          "p": 0.0005042558768764138
+        },
+        {
+          "char": "n",
+          "start": 220.67249999999999,
+          "end": 220.6925,
+          "p": 0.16722963750362396
+        },
+        {
+          "char": "a",
+          "start": 227.3125,
+          "end": 227.33249999999998,
+          "p": 0.214974507689476
+        }
+      ],
+      "status": "AUTO",
+      "reason": "Unverified CTC letter-name override experiment",
+      "observed_units": [
+        {
+          "global_word_index": 255,
+          "line": 63,
+          "source_word": "DNA",
+          "source_start": 0,
+          "source_end": 3,
+          "source_text": "DNA",
+          "label": "dna",
+          "basis": "LATIN_SPELLING",
+          "text": "DNA",
+          "normalized": "dna",
+          "start": 220.3525,
+          "end": 227.33249999999998,
+          "p": 0.12756946702332547,
+          "char_start": 0,
+          "char_end": 3,
+          "observation_method": "CTC"
+        }
+      ],
+      "normalization_units": [
+        {
+          "source_start": 0,
+          "source_end": 3,
+          "normalized": "dna",
+          "normalized_start": 0,
+          "normalized_end": 3
+        }
+      ],
+      "observation_method": "CTC",
+      "global_word_index": 255,
+      "stream": "background"
+    }
+  ],
+  "summary": {
+    "stream": "background",
+    "expected_words": 44,
+    "median_word_ctc_p": 0.1089723600744037,
+    "words_p_below_005": 4,
+    "first_s": 43.9125,
+    "last_s": 227.33249999999998,
+    "last_word": {
+      "source": "DNA",
+      "start": 220.3525,
+      "end": 227.33249999999998,
+      "p": 0.12756946702332547
+    },
+    "accuracy": "NOT_VERIFIED"
+  }
+}

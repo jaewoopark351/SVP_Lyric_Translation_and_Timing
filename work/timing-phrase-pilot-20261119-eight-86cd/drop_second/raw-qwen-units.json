@@ -1,0 +1,127 @@
+{
+  "source": "official-qwen-returned-items-before-project-validation",
+  "duration": 19.7,
+  "language": "Korean",
+  "items": [
+    {
+      "text": "dna",
+      "start_time": 0.0,
+      "end_time": 0.96
+    },
+    {
+      "text": "이",
+      "start_time": 5.04,
+      "end_time": 5.04
+    },
+    {
+      "text": "모",
+      "start_time": 5.28,
+      "end_time": 5.28
+    },
+    {
+      "text": "든",
+      "start_time": 5.28,
+      "end_time": 5.52
+    },
+    {
+      "text": "건",
+      "start_time": 5.76,
+      "end_time": 5.76
+    },
+    {
+      "text": "우",
+      "start_time": 5.76,
+      "end_time": 5.76
+    },
+    {
+      "text": "연",
+      "start_time": 5.76,
+      "end_time": 7.12
+    },
+    {
+      "text": "이",
+      "start_time": 7.12,
+      "end_time": 7.68
+    },
+    {
+      "text": "아",
+      "start_time": 7.68,
+      "end_time": 7.68
+    },
+    {
+      "text": "니",
+      "start_time": 7.68,
+      "end_time": 7.68
+    },
+    {
+      "text": "니",
+      "start_time": 7.68,
+      "end_time": 7.68
+    },
+    {
+      "text": "까",
+      "start_time": 7.68,
+      "end_time": 9.6
+    },
+    {
+      "text": "dna",
+      "start_time": 12.48,
+      "end_time": 12.48
+    },
+    {
+      "text": "운",
+      "start_time": 12.96,
+      "end_time": 12.96
+    },
+    {
+      "text": "명",
+      "start_time": 12.96,
+      "end_time": 12.96
+    },
+    {
+      "text": "을",
+      "start_time": 12.96,
+      "end_time": 13.12
+    },
+    {
+      "text": "찾",
+      "start_time": 13.12,
+      "end_time": 13.28
+    },
+    {
+      "text": "아",
+      "start_time": 13.28,
+      "end_time": 13.28
+    },
+    {
+      "text": "낸",
+      "start_time": 13.28,
+      "end_time": 13.28
+    },
+    {
+      "text": "둘",
+      "start_time": 14.08,
+      "end_time": 14.24
+    },
+    {
+      "text": "이",
+      "start_time": 14.48,
+      "end_time": 14.96
+    },
+    {
+      "text": "니",
+      "start_time": 14.96,
+      "end_time": 14.96
+    },
+    {
+      "text": "까",
+      "start_time": 15.04,
+      "end_time": 15.12
+    },
+    {
+      "text": "dna",
+      "start_time": 16.16,
+      "end_time": 16.32
+    }
+  ]
+}

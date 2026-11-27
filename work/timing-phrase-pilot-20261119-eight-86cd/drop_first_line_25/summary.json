@@ -1,0 +1,55 @@
+{
+  "name": "drop_first_line_25",
+  "variant": "single_line",
+  "lines": [
+    25,
+    25
+  ],
+  "word_range": [
+    99,
+    102
+  ],
+  "crop_source_s": [
+    99.0575,
+    103.65
+  ],
+  "expected_words": 4,
+  "expected_hangul_syllables": 10,
+  "model_input_units": 11,
+  "raw_units": 11,
+  "valid_raw_spans": 8,
+  "zero_spans": 3,
+  "raw_overlaps": 0,
+  "valid_words": 1,
+  "accepted_units": 1,
+  "full_qwen_valid_words": 2,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 0.125,
+  "zero_span_units": [
+    {
+      "text": "운",
+      "start_time": 0.24,
+      "end_time": 0.24,
+      "source_start_s": 99.2975,
+      "source_end_s": 99.2975
+    },
+    {
+      "text": "아",
+      "start_time": 1.04,
+      "end_time": 1.04,
+      "source_start_s": 100.09750000000001,
+      "source_end_s": 100.09750000000001
+    },
+    {
+      "text": "니",
+      "start_time": 2.72,
+      "end_time": 2.72,
+      "source_start_s": 101.7775,
+      "source_end_s": 101.7775
+    }
+  ],
+  "large_model_disagreements": [],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

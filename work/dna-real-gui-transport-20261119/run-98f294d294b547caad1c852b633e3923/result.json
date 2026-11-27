@@ -1,0 +1,28 @@
+{
+  "workspace": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run-98f294d294b547caad1c852b633e3923\\test-project",
+  "input_paths": [
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 여자 커버.svp",
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 가사.txt",
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\1_BTS (방탄소년단) DNA_(Vocals).wav"
+  ],
+  "input_hashes": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "no_inference_mocks": true,
+  "actual_gui_transport": "FAIL",
+  "normality": "NOT_VERIFIED",
+  "physical_browser": "NOT_RUN_USER_ESC_STOPPED",
+  "actual_studio_open": "NOT_RUN",
+  "listening": "NOT_RUN",
+  "overall": "NOT_VERIFIED",
+  "error": "AssertionError('보컬 트랙을 확인했습니다. 대상 트랙과 처리 방식을 선택한 뒤 입력 검사를 실행하세요.')",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\dna-real-gui-transport-20261119\\run.py\", line 117, in <module>\n    assert isinstance(selection, dict), discovery['data'][3]\nAssertionError: 보컬 트랙을 확인했습니다. 대상 트랙과 처리 방식을 선택한 뒤 입력 검사를 실행하세요.\n",
+  "source_hashes_after": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "elapsed_s": 1.419
+}

@@ -1,0 +1,4397 @@
+{
+  "description": "Model-derived line/count candidates only, not independent acoustic anchors. No note or observed timestamp changes; no output SVP.",
+  "input_hashes": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "note_count": 625,
+  "source_syllable_count": 621,
+  "screened_model_candidates": 39,
+  "monotonic_model_candidates": 39,
+  "coherent_line_candidates": 11,
+  "lines": [
+    {
+      "line": 1,
+      "source": "첫눈에 널 알아보게 됐어",
+      "syllable_count": 10,
+      "first_syllable_index": 0,
+      "last_syllable_index": 9,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        0
+      ],
+      "median_offset": 0,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 5,
+          "word_index": 2,
+          "line": 1,
+          "source_text": "아",
+          "ctc_onset": 31.057499999999997,
+          "ctc_p": 0.939208,
+          "note_index": 5,
+          "note_start": 30.99,
+          "delta_note_minus_syllable": 0,
+          "distance_ms": 67.499999999999,
+          "second_best_margin_ms": 95.00000000000242,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "source": "서롤 불러왔던 것처럼",
+      "syllable_count": 9,
+      "first_syllable_index": 10,
+      "last_syllable_index": 18,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 3,
+      "source": "내 혈관 속 DNA가 말해줘",
+      "syllable_count": 11,
+      "first_syllable_index": 19,
+      "last_syllable_index": 29,
+      "anchor_count": 2,
+      "anchor_offsets": [
+        3,
+        2
+      ],
+      "median_offset": 2.5,
+      "offset_spread": 1,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 24,
+          "word_index": 10,
+          "line": 3,
+          "source_text": "N",
+          "ctc_onset": 38.3575,
+          "ctc_p": 0.863505,
+          "note_index": 27,
+          "note_start": 38.385,
+          "delta_note_minus_syllable": 3,
+          "distance_ms": 27.499999999996305,
+          "second_best_margin_ms": 185.00000000000227,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 26,
+          "word_index": 10,
+          "line": 3,
+          "source_text": "가",
+          "ctc_onset": 38.5775,
+          "ctc_p": 0.939207,
+          "note_index": 28,
+          "note_start": 38.585,
+          "delta_note_minus_syllable": 2,
+          "distance_ms": 7.500000000000284,
+          "second_best_margin_ms": 185.00000000000227,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "source": "내가 찾아 헤매던 너라는 걸",
+      "syllable_count": 11,
+      "first_syllable_index": 30,
+      "last_syllable_index": 40,
+      "anchor_count": 3,
+      "anchor_offsets": [
+        1,
+        1,
+        1
+      ],
+      "median_offset": 1,
+      "offset_spread": 0,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 32,
+          "word_index": 13,
+          "line": 4,
+          "source_text": "찾",
+          "ctc_onset": 40.8775,
+          "ctc_p": 0.820653,
+          "note_index": 33,
+          "note_start": 40.945,
+          "delta_note_minus_syllable": 1,
+          "distance_ms": 67.50000000000256,
+          "second_best_margin_ms": 154.99999999999403,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 33,
+          "word_index": 13,
+          "line": 4,
+          "source_text": "아",
+          "ctc_onset": 41.2375,
+          "ctc_p": 0.916403,
+          "note_index": 34,
+          "note_start": 41.185,
+          "delta_note_minus_syllable": 1,
+          "distance_ms": 52.499999999994884,
+          "second_best_margin_ms": 85.00000000000796,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 34,
+          "word_index": 14,
+          "line": 4,
+          "source_text": "헤",
+          "ctc_onset": 41.3375,
+          "ctc_p": 0.909669,
+          "note_index": 35,
+          "note_start": 41.375,
+          "delta_note_minus_syllable": 1,
+          "distance_ms": 37.50000000000142,
+          "second_best_margin_ms": 114.99999999999488,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "source": "우리 만남은 우리 만남은",
+      "syllable_count": 10,
+      "first_syllable_index": 41,
+      "last_syllable_index": 50,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 6,
+      "source": "수학의 공식 수학의 공식",
+      "syllable_count": 10,
+      "first_syllable_index": 51,
+      "last_syllable_index": 60,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 7,
+      "source": "종교의 율법 율법",
+      "syllable_count": 7,
+      "first_syllable_index": 61,
+      "last_syllable_index": 67,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 8,
+      "source": "우주의 섭리 우주의 섭리",
+      "syllable_count": 10,
+      "first_syllable_index": 68,
+      "last_syllable_index": 77,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 9,
+      "source": "내게 주어진 운명의 증거 yuh",
+      "syllable_count": 11,
+      "first_syllable_index": 78,
+      "last_syllable_index": 88,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 10,
+      "source": "너는 내 꿈의 출처 처",
+      "syllable_count": 8,
+      "first_syllable_index": 89,
+      "last_syllable_index": 96,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 11,
+      "source": "Take it take it",
+      "syllable_count": 4,
+      "first_syllable_index": 97,
+      "last_syllable_index": 100,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 12,
+      "source": "너에게 내민 내 손은 정해진 숙명",
+      "syllable_count": 13,
+      "first_syllable_index": 101,
+      "last_syllable_index": 113,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 13,
+      "source": "걱정하지 마 love",
+      "syllable_count": 6,
+      "first_syllable_index": 114,
+      "last_syllable_index": 119,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 14,
+      "source": "이 모든 건 우연이 아니니까",
+      "syllable_count": 11,
+      "first_syllable_index": 120,
+      "last_syllable_index": 130,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -6
+      ],
+      "median_offset": -6,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 127,
+          "word_index": 59,
+          "line": 14,
+          "source_text": "아",
+          "ctc_onset": 64.0575,
+          "ctc_p": 0.772404,
+          "note_index": 121,
+          "note_start": 64.0,
+          "delta_note_minus_syllable": -6,
+          "distance_ms": 57.50000000000455,
+          "second_best_margin_ms": 215.0000000000034,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 15,
+      "source": "우린 완전 달라 baby",
+      "syllable_count": 8,
+      "first_syllable_index": 131,
+      "last_syllable_index": 138,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 16,
+      "source": "운명을 찾아낸 둘이니까",
+      "syllable_count": 10,
+      "first_syllable_index": 139,
+      "last_syllable_index": 148,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 17,
+      "source": "우주가 생긴 그 날부터 계속 계속",
+      "syllable_count": 13,
+      "first_syllable_index": 149,
+      "last_syllable_index": 161,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 18,
+      "source": "무한의 세기를 넘어서 계속 계속 계속 ya",
+      "syllable_count": 16,
+      "first_syllable_index": 162,
+      "last_syllable_index": 177,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 19,
+      "source": "우린 전생에도 우린 전생에도",
+      "syllable_count": 12,
+      "first_syllable_index": 178,
+      "last_syllable_index": 189,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 20,
+      "source": "아마 다음 생에도 아마 다음 생에도",
+      "syllable_count": 14,
+      "first_syllable_index": 190,
+      "last_syllable_index": 203,
+      "anchor_count": 2,
+      "anchor_offsets": [
+        -7,
+        -7
+      ],
+      "median_offset": -7.0,
+      "offset_spread": 0,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 190,
+          "word_index": 84,
+          "line": 20,
+          "source_text": "아",
+          "ctc_onset": 83.3775,
+          "ctc_p": 0.932355,
+          "note_index": 183,
+          "note_start": 83.345,
+          "delta_note_minus_syllable": -7,
+          "distance_ms": 32.49999999999886,
+          "second_best_margin_ms": 75.00000000000284,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 191,
+          "word_index": 84,
+          "line": 20,
+          "source_text": "마",
+          "ctc_onset": 83.47749999999999,
+          "ctc_p": 0.824119,
+          "note_index": 184,
+          "note_start": 83.485,
+          "delta_note_minus_syllable": -7,
+          "distance_ms": 7.50000000000739,
+          "second_best_margin_ms": 124.99999999998579,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 21,
+      "source": "영원히 함께니까",
+      "syllable_count": 7,
+      "first_syllable_index": 204,
+      "last_syllable_index": 210,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 22,
+      "source": "DNA",
+      "syllable_count": 3,
+      "first_syllable_index": 211,
+      "last_syllable_index": 213,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 23,
+      "source": "이 모든 건 우연이 아니니까",
+      "syllable_count": 11,
+      "first_syllable_index": 214,
+      "last_syllable_index": 224,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 24,
+      "source": "DNA",
+      "syllable_count": 3,
+      "first_syllable_index": 225,
+      "last_syllable_index": 227,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 25,
+      "source": "운명을 찾아낸 둘이니까 DNA",
+      "syllable_count": 13,
+      "first_syllable_index": 228,
+      "last_syllable_index": 240,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 26,
+      "source": "I want it this love this love",
+      "syllable_count": 7,
+      "first_syllable_index": 241,
+      "last_syllable_index": 247,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 27,
+      "source": "I-I want it real love real love",
+      "syllable_count": 8,
+      "first_syllable_index": 248,
+      "last_syllable_index": 255,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 28,
+      "source": "난 너에게만 집중해",
+      "syllable_count": 8,
+      "first_syllable_index": 256,
+      "last_syllable_index": 263,
+      "anchor_count": 2,
+      "anchor_offsets": [
+        -14,
+        -13
+      ],
+      "median_offset": -13.5,
+      "offset_spread": 1,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 259,
+          "word_index": 118,
+          "line": 28,
+          "source_text": "게",
+          "ctc_onset": 109.2775,
+          "ctc_p": 0.972461,
+          "note_index": 245,
+          "note_start": 109.30499999929138,
+          "delta_note_minus_syllable": -14,
+          "distance_ms": 27.49999929137914,
+          "second_best_margin_ms": 55.00000141724115,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 260,
+          "word_index": 118,
+          "line": 28,
+          "source_text": "만",
+          "ctc_onset": 109.63749999999999,
+          "ctc_p": 0.964894,
+          "note_index": 247,
+          "note_start": 109.66499999929138,
+          "delta_note_minus_syllable": -13,
+          "distance_ms": 27.49999929139335,
+          "second_best_margin_ms": 120.00000141721046,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 29,
+      "source": "좀 더 세게 날 이끄네",
+      "syllable_count": 8,
+      "first_syllable_index": 264,
+      "last_syllable_index": 271,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -15
+      ],
+      "median_offset": -15,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 267,
+          "word_index": 122,
+          "line": 29,
+          "source_text": "게",
+          "ctc_onset": 111.13749999999999,
+          "ctc_p": 0.771724,
+          "note_index": 252,
+          "note_start": 111.14499999929139,
+          "delta_note_minus_syllable": -15,
+          "distance_ms": 7.49999929139733,
+          "second_best_margin_ms": 305.00000141721273,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 30,
+      "source": "태초의 DNA DNA 가 널 원하는데 하는데",
+      "syllable_count": 18,
+      "first_syllable_index": 272,
+      "last_syllable_index": 289,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -16
+      ],
+      "median_offset": -16,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 273,
+          "word_index": 125,
+          "line": 30,
+          "source_text": "초",
+          "ctc_onset": 112.4375,
+          "ctc_p": 0.766924,
+          "note_index": 257,
+          "note_start": 112.49499999929138,
+          "delta_note_minus_syllable": -16,
+          "distance_ms": 57.49999929138028,
+          "second_best_margin_ms": 150.00000141724001,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 31,
+      "source": "이건 필연이야 I love us love us",
+      "syllable_count": 11,
+      "first_syllable_index": 290,
+      "last_syllable_index": 300,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 32,
+      "source": "우리만이 true lovers lovers",
+      "syllable_count": 9,
+      "first_syllable_index": 301,
+      "last_syllable_index": 309,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -17
+      ],
+      "median_offset": -17,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 303,
+          "word_index": 139,
+          "line": 32,
+          "source_text": "만",
+          "ctc_onset": 118.7775,
+          "ctc_p": 0.977536,
+          "note_index": 286,
+          "note_start": 118.78999999929138,
+          "delta_note_minus_syllable": -17,
+          "distance_ms": 12.499999291378572,
+          "second_best_margin_ms": 115.00000141724342,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 33,
+      "source": "그녀를 볼 때마다 소스라치게 놀라",
+      "syllable_count": 14,
+      "first_syllable_index": 310,
+      "last_syllable_index": 323,
+      "anchor_count": 3,
+      "anchor_offsets": [
+        -18,
+        -18,
+        -18
+      ],
+      "median_offset": -18,
+      "offset_spread": 0,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 315,
+          "word_index": 145,
+          "line": 33,
+          "source_text": "마",
+          "ctc_onset": 120.97749999999999,
+          "ctc_p": 0.822378,
+          "note_index": 297,
+          "note_start": 120.97999999929138,
+          "delta_note_minus_syllable": -18,
+          "distance_ms": 2.4999992913876667,
+          "second_best_margin_ms": 100.00000141721443,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 316,
+          "word_index": 145,
+          "line": 33,
+          "source_text": "다",
+          "ctc_onset": 121.19749999999999,
+          "ctc_p": 0.76427,
+          "note_index": 298,
+          "note_start": 121.21499999929138,
+          "delta_note_minus_syllable": -18,
+          "distance_ms": 17.499999291388235,
+          "second_best_margin_ms": 200.00000141722296,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 317,
+          "word_index": 146,
+          "line": 33,
+          "source_text": "소",
+          "ctc_onset": 121.63749999999999,
+          "ctc_p": 0.768929,
+          "note_index": 299,
+          "note_start": 121.68999999929139,
+          "delta_note_minus_syllable": -18,
+          "distance_ms": 52.499999291399035,
+          "second_best_margin_ms": 254.99999999999545,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 34,
+      "source": "신기하게 자꾸만 숨이 멎는 게 참 이상해 설마",
+      "syllable_count": 18,
+      "first_syllable_index": 324,
+      "last_syllable_index": 341,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 35,
+      "source": "이런 게 말로만 듣던 사랑이란 감정일까 Oh yeah",
+      "syllable_count": 18,
+      "first_syllable_index": 342,
+      "last_syllable_index": 359,
+      "anchor_count": 2,
+      "anchor_offsets": [
+        -20,
+        -20
+      ],
+      "median_offset": -20.0,
+      "offset_spread": 0,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 344,
+          "word_index": 157,
+          "line": 35,
+          "source_text": "게",
+          "ctc_onset": 127.4375,
+          "ctc_p": 0.89517,
+          "note_index": 324,
+          "note_start": 127.44499999929138,
+          "delta_note_minus_syllable": -20,
+          "distance_ms": 7.499999291383119,
+          "second_best_margin_ms": 209.99999999999375,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 350,
+          "word_index": 160,
+          "line": 35,
+          "source_text": "사",
+          "ctc_onset": 128.3975,
+          "ctc_p": 0.769662,
+          "note_index": 330,
+          "note_start": 128.44499999929138,
+          "delta_note_minus_syllable": -20,
+          "distance_ms": 47.49999929137516,
+          "second_best_margin_ms": 75.00000141723717,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 36,
+      "source": "애초부터 내 심장은 널 향해 뛰니까",
+      "syllable_count": 14,
+      "first_syllable_index": 360,
+      "last_syllable_index": 373,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -19
+      ],
+      "median_offset": -19,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 362,
+          "word_index": 164,
+          "line": 36,
+          "source_text": "부",
+          "ctc_onset": 131.4975,
+          "ctc_p": 0.815729,
+          "note_index": 343,
+          "note_start": 131.50999999929138,
+          "delta_note_minus_syllable": -19,
+          "distance_ms": 12.499999291378572,
+          "second_best_margin_ms": 105.00000141723831,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 37,
+      "source": "걱정하지 마 love",
+      "syllable_count": 6,
+      "first_syllable_index": 374,
+      "last_syllable_index": 379,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -22
+      ],
+      "median_offset": -22,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 377,
+          "word_index": 170,
+          "line": 37,
+          "source_text": "지",
+          "ctc_onset": 134.8175,
+          "ctc_p": 0.767953,
+          "note_index": 355,
+          "note_start": 134.8749999992914,
+          "delta_note_minus_syllable": -22,
+          "distance_ms": 57.49999929139449,
+          "second_best_margin_ms": 209.99999999997954,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 38,
+      "source": "이 모든 건 우연이 아니니까",
+      "syllable_count": 11,
+      "first_syllable_index": 380,
+      "last_syllable_index": 390,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -20
+      ],
+      "median_offset": -20,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 380,
+          "word_index": 173,
+          "line": 38,
+          "source_text": "이",
+          "ctc_onset": 138.0775,
+          "ctc_p": 0.754315,
+          "note_index": 360,
+          "note_start": 138.07499999929138,
+          "delta_note_minus_syllable": -20,
+          "distance_ms": 2.500000708607786,
+          "second_best_margin_ms": 184.99999858278215,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 39,
+      "source": "우린 완전 달라 baby",
+      "syllable_count": 8,
+      "first_syllable_index": 391,
+      "last_syllable_index": 398,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -19
+      ],
+      "median_offset": -19,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 393,
+          "word_index": 179,
+          "line": 39,
+          "source_text": "완",
+          "ctc_onset": 141.9575,
+          "ctc_p": 0.816649,
+          "note_index": 374,
+          "note_start": 141.97499999929138,
+          "delta_note_minus_syllable": -19,
+          "distance_ms": 17.499999291374024,
+          "second_best_margin_ms": 200.0000014172656,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 40,
+      "source": "운명을 찾아낸 둘이니까",
+      "syllable_count": 10,
+      "first_syllable_index": 399,
+      "last_syllable_index": 408,
+      "anchor_count": 2,
+      "anchor_offsets": [
+        -17,
+        -16
+      ],
+      "median_offset": -16.5,
+      "offset_spread": 1,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 402,
+          "word_index": 183,
+          "line": 40,
+          "source_text": "찾",
+          "ctc_onset": 146.0775,
+          "ctc_p": 0.794928,
+          "note_index": 385,
+          "note_start": 146.14499999929137,
+          "delta_note_minus_syllable": -17,
+          "distance_ms": 67.4999992913854,
+          "second_best_margin_ms": 135.00000141721102,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 407,
+          "word_index": 184,
+          "line": 40,
+          "source_text": "니",
+          "ctc_onset": 147.7575,
+          "ctc_p": 0.763122,
+          "note_index": 391,
+          "note_start": 147.7799999992914,
+          "delta_note_minus_syllable": -16,
+          "distance_ms": 22.4999992913979,
+          "second_best_margin_ms": 239.99999999998067,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 41,
+      "source": "우주가 생긴 그 날부터 계속 계속",
+      "syllable_count": 13,
+      "first_syllable_index": 409,
+      "last_syllable_index": 421,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 42,
+      "source": "무한의 세기를 넘어서 계속 계속 계속 ya",
+      "syllable_count": 16,
+      "first_syllable_index": 422,
+      "last_syllable_index": 437,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -15
+      ],
+      "median_offset": -15,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 425,
+          "word_index": 192,
+          "line": 42,
+          "source_text": "세",
+          "ctc_onset": 153.4775,
+          "ctc_p": 0.876659,
+          "note_index": 410,
+          "note_start": 153.5349999992914,
+          "delta_note_minus_syllable": -15,
+          "distance_ms": 57.49999929139449,
+          "second_best_margin_ms": 135.00000141721102,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 43,
+      "source": "우린 전생에도 우린 전생에도",
+      "syllable_count": 12,
+      "first_syllable_index": 438,
+      "last_syllable_index": 449,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 44,
+      "source": "아마 다음 생에도 아마 다음 생에도",
+      "syllable_count": 14,
+      "first_syllable_index": 450,
+      "last_syllable_index": 463,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -17
+      ],
+      "median_offset": -17,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 451,
+          "word_index": 202,
+          "line": 44,
+          "source_text": "마",
+          "ctc_onset": 159.1575,
+          "ctc_p": 0.946922,
+          "note_index": 434,
+          "note_start": 159.17499999929137,
+          "delta_note_minus_syllable": -17,
+          "distance_ms": 17.499999291374024,
+          "second_best_margin_ms": 140.00000000001478,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 45,
+      "source": "영원히 함께니까",
+      "syllable_count": 7,
+      "first_syllable_index": 464,
+      "last_syllable_index": 470,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -23
+      ],
+      "median_offset": -23,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 467,
+          "word_index": 209,
+          "line": 45,
+          "source_text": "함",
+          "ctc_onset": 161.8175,
+          "ctc_p": 0.763617,
+          "note_index": 444,
+          "note_start": 161.85499999929138,
+          "delta_note_minus_syllable": -23,
+          "distance_ms": 37.499999291384256,
+          "second_best_margin_ms": 155.00000141722126,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 46,
+      "source": "DNA",
+      "syllable_count": 3,
+      "first_syllable_index": 471,
+      "last_syllable_index": 473,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 47,
+      "source": "이 모든 건 우연이 아니니까",
+      "syllable_count": 11,
+      "first_syllable_index": 474,
+      "last_syllable_index": 484,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 48,
+      "source": "DNA",
+      "syllable_count": 3,
+      "first_syllable_index": 485,
+      "last_syllable_index": 487,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 49,
+      "source": "운명을 찾아낸 둘이니까 DNA",
+      "syllable_count": 13,
+      "first_syllable_index": 488,
+      "last_syllable_index": 500,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 50,
+      "source": "돌아보지 말아",
+      "syllable_count": 6,
+      "first_syllable_index": 501,
+      "last_syllable_index": 506,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 51,
+      "source": "운명을 찾아낸 우리니까",
+      "syllable_count": 10,
+      "first_syllable_index": 507,
+      "last_syllable_index": 516,
+      "anchor_count": 3,
+      "anchor_offsets": [
+        -21,
+        -21,
+        -21
+      ],
+      "median_offset": -21,
+      "offset_spread": 0,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 510,
+          "word_index": 224,
+          "line": 51,
+          "source_text": "찾",
+          "ctc_onset": 186.69750000000002,
+          "ctc_p": 0.819201,
+          "note_index": 489,
+          "note_start": 186.75999999929138,
+          "delta_note_minus_syllable": -21,
+          "distance_ms": 62.49999929136152,
+          "second_best_margin_ms": 105.00000141726673,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 511,
+          "word_index": 224,
+          "line": 51,
+          "source_text": "아",
+          "ctc_onset": 187.2175,
+          "ctc_p": 0.94263,
+          "note_index": 490,
+          "note_start": 187.17499999929137,
+          "delta_note_minus_syllable": -21,
+          "distance_ms": 42.50000070862825,
+          "second_best_margin_ms": 134.99999858274236,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 515,
+          "word_index": 225,
+          "line": 51,
+          "source_text": "니",
+          "ctc_onset": 188.35750000000002,
+          "ctc_p": 0.814092,
+          "note_index": 494,
+          "note_start": 188.36499999929137,
+          "delta_note_minus_syllable": -21,
+          "distance_ms": 7.499999291354698,
+          "second_best_margin_ms": 280.00000000000114,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 52,
+      "source": "후회하지 말아 baby",
+      "syllable_count": 8,
+      "first_syllable_index": 517,
+      "last_syllable_index": 524,
+      "anchor_count": 2,
+      "anchor_offsets": [
+        -21,
+        -21
+      ],
+      "median_offset": -21.0,
+      "offset_spread": 0,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 519,
+          "word_index": 226,
+          "line": 52,
+          "source_text": "하",
+          "ctc_onset": 189.9575,
+          "ctc_p": 0.78011,
+          "note_index": 498,
+          "note_start": 189.9949999992914,
+          "delta_note_minus_syllable": -21,
+          "distance_ms": 37.499999291384256,
+          "second_best_margin_ms": 175.0000014172315,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 520,
+          "word_index": 226,
+          "line": 52,
+          "source_text": "지",
+          "ctc_onset": 190.19750000000002,
+          "ctc_p": 0.828492,
+          "note_index": 499,
+          "note_start": 190.23999999929137,
+          "delta_note_minus_syllable": -21,
+          "distance_ms": 42.49999929135129,
+          "second_best_margin_ms": 160.00000141727355,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 53,
+      "source": "영원히 영원히",
+      "syllable_count": 6,
+      "first_syllable_index": 525,
+      "last_syllable_index": 530,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 54,
+      "source": "영원히 영원히",
+      "syllable_count": 6,
+      "first_syllable_index": 531,
+      "last_syllable_index": 536,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 55,
+      "source": "함께니까",
+      "syllable_count": 4,
+      "first_syllable_index": 537,
+      "last_syllable_index": 540,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 56,
+      "source": "걱정하지 마 love oh-whoa",
+      "syllable_count": 8,
+      "first_syllable_index": 541,
+      "last_syllable_index": 548,
+      "anchor_count": 1,
+      "anchor_offsets": [
+        -13
+      ],
+      "median_offset": -13,
+      "offset_spread": 0,
+      "coherent_model_candidate": false,
+      "anchors": [
+        {
+          "syllable_index": 545,
+          "word_index": 235,
+          "line": 56,
+          "source_text": "마",
+          "ctc_onset": 201.4775,
+          "ctc_p": 0.779595,
+          "note_index": 532,
+          "note_start": 201.51499999929138,
+          "delta_note_minus_syllable": -13,
+          "distance_ms": 37.499999291384256,
+          "second_best_margin_ms": 125.00000141722012,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 57,
+      "source": "이 모든 건 우연이 아니니까",
+      "syllable_count": 11,
+      "first_syllable_index": 549,
+      "last_syllable_index": 559,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 58,
+      "source": "우린 완전 달라 baby",
+      "syllable_count": 8,
+      "first_syllable_index": 560,
+      "last_syllable_index": 567,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 59,
+      "source": "운명을 찾아낸 둘이니까 DNA",
+      "syllable_count": 13,
+      "first_syllable_index": 568,
+      "last_syllable_index": 580,
+      "anchor_count": 3,
+      "anchor_offsets": [
+        -5,
+        -5,
+        -5
+      ],
+      "median_offset": -5,
+      "offset_spread": 0,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 572,
+          "word_index": 248,
+          "line": 59,
+          "source_text": "아",
+          "ctc_onset": 213.07750000000001,
+          "ctc_p": 0.856755,
+          "note_index": 567,
+          "note_start": 212.9949999992914,
+          "delta_note_minus_syllable": -5,
+          "distance_ms": 82.50000070862029,
+          "second_best_margin_ms": 144.9999985827617,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 575,
+          "word_index": 249,
+          "line": 59,
+          "source_text": "이",
+          "ctc_onset": 213.9575,
+          "ctc_p": 0.87143,
+          "note_index": 570,
+          "note_start": 213.88499999929138,
+          "delta_note_minus_syllable": -5,
+          "distance_ms": 72.50000070862939,
+          "second_best_margin_ms": 144.99999858273327,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 576,
+          "word_index": 249,
+          "line": 59,
+          "source_text": "니",
+          "ctc_onset": 214.1575,
+          "ctc_p": 0.801806,
+          "note_index": 571,
+          "note_start": 214.17499999929137,
+          "delta_note_minus_syllable": -5,
+          "distance_ms": 17.499999291374024,
+          "second_best_margin_ms": 255.000001417244,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 60,
+      "source": "La-la-la-la-la",
+      "syllable_count": 5,
+      "first_syllable_index": 581,
+      "last_syllable_index": 585,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 61,
+      "source": "La-la-la-la-la",
+      "syllable_count": 5,
+      "first_syllable_index": 586,
+      "last_syllable_index": 590,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 62,
+      "source": "우연이 아니니까",
+      "syllable_count": 7,
+      "first_syllable_index": 591,
+      "last_syllable_index": 597,
+      "anchor_count": 2,
+      "anchor_offsets": [
+        -2,
+        -2
+      ],
+      "median_offset": -2.0,
+      "offset_spread": 0,
+      "coherent_model_candidate": true,
+      "anchors": [
+        {
+          "syllable_index": 595,
+          "word_index": 254,
+          "line": 62,
+          "source_text": "니",
+          "ctc_onset": 221.2575,
+          "ctc_p": 0.829817,
+          "note_index": 593,
+          "note_start": 221.2749999992914,
+          "delta_note_minus_syllable": -2,
+          "distance_ms": 17.499999291402446,
+          "second_best_margin_ms": 309.99999999997385,
+          "screened_candidate": true
+        },
+        {
+          "syllable_index": 596,
+          "word_index": 254,
+          "line": 62,
+          "source_text": "니",
+          "ctc_onset": 221.57750000000001,
+          "ctc_p": 0.785383,
+          "note_index": 594,
+          "note_start": 221.58499999929137,
+          "delta_note_minus_syllable": -2,
+          "distance_ms": 7.499999291354698,
+          "second_best_margin_ms": 290.00000000002046,
+          "screened_candidate": true
+        }
+      ]
+    },
+    {
+      "line": 63,
+      "source": "DNA",
+      "syllable_count": 3,
+      "first_syllable_index": 598,
+      "last_syllable_index": 600,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 64,
+      "source": "La-la-la-la-la",
+      "syllable_count": 5,
+      "first_syllable_index": 601,
+      "last_syllable_index": 605,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 65,
+      "source": "La-la-la-la-la",
+      "syllable_count": 5,
+      "first_syllable_index": 606,
+      "last_syllable_index": 610,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    },
+    {
+      "line": 66,
+      "source": "우연이 아니니까 DNA",
+      "syllable_count": 10,
+      "first_syllable_index": 611,
+      "last_syllable_index": 620,
+      "anchor_count": 0,
+      "anchor_offsets": [],
+      "median_offset": null,
+      "offset_spread": null,
+      "coherent_model_candidate": false,
+      "anchors": []
+    }
+  ],
+  "score_rest_boundaries": [
+    {
+      "after_note_number": 10,
+      "before_note_number": 11,
+      "gap_s": 0.6099999999999994,
+      "end_s": 32.29,
+      "start_s": 32.9
+    },
+    {
+      "after_note_number": 21,
+      "before_note_number": 22,
+      "gap_s": 1.2150000000000034,
+      "end_s": 35.79,
+      "start_s": 37.005
+    },
+    {
+      "after_note_number": 32,
+      "before_note_number": 33,
+      "gap_s": 0.7207693714569174,
+      "end_s": 39.934230628543084,
+      "start_s": 40.655
+    },
+    {
+      "after_note_number": 43,
+      "before_note_number": 44,
+      "gap_s": 0.7999999999999972,
+      "end_s": 43.1,
+      "start_s": 43.9
+    },
+    {
+      "after_note_number": 84,
+      "before_note_number": 85,
+      "gap_s": 0.7750000000000057,
+      "end_s": 53.05,
+      "start_s": 53.825
+    },
+    {
+      "after_note_number": 91,
+      "before_note_number": 92,
+      "gap_s": 0.7349999999999994,
+      "end_s": 54.93,
+      "start_s": 55.665
+    },
+    {
+      "after_note_number": 114,
+      "before_note_number": 115,
+      "gap_s": 1.5549999999999997,
+      "end_s": 60.795,
+      "start_s": 62.35
+    },
+    {
+      "after_note_number": 126,
+      "before_note_number": 127,
+      "gap_s": 0.4899999999999949,
+      "end_s": 65.58,
+      "start_s": 66.07
+    },
+    {
+      "after_note_number": 134,
+      "before_note_number": 135,
+      "gap_s": 0.5600000000000023,
+      "end_s": 69.19,
+      "start_s": 69.75
+    },
+    {
+      "after_note_number": 147,
+      "before_note_number": 148,
+      "gap_s": 0.48499999999999943,
+      "end_s": 72.96,
+      "start_s": 73.445
+    },
+    {
+      "after_note_number": 159,
+      "before_note_number": 160,
+      "gap_s": 0.4401543565759738,
+      "end_s": 76.69484564342403,
+      "start_s": 77.135
+    },
+    {
+      "after_note_number": 176,
+      "before_note_number": 177,
+      "gap_s": 0.9350000000000023,
+      "end_s": 80.585,
+      "start_s": 81.52
+    },
+    {
+      "after_note_number": 182,
+      "before_note_number": 183,
+      "gap_s": 0.4395535055272006,
+      "end_s": 82.7704464944728,
+      "start_s": 83.21
+    },
+    {
+      "after_note_number": 189,
+      "before_note_number": 190,
+      "gap_s": 0.6123489101473893,
+      "end_s": 84.60765108985261,
+      "start_s": 85.22
+    },
+    {
+      "after_note_number": 197,
+      "before_note_number": 198,
+      "gap_s": 0.3849999999999909,
+      "end_s": 87.87,
+      "start_s": 88.255
+    },
+    {
+      "after_note_number": 199,
+      "before_note_number": 200,
+      "gap_s": 2.5649999999999977,
+      "end_s": 89.13,
+      "start_s": 91.695
+    },
+    {
+      "after_note_number": 216,
+      "before_note_number": 217,
+      "gap_s": 2.875,
+      "end_s": 96.435,
+      "start_s": 99.31
+    },
+    {
+      "after_note_number": 227,
+      "before_note_number": 228,
+      "gap_s": 0.5200000000000102,
+      "end_s": 102.49,
+      "start_s": 103.01
+    },
+    {
+      "after_note_number": 230,
+      "before_note_number": 231,
+      "gap_s": 1.7099999992913837,
+      "end_s": 103.79,
+      "start_s": 105.49999999929139
+    },
+    {
+      "after_note_number": 338,
+      "before_note_number": 339,
+      "gap_s": 0.5800000000000125,
+      "end_s": 129.82999999929137,
+      "start_s": 130.4099999992914
+    },
+    {
+      "after_note_number": 353,
+      "before_note_number": 354,
+      "gap_s": 1.0,
+      "end_s": 133.3699999992914,
+      "start_s": 134.3699999992914
+    },
+    {
+      "after_note_number": 360,
+      "before_note_number": 361,
+      "gap_s": 1.664999999999992,
+      "end_s": 136.4099999992914,
+      "start_s": 138.07499999929138
+    },
+    {
+      "after_note_number": 373,
+      "before_note_number": 374,
+      "gap_s": 0.4399999999999977,
+      "end_s": 141.29999999929137,
+      "start_s": 141.73999999929137
+    },
+    {
+      "after_note_number": 382,
+      "before_note_number": 383,
+      "gap_s": 0.5699999999999932,
+      "end_s": 144.8699999992914,
+      "start_s": 145.4399999992914
+    },
+    {
+      "after_note_number": 394,
+      "before_note_number": 395,
+      "gap_s": 0.4749999999999943,
+      "end_s": 148.66999999929138,
+      "start_s": 149.14499999929137
+    },
+    {
+      "after_note_number": 439,
+      "before_note_number": 440,
+      "gap_s": 0.49500000000000455,
+      "end_s": 160.23999999929137,
+      "start_s": 160.73499999929138
+    },
+    {
+      "after_note_number": 449,
+      "before_note_number": 450,
+      "gap_s": 0.41499999999999204,
+      "end_s": 163.5349999992914,
+      "start_s": 163.94999999929138
+    },
+    {
+      "after_note_number": 451,
+      "before_note_number": 452,
+      "gap_s": 2.6599999999999966,
+      "end_s": 164.9299999992914,
+      "start_s": 167.5899999992914
+    },
+    {
+      "after_note_number": 464,
+      "before_note_number": 465,
+      "gap_s": 0.44340512329929993,
+      "end_s": 170.9299999992914,
+      "start_s": 171.3734051225907
+    },
+    {
+      "after_note_number": 466,
+      "before_note_number": 467,
+      "gap_s": 2.9000000000000057,
+      "end_s": 172.0949999992914,
+      "start_s": 174.9949999992914
+    },
+    {
+      "after_note_number": 477,
+      "before_note_number": 478,
+      "gap_s": 0.5349999999999966,
+      "end_s": 178.1799999992914,
+      "start_s": 178.7149999992914
+    },
+    {
+      "after_note_number": 480,
+      "before_note_number": 481,
+      "gap_s": 2.6899999999999977,
+      "end_s": 179.6499999992914,
+      "start_s": 182.3399999992914
+    },
+    {
+      "after_note_number": 486,
+      "before_note_number": 487,
+      "gap_s": 1.7249999999999943,
+      "end_s": 184.31999999929138,
+      "start_s": 186.04499999929138
+    },
+    {
+      "after_note_number": 497,
+      "before_note_number": 498,
+      "gap_s": 0.7900000000000205,
+      "end_s": 188.95499999929137,
+      "start_s": 189.7449999992914
+    },
+    {
+      "after_note_number": 529,
+      "before_note_number": 530,
+      "gap_s": 0.45604417162698496,
+      "end_s": 200.29999999929137,
+      "start_s": 200.75604417091836
+    },
+    {
+      "after_note_number": 538,
+      "before_note_number": 539,
+      "gap_s": 0.9399999999999977,
+      "end_s": 202.8699999992914,
+      "start_s": 203.8099999992914
+    },
+    {
+      "after_note_number": 562,
+      "before_note_number": 563,
+      "gap_s": 0.49500000000000455,
+      "end_s": 211.38999999929138,
+      "start_s": 211.88499999929138
+    },
+    {
+      "after_note_number": 574,
+      "before_note_number": 575,
+      "gap_s": 0.6099999999999852,
+      "end_s": 215.0299999992914,
+      "start_s": 215.63999999929138
+    },
+    {
+      "after_note_number": 583,
+      "before_note_number": 584,
+      "gap_s": 0.5699999999999932,
+      "end_s": 217.97999999929138,
+      "start_s": 218.54999999929137
+    },
+    {
+      "after_note_number": 606,
+      "before_note_number": 607,
+      "gap_s": 0.585000000000008,
+      "end_s": 225.37999999929139,
+      "start_s": 225.9649999992914
+    },
+    {
+      "after_note_number": 620,
+      "before_note_number": 621,
+      "gap_s": 0.5,
+      "end_s": 229.8999999992914,
+      "start_s": 230.3999999992914
+    }
+  ],
+  "line_block_sensitivity": {
+    "caveat": "Consumes all notes into line-sized blocks as a diagnostic assumption, not accepted lyric placement. Stability under count weights does not verify sound or unit boundaries.",
+    "hypotheses": [
+      {
+        "count_weight": 0.15,
+        "status": "UNVERIFIED_STRUCTURAL_HYPOTHESIS",
+        "objective": 20.409818136531808,
+        "segments": [
+          {
+            "line": 1,
+            "first_note_number": 1,
+            "last_note_number": 12,
+            "note_count": 12,
+            "source_syllables": 10,
+            "first_note_existing_start": 29.775
+          },
+          {
+            "line": 2,
+            "first_note_number": 13,
+            "last_note_number": 21,
+            "note_count": 9,
+            "source_syllables": 9,
+            "first_note_existing_start": 33.515
+          },
+          {
+            "line": 3,
+            "first_note_number": 22,
+            "last_note_number": 32,
+            "note_count": 11,
+            "source_syllables": 11,
+            "first_note_existing_start": 37.005
+          },
+          {
+            "line": 4,
+            "first_note_number": 33,
+            "last_note_number": 40,
+            "note_count": 8,
+            "source_syllables": 11,
+            "first_note_existing_start": 40.655
+          },
+          {
+            "line": 5,
+            "first_note_number": 41,
+            "last_note_number": 48,
+            "note_count": 8,
+            "source_syllables": 10,
+            "first_note_existing_start": 42.3
+          },
+          {
+            "line": 6,
+            "first_note_number": 49,
+            "last_note_number": 58,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 45.05
+          },
+          {
+            "line": 7,
+            "first_note_number": 59,
+            "last_note_number": 65,
+            "note_count": 7,
+            "source_syllables": 7,
+            "first_note_existing_start": 47.565
+          },
+          {
+            "line": 8,
+            "first_note_number": 66,
+            "last_note_number": 75,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 49.235
+          },
+          {
+            "line": 9,
+            "first_note_number": 76,
+            "last_note_number": 84,
+            "note_count": 9,
+            "source_syllables": 11,
+            "first_note_existing_start": 51.525
+          },
+          {
+            "line": 10,
+            "first_note_number": 85,
+            "last_note_number": 91,
+            "note_count": 7,
+            "source_syllables": 8,
+            "first_note_existing_start": 53.825
+          },
+          {
+            "line": 11,
+            "first_note_number": 92,
+            "last_note_number": 95,
+            "note_count": 4,
+            "source_syllables": 4,
+            "first_note_existing_start": 55.665
+          },
+          {
+            "line": 12,
+            "first_note_number": 96,
+            "last_note_number": 108,
+            "note_count": 13,
+            "source_syllables": 13,
+            "first_note_existing_start": 56.605
+          },
+          {
+            "line": 13,
+            "first_note_number": 109,
+            "last_note_number": 114,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 58.74932538477891
+          },
+          {
+            "line": 14,
+            "first_note_number": 115,
+            "last_note_number": 126,
+            "note_count": 12,
+            "source_syllables": 11,
+            "first_note_existing_start": 62.35
+          },
+          {
+            "line": 15,
+            "first_note_number": 127,
+            "last_note_number": 134,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 66.07
+          },
+          {
+            "line": 16,
+            "first_note_number": 135,
+            "last_note_number": 147,
+            "note_count": 13,
+            "source_syllables": 10,
+            "first_note_existing_start": 69.75
+          },
+          {
+            "line": 17,
+            "first_note_number": 148,
+            "last_note_number": 159,
+            "note_count": 12,
+            "source_syllables": 13,
+            "first_note_existing_start": 73.445
+          },
+          {
+            "line": 18,
+            "first_note_number": 160,
+            "last_note_number": 171,
+            "note_count": 12,
+            "source_syllables": 16,
+            "first_note_existing_start": 77.135
+          },
+          {
+            "line": 19,
+            "first_note_number": 172,
+            "last_note_number": 183,
+            "note_count": 12,
+            "source_syllables": 12,
+            "first_note_existing_start": 79.655
+          },
+          {
+            "line": 20,
+            "first_note_number": 184,
+            "last_note_number": 191,
+            "note_count": 8,
+            "source_syllables": 14,
+            "first_note_existing_start": 83.345
+          },
+          {
+            "line": 21,
+            "first_note_number": 192,
+            "last_note_number": 197,
+            "note_count": 6,
+            "source_syllables": 7,
+            "first_note_existing_start": 85.93
+          },
+          {
+            "line": 22,
+            "first_note_number": 198,
+            "last_note_number": 198,
+            "note_count": 1,
+            "source_syllables": 3,
+            "first_note_existing_start": 88.255
+          },
+          {
+            "line": 23,
+            "first_note_number": 199,
+            "last_note_number": 216,
+            "note_count": 18,
+            "source_syllables": 11,
+            "first_note_existing_start": 88.7
+          },
+          {
+            "line": 24,
+            "first_note_number": 217,
+            "last_note_number": 217,
+            "note_count": 1,
+            "source_syllables": 3,
+            "first_note_existing_start": 99.31
+          },
+          {
+            "line": 25,
+            "first_note_number": 218,
+            "last_note_number": 229,
+            "note_count": 12,
+            "source_syllables": 13,
+            "first_note_existing_start": 99.525
+          },
+          {
+            "line": 26,
+            "first_note_number": 230,
+            "last_note_number": 237,
+            "note_count": 8,
+            "source_syllables": 7,
+            "first_note_existing_start": 103.455
+          },
+          {
+            "line": 27,
+            "first_note_number": 238,
+            "last_note_number": 242,
+            "note_count": 5,
+            "source_syllables": 8,
+            "first_note_existing_start": 107.34499999929139
+          },
+          {
+            "line": 28,
+            "first_note_number": 243,
+            "last_note_number": 250,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 108.73499999929139
+          },
+          {
+            "line": 29,
+            "first_note_number": 251,
+            "last_note_number": 256,
+            "note_count": 6,
+            "source_syllables": 8,
+            "first_note_existing_start": 110.60499999929138
+          },
+          {
+            "line": 30,
+            "first_note_number": 257,
+            "last_note_number": 274,
+            "note_count": 18,
+            "source_syllables": 18,
+            "first_note_existing_start": 112.22999999929138
+          },
+          {
+            "line": 31,
+            "first_note_number": 275,
+            "last_note_number": 284,
+            "note_count": 10,
+            "source_syllables": 11,
+            "first_note_existing_start": 116.32841870039682
+          },
+          {
+            "line": 32,
+            "first_note_number": 285,
+            "last_note_number": 292,
+            "note_count": 8,
+            "source_syllables": 9,
+            "first_note_existing_start": 118.43999999929139
+          },
+          {
+            "line": 33,
+            "first_note_number": 293,
+            "last_note_number": 305,
+            "note_count": 13,
+            "source_syllables": 14,
+            "first_note_existing_start": 120.05999999929138
+          },
+          {
+            "line": 34,
+            "first_note_number": 306,
+            "last_note_number": 322,
+            "note_count": 17,
+            "source_syllables": 18,
+            "first_note_existing_start": 123.54499999929138
+          },
+          {
+            "line": 35,
+            "first_note_number": 323,
+            "last_note_number": 340,
+            "note_count": 18,
+            "source_syllables": 18,
+            "first_note_existing_start": 126.96499999929138
+          },
+          {
+            "line": 36,
+            "first_note_number": 341,
+            "last_note_number": 354,
+            "note_count": 14,
+            "source_syllables": 14,
+            "first_note_existing_start": 130.9399999992914
+          },
+          {
+            "line": 37,
+            "first_note_number": 355,
+            "last_note_number": 360,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 134.51999999929137
+          },
+          {
+            "line": 38,
+            "first_note_number": 361,
+            "last_note_number": 373,
+            "note_count": 13,
+            "source_syllables": 11,
+            "first_note_existing_start": 138.07499999929138
+          },
+          {
+            "line": 39,
+            "first_note_number": 374,
+            "last_note_number": 382,
+            "note_count": 9,
+            "source_syllables": 8,
+            "first_note_existing_start": 141.73999999929137
+          },
+          {
+            "line": 40,
+            "first_note_number": 383,
+            "last_note_number": 393,
+            "note_count": 11,
+            "source_syllables": 10,
+            "first_note_existing_start": 145.4399999992914
+          },
+          {
+            "line": 41,
+            "first_note_number": 394,
+            "last_note_number": 407,
+            "note_count": 14,
+            "source_syllables": 13,
+            "first_note_existing_start": 148.1799999992914
+          },
+          {
+            "line": 42,
+            "first_note_number": 408,
+            "last_note_number": 423,
+            "note_count": 16,
+            "source_syllables": 16,
+            "first_note_existing_start": 152.82999999929137
+          },
+          {
+            "line": 43,
+            "first_note_number": 424,
+            "last_note_number": 434,
+            "note_count": 11,
+            "source_syllables": 12,
+            "first_note_existing_start": 156.25499999929139
+          },
+          {
+            "line": 44,
+            "first_note_number": 435,
+            "last_note_number": 442,
+            "note_count": 8,
+            "source_syllables": 14,
+            "first_note_existing_start": 159.17499999929137
+          },
+          {
+            "line": 45,
+            "first_note_number": 443,
+            "last_note_number": 448,
+            "note_count": 6,
+            "source_syllables": 7,
+            "first_note_existing_start": 161.3049999992914
+          },
+          {
+            "line": 46,
+            "first_note_number": 449,
+            "last_note_number": 450,
+            "note_count": 2,
+            "source_syllables": 3,
+            "first_note_existing_start": 162.97999999929138
+          },
+          {
+            "line": 47,
+            "first_note_number": 451,
+            "last_note_number": 464,
+            "note_count": 14,
+            "source_syllables": 11,
+            "first_note_existing_start": 164.38999999929138
+          },
+          {
+            "line": 48,
+            "first_note_number": 465,
+            "last_note_number": 467,
+            "note_count": 3,
+            "source_syllables": 3,
+            "first_note_existing_start": 171.3734051225907
+          },
+          {
+            "line": 49,
+            "first_note_number": 468,
+            "last_note_number": 480,
+            "note_count": 13,
+            "source_syllables": 13,
+            "first_note_existing_start": 175.2199999992914
+          },
+          {
+            "line": 50,
+            "first_note_number": 481,
+            "last_note_number": 486,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 182.3399999992914
+          },
+          {
+            "line": 51,
+            "first_note_number": 487,
+            "last_note_number": 497,
+            "note_count": 11,
+            "source_syllables": 10,
+            "first_note_existing_start": 186.04499999929138
+          },
+          {
+            "line": 52,
+            "first_note_number": 498,
+            "last_note_number": 506,
+            "note_count": 9,
+            "source_syllables": 8,
+            "first_note_existing_start": 189.7449999992914
+          },
+          {
+            "line": 53,
+            "first_note_number": 507,
+            "last_note_number": 512,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 193.42499999929137
+          },
+          {
+            "line": 54,
+            "first_note_number": 513,
+            "last_note_number": 523,
+            "note_count": 11,
+            "source_syllables": 6,
+            "first_note_existing_start": 195.29499999929138
+          },
+          {
+            "line": 55,
+            "first_note_number": 524,
+            "last_note_number": 529,
+            "note_count": 6,
+            "source_syllables": 4,
+            "first_note_existing_start": 198.6849999992914
+          },
+          {
+            "line": 56,
+            "first_note_number": 530,
+            "last_note_number": 541,
+            "note_count": 12,
+            "source_syllables": 8,
+            "first_note_existing_start": 200.75604417091836
+          },
+          {
+            "line": 57,
+            "first_note_number": 542,
+            "last_note_number": 552,
+            "note_count": 11,
+            "source_syllables": 11,
+            "first_note_existing_start": 204.51499999929138
+          },
+          {
+            "line": 58,
+            "first_note_number": 553,
+            "last_note_number": 560,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 207.2799999992914
+          },
+          {
+            "line": 59,
+            "first_note_number": 561,
+            "last_note_number": 578,
+            "note_count": 18,
+            "source_syllables": 13,
+            "first_note_existing_start": 210.7449999992914
+          },
+          {
+            "line": 60,
+            "first_note_number": 579,
+            "last_note_number": 583,
+            "note_count": 5,
+            "source_syllables": 5,
+            "first_note_existing_start": 216.7449999992914
+          },
+          {
+            "line": 61,
+            "first_note_number": 584,
+            "last_note_number": 589,
+            "note_count": 6,
+            "source_syllables": 5,
+            "first_note_existing_start": 218.54999999929137
+          },
+          {
+            "line": 62,
+            "first_note_number": 590,
+            "last_note_number": 599,
+            "note_count": 10,
+            "source_syllables": 7,
+            "first_note_existing_start": 219.97999999929138
+          },
+          {
+            "line": 63,
+            "first_note_number": 600,
+            "last_note_number": 604,
+            "note_count": 5,
+            "source_syllables": 3,
+            "first_note_existing_start": 223.47499999929138
+          },
+          {
+            "line": 64,
+            "first_note_number": 605,
+            "last_note_number": 610,
+            "note_count": 6,
+            "source_syllables": 5,
+            "first_note_existing_start": 224.8099999992914
+          },
+          {
+            "line": 65,
+            "first_note_number": 611,
+            "last_note_number": 615,
+            "note_count": 5,
+            "source_syllables": 5,
+            "first_note_existing_start": 226.91499999929138
+          },
+          {
+            "line": 66,
+            "first_note_number": 616,
+            "last_note_number": 625,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 228.29999999929137
+          }
+        ]
+      },
+      {
+        "count_weight": 0.3,
+        "status": "UNVERIFIED_STRUCTURAL_HYPOTHESIS",
+        "objective": 33.62721636853181,
+        "segments": [
+          {
+            "line": 1,
+            "first_note_number": 1,
+            "last_note_number": 12,
+            "note_count": 12,
+            "source_syllables": 10,
+            "first_note_existing_start": 29.775
+          },
+          {
+            "line": 2,
+            "first_note_number": 13,
+            "last_note_number": 21,
+            "note_count": 9,
+            "source_syllables": 9,
+            "first_note_existing_start": 33.515
+          },
+          {
+            "line": 3,
+            "first_note_number": 22,
+            "last_note_number": 32,
+            "note_count": 11,
+            "source_syllables": 11,
+            "first_note_existing_start": 37.005
+          },
+          {
+            "line": 4,
+            "first_note_number": 33,
+            "last_note_number": 40,
+            "note_count": 8,
+            "source_syllables": 11,
+            "first_note_existing_start": 40.655
+          },
+          {
+            "line": 5,
+            "first_note_number": 41,
+            "last_note_number": 48,
+            "note_count": 8,
+            "source_syllables": 10,
+            "first_note_existing_start": 42.3
+          },
+          {
+            "line": 6,
+            "first_note_number": 49,
+            "last_note_number": 58,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 45.05
+          },
+          {
+            "line": 7,
+            "first_note_number": 59,
+            "last_note_number": 65,
+            "note_count": 7,
+            "source_syllables": 7,
+            "first_note_existing_start": 47.565
+          },
+          {
+            "line": 8,
+            "first_note_number": 66,
+            "last_note_number": 75,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 49.235
+          },
+          {
+            "line": 9,
+            "first_note_number": 76,
+            "last_note_number": 84,
+            "note_count": 9,
+            "source_syllables": 11,
+            "first_note_existing_start": 51.525
+          },
+          {
+            "line": 10,
+            "first_note_number": 85,
+            "last_note_number": 91,
+            "note_count": 7,
+            "source_syllables": 8,
+            "first_note_existing_start": 53.825
+          },
+          {
+            "line": 11,
+            "first_note_number": 92,
+            "last_note_number": 95,
+            "note_count": 4,
+            "source_syllables": 4,
+            "first_note_existing_start": 55.665
+          },
+          {
+            "line": 12,
+            "first_note_number": 96,
+            "last_note_number": 108,
+            "note_count": 13,
+            "source_syllables": 13,
+            "first_note_existing_start": 56.605
+          },
+          {
+            "line": 13,
+            "first_note_number": 109,
+            "last_note_number": 114,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 58.74932538477891
+          },
+          {
+            "line": 14,
+            "first_note_number": 115,
+            "last_note_number": 126,
+            "note_count": 12,
+            "source_syllables": 11,
+            "first_note_existing_start": 62.35
+          },
+          {
+            "line": 15,
+            "first_note_number": 127,
+            "last_note_number": 134,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 66.07
+          },
+          {
+            "line": 16,
+            "first_note_number": 135,
+            "last_note_number": 146,
+            "note_count": 12,
+            "source_syllables": 10,
+            "first_note_existing_start": 69.75
+          },
+          {
+            "line": 17,
+            "first_note_number": 147,
+            "last_note_number": 159,
+            "note_count": 13,
+            "source_syllables": 13,
+            "first_note_existing_start": 72.505
+          },
+          {
+            "line": 18,
+            "first_note_number": 160,
+            "last_note_number": 171,
+            "note_count": 12,
+            "source_syllables": 16,
+            "first_note_existing_start": 77.135
+          },
+          {
+            "line": 19,
+            "first_note_number": 172,
+            "last_note_number": 183,
+            "note_count": 12,
+            "source_syllables": 12,
+            "first_note_existing_start": 79.655
+          },
+          {
+            "line": 20,
+            "first_note_number": 184,
+            "last_note_number": 191,
+            "note_count": 8,
+            "source_syllables": 14,
+            "first_note_existing_start": 83.345
+          },
+          {
+            "line": 21,
+            "first_note_number": 192,
+            "last_note_number": 197,
+            "note_count": 6,
+            "source_syllables": 7,
+            "first_note_existing_start": 85.93
+          },
+          {
+            "line": 22,
+            "first_note_number": 198,
+            "last_note_number": 198,
+            "note_count": 1,
+            "source_syllables": 3,
+            "first_note_existing_start": 88.255
+          },
+          {
+            "line": 23,
+            "first_note_number": 199,
+            "last_note_number": 216,
+            "note_count": 18,
+            "source_syllables": 11,
+            "first_note_existing_start": 88.7
+          },
+          {
+            "line": 24,
+            "first_note_number": 217,
+            "last_note_number": 217,
+            "note_count": 1,
+            "source_syllables": 3,
+            "first_note_existing_start": 99.31
+          },
+          {
+            "line": 25,
+            "first_note_number": 218,
+            "last_note_number": 229,
+            "note_count": 12,
+            "source_syllables": 13,
+            "first_note_existing_start": 99.525
+          },
+          {
+            "line": 26,
+            "first_note_number": 230,
+            "last_note_number": 236,
+            "note_count": 7,
+            "source_syllables": 7,
+            "first_note_existing_start": 103.455
+          },
+          {
+            "line": 27,
+            "first_note_number": 237,
+            "last_note_number": 242,
+            "note_count": 6,
+            "source_syllables": 8,
+            "first_note_existing_start": 106.95999999929138
+          },
+          {
+            "line": 28,
+            "first_note_number": 243,
+            "last_note_number": 250,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 108.73499999929139
+          },
+          {
+            "line": 29,
+            "first_note_number": 251,
+            "last_note_number": 256,
+            "note_count": 6,
+            "source_syllables": 8,
+            "first_note_existing_start": 110.60499999929138
+          },
+          {
+            "line": 30,
+            "first_note_number": 257,
+            "last_note_number": 274,
+            "note_count": 18,
+            "source_syllables": 18,
+            "first_note_existing_start": 112.22999999929138
+          },
+          {
+            "line": 31,
+            "first_note_number": 275,
+            "last_note_number": 284,
+            "note_count": 10,
+            "source_syllables": 11,
+            "first_note_existing_start": 116.32841870039682
+          },
+          {
+            "line": 32,
+            "first_note_number": 285,
+            "last_note_number": 292,
+            "note_count": 8,
+            "source_syllables": 9,
+            "first_note_existing_start": 118.43999999929139
+          },
+          {
+            "line": 33,
+            "first_note_number": 293,
+            "last_note_number": 305,
+            "note_count": 13,
+            "source_syllables": 14,
+            "first_note_existing_start": 120.05999999929138
+          },
+          {
+            "line": 34,
+            "first_note_number": 306,
+            "last_note_number": 322,
+            "note_count": 17,
+            "source_syllables": 18,
+            "first_note_existing_start": 123.54499999929138
+          },
+          {
+            "line": 35,
+            "first_note_number": 323,
+            "last_note_number": 340,
+            "note_count": 18,
+            "source_syllables": 18,
+            "first_note_existing_start": 126.96499999929138
+          },
+          {
+            "line": 36,
+            "first_note_number": 341,
+            "last_note_number": 354,
+            "note_count": 14,
+            "source_syllables": 14,
+            "first_note_existing_start": 130.9399999992914
+          },
+          {
+            "line": 37,
+            "first_note_number": 355,
+            "last_note_number": 360,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 134.51999999929137
+          },
+          {
+            "line": 38,
+            "first_note_number": 361,
+            "last_note_number": 373,
+            "note_count": 13,
+            "source_syllables": 11,
+            "first_note_existing_start": 138.07499999929138
+          },
+          {
+            "line": 39,
+            "first_note_number": 374,
+            "last_note_number": 382,
+            "note_count": 9,
+            "source_syllables": 8,
+            "first_note_existing_start": 141.73999999929137
+          },
+          {
+            "line": 40,
+            "first_note_number": 383,
+            "last_note_number": 393,
+            "note_count": 11,
+            "source_syllables": 10,
+            "first_note_existing_start": 145.4399999992914
+          },
+          {
+            "line": 41,
+            "first_note_number": 394,
+            "last_note_number": 407,
+            "note_count": 14,
+            "source_syllables": 13,
+            "first_note_existing_start": 148.1799999992914
+          },
+          {
+            "line": 42,
+            "first_note_number": 408,
+            "last_note_number": 423,
+            "note_count": 16,
+            "source_syllables": 16,
+            "first_note_existing_start": 152.82999999929137
+          },
+          {
+            "line": 43,
+            "first_note_number": 424,
+            "last_note_number": 434,
+            "note_count": 11,
+            "source_syllables": 12,
+            "first_note_existing_start": 156.25499999929139
+          },
+          {
+            "line": 44,
+            "first_note_number": 435,
+            "last_note_number": 442,
+            "note_count": 8,
+            "source_syllables": 14,
+            "first_note_existing_start": 159.17499999929137
+          },
+          {
+            "line": 45,
+            "first_note_number": 443,
+            "last_note_number": 448,
+            "note_count": 6,
+            "source_syllables": 7,
+            "first_note_existing_start": 161.3049999992914
+          },
+          {
+            "line": 46,
+            "first_note_number": 449,
+            "last_note_number": 450,
+            "note_count": 2,
+            "source_syllables": 3,
+            "first_note_existing_start": 162.97999999929138
+          },
+          {
+            "line": 47,
+            "first_note_number": 451,
+            "last_note_number": 464,
+            "note_count": 14,
+            "source_syllables": 11,
+            "first_note_existing_start": 164.38999999929138
+          },
+          {
+            "line": 48,
+            "first_note_number": 465,
+            "last_note_number": 467,
+            "note_count": 3,
+            "source_syllables": 3,
+            "first_note_existing_start": 171.3734051225907
+          },
+          {
+            "line": 49,
+            "first_note_number": 468,
+            "last_note_number": 480,
+            "note_count": 13,
+            "source_syllables": 13,
+            "first_note_existing_start": 175.2199999992914
+          },
+          {
+            "line": 50,
+            "first_note_number": 481,
+            "last_note_number": 486,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 182.3399999992914
+          },
+          {
+            "line": 51,
+            "first_note_number": 487,
+            "last_note_number": 497,
+            "note_count": 11,
+            "source_syllables": 10,
+            "first_note_existing_start": 186.04499999929138
+          },
+          {
+            "line": 52,
+            "first_note_number": 498,
+            "last_note_number": 506,
+            "note_count": 9,
+            "source_syllables": 8,
+            "first_note_existing_start": 189.7449999992914
+          },
+          {
+            "line": 53,
+            "first_note_number": 507,
+            "last_note_number": 512,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 193.42499999929137
+          },
+          {
+            "line": 54,
+            "first_note_number": 513,
+            "last_note_number": 523,
+            "note_count": 11,
+            "source_syllables": 6,
+            "first_note_existing_start": 195.29499999929138
+          },
+          {
+            "line": 55,
+            "first_note_number": 524,
+            "last_note_number": 529,
+            "note_count": 6,
+            "source_syllables": 4,
+            "first_note_existing_start": 198.6849999992914
+          },
+          {
+            "line": 56,
+            "first_note_number": 530,
+            "last_note_number": 541,
+            "note_count": 12,
+            "source_syllables": 8,
+            "first_note_existing_start": 200.75604417091836
+          },
+          {
+            "line": 57,
+            "first_note_number": 542,
+            "last_note_number": 552,
+            "note_count": 11,
+            "source_syllables": 11,
+            "first_note_existing_start": 204.51499999929138
+          },
+          {
+            "line": 58,
+            "first_note_number": 553,
+            "last_note_number": 560,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 207.2799999992914
+          },
+          {
+            "line": 59,
+            "first_note_number": 561,
+            "last_note_number": 578,
+            "note_count": 18,
+            "source_syllables": 13,
+            "first_note_existing_start": 210.7449999992914
+          },
+          {
+            "line": 60,
+            "first_note_number": 579,
+            "last_note_number": 583,
+            "note_count": 5,
+            "source_syllables": 5,
+            "first_note_existing_start": 216.7449999992914
+          },
+          {
+            "line": 61,
+            "first_note_number": 584,
+            "last_note_number": 589,
+            "note_count": 6,
+            "source_syllables": 5,
+            "first_note_existing_start": 218.54999999929137
+          },
+          {
+            "line": 62,
+            "first_note_number": 590,
+            "last_note_number": 599,
+            "note_count": 10,
+            "source_syllables": 7,
+            "first_note_existing_start": 219.97999999929138
+          },
+          {
+            "line": 63,
+            "first_note_number": 600,
+            "last_note_number": 604,
+            "note_count": 5,
+            "source_syllables": 3,
+            "first_note_existing_start": 223.47499999929138
+          },
+          {
+            "line": 64,
+            "first_note_number": 605,
+            "last_note_number": 610,
+            "note_count": 6,
+            "source_syllables": 5,
+            "first_note_existing_start": 224.8099999992914
+          },
+          {
+            "line": 65,
+            "first_note_number": 611,
+            "last_note_number": 615,
+            "note_count": 5,
+            "source_syllables": 5,
+            "first_note_existing_start": 226.91499999929138
+          },
+          {
+            "line": 66,
+            "first_note_number": 616,
+            "last_note_number": 625,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 228.29999999929137
+          }
+        ]
+      },
+      {
+        "count_weight": 0.6,
+        "status": "UNVERIFIED_STRUCTURAL_HYPOTHESIS",
+        "objective": 53.44637138394464,
+        "segments": [
+          {
+            "line": 1,
+            "first_note_number": 1,
+            "last_note_number": 12,
+            "note_count": 12,
+            "source_syllables": 10,
+            "first_note_existing_start": 29.775
+          },
+          {
+            "line": 2,
+            "first_note_number": 13,
+            "last_note_number": 21,
+            "note_count": 9,
+            "source_syllables": 9,
+            "first_note_existing_start": 33.515
+          },
+          {
+            "line": 3,
+            "first_note_number": 22,
+            "last_note_number": 32,
+            "note_count": 11,
+            "source_syllables": 11,
+            "first_note_existing_start": 37.005
+          },
+          {
+            "line": 4,
+            "first_note_number": 33,
+            "last_note_number": 40,
+            "note_count": 8,
+            "source_syllables": 11,
+            "first_note_existing_start": 40.655
+          },
+          {
+            "line": 5,
+            "first_note_number": 41,
+            "last_note_number": 48,
+            "note_count": 8,
+            "source_syllables": 10,
+            "first_note_existing_start": 42.3
+          },
+          {
+            "line": 6,
+            "first_note_number": 49,
+            "last_note_number": 58,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 45.05
+          },
+          {
+            "line": 7,
+            "first_note_number": 59,
+            "last_note_number": 65,
+            "note_count": 7,
+            "source_syllables": 7,
+            "first_note_existing_start": 47.565
+          },
+          {
+            "line": 8,
+            "first_note_number": 66,
+            "last_note_number": 75,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 49.235
+          },
+          {
+            "line": 9,
+            "first_note_number": 76,
+            "last_note_number": 84,
+            "note_count": 9,
+            "source_syllables": 11,
+            "first_note_existing_start": 51.525
+          },
+          {
+            "line": 10,
+            "first_note_number": 85,
+            "last_note_number": 92,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 53.825
+          },
+          {
+            "line": 11,
+            "first_note_number": 93,
+            "last_note_number": 96,
+            "note_count": 4,
+            "source_syllables": 4,
+            "first_note_existing_start": 55.82
+          },
+          {
+            "line": 12,
+            "first_note_number": 97,
+            "last_note_number": 109,
+            "note_count": 13,
+            "source_syllables": 13,
+            "first_note_existing_start": 56.74
+          },
+          {
+            "line": 13,
+            "first_note_number": 110,
+            "last_note_number": 115,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 58.944935527919505
+          },
+          {
+            "line": 14,
+            "first_note_number": 116,
+            "last_note_number": 126,
+            "note_count": 11,
+            "source_syllables": 11,
+            "first_note_existing_start": 62.46
+          },
+          {
+            "line": 15,
+            "first_note_number": 127,
+            "last_note_number": 134,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 66.07
+          },
+          {
+            "line": 16,
+            "first_note_number": 135,
+            "last_note_number": 144,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 69.75
+          },
+          {
+            "line": 17,
+            "first_note_number": 145,
+            "last_note_number": 157,
+            "note_count": 13,
+            "source_syllables": 13,
+            "first_note_existing_start": 72.07
+          },
+          {
+            "line": 18,
+            "first_note_number": 158,
+            "last_note_number": 171,
+            "note_count": 14,
+            "source_syllables": 16,
+            "first_note_existing_start": 75.99984564342404
+          },
+          {
+            "line": 19,
+            "first_note_number": 172,
+            "last_note_number": 183,
+            "note_count": 12,
+            "source_syllables": 12,
+            "first_note_existing_start": 79.655
+          },
+          {
+            "line": 20,
+            "first_note_number": 184,
+            "last_note_number": 195,
+            "note_count": 12,
+            "source_syllables": 14,
+            "first_note_existing_start": 83.345
+          },
+          {
+            "line": 21,
+            "first_note_number": 196,
+            "last_note_number": 202,
+            "note_count": 7,
+            "source_syllables": 7,
+            "first_note_existing_start": 87.095
+          },
+          {
+            "line": 22,
+            "first_note_number": 203,
+            "last_note_number": 205,
+            "note_count": 3,
+            "source_syllables": 3,
+            "first_note_existing_start": 92.14
+          },
+          {
+            "line": 23,
+            "first_note_number": 206,
+            "last_note_number": 216,
+            "note_count": 11,
+            "source_syllables": 11,
+            "first_note_existing_start": 92.995
+          },
+          {
+            "line": 24,
+            "first_note_number": 217,
+            "last_note_number": 217,
+            "note_count": 1,
+            "source_syllables": 3,
+            "first_note_existing_start": 99.31
+          },
+          {
+            "line": 25,
+            "first_note_number": 218,
+            "last_note_number": 229,
+            "note_count": 12,
+            "source_syllables": 13,
+            "first_note_existing_start": 99.525
+          },
+          {
+            "line": 26,
+            "first_note_number": 230,
+            "last_note_number": 236,
+            "note_count": 7,
+            "source_syllables": 7,
+            "first_note_existing_start": 103.455
+          },
+          {
+            "line": 27,
+            "first_note_number": 237,
+            "last_note_number": 242,
+            "note_count": 6,
+            "source_syllables": 8,
+            "first_note_existing_start": 106.95999999929138
+          },
+          {
+            "line": 28,
+            "first_note_number": 243,
+            "last_note_number": 250,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 108.73499999929139
+          },
+          {
+            "line": 29,
+            "first_note_number": 251,
+            "last_note_number": 256,
+            "note_count": 6,
+            "source_syllables": 8,
+            "first_note_existing_start": 110.60499999929138
+          },
+          {
+            "line": 30,
+            "first_note_number": 257,
+            "last_note_number": 274,
+            "note_count": 18,
+            "source_syllables": 18,
+            "first_note_existing_start": 112.22999999929138
+          },
+          {
+            "line": 31,
+            "first_note_number": 275,
+            "last_note_number": 284,
+            "note_count": 10,
+            "source_syllables": 11,
+            "first_note_existing_start": 116.32841870039682
+          },
+          {
+            "line": 32,
+            "first_note_number": 285,
+            "last_note_number": 292,
+            "note_count": 8,
+            "source_syllables": 9,
+            "first_note_existing_start": 118.43999999929139
+          },
+          {
+            "line": 33,
+            "first_note_number": 293,
+            "last_note_number": 305,
+            "note_count": 13,
+            "source_syllables": 14,
+            "first_note_existing_start": 120.05999999929138
+          },
+          {
+            "line": 34,
+            "first_note_number": 306,
+            "last_note_number": 322,
+            "note_count": 17,
+            "source_syllables": 18,
+            "first_note_existing_start": 123.54499999929138
+          },
+          {
+            "line": 35,
+            "first_note_number": 323,
+            "last_note_number": 340,
+            "note_count": 18,
+            "source_syllables": 18,
+            "first_note_existing_start": 126.96499999929138
+          },
+          {
+            "line": 36,
+            "first_note_number": 341,
+            "last_note_number": 354,
+            "note_count": 14,
+            "source_syllables": 14,
+            "first_note_existing_start": 130.9399999992914
+          },
+          {
+            "line": 37,
+            "first_note_number": 355,
+            "last_note_number": 360,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 134.51999999929137
+          },
+          {
+            "line": 38,
+            "first_note_number": 361,
+            "last_note_number": 373,
+            "note_count": 13,
+            "source_syllables": 11,
+            "first_note_existing_start": 138.07499999929138
+          },
+          {
+            "line": 39,
+            "first_note_number": 374,
+            "last_note_number": 382,
+            "note_count": 9,
+            "source_syllables": 8,
+            "first_note_existing_start": 141.73999999929137
+          },
+          {
+            "line": 40,
+            "first_note_number": 383,
+            "last_note_number": 392,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 145.4399999992914
+          },
+          {
+            "line": 41,
+            "first_note_number": 393,
+            "last_note_number": 405,
+            "note_count": 13,
+            "source_syllables": 13,
+            "first_note_existing_start": 148.01999999929137
+          },
+          {
+            "line": 42,
+            "first_note_number": 406,
+            "last_note_number": 421,
+            "note_count": 16,
+            "source_syllables": 16,
+            "first_note_existing_start": 151.98499999929138
+          },
+          {
+            "line": 43,
+            "first_note_number": 422,
+            "last_note_number": 433,
+            "note_count": 12,
+            "source_syllables": 12,
+            "first_note_existing_start": 155.9349999992914
+          },
+          {
+            "line": 44,
+            "first_note_number": 434,
+            "last_note_number": 442,
+            "note_count": 9,
+            "source_syllables": 14,
+            "first_note_existing_start": 158.9049999992914
+          },
+          {
+            "line": 45,
+            "first_note_number": 443,
+            "last_note_number": 448,
+            "note_count": 6,
+            "source_syllables": 7,
+            "first_note_existing_start": 161.3049999992914
+          },
+          {
+            "line": 46,
+            "first_note_number": 449,
+            "last_note_number": 450,
+            "note_count": 2,
+            "source_syllables": 3,
+            "first_note_existing_start": 162.97999999929138
+          },
+          {
+            "line": 47,
+            "first_note_number": 451,
+            "last_note_number": 464,
+            "note_count": 14,
+            "source_syllables": 11,
+            "first_note_existing_start": 164.38999999929138
+          },
+          {
+            "line": 48,
+            "first_note_number": 465,
+            "last_note_number": 467,
+            "note_count": 3,
+            "source_syllables": 3,
+            "first_note_existing_start": 171.3734051225907
+          },
+          {
+            "line": 49,
+            "first_note_number": 468,
+            "last_note_number": 480,
+            "note_count": 13,
+            "source_syllables": 13,
+            "first_note_existing_start": 175.2199999992914
+          },
+          {
+            "line": 50,
+            "first_note_number": 481,
+            "last_note_number": 486,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 182.3399999992914
+          },
+          {
+            "line": 51,
+            "first_note_number": 487,
+            "last_note_number": 497,
+            "note_count": 11,
+            "source_syllables": 10,
+            "first_note_existing_start": 186.04499999929138
+          },
+          {
+            "line": 52,
+            "first_note_number": 498,
+            "last_note_number": 506,
+            "note_count": 9,
+            "source_syllables": 8,
+            "first_note_existing_start": 189.7449999992914
+          },
+          {
+            "line": 53,
+            "first_note_number": 507,
+            "last_note_number": 512,
+            "note_count": 6,
+            "source_syllables": 6,
+            "first_note_existing_start": 193.42499999929137
+          },
+          {
+            "line": 54,
+            "first_note_number": 513,
+            "last_note_number": 523,
+            "note_count": 11,
+            "source_syllables": 6,
+            "first_note_existing_start": 195.29499999929138
+          },
+          {
+            "line": 55,
+            "first_note_number": 524,
+            "last_note_number": 529,
+            "note_count": 6,
+            "source_syllables": 4,
+            "first_note_existing_start": 198.6849999992914
+          },
+          {
+            "line": 56,
+            "first_note_number": 530,
+            "last_note_number": 541,
+            "note_count": 12,
+            "source_syllables": 8,
+            "first_note_existing_start": 200.75604417091836
+          },
+          {
+            "line": 57,
+            "first_note_number": 542,
+            "last_note_number": 552,
+            "note_count": 11,
+            "source_syllables": 11,
+            "first_note_existing_start": 204.51499999929138
+          },
+          {
+            "line": 58,
+            "first_note_number": 553,
+            "last_note_number": 560,
+            "note_count": 8,
+            "source_syllables": 8,
+            "first_note_existing_start": 207.2799999992914
+          },
+          {
+            "line": 59,
+            "first_note_number": 561,
+            "last_note_number": 578,
+            "note_count": 18,
+            "source_syllables": 13,
+            "first_note_existing_start": 210.7449999992914
+          },
+          {
+            "line": 60,
+            "first_note_number": 579,
+            "last_note_number": 583,
+            "note_count": 5,
+            "source_syllables": 5,
+            "first_note_existing_start": 216.7449999992914
+          },
+          {
+            "line": 61,
+            "first_note_number": 584,
+            "last_note_number": 589,
+            "note_count": 6,
+            "source_syllables": 5,
+            "first_note_existing_start": 218.54999999929137
+          },
+          {
+            "line": 62,
+            "first_note_number": 590,
+            "last_note_number": 599,
+            "note_count": 10,
+            "source_syllables": 7,
+            "first_note_existing_start": 219.97999999929138
+          },
+          {
+            "line": 63,
+            "first_note_number": 600,
+            "last_note_number": 604,
+            "note_count": 5,
+            "source_syllables": 3,
+            "first_note_existing_start": 223.47499999929138
+          },
+          {
+            "line": 64,
+            "first_note_number": 605,
+            "last_note_number": 610,
+            "note_count": 6,
+            "source_syllables": 5,
+            "first_note_existing_start": 224.8099999992914
+          },
+          {
+            "line": 65,
+            "first_note_number": 611,
+            "last_note_number": 615,
+            "note_count": 5,
+            "source_syllables": 5,
+            "first_note_existing_start": 226.91499999929138
+          },
+          {
+            "line": 66,
+            "first_note_number": 616,
+            "last_note_number": 625,
+            "note_count": 10,
+            "source_syllables": 10,
+            "first_note_existing_start": 228.29999999929137
+          }
+        ]
+      }
+    ],
+    "stability": [
+      {
+        "line": 1,
+        "candidate_first_notes": [
+          1,
+          1,
+          1
+        ],
+        "candidate_last_notes": [
+          12,
+          12,
+          12
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 2,
+        "candidate_first_notes": [
+          13,
+          13,
+          13
+        ],
+        "candidate_last_notes": [
+          21,
+          21,
+          21
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 3,
+        "candidate_first_notes": [
+          22,
+          22,
+          22
+        ],
+        "candidate_last_notes": [
+          32,
+          32,
+          32
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 4,
+        "candidate_first_notes": [
+          33,
+          33,
+          33
+        ],
+        "candidate_last_notes": [
+          40,
+          40,
+          40
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 5,
+        "candidate_first_notes": [
+          41,
+          41,
+          41
+        ],
+        "candidate_last_notes": [
+          48,
+          48,
+          48
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 6,
+        "candidate_first_notes": [
+          49,
+          49,
+          49
+        ],
+        "candidate_last_notes": [
+          58,
+          58,
+          58
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 7,
+        "candidate_first_notes": [
+          59,
+          59,
+          59
+        ],
+        "candidate_last_notes": [
+          65,
+          65,
+          65
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 8,
+        "candidate_first_notes": [
+          66,
+          66,
+          66
+        ],
+        "candidate_last_notes": [
+          75,
+          75,
+          75
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 9,
+        "candidate_first_notes": [
+          76,
+          76,
+          76
+        ],
+        "candidate_last_notes": [
+          84,
+          84,
+          84
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 10,
+        "candidate_first_notes": [
+          85,
+          85,
+          85
+        ],
+        "candidate_last_notes": [
+          91,
+          91,
+          92
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 11,
+        "candidate_first_notes": [
+          92,
+          92,
+          93
+        ],
+        "candidate_last_notes": [
+          95,
+          95,
+          96
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 12,
+        "candidate_first_notes": [
+          96,
+          96,
+          97
+        ],
+        "candidate_last_notes": [
+          108,
+          108,
+          109
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 13,
+        "candidate_first_notes": [
+          109,
+          109,
+          110
+        ],
+        "candidate_last_notes": [
+          114,
+          114,
+          115
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 14,
+        "candidate_first_notes": [
+          115,
+          115,
+          116
+        ],
+        "candidate_last_notes": [
+          126,
+          126,
+          126
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 15,
+        "candidate_first_notes": [
+          127,
+          127,
+          127
+        ],
+        "candidate_last_notes": [
+          134,
+          134,
+          134
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 16,
+        "candidate_first_notes": [
+          135,
+          135,
+          135
+        ],
+        "candidate_last_notes": [
+          147,
+          146,
+          144
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 17,
+        "candidate_first_notes": [
+          148,
+          147,
+          145
+        ],
+        "candidate_last_notes": [
+          159,
+          159,
+          157
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 18,
+        "candidate_first_notes": [
+          160,
+          160,
+          158
+        ],
+        "candidate_last_notes": [
+          171,
+          171,
+          171
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 19,
+        "candidate_first_notes": [
+          172,
+          172,
+          172
+        ],
+        "candidate_last_notes": [
+          183,
+          183,
+          183
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 20,
+        "candidate_first_notes": [
+          184,
+          184,
+          184
+        ],
+        "candidate_last_notes": [
+          191,
+          191,
+          195
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 21,
+        "candidate_first_notes": [
+          192,
+          192,
+          196
+        ],
+        "candidate_last_notes": [
+          197,
+          197,
+          202
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 22,
+        "candidate_first_notes": [
+          198,
+          198,
+          203
+        ],
+        "candidate_last_notes": [
+          198,
+          198,
+          205
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 23,
+        "candidate_first_notes": [
+          199,
+          199,
+          206
+        ],
+        "candidate_last_notes": [
+          216,
+          216,
+          216
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 24,
+        "candidate_first_notes": [
+          217,
+          217,
+          217
+        ],
+        "candidate_last_notes": [
+          217,
+          217,
+          217
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 25,
+        "candidate_first_notes": [
+          218,
+          218,
+          218
+        ],
+        "candidate_last_notes": [
+          229,
+          229,
+          229
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 26,
+        "candidate_first_notes": [
+          230,
+          230,
+          230
+        ],
+        "candidate_last_notes": [
+          237,
+          236,
+          236
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 27,
+        "candidate_first_notes": [
+          238,
+          237,
+          237
+        ],
+        "candidate_last_notes": [
+          242,
+          242,
+          242
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 28,
+        "candidate_first_notes": [
+          243,
+          243,
+          243
+        ],
+        "candidate_last_notes": [
+          250,
+          250,
+          250
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 29,
+        "candidate_first_notes": [
+          251,
+          251,
+          251
+        ],
+        "candidate_last_notes": [
+          256,
+          256,
+          256
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 30,
+        "candidate_first_notes": [
+          257,
+          257,
+          257
+        ],
+        "candidate_last_notes": [
+          274,
+          274,
+          274
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 31,
+        "candidate_first_notes": [
+          275,
+          275,
+          275
+        ],
+        "candidate_last_notes": [
+          284,
+          284,
+          284
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 32,
+        "candidate_first_notes": [
+          285,
+          285,
+          285
+        ],
+        "candidate_last_notes": [
+          292,
+          292,
+          292
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 33,
+        "candidate_first_notes": [
+          293,
+          293,
+          293
+        ],
+        "candidate_last_notes": [
+          305,
+          305,
+          305
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 34,
+        "candidate_first_notes": [
+          306,
+          306,
+          306
+        ],
+        "candidate_last_notes": [
+          322,
+          322,
+          322
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 35,
+        "candidate_first_notes": [
+          323,
+          323,
+          323
+        ],
+        "candidate_last_notes": [
+          340,
+          340,
+          340
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 36,
+        "candidate_first_notes": [
+          341,
+          341,
+          341
+        ],
+        "candidate_last_notes": [
+          354,
+          354,
+          354
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 37,
+        "candidate_first_notes": [
+          355,
+          355,
+          355
+        ],
+        "candidate_last_notes": [
+          360,
+          360,
+          360
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 38,
+        "candidate_first_notes": [
+          361,
+          361,
+          361
+        ],
+        "candidate_last_notes": [
+          373,
+          373,
+          373
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 39,
+        "candidate_first_notes": [
+          374,
+          374,
+          374
+        ],
+        "candidate_last_notes": [
+          382,
+          382,
+          382
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 40,
+        "candidate_first_notes": [
+          383,
+          383,
+          383
+        ],
+        "candidate_last_notes": [
+          393,
+          393,
+          392
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 41,
+        "candidate_first_notes": [
+          394,
+          394,
+          393
+        ],
+        "candidate_last_notes": [
+          407,
+          407,
+          405
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 42,
+        "candidate_first_notes": [
+          408,
+          408,
+          406
+        ],
+        "candidate_last_notes": [
+          423,
+          423,
+          421
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 43,
+        "candidate_first_notes": [
+          424,
+          424,
+          422
+        ],
+        "candidate_last_notes": [
+          434,
+          434,
+          433
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 44,
+        "candidate_first_notes": [
+          435,
+          435,
+          434
+        ],
+        "candidate_last_notes": [
+          442,
+          442,
+          442
+        ],
+        "stable_block": false,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 45,
+        "candidate_first_notes": [
+          443,
+          443,
+          443
+        ],
+        "candidate_last_notes": [
+          448,
+          448,
+          448
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 46,
+        "candidate_first_notes": [
+          449,
+          449,
+          449
+        ],
+        "candidate_last_notes": [
+          450,
+          450,
+          450
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 47,
+        "candidate_first_notes": [
+          451,
+          451,
+          451
+        ],
+        "candidate_last_notes": [
+          464,
+          464,
+          464
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 48,
+        "candidate_first_notes": [
+          465,
+          465,
+          465
+        ],
+        "candidate_last_notes": [
+          467,
+          467,
+          467
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 49,
+        "candidate_first_notes": [
+          468,
+          468,
+          468
+        ],
+        "candidate_last_notes": [
+          480,
+          480,
+          480
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 50,
+        "candidate_first_notes": [
+          481,
+          481,
+          481
+        ],
+        "candidate_last_notes": [
+          486,
+          486,
+          486
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 51,
+        "candidate_first_notes": [
+          487,
+          487,
+          487
+        ],
+        "candidate_last_notes": [
+          497,
+          497,
+          497
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 52,
+        "candidate_first_notes": [
+          498,
+          498,
+          498
+        ],
+        "candidate_last_notes": [
+          506,
+          506,
+          506
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 53,
+        "candidate_first_notes": [
+          507,
+          507,
+          507
+        ],
+        "candidate_last_notes": [
+          512,
+          512,
+          512
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 54,
+        "candidate_first_notes": [
+          513,
+          513,
+          513
+        ],
+        "candidate_last_notes": [
+          523,
+          523,
+          523
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 55,
+        "candidate_first_notes": [
+          524,
+          524,
+          524
+        ],
+        "candidate_last_notes": [
+          529,
+          529,
+          529
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 56,
+        "candidate_first_notes": [
+          530,
+          530,
+          530
+        ],
+        "candidate_last_notes": [
+          541,
+          541,
+          541
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 57,
+        "candidate_first_notes": [
+          542,
+          542,
+          542
+        ],
+        "candidate_last_notes": [
+          552,
+          552,
+          552
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 58,
+        "candidate_first_notes": [
+          553,
+          553,
+          553
+        ],
+        "candidate_last_notes": [
+          560,
+          560,
+          560
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 59,
+        "candidate_first_notes": [
+          561,
+          561,
+          561
+        ],
+        "candidate_last_notes": [
+          578,
+          578,
+          578
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 60,
+        "candidate_first_notes": [
+          579,
+          579,
+          579
+        ],
+        "candidate_last_notes": [
+          583,
+          583,
+          583
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 61,
+        "candidate_first_notes": [
+          584,
+          584,
+          584
+        ],
+        "candidate_last_notes": [
+          589,
+          589,
+          589
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 62,
+        "candidate_first_notes": [
+          590,
+          590,
+          590
+        ],
+        "candidate_last_notes": [
+          599,
+          599,
+          599
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 63,
+        "candidate_first_notes": [
+          600,
+          600,
+          600
+        ],
+        "candidate_last_notes": [
+          604,
+          604,
+          604
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 64,
+        "candidate_first_notes": [
+          605,
+          605,
+          605
+        ],
+        "candidate_last_notes": [
+          610,
+          610,
+          610
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 65,
+        "candidate_first_notes": [
+          611,
+          611,
+          611
+        ],
+        "candidate_last_notes": [
+          615,
+          615,
+          615
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      },
+      {
+        "line": 66,
+        "candidate_first_notes": [
+          616,
+          616,
+          616
+        ],
+        "candidate_last_notes": [
+          625,
+          625,
+          625
+        ],
+        "stable_block": true,
+        "independently_acoustically_verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "source": "official-qwen-returned-items-before-project-validation",
+  "duration": 8.3,
+  "language": "Korean",
+  "items": [
+    {
+      "text": "이",
+      "start_time": 0.0,
+      "end_time": 0.0
+    },
+    {
+      "text": "모",
+      "start_time": 3.76,
+      "end_time": 3.92
+    },
+    {
+      "text": "든",
+      "start_time": 3.92,
+      "end_time": 4.16
+    },
+    {
+      "text": "건",
+      "start_time": 4.4,
+      "end_time": 4.4
+    },
+    {
+      "text": "우",
+      "start_time": 4.72,
+      "end_time": 4.72
+    },
+    {
+      "text": "연",
+      "start_time": 4.8,
+      "end_time": 4.8
+    },
+    {
+      "text": "이",
+      "start_time": 5.36,
+      "end_time": 5.36
+    },
+    {
+      "text": "아",
+      "start_time": 5.36,
+      "end_time": 5.36
+    },
+    {
+      "text": "니",
+      "start_time": 6.24,
+      "end_time": 6.24
+    },
+    {
+      "text": "니",
+      "start_time": 6.24,
+      "end_time": 6.32
+    },
+    {
+      "text": "까",
+      "start_time": 6.32,
+      "end_time": 8.0
+    }
+  ]
+}

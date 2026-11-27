@@ -1,0 +1,251 @@
+{
+  "created_utc": "2026-11-19T15:02:54.328026+00:00",
+  "source_paths": [
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 여자 커버.svp",
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 가사.txt",
+    "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\1_BTS (방탄소년단) DNA_(Vocals).wav"
+  ],
+  "source_hashes": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "originals_preserved": "PASS",
+  "independent_full_svp_comparison_excluding_allowed_lyrics": "PASS",
+  "notes": 625,
+  "lyric_fields_changed": 581,
+  "whole_suite": {
+    "status": "PASS",
+    "passed": 386,
+    "seconds": 137.329,
+    "log": "work\\dna-end-to-end-20261119\\final-tests.log",
+    "log_sha256": "338d86e3a31e64a726d80a14fca840c0f71b68d08ee5c6e3f655ed875e64171f"
+  },
+  "python_syntax": {
+    "status": "PASS",
+    "files": 84
+  },
+  "code_sha256": "e52afc30a6c4a073889b70f7542ae28029acbfcad88e0d641a9400b82e68b4d2",
+  "git_diff_check": "PASS",
+  "structure": "COMPLETE",
+  "gui_transport": {
+    "status": "PASS",
+    "evidence": "work\\dna-real-gui-transport-20261119\\run-05c486f0c3a242c9b4c2275211fb7cc9\\result.json",
+    "evidence_sha256": "e8f9e69e6aea345323702090ab33995c460f300ab85d5da6022f9ba5715968c6",
+    "elapsed_s": 49.714,
+    "fresh_inference": true,
+    "cache_reused": false
+  },
+  "placement": {
+    "source_words": 261,
+    "placed_words": 244,
+    "missing_words": 17,
+    "unassigned_placeholders": 28,
+    "compressed_attack_notes": 52,
+    "placeholder_note_numbers": [
+      11,
+      12,
+      56,
+      57,
+      58,
+      183,
+      215,
+      216,
+      231,
+      339,
+      478,
+      479,
+      480,
+      519,
+      520,
+      521,
+      522,
+      523,
+      539,
+      540,
+      541,
+      598,
+      599,
+      621,
+      622,
+      623,
+      624,
+      625
+    ]
+  },
+  "missing_words": [
+    {
+      "word_index": 17,
+      "txt_line": 5,
+      "txt_word": "우리",
+      "unknown_start_s": 42.2575,
+      "unknown_end_s": 42.3375
+    },
+    {
+      "word_index": 36,
+      "txt_line": 9,
+      "txt_word": "yuh",
+      "unknown_start_s": 53.3775,
+      "unknown_end_s": 53.5775
+    },
+    {
+      "word_index": 41,
+      "txt_line": 10,
+      "txt_word": "처",
+      "unknown_start_s": 55.1575,
+      "unknown_end_s": 55.3775
+    },
+    {
+      "word_index": 80,
+      "txt_line": 19,
+      "txt_word": "우린",
+      "unknown_start_s": 78.9575,
+      "unknown_end_s": 79.0375
+    },
+    {
+      "word_index": 87,
+      "txt_line": 20,
+      "txt_word": "아마",
+      "unknown_start_s": 84.39750000000001,
+      "unknown_end_s": 85.1575
+    },
+    {
+      "word_index": 93,
+      "txt_line": 23,
+      "txt_word": "이",
+      "unknown_start_s": 88.8575,
+      "unknown_end_s": 88.8775
+    },
+    {
+      "word_index": 94,
+      "txt_line": 23,
+      "txt_word": "모든",
+      "unknown_start_s": 88.89750000000001,
+      "unknown_end_s": 91.2175
+    },
+    {
+      "word_index": 103,
+      "txt_line": 26,
+      "txt_word": "I",
+      "unknown_start_s": 103.73750000000001,
+      "unknown_end_s": 103.7575
+    },
+    {
+      "word_index": 111,
+      "txt_line": 27,
+      "txt_word": "want",
+      "unknown_start_s": 107.4375,
+      "unknown_end_s": 107.57749999999999
+    },
+    {
+      "word_index": 113,
+      "txt_line": 27,
+      "txt_word": "real",
+      "unknown_start_s": 107.89750000000001,
+      "unknown_end_s": 107.9975
+    },
+    {
+      "word_index": 141,
+      "txt_line": 32,
+      "txt_word": "lovers",
+      "unknown_start_s": 119.2175,
+      "unknown_end_s": 119.35749999999999
+    },
+    {
+      "word_index": 199,
+      "txt_line": 43,
+      "txt_word": "전생에도",
+      "unknown_start_s": 156.9175,
+      "unknown_end_s": 157.2575
+    },
+    {
+      "word_index": 205,
+      "txt_line": 44,
+      "txt_word": "아마",
+      "unknown_start_s": 159.9575,
+      "unknown_end_s": 160.07750000000001
+    },
+    {
+      "word_index": 211,
+      "txt_line": 47,
+      "txt_word": "이",
+      "unknown_start_s": 164.13750000000002,
+      "unknown_end_s": 164.1575
+    },
+    {
+      "word_index": 216,
+      "txt_line": 48,
+      "txt_word": "DNA",
+      "unknown_start_s": 172.5375,
+      "unknown_end_s": 174.0375
+    },
+    {
+      "word_index": 220,
+      "txt_line": 49,
+      "txt_word": "DNA",
+      "unknown_start_s": 179.13750000000002,
+      "unknown_end_s": 182.0375
+    },
+    {
+      "word_index": 238,
+      "txt_line": 57,
+      "txt_word": "이",
+      "unknown_start_s": 204.85750000000002,
+      "unknown_end_s": 204.8775
+    }
+  ],
+  "live_gui": {
+    "url": "http://127.0.0.1:28673",
+    "http": 200,
+    "mode": "blocks",
+    "component_count": 81,
+    "dependency_count": 29,
+    "api_names": [
+      "upload_svp",
+      "clear_svp",
+      "upload_txt",
+      "clear_txt",
+      "upload_wav",
+      "clear_wav",
+      "invalidate",
+      "change_model_selection",
+      "update_track_visibility",
+      "discover_tracks",
+      "change_selection",
+      "change_selection_1",
+      "change_selection_2",
+      "restore_selection",
+      "inspect_inputs",
+      "run",
+      "cancel",
+      "export",
+      "recover",
+      "filter_rows",
+      "filter_rows_1",
+      "filter_rows_2",
+      "filter_rows_3",
+      "select_note",
+      "reset_correction",
+      "select_correction",
+      "apply_correction",
+      "select_lyric",
+      "preview"
+    ],
+    "ui_visual": "NOT_RUN_USER_STOPPED_COMPUTER_USE",
+    "synthesis": "NOT_RUN",
+    "overall": "NOT_VERIFIED"
+  },
+  "studio_open": {
+    "previous_result_954ab50c": "OBSERVED_WINDOW_TITLE",
+    "latest_result": "NOT_RUN_USER_STOPPED_COMPUTER_USE"
+  },
+  "listening": "NOT_RUN_AUDIO_INPUT_UNAVAILABLE",
+  "synthesis": "NOT_RUN",
+  "musical_normality": "FAIL",
+  "overall": "NOT_VERIFIED",
+  "pending_scope": "Main melody versus overlapping vocal ownership is unresolved; parentheses alone do not prove backing roles.",
+  "model_default": "UNCHANGED_MMS_KOREAN",
+  "experimental_singing_model": "WORK_ONLY_PERSONAL_NONCOMMERCIAL_TERMS_PENDING_USER_USE_SCOPE",
+  "root_outputs_publication": "NOT_RUN_PARTIAL_RESULT_RETAINED_UNDER_WORK",
+  "prior_results": "PRESERVED; historical test counts and results not overwritten"
+}

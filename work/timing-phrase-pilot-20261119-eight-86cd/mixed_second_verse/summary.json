@@ -1,0 +1,165 @@
+{
+  "name": "mixed_second_verse",
+  "variant": "broad",
+  "lines": [
+    26,
+    32
+  ],
+  "word_range": [
+    103,
+    142
+  ],
+  "crop_source_s": [
+    103.55,
+    120.0
+  ],
+  "expected_words": 40,
+  "expected_hangul_syllables": 38,
+  "model_input_units": 62,
+  "raw_units": 62,
+  "valid_raw_spans": 52,
+  "zero_spans": 10,
+  "raw_overlaps": 0,
+  "valid_words": 31,
+  "accepted_units": 43,
+  "full_qwen_valid_words": 19,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 0.143,
+  "zero_span_units": [
+    {
+      "text": "ii",
+      "start_time": 3.84,
+      "end_time": 3.84,
+      "source_start_s": 107.39,
+      "source_end_s": 107.39
+    },
+    {
+      "text": "가",
+      "start_time": 11.04,
+      "end_time": 11.04,
+      "source_start_s": 114.59,
+      "source_end_s": 114.59
+    },
+    {
+      "text": "널",
+      "start_time": 11.04,
+      "end_time": 11.04,
+      "source_start_s": 114.59,
+      "source_end_s": 114.59
+    },
+    {
+      "text": "하",
+      "start_time": 11.12,
+      "end_time": 11.12,
+      "source_start_s": 114.67,
+      "source_end_s": 114.67
+    },
+    {
+      "text": "는",
+      "start_time": 11.6,
+      "end_time": 11.6,
+      "source_start_s": 115.14999999999999,
+      "source_end_s": 115.14999999999999
+    },
+    {
+      "text": "이",
+      "start_time": 12.8,
+      "end_time": 12.8,
+      "source_start_s": 116.35,
+      "source_end_s": 116.35
+    },
+    {
+      "text": "야",
+      "start_time": 13.6,
+      "end_time": 13.6,
+      "source_start_s": 117.14999999999999,
+      "source_end_s": 117.14999999999999
+    },
+    {
+      "text": "i",
+      "start_time": 13.68,
+      "end_time": 13.68,
+      "source_start_s": 117.22999999999999,
+      "source_end_s": 117.22999999999999
+    },
+    {
+      "text": "이",
+      "start_time": 15.44,
+      "end_time": 15.44,
+      "source_start_s": 118.99,
+      "source_end_s": 118.99
+    },
+    {
+      "text": "lovers",
+      "start_time": 16.32,
+      "end_time": 16.32,
+      "source_start_s": 119.87,
+      "source_end_s": 119.87
+    }
+  ],
+  "large_model_disagreements": [
+    {
+      "word_index": 112,
+      "source": "it",
+      "start_delta_s": -0.22749999999999204,
+      "end_delta_s": -0.1875000000000142
+    },
+    {
+      "word_index": 114,
+      "source": "love",
+      "start_delta_s": 0.2325000000000017,
+      "end_delta_s": 0.3924999999999841
+    },
+    {
+      "word_index": 115,
+      "source": "real",
+      "start_delta_s": 0.3725000000000023,
+      "end_delta_s": 0.45250000000000057
+    },
+    {
+      "word_index": 116,
+      "source": "love",
+      "start_delta_s": 0.7325000000000017,
+      "end_delta_s": 0.35249999999999204
+    },
+    {
+      "word_index": 117,
+      "source": "난",
+      "start_delta_s": 0.3744999999999976,
+      "end_delta_s": 0.19750000000000512
+    },
+    {
+      "word_index": 126,
+      "source": "DNA",
+      "start_delta_s": 0.012500000000002842,
+      "end_delta_s": 0.9124999999999943
+    },
+    {
+      "word_index": 127,
+      "source": "DNA",
+      "start_delta_s": 0.9925000000000068,
+      "end_delta_s": 1.1324999999999932
+    },
+    {
+      "word_index": 131,
+      "source": "하는데",
+      "start_delta_s": 0.21250000000000568,
+      "end_delta_s": 0.012499999999988631
+    },
+    {
+      "word_index": 137,
+      "source": "love",
+      "start_delta_s": -0.30749999999999034,
+      "end_delta_s": -0.06750000000000966
+    },
+    {
+      "word_index": 141,
+      "source": "lovers",
+      "start_delta_s": 0.09250000000000114,
+      "end_delta_s": 0.512500000000017
+    }
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

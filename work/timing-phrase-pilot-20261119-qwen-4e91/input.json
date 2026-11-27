@@ -1,0 +1,66 @@
+{
+  "source_paths": {
+    ".wav": "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\1_1_1_BTS (방탄소년단) DNA_(Vocals)_(Vocals)_(No Reverb).wav",
+    ".txt": "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 가사.txt",
+    ".svp": "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 여자 커버.svp"
+  },
+  "source_hashes": {
+    ".wav": "f44ac47287a2e00a97a2c4714a75cd41bc134b6775675b67d818bf398e8e0454",
+    ".txt": "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    ".svp": "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7"
+  },
+  "source_audio": {
+    "duration": 234.44761904761904,
+    "sample_rate": 44100,
+    "channels": 2,
+    "frames": 10339140,
+    "subtype": "PCM_16",
+    "model_sample_rate": 16000
+  },
+  "source_start_sample": 464400,
+  "source_stop_sample": 584000,
+  "actual_offset_s": 29.025,
+  "crop_samples": 119600,
+  "crop_duration_s": 7.475,
+  "crop_sha256": "cd56953354184ecdc9b008e5f75d30a41767da682b388714724d467b89ee27e9",
+  "crop_info": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\timing-phrase-pilot-20261119-qwen-4e91\\first-two-lines-16k-mono-float.wav\nsamplerate: 16000 Hz\nchannels: 1\nduration: 7.475 s\nformat: WAV (Microsoft) [WAV]\nsubtype: 32 bit float [FLOAT]",
+  "words": [
+    {
+      "column": 1,
+      "line": 1,
+      "source": "첫눈에"
+    },
+    {
+      "column": 5,
+      "line": 1,
+      "source": "널"
+    },
+    {
+      "column": 7,
+      "line": 1,
+      "source": "알아보게"
+    },
+    {
+      "column": 12,
+      "line": 1,
+      "source": "됐어"
+    },
+    {
+      "column": 1,
+      "line": 2,
+      "source": "서롤"
+    },
+    {
+      "column": 4,
+      "line": 2,
+      "source": "불러왔던"
+    },
+    {
+      "column": 9,
+      "line": 2,
+      "source": "것처럼"
+    }
+  ],
+  "manual_listening": "NOT_RUN",
+  "accuracy": "NOT_VERIFIED"
+}

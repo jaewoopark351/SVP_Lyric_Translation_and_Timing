@@ -1,0 +1,128 @@
+{
+  "name": "ending",
+  "variant": "broad",
+  "lines": [
+    60,
+    66
+  ],
+  "word_range": [
+    251,
+    260
+  ],
+  "crop_source_s": [
+    216.4,
+    234.44762500000002
+  ],
+  "expected_words": 10,
+  "expected_hangul_syllables": 14,
+  "model_input_units": 20,
+  "raw_units": 20,
+  "valid_raw_spans": 11,
+  "zero_spans": 9,
+  "raw_overlaps": 0,
+  "valid_words": 5,
+  "accepted_units": 7,
+  "full_qwen_valid_words": 0,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 0.146,
+  "zero_span_units": [
+    {
+      "text": "우",
+      "start_time": 3.84,
+      "end_time": 3.84,
+      "source_start_s": 220.24,
+      "source_end_s": 220.24
+    },
+    {
+      "text": "아",
+      "start_time": 4.48,
+      "end_time": 4.48,
+      "source_start_s": 220.88,
+      "source_end_s": 220.88
+    },
+    {
+      "text": "니",
+      "start_time": 4.48,
+      "end_time": 4.48,
+      "source_start_s": 220.88,
+      "source_end_s": 220.88
+    },
+    {
+      "text": "니",
+      "start_time": 4.48,
+      "end_time": 4.48,
+      "source_start_s": 220.88,
+      "source_end_s": 220.88
+    },
+    {
+      "text": "lalalalala",
+      "start_time": 9.44,
+      "end_time": 9.44,
+      "source_start_s": 225.84,
+      "source_end_s": 225.84
+    },
+    {
+      "text": "아",
+      "start_time": 11.84,
+      "end_time": 11.84,
+      "source_start_s": 228.24,
+      "source_end_s": 228.24
+    },
+    {
+      "text": "니",
+      "start_time": 11.84,
+      "end_time": 11.84,
+      "source_start_s": 228.24,
+      "source_end_s": 228.24
+    },
+    {
+      "text": "까",
+      "start_time": 12.8,
+      "end_time": 12.8,
+      "source_start_s": 229.20000000000002,
+      "source_end_s": 229.20000000000002
+    },
+    {
+      "text": "dna",
+      "start_time": 12.8,
+      "end_time": 12.8,
+      "source_start_s": 229.20000000000002,
+      "source_end_s": 229.20000000000002
+    }
+  ],
+  "large_model_disagreements": [
+    {
+      "word_index": 251,
+      "source": "La-la-la-la-la",
+      "start_delta_s": -0.3375000000000057,
+      "end_delta_s": 1.0425000000000182
+    },
+    {
+      "word_index": 252,
+      "source": "La-la-la-la-la",
+      "start_delta_s": 0.2224999999999966,
+      "end_delta_s": -0.6775000000000091
+    },
+    {
+      "word_index": 255,
+      "source": "DNA",
+      "start_delta_s": -2.257499999999993,
+      "end_delta_s": -1.397500000000008
+    },
+    {
+      "word_index": 256,
+      "source": "La-la-la-la-la",
+      "start_delta_s": -1.357500000000016,
+      "end_delta_s": -2.997499999999974
+    },
+    {
+      "word_index": 258,
+      "source": "우연이",
+      "start_delta_s": -0.7575000000000216,
+      "end_delta_s": -0.5174999999999841
+    }
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

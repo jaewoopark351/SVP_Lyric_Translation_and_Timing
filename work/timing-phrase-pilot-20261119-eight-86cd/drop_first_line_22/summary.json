@@ -1,0 +1,33 @@
+{
+  "name": "drop_first_line_22",
+  "variant": "single_line",
+  "lines": [
+    22,
+    22
+  ],
+  "word_range": [
+    92,
+    92
+  ],
+  "crop_source_s": [
+    87.8975,
+    89.0775
+  ],
+  "expected_words": 1,
+  "expected_hangul_syllables": 0,
+  "model_input_units": 1,
+  "raw_units": 1,
+  "valid_raw_spans": 1,
+  "zero_spans": 0,
+  "raw_overlaps": 0,
+  "valid_words": 1,
+  "accepted_units": 1,
+  "full_qwen_valid_words": 1,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 0.121,
+  "zero_span_units": [],
+  "large_model_disagreements": [],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

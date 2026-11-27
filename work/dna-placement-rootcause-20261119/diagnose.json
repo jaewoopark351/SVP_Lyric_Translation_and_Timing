@@ -1,0 +1,2222 @@
+{
+  "purpose": "Candidate-cost diagnostic, not acoustic accuracy assessment; no model inference or timing output writes.",
+  "current": {
+    "placed": 244,
+    "unplaced": {
+      "17": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "36": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "41": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "80": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "87": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "93": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "94": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "103": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "111": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "113": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "141": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다.",
+      "199": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "205": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "211": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "216": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다.",
+      "220": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다.",
+      "238": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+    },
+    "attack_notes": 526,
+    "compressed_notes": 52,
+    "sustain_notes": 71,
+    "verification": {
+      "placed_words": 244,
+      "unplaced_words": 17,
+      "source_order": "PASS",
+      "pronunciation": "NOT_VERIFIED",
+      "placement_policy": "word_note_groups_v1",
+      "symbol_chains": "PASS",
+      "source_accounting": "PASS"
+    },
+    "line_candidate_residuals": [
+      {
+        "line": 1,
+        "count": 10,
+        "signed_median_ms": 45.0,
+        "maximum_absolute_ms": 227.5
+      },
+      {
+        "line": 2,
+        "count": 9,
+        "signed_median_ms": 57.5,
+        "maximum_absolute_ms": 202.5
+      },
+      {
+        "line": 3,
+        "count": 11,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 212.5
+      },
+      {
+        "line": 4,
+        "count": 11,
+        "signed_median_ms": -52.5,
+        "maximum_absolute_ms": 157.5
+      },
+      {
+        "line": 5,
+        "count": 8,
+        "signed_median_ms": -57.5,
+        "maximum_absolute_ms": 192.5
+      },
+      {
+        "line": 6,
+        "count": 10,
+        "signed_median_ms": -20.0,
+        "maximum_absolute_ms": 272.5
+      },
+      {
+        "line": 7,
+        "count": 7,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 192.5
+      },
+      {
+        "line": 8,
+        "count": 10,
+        "signed_median_ms": 20.0,
+        "maximum_absolute_ms": 242.5
+      },
+      {
+        "line": 9,
+        "count": 10,
+        "signed_median_ms": 20.0,
+        "maximum_absolute_ms": 157.5
+      },
+      {
+        "line": 10,
+        "count": 7,
+        "signed_median_ms": 22.5,
+        "maximum_absolute_ms": 52.5
+      },
+      {
+        "line": 11,
+        "count": 4,
+        "signed_median_ms": -5.0,
+        "maximum_absolute_ms": 77.5
+      },
+      {
+        "line": 12,
+        "count": 13,
+        "signed_median_ms": 22.5,
+        "maximum_absolute_ms": 57.5
+      },
+      {
+        "line": 13,
+        "count": 6,
+        "signed_median_ms": 24.663,
+        "maximum_absolute_ms": 68.175
+      },
+      {
+        "line": 14,
+        "count": 11,
+        "signed_median_ms": 2.5,
+        "maximum_absolute_ms": 72.5
+      },
+      {
+        "line": 15,
+        "count": 8,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 87.5
+      },
+      {
+        "line": 16,
+        "count": 10,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 107.5
+      },
+      {
+        "line": 17,
+        "count": 13,
+        "signed_median_ms": 22.346,
+        "maximum_absolute_ms": 152.5
+      },
+      {
+        "line": 18,
+        "count": 16,
+        "signed_median_ms": 10.0,
+        "maximum_absolute_ms": 142.5
+      },
+      {
+        "line": 19,
+        "count": 10,
+        "signed_median_ms": 15.0,
+        "maximum_absolute_ms": 52.5
+      },
+      {
+        "line": 20,
+        "count": 12,
+        "signed_median_ms": 0.0,
+        "maximum_absolute_ms": 177.5
+      },
+      {
+        "line": 21,
+        "count": 7,
+        "signed_median_ms": 57.5,
+        "maximum_absolute_ms": 172.5
+      },
+      {
+        "line": 22,
+        "count": 3,
+        "signed_median_ms": 42.5,
+        "maximum_absolute_ms": 57.5
+      },
+      {
+        "line": 23,
+        "count": 8,
+        "signed_median_ms": -2.5,
+        "maximum_absolute_ms": 437.5
+      },
+      {
+        "line": 24,
+        "count": 3,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 32.5
+      },
+      {
+        "line": 25,
+        "count": 13,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 167.5
+      },
+      {
+        "line": 26,
+        "count": 6,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 52.5
+      },
+      {
+        "line": 27,
+        "count": 5,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 262.5
+      },
+      {
+        "line": 28,
+        "count": 8,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 147.5
+      },
+      {
+        "line": 29,
+        "count": 8,
+        "signed_median_ms": 7.5,
+        "maximum_absolute_ms": 147.5
+      },
+      {
+        "line": 30,
+        "count": 18,
+        "signed_median_ms": 35.0,
+        "maximum_absolute_ms": 257.5
+      },
+      {
+        "line": 31,
+        "count": 11,
+        "signed_median_ms": -29.081,
+        "maximum_absolute_ms": 272.5
+      },
+      {
+        "line": 32,
+        "count": 7,
+        "signed_median_ms": 7.5,
+        "maximum_absolute_ms": 67.5
+      },
+      {
+        "line": 33,
+        "count": 14,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 177.5
+      },
+      {
+        "line": 34,
+        "count": 18,
+        "signed_median_ms": 10.0,
+        "maximum_absolute_ms": 192.5
+      },
+      {
+        "line": 35,
+        "count": 18,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 92.5
+      },
+      {
+        "line": 36,
+        "count": 14,
+        "signed_median_ms": 15.0,
+        "maximum_absolute_ms": 182.5
+      },
+      {
+        "line": 37,
+        "count": 6,
+        "signed_median_ms": 35.0,
+        "maximum_absolute_ms": 97.5
+      },
+      {
+        "line": 38,
+        "count": 11,
+        "signed_median_ms": 2.5,
+        "maximum_absolute_ms": 162.5
+      },
+      {
+        "line": 39,
+        "count": 8,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 917.5
+      },
+      {
+        "line": 40,
+        "count": 10,
+        "signed_median_ms": 28.302,
+        "maximum_absolute_ms": 102.5
+      },
+      {
+        "line": 41,
+        "count": 13,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 212.5
+      },
+      {
+        "line": 42,
+        "count": 16,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 177.5
+      },
+      {
+        "line": 43,
+        "count": 8,
+        "signed_median_ms": -0.0,
+        "maximum_absolute_ms": 242.5
+      },
+      {
+        "line": 44,
+        "count": 12,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 152.5
+      },
+      {
+        "line": 45,
+        "count": 7,
+        "signed_median_ms": 87.5,
+        "maximum_absolute_ms": 287.5
+      },
+      {
+        "line": 46,
+        "count": 3,
+        "signed_median_ms": -67.5,
+        "maximum_absolute_ms": 97.5
+      },
+      {
+        "line": 47,
+        "count": 10,
+        "signed_median_ms": 2.5,
+        "maximum_absolute_ms": 284.095
+      },
+      {
+        "line": 49,
+        "count": 10,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 82.5
+      },
+      {
+        "line": 50,
+        "count": 6,
+        "signed_median_ms": 52.5,
+        "maximum_absolute_ms": 347.5
+      },
+      {
+        "line": 51,
+        "count": 10,
+        "signed_median_ms": -10.0,
+        "maximum_absolute_ms": 127.5
+      },
+      {
+        "line": 52,
+        "count": 8,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 242.5
+      },
+      {
+        "line": 53,
+        "count": 6,
+        "signed_median_ms": 15.0,
+        "maximum_absolute_ms": 47.5
+      },
+      {
+        "line": 54,
+        "count": 6,
+        "signed_median_ms": -7.5,
+        "maximum_absolute_ms": 22.5
+      },
+      {
+        "line": 55,
+        "count": 4,
+        "signed_median_ms": 62.5,
+        "maximum_absolute_ms": 122.5
+      },
+      {
+        "line": 56,
+        "count": 8,
+        "signed_median_ms": 10.0,
+        "maximum_absolute_ms": 122.5
+      },
+      {
+        "line": 57,
+        "count": 10,
+        "signed_median_ms": 50.0,
+        "maximum_absolute_ms": 277.5
+      },
+      {
+        "line": 58,
+        "count": 8,
+        "signed_median_ms": 15.0,
+        "maximum_absolute_ms": 117.5
+      },
+      {
+        "line": 59,
+        "count": 13,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 512.5
+      },
+      {
+        "line": 60,
+        "count": 5,
+        "signed_median_ms": -62.5,
+        "maximum_absolute_ms": 67.5
+      },
+      {
+        "line": 61,
+        "count": 5,
+        "signed_median_ms": -62.5,
+        "maximum_absolute_ms": 82.5
+      },
+      {
+        "line": 62,
+        "count": 7,
+        "signed_median_ms": 7.5,
+        "maximum_absolute_ms": 77.5
+      },
+      {
+        "line": 63,
+        "count": 3,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 177.5
+      },
+      {
+        "line": 64,
+        "count": 5,
+        "signed_median_ms": -72.5,
+        "maximum_absolute_ms": 87.5
+      },
+      {
+        "line": 65,
+        "count": 5,
+        "signed_median_ms": -52.5,
+        "maximum_absolute_ms": 77.5
+      },
+      {
+        "line": 66,
+        "count": 10,
+        "signed_median_ms": 10.0,
+        "maximum_absolute_ms": 137.5
+      }
+    ]
+  },
+  "with_sustain_fee_in_head_objective": {
+    "placed": 243,
+    "unplaced": {
+      "17": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "36": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "41": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "80": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "87": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "93": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "94": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "95": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "103": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "111": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "113": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "141": "여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다.",
+      "199": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "205": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "211": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "216": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다.",
+      "220": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다.",
+      "238": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다."
+    },
+    "attack_notes": 525,
+    "compressed_notes": 52,
+    "sustain_notes": 70,
+    "verification": {
+      "placed_words": 243,
+      "unplaced_words": 18,
+      "source_order": "PASS",
+      "pronunciation": "NOT_VERIFIED",
+      "placement_policy": "word_note_groups_v1",
+      "symbol_chains": "PASS",
+      "source_accounting": "PASS"
+    },
+    "line_candidate_residuals": [
+      {
+        "line": 1,
+        "count": 10,
+        "signed_median_ms": 45.0,
+        "maximum_absolute_ms": 227.5
+      },
+      {
+        "line": 2,
+        "count": 9,
+        "signed_median_ms": 57.5,
+        "maximum_absolute_ms": 202.5
+      },
+      {
+        "line": 3,
+        "count": 11,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 212.5
+      },
+      {
+        "line": 4,
+        "count": 11,
+        "signed_median_ms": -52.5,
+        "maximum_absolute_ms": 157.5
+      },
+      {
+        "line": 5,
+        "count": 8,
+        "signed_median_ms": -57.5,
+        "maximum_absolute_ms": 192.5
+      },
+      {
+        "line": 6,
+        "count": 10,
+        "signed_median_ms": -20.0,
+        "maximum_absolute_ms": 272.5
+      },
+      {
+        "line": 7,
+        "count": 7,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 192.5
+      },
+      {
+        "line": 8,
+        "count": 10,
+        "signed_median_ms": 20.0,
+        "maximum_absolute_ms": 242.5
+      },
+      {
+        "line": 9,
+        "count": 10,
+        "signed_median_ms": 20.0,
+        "maximum_absolute_ms": 157.5
+      },
+      {
+        "line": 10,
+        "count": 7,
+        "signed_median_ms": 22.5,
+        "maximum_absolute_ms": 52.5
+      },
+      {
+        "line": 11,
+        "count": 4,
+        "signed_median_ms": -5.0,
+        "maximum_absolute_ms": 77.5
+      },
+      {
+        "line": 12,
+        "count": 13,
+        "signed_median_ms": 22.5,
+        "maximum_absolute_ms": 57.5
+      },
+      {
+        "line": 13,
+        "count": 6,
+        "signed_median_ms": 24.663,
+        "maximum_absolute_ms": 68.175
+      },
+      {
+        "line": 14,
+        "count": 11,
+        "signed_median_ms": 2.5,
+        "maximum_absolute_ms": 72.5
+      },
+      {
+        "line": 15,
+        "count": 8,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 87.5
+      },
+      {
+        "line": 16,
+        "count": 10,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 107.5
+      },
+      {
+        "line": 17,
+        "count": 13,
+        "signed_median_ms": 22.346,
+        "maximum_absolute_ms": 152.5
+      },
+      {
+        "line": 18,
+        "count": 16,
+        "signed_median_ms": 10.0,
+        "maximum_absolute_ms": 142.5
+      },
+      {
+        "line": 19,
+        "count": 10,
+        "signed_median_ms": 15.0,
+        "maximum_absolute_ms": 52.5
+      },
+      {
+        "line": 20,
+        "count": 12,
+        "signed_median_ms": 0.0,
+        "maximum_absolute_ms": 177.5
+      },
+      {
+        "line": 21,
+        "count": 7,
+        "signed_median_ms": 57.5,
+        "maximum_absolute_ms": 172.5
+      },
+      {
+        "line": 22,
+        "count": 3,
+        "signed_median_ms": 42.5,
+        "maximum_absolute_ms": 57.5
+      },
+      {
+        "line": 23,
+        "count": 7,
+        "signed_median_ms": -17.5,
+        "maximum_absolute_ms": 137.5
+      },
+      {
+        "line": 24,
+        "count": 3,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 32.5
+      },
+      {
+        "line": 25,
+        "count": 13,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 167.5
+      },
+      {
+        "line": 26,
+        "count": 6,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 52.5
+      },
+      {
+        "line": 27,
+        "count": 5,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 262.5
+      },
+      {
+        "line": 28,
+        "count": 8,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 147.5
+      },
+      {
+        "line": 29,
+        "count": 8,
+        "signed_median_ms": 7.5,
+        "maximum_absolute_ms": 147.5
+      },
+      {
+        "line": 30,
+        "count": 18,
+        "signed_median_ms": 35.0,
+        "maximum_absolute_ms": 257.5
+      },
+      {
+        "line": 31,
+        "count": 11,
+        "signed_median_ms": -29.081,
+        "maximum_absolute_ms": 272.5
+      },
+      {
+        "line": 32,
+        "count": 7,
+        "signed_median_ms": 7.5,
+        "maximum_absolute_ms": 67.5
+      },
+      {
+        "line": 33,
+        "count": 14,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 177.5
+      },
+      {
+        "line": 34,
+        "count": 18,
+        "signed_median_ms": 10.0,
+        "maximum_absolute_ms": 192.5
+      },
+      {
+        "line": 35,
+        "count": 18,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 92.5
+      },
+      {
+        "line": 36,
+        "count": 14,
+        "signed_median_ms": 15.0,
+        "maximum_absolute_ms": 182.5
+      },
+      {
+        "line": 37,
+        "count": 6,
+        "signed_median_ms": 35.0,
+        "maximum_absolute_ms": 97.5
+      },
+      {
+        "line": 38,
+        "count": 11,
+        "signed_median_ms": 2.5,
+        "maximum_absolute_ms": 162.5
+      },
+      {
+        "line": 39,
+        "count": 8,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 917.5
+      },
+      {
+        "line": 40,
+        "count": 10,
+        "signed_median_ms": 28.302,
+        "maximum_absolute_ms": 102.5
+      },
+      {
+        "line": 41,
+        "count": 13,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 212.5
+      },
+      {
+        "line": 42,
+        "count": 16,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 177.5
+      },
+      {
+        "line": 43,
+        "count": 8,
+        "signed_median_ms": -0.0,
+        "maximum_absolute_ms": 242.5
+      },
+      {
+        "line": 44,
+        "count": 12,
+        "signed_median_ms": 12.5,
+        "maximum_absolute_ms": 152.5
+      },
+      {
+        "line": 45,
+        "count": 7,
+        "signed_median_ms": 87.5,
+        "maximum_absolute_ms": 287.5
+      },
+      {
+        "line": 46,
+        "count": 3,
+        "signed_median_ms": -67.5,
+        "maximum_absolute_ms": 97.5
+      },
+      {
+        "line": 47,
+        "count": 10,
+        "signed_median_ms": 2.5,
+        "maximum_absolute_ms": 284.095
+      },
+      {
+        "line": 49,
+        "count": 10,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 82.5
+      },
+      {
+        "line": 50,
+        "count": 6,
+        "signed_median_ms": 52.5,
+        "maximum_absolute_ms": 347.5
+      },
+      {
+        "line": 51,
+        "count": 10,
+        "signed_median_ms": -10.0,
+        "maximum_absolute_ms": 127.5
+      },
+      {
+        "line": 52,
+        "count": 8,
+        "signed_median_ms": 27.5,
+        "maximum_absolute_ms": 242.5
+      },
+      {
+        "line": 53,
+        "count": 6,
+        "signed_median_ms": 15.0,
+        "maximum_absolute_ms": 47.5
+      },
+      {
+        "line": 54,
+        "count": 6,
+        "signed_median_ms": -7.5,
+        "maximum_absolute_ms": 22.5
+      },
+      {
+        "line": 55,
+        "count": 4,
+        "signed_median_ms": 62.5,
+        "maximum_absolute_ms": 122.5
+      },
+      {
+        "line": 56,
+        "count": 8,
+        "signed_median_ms": 10.0,
+        "maximum_absolute_ms": 122.5
+      },
+      {
+        "line": 57,
+        "count": 10,
+        "signed_median_ms": 50.0,
+        "maximum_absolute_ms": 277.5
+      },
+      {
+        "line": 58,
+        "count": 8,
+        "signed_median_ms": 15.0,
+        "maximum_absolute_ms": 117.5
+      },
+      {
+        "line": 59,
+        "count": 13,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 512.5
+      },
+      {
+        "line": 60,
+        "count": 5,
+        "signed_median_ms": -62.5,
+        "maximum_absolute_ms": 67.5
+      },
+      {
+        "line": 61,
+        "count": 5,
+        "signed_median_ms": -62.5,
+        "maximum_absolute_ms": 82.5
+      },
+      {
+        "line": 62,
+        "count": 7,
+        "signed_median_ms": 7.5,
+        "maximum_absolute_ms": 77.5
+      },
+      {
+        "line": 63,
+        "count": 3,
+        "signed_median_ms": 17.5,
+        "maximum_absolute_ms": 177.5
+      },
+      {
+        "line": 64,
+        "count": 5,
+        "signed_median_ms": -72.5,
+        "maximum_absolute_ms": 87.5
+      },
+      {
+        "line": 65,
+        "count": 5,
+        "signed_median_ms": -52.5,
+        "maximum_absolute_ms": 77.5
+      },
+      {
+        "line": 66,
+        "count": 10,
+        "signed_median_ms": 10.0,
+        "maximum_absolute_ms": 137.5
+      }
+    ]
+  },
+  "skip_diagnostics": [
+    {
+      "word_index": 17,
+      "source": "우리",
+      "line": 5,
+      "skip_cost": 4.4,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 39,
+          "head_cost": 3.083333333333332,
+          "group_note_numbers": [
+            39,
+            40
+          ],
+          "layout_cost": 1.0972222222222112,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            15,
+            16
+          ],
+          "observation_start": 42.2575,
+          "head_start": 41.88
+        },
+        {
+          "note_number": 40,
+          "head_cost": 0.9861111111111222,
+          "group_note_numbers": [
+            40
+          ],
+          "layout_cost": 2.497222222222211,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            16
+          ],
+          "observation_start": 42.2575,
+          "head_start": 42.08
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 16,
+          "source": "걸",
+          "line": 4,
+          "observation": {
+            "start": 42.177499999999995,
+            "end": 42.2575,
+            "p": 0.002092,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            40
+          ]
+        },
+        {
+          "word_index": 17,
+          "source": "우리",
+          "line": 5,
+          "observation": {
+            "start": 42.2575,
+            "end": 42.3375,
+            "p": 0.27581,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 18,
+          "source": "만남은",
+          "line": 5,
+          "observation": {
+            "start": 42.3575,
+            "end": 43.957499999999996,
+            "p": 0.236085,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            41,
+            42,
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 36,
+      "source": "yuh",
+      "line": 9,
+      "skip_cost": 3.0,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 84,
+          "head_cost": 4.388888888888884,
+          "group_note_numbers": [
+            84
+          ],
+          "layout_cost": 0.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            35
+          ],
+          "observation_start": 53.3775,
+          "head_start": 52.915
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 35,
+          "source": "증거",
+          "line": 9,
+          "observation": {
+            "start": 52.6975,
+            "end": 52.9975,
+            "p": 0.076361,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            83,
+            84
+          ]
+        },
+        {
+          "word_index": 36,
+          "source": "yuh",
+          "line": 9,
+          "observation": {
+            "start": 53.3775,
+            "end": 53.5775,
+            "p": 0.009028,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 37,
+          "source": "너는",
+          "line": 10,
+          "observation": {
+            "start": 53.7975,
+            "end": 54.0775,
+            "p": 0.218977,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            85,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 41,
+      "source": "처",
+      "line": 10,
+      "skip_cost": 3.0,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 91,
+          "head_cost": 3.361111111111094,
+          "group_note_numbers": [
+            91
+          ],
+          "layout_cost": 0.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            40
+          ],
+          "observation_start": 55.1575,
+          "head_start": 54.78
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 40,
+          "source": "출처",
+          "line": 10,
+          "observation": {
+            "start": 54.537499999999994,
+            "end": 54.8575,
+            "p": 0.150838,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            90,
+            91
+          ]
+        },
+        {
+          "word_index": 41,
+          "source": "처",
+          "line": 10,
+          "observation": {
+            "start": 55.1575,
+            "end": 55.3775,
+            "p": 0.046638,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 42,
+          "source": "Take",
+          "line": 11,
+          "observation": {
+            "start": 55.6175,
+            "end": 55.8775,
+            "p": 0.062302,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 80,
+      "source": "우린",
+      "line": 19,
+      "skip_cost": 4.4,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 167,
+          "head_cost": 3.277777777777718,
+          "group_note_numbers": [
+            167,
+            168,
+            169
+          ],
+          "layout_cost": 0.41166666666663826,
+          "sustain_fee": 0.12,
+          "selected_owners": [
+            77,
+            78,
+            79
+          ],
+          "observation_start": 78.9575,
+          "head_start": 78.555
+        },
+        {
+          "note_number": 168,
+          "head_cost": 1.222222222222216,
+          "group_note_numbers": [
+            168,
+            169
+          ],
+          "layout_cost": 0.29166666666663826,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            78,
+            79
+          ],
+          "observation_start": 78.9575,
+          "head_start": 78.77
+        },
+        {
+          "note_number": 169,
+          "head_cost": 0.18055555555554925,
+          "group_note_numbers": [
+            169
+          ],
+          "layout_cost": 1.6916666666666382,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            79
+          ],
+          "observation_start": 78.9575,
+          "head_start": 78.925
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 79,
+          "source": "ya",
+          "line": 18,
+          "observation": {
+            "start": 78.91749999999999,
+            "end": 78.9575,
+            "p": 0.02522,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            169
+          ]
+        },
+        {
+          "word_index": 80,
+          "source": "우린",
+          "line": 19,
+          "observation": {
+            "start": 78.9575,
+            "end": 79.0375,
+            "p": 0.025788,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 81,
+          "source": "전생에도",
+          "line": 19,
+          "observation": {
+            "start": 79.0975,
+            "end": 79.8575,
+            "p": 0.133095,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 87,
+      "source": "아마",
+      "line": 20,
+      "skip_cost": 4.4,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 188,
+          "head_cost": 4.055555555555657,
+          "group_note_numbers": [
+            188,
+            189
+          ],
+          "layout_cost": 2.2361111111111303,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            86,
+            86
+          ],
+          "observation_start": 84.39750000000001,
+          "head_start": 83.95
+        },
+        {
+          "note_number": 189,
+          "head_cost": 1.569444444444517,
+          "group_note_numbers": [
+            189
+          ],
+          "layout_cost": 3.63611111111113,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            86
+          ],
+          "observation_start": 84.39750000000001,
+          "head_start": 84.115
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 86,
+          "source": "생에도",
+          "line": 20,
+          "observation": {
+            "start": 83.7775,
+            "end": 84.2175,
+            "p": 0.433567,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            187,
+            188,
+            189
+          ]
+        },
+        {
+          "word_index": 87,
+          "source": "아마",
+          "line": 20,
+          "observation": {
+            "start": 84.39750000000001,
+            "end": 85.1575,
+            "p": 0.021901,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 88,
+          "source": "다음",
+          "line": 20,
+          "observation": {
+            "start": 85.17750000000001,
+            "end": 85.4575,
+            "p": 0.124967,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            190
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 93,
+      "source": "이",
+      "line": 23,
+      "skip_cost": 3.0,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 199,
+          "head_cost": 0.8749999999999937,
+          "group_note_numbers": [
+            199
+          ],
+          "layout_cost": 0.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            92
+          ],
+          "observation_start": 88.8575,
+          "head_start": 88.7
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 92,
+          "source": "DNA",
+          "line": 22,
+          "observation": {
+            "start": 88.19749999999999,
+            "end": 88.7775,
+            "p": 0.069971,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            198,
+            199
+          ]
+        },
+        {
+          "word_index": 93,
+          "source": "이",
+          "line": 23,
+          "observation": {
+            "start": 88.8575,
+            "end": 88.8775,
+            "p": 0.007378,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 94,
+          "source": "모든",
+          "line": 23,
+          "observation": {
+            "start": 88.89750000000001,
+            "end": 91.2175,
+            "p": 0.035464,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        }
+      ]
+    },
+    {
+      "word_index": 94,
+      "source": "모든",
+      "line": 23,
+      "skip_cost": 4.4,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 199,
+          "head_cost": 1.0972222222222507,
+          "group_note_numbers": [
+            199
+          ],
+          "layout_cost": 5.4,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            92
+          ],
+          "observation_start": 88.89750000000001,
+          "head_start": 88.7
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 93,
+          "source": "이",
+          "line": 23,
+          "observation": {
+            "start": 88.8575,
+            "end": 88.8775,
+            "p": 0.007378,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 94,
+          "source": "모든",
+          "line": 23,
+          "observation": {
+            "start": 88.89750000000001,
+            "end": 91.2175,
+            "p": 0.035464,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 95,
+          "source": "건",
+          "line": 23,
+          "observation": {
+            "start": 91.2575,
+            "end": 91.5975,
+            "p": 0.024685,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            200,
+            201
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 103,
+      "source": "I",
+      "line": 26,
+      "skip_cost": 3.0,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 229,
+          "head_cost": 4.5277777777779225,
+          "group_note_numbers": [
+            229,
+            230
+          ],
+          "layout_cost": 0.12,
+          "sustain_fee": 0.12,
+          "selected_owners": [
+            102,
+            102
+          ],
+          "observation_start": 103.73750000000001,
+          "head_start": 103.205
+        },
+        {
+          "note_number": 230,
+          "head_cost": 1.569444444444517,
+          "group_note_numbers": [
+            230
+          ],
+          "layout_cost": 0.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            102
+          ],
+          "observation_start": 103.73750000000001,
+          "head_start": 103.455
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 102,
+          "source": "DNA",
+          "line": 25,
+          "observation": {
+            "start": 102.97749999999999,
+            "end": 103.5575,
+            "p": 0.484415,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            228,
+            229,
+            230
+          ]
+        },
+        {
+          "word_index": 103,
+          "source": "I",
+          "line": 26,
+          "observation": {
+            "start": 103.73750000000001,
+            "end": 103.7575,
+            "p": 0.042497,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 104,
+          "source": "want",
+          "line": 26,
+          "observation": {
+            "start": 105.5975,
+            "end": 105.7575,
+            "p": 0.40469,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            232
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 111,
+      "source": "want",
+      "line": 27,
+      "skip_cost": 3.0,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 237,
+          "head_cost": 4.194444452317944,
+          "group_note_numbers": [
+            237
+          ],
+          "layout_cost": 0.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            109
+          ],
+          "observation_start": 107.4375,
+          "head_start": 106.95999999929138
+        },
+        {
+          "note_number": 238,
+          "head_cost": 0.5138888928256178,
+          "group_note_numbers": [
+            238
+          ],
+          "layout_cost": 0.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            110
+          ],
+          "observation_start": 107.4375,
+          "head_start": 107.34499999929139
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 110,
+          "source": "I-I",
+          "line": 27,
+          "observation": {
+            "start": 107.35749999999999,
+            "end": 107.41749999999999,
+            "p": 0.081312,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            238
+          ]
+        },
+        {
+          "word_index": 111,
+          "source": "want",
+          "line": 27,
+          "observation": {
+            "start": 107.4375,
+            "end": 107.57749999999999,
+            "p": 0.544102,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 112,
+          "source": "it",
+          "line": 27,
+          "observation": {
+            "start": 107.85749999999999,
+            "end": 107.89750000000001,
+            "p": 0.051595,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            239
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 113,
+      "source": "real",
+      "line": 27,
+      "skip_cost": 3.0,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 239,
+          "head_cost": 0.4861111150479442,
+          "group_note_numbers": [
+            239
+          ],
+          "layout_cost": 0.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            112
+          ],
+          "observation_start": 107.89750000000001,
+          "head_start": 107.80999999929138
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 112,
+          "source": "it",
+          "line": 27,
+          "observation": {
+            "start": 107.85749999999999,
+            "end": 107.89750000000001,
+            "p": 0.051595,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            239
+          ]
+        },
+        {
+          "word_index": 113,
+          "source": "real",
+          "line": 27,
+          "observation": {
+            "start": 107.89750000000001,
+            "end": 107.9975,
+            "p": 0.012899,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 114,
+          "source": "love",
+          "line": 27,
+          "observation": {
+            "start": 108.0375,
+            "end": 108.1175,
+            "p": 0.253063,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            240
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 141,
+      "source": "lovers",
+      "line": 32,
+      "skip_cost": 4.4,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 287,
+          "head_cost": 3.8611111189846765,
+          "group_note_numbers": [
+            287,
+            288,
+            289
+          ],
+          "layout_cost": 0.9672222261588848,
+          "sustain_fee": 0.12,
+          "selected_owners": [
+            139,
+            139,
+            140
+          ],
+          "observation_start": 119.2175,
+          "head_start": 118.78999999929138
+        },
+        {
+          "note_number": 288,
+          "head_cost": 1.888888896762432,
+          "group_note_numbers": [
+            288,
+            289
+          ],
+          "layout_cost": 0.8472222261588848,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            139,
+            140
+          ],
+          "observation_start": 119.2175,
+          "head_start": 118.94999999929138
+        },
+        {
+          "note_number": 289,
+          "head_cost": 0.40277778171452877,
+          "group_note_numbers": [
+            289
+          ],
+          "layout_cost": 2.247222226158885,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            140
+          ],
+          "observation_start": 119.2175,
+          "head_start": 119.14499999929139
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 140,
+          "source": "true",
+          "line": 32,
+          "observation": {
+            "start": 119.07749999999999,
+            "end": 119.19749999999999,
+            "p": 0.114854,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            289
+          ]
+        },
+        {
+          "word_index": 141,
+          "source": "lovers",
+          "line": 32,
+          "observation": {
+            "start": 119.2175,
+            "end": 119.35749999999999,
+            "p": 0.101857,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 142,
+          "source": "lovers",
+          "line": 32,
+          "observation": {
+            "start": 119.35749999999999,
+            "end": 119.69749999999999,
+            "p": 0.597186,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            290,
+            291,
+            292
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 199,
+      "source": "전생에도",
+      "line": 43,
+      "skip_cost": 7.199999999999999,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 425,
+          "head_cost": 4.555555563428963,
+          "group_note_numbers": [
+            425,
+            426
+          ],
+          "layout_cost": 8.67500001181035,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            198,
+            198
+          ],
+          "observation_start": 156.9175,
+          "head_start": 156.41499999929138
+        },
+        {
+          "note_number": 426,
+          "head_cost": 0.8888888967623151,
+          "group_note_numbers": [
+            426
+          ],
+          "layout_cost": 10.07500001181035,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            198
+          ],
+          "observation_start": 156.9175,
+          "head_start": 156.7849999992914
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 198,
+          "source": "우린",
+          "line": 43,
+          "observation": {
+            "start": 156.6575,
+            "end": 156.9175,
+            "p": 0.000902,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            425,
+            426
+          ]
+        },
+        {
+          "word_index": 199,
+          "source": "전생에도",
+          "line": 43,
+          "observation": {
+            "start": 156.9175,
+            "end": 157.2575,
+            "p": 0.04567,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 200,
+          "source": "우린",
+          "line": 43,
+          "observation": {
+            "start": 157.2975,
+            "end": 157.4375,
+            "p": 0.333548,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            427,
+            428
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 205,
+      "source": "아마",
+      "line": 44,
+      "skip_cost": 4.4,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 437,
+          "head_cost": 4.222222230095933,
+          "group_note_numbers": [
+            437,
+            438,
+            439
+          ],
+          "layout_cost": 1.078333337269974,
+          "sustain_fee": 0.12,
+          "selected_owners": [
+            204,
+            204,
+            204
+          ],
+          "observation_start": 159.9575,
+          "head_start": 159.51499999929138
+        },
+        {
+          "note_number": 438,
+          "head_cost": 2.611111118984708,
+          "group_note_numbers": [
+            438,
+            439
+          ],
+          "layout_cost": 0.9583333372699738,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            204,
+            204
+          ],
+          "observation_start": 159.9575,
+          "head_start": 159.63999999929138
+        },
+        {
+          "note_number": 439,
+          "head_cost": 0.8472222261589638,
+          "group_note_numbers": [
+            439
+          ],
+          "layout_cost": 2.3583333372699737,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            204
+          ],
+          "observation_start": 159.9575,
+          "head_start": 159.8049999992914
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 204,
+          "source": "생에도",
+          "line": 44,
+          "observation": {
+            "start": 159.4775,
+            "end": 159.8775,
+            "p": 0.617302,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            437,
+            438,
+            439
+          ]
+        },
+        {
+          "word_index": 205,
+          "source": "아마",
+          "line": 44,
+          "observation": {
+            "start": 159.9575,
+            "end": 160.07750000000001,
+            "p": 0.003681,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 206,
+          "source": "다음",
+          "line": 44,
+          "observation": {
+            "start": 160.85750000000002,
+            "end": 161.0175,
+            "p": 0.011451,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            440,
+            441
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 211,
+      "source": "이",
+      "line": 47,
+      "skip_cost": 3.0,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 450,
+          "head_cost": 1.0416666706035471,
+          "group_note_numbers": [
+            450
+          ],
+          "layout_cost": 0.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            210
+          ],
+          "observation_start": 164.13750000000002,
+          "head_start": 163.94999999929138
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 210,
+          "source": "DNA",
+          "line": 46,
+          "observation": {
+            "start": 163.0175,
+            "end": 164.0375,
+            "p": 0.026441,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            449,
+            450
+          ]
+        },
+        {
+          "word_index": 211,
+          "source": "이",
+          "line": 47,
+          "observation": {
+            "start": 164.13750000000002,
+            "end": 164.1575,
+            "p": 0.117154,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 212,
+          "source": "모든",
+          "line": 47,
+          "observation": {
+            "start": 164.3375,
+            "end": 167.9775,
+            "p": 0.034456,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            451,
+            452,
+            453,
+            454
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 216,
+      "source": "DNA",
+      "line": 48,
+      "skip_cost": 5.8,
+      "with_sustain_fee_head": null,
+      "candidates": [],
+      "nearby": [
+        {
+          "word_index": 215,
+          "source": "아니니까",
+          "line": 47,
+          "observation": {
+            "start": 169.2975,
+            "end": 171.8375,
+            "p": 0.020535,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466
+          ]
+        },
+        {
+          "word_index": 216,
+          "source": "DNA",
+          "line": 48,
+          "observation": {
+            "start": 172.5375,
+            "end": 174.0375,
+            "p": 0.002064,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 217,
+          "source": "운명을",
+          "line": 49,
+          "observation": {
+            "start": 175.0175,
+            "end": 175.57750000000001,
+            "p": 0.030844,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            467,
+            468,
+            469
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 220,
+      "source": "DNA",
+      "line": 49,
+      "skip_cost": 5.8,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 478,
+          "head_cost": 3.6944444523181614,
+          "group_note_numbers": [
+            478,
+            479,
+            480
+          ],
+          "layout_cost": 8.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            null,
+            null,
+            null
+          ],
+          "observation_start": 179.13750000000002,
+          "head_start": 178.7149999992914
+        },
+        {
+          "note_number": 479,
+          "head_cost": 1.3472222261591407,
+          "group_note_numbers": [
+            479,
+            480
+          ],
+          "layout_cost": 9.4,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            null,
+            null
+          ],
+          "observation_start": 179.13750000000002,
+          "head_start": 178.89499999929137
+        },
+        {
+          "note_number": 480,
+          "head_cost": 0.2083333293964213,
+          "group_note_numbers": [
+            480
+          ],
+          "layout_cost": 10.8,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            null
+          ],
+          "observation_start": 179.13750000000002,
+          "head_start": 179.17499999929137
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 219,
+          "source": "둘이니까",
+          "line": 49,
+          "observation": {
+            "start": 176.6175,
+            "end": 177.6575,
+            "p": 0.060863,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            473,
+            474,
+            475,
+            476,
+            477
+          ]
+        },
+        {
+          "word_index": 220,
+          "source": "DNA",
+          "line": 49,
+          "observation": {
+            "start": 179.13750000000002,
+            "end": 182.0375,
+            "p": 0.010726,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 221,
+          "source": "돌아보지",
+          "line": 50,
+          "observation": {
+            "start": 182.2975,
+            "end": 182.91750000000002,
+            "p": 0.364613,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            481,
+            482,
+            483,
+            484
+          ]
+        }
+      ]
+    },
+    {
+      "word_index": 238,
+      "source": "이",
+      "line": 57,
+      "skip_cost": 3.0,
+      "with_sustain_fee_head": null,
+      "candidates": [
+        {
+          "note_number": 542,
+          "head_cost": 2.5277777856514505,
+          "group_note_numbers": [
+            542,
+            543
+          ],
+          "layout_cost": 0.12,
+          "sustain_fee": 0.12,
+          "selected_owners": [
+            237,
+            237
+          ],
+          "observation_start": 204.85750000000002,
+          "head_start": 204.51499999929138
+        },
+        {
+          "note_number": 543,
+          "head_cost": 0.6250000039367858,
+          "group_note_numbers": [
+            543
+          ],
+          "layout_cost": 0.0,
+          "sustain_fee": 0.0,
+          "selected_owners": [
+            237
+          ],
+          "observation_start": 204.85750000000002,
+          "head_start": 204.7449999992914
+        }
+      ],
+      "nearby": [
+        {
+          "word_index": 237,
+          "source": "oh-whoa",
+          "line": 56,
+          "observation": {
+            "start": 204.63750000000002,
+            "end": 204.8175,
+            "p": 0.078807,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            542,
+            543
+          ]
+        },
+        {
+          "word_index": 238,
+          "source": "이",
+          "line": 57,
+          "observation": {
+            "start": 204.85750000000002,
+            "end": 204.8775,
+            "p": 0.000761,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": []
+        },
+        {
+          "word_index": 239,
+          "source": "모든",
+          "line": 57,
+          "observation": {
+            "start": 204.8775,
+            "end": 205.4775,
+            "p": 0.248887,
+            "status": "AUTO"
+          },
+          "owned_note_numbers": [
+            544,
+            545,
+            546
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy_time_notes_changed": 0,
+  "production_inputs_unchanged": true
+}

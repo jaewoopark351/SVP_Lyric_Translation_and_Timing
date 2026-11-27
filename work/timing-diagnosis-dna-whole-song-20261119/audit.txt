@@ -1,0 +1,42 @@
+Supplied DNA whole-song diagnostic audit
+
+Exact reference: E:\동영상_편집\AI_커버\BTS(방탄소년단) - DNA ver 힝구\1_BTS (방탄소년단) DNA_(Vocals).wav
+WAV SHA-256: e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3 (start/end assertion PASS)
+
+The earlier alternate NoReverb waveform analysis is not valid for the supplied reference. It is preserved under the sibling alternate-dry-stem folder.
+
+P0 Exact inputs and physical note preservation: PASS
+Actual source/output SVP parsed; 625 referenced vocal notes; all non-lyrics fields identical. Exact supplied Vocals WAV hash verified at analysis start and end. TXT ledger contains 66 lines and 261 source tokens.
+
+P0 Global or local grid displacement: NO_GLOBAL_SHIFT_EVIDENCE
+Independent supplied-WAV band spectral-flux support is maximal at 0 ms globally and in 8 of 10 sections; first rap and outro support +10 ms. Nearest flux peak signed median +2.415 ms, absolute p90 41.805 ms across 625 original note starts.
+
+P0 Source accounting and every unplaced token: FAIL
+253/261 tokens placed, eight unplaced: zero-based indices 36, 41, 80, 94, 95, 111, 113, 216. No duplicate attack syllable IDs in the saved ledger. Every missing source token needs explicit acoustic/physical-note disposition; do not delete parenthesized echoes to improve counts.
+
+P0 Unassigned original placeholder notes: FAIL
+29 notes remain unchanged la, in 12 runs. Runs include notes 11-12 at 32.900-33.515, 200-201 at 91.695-92.015, 519-523 at 197.165-198.685, and 621-625 at 230.400-233.720. These require lyric/held-syllable ownership decisions on the supplied WAV before a normal-sounding export can be claimed.
+
+P0 Phrase-local re-alignment on repeated hooks: FAIL
+Line 23 loses source words 94 and 95, and line 47 spans the word 212 across 164.3375-167.9775. Repeated hook phrases must be bounded independently and compared with physical score runs. The supplied WAV has audible-energy evidence in these regions, unlike the alternate dry stem. Do not classify them as absent audio based on alternate input.
+
+P1 First verse, lines 1-4: PARTIAL
+First three lines now map 10/9/11 candidate attacks to 10/9/11 notes without compression. Line 4 maps 11 candidate syllables to eight notes with two compressed attacks. Check first-word syllables at notes 1-3, next word at note 4, the two leftover la notes 11-12, DNA-letter articulation, and line-4 compression with actual playback.
+
+P1 Rap and parenthesized backing repeats: FAIL
+44 source tokens are inside parentheses. Lines 18 and 20 map 16 and 14 candidate syllables onto 10 and eight notes; missing words include parenthesized yuh/echo and a main-line repeated token. Determine actual sequential/overlapping voice ownership rather than deleting or forcing repeats into the wrong note.
+
+P1 Acronym and stutter pronunciation: NOT_VERIFIED
+All twelve DNA-containing source tokens have explicit letter candidates, but several hooks still compress all three candidates into one note, one DNA token is unplaced, and mixed DNA plus Korean text uses raw letter fragments. I-I and La-la-la-la-la still rely on generic English spelling rules. Check actual Synthesizer V voice/dictionary behavior; CTC letter labels are not confirmed English or Korean letter-name phonemes.
+
+P1 Final verse and outro, lines 59-66: FAIL
+Line 66 maps ten candidate syllables onto six notes and leaves the final five notes as la. Last DNA source word is compressed onto note 620 at 229.440, while physical notes 621-625 continue through 233.720. The exact supplied WAV contains strong outro vocal energy; compare repeated phrase and letter attacks over the whole tail, not only the current CTC window ending 229.5775.
+
+P1 Studio opening and actual Korean synthesis: NOT_RUN
+Original referenced group database name/language/backend fields are blank and version is -2. The same blank values are preserved in output. A usable installed voice assignment and actual rendered playback must be observed separately from successful JSON parsing. Do not infer Korean synthesis support from the acoustic alignment model.
+
+P2 Suspected TXT spelling or transcription differences: UNKNOWN
+No actual lyric typo has been established from listening in this audit. Preserve every source word, its spelling, punctuation position, and repetition. Parentheses, I-I, mixed (DNA) plus particle, and hyphenated La runs are known parsing/pronunciation risks, not authorization to replace the supplied lyrics.
+
+Evidence files: whole-song-diagnosis.json; line-to-notes.csv; note-energy-evidence.csv; stereo-cancellation-evidence.json; whole-song-waveform-review.png; waveform-energy-observations.npz; reproducible audit_whole_song.py.
+No production edits, model inference, source modification, corrected SVP writes, listening, or Studio synthesis were performed by this diagnostic task.

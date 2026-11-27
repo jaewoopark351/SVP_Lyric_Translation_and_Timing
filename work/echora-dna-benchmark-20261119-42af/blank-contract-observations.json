@@ -1,0 +1,94 @@
+{
+  "echora-lead-logprobs": {
+    "top_argmax": [
+      {
+        "id": 29,
+        "label": "[PAD]",
+        "frames": 3419
+      },
+      {
+        "id": 1,
+        "label": "a",
+        "frames": 2127
+      },
+      {
+        "id": 5,
+        "label": "e",
+        "frames": 1333
+      },
+      {
+        "id": 15,
+        "label": "o",
+        "frames": 951
+      },
+      {
+        "id": 9,
+        "label": "i",
+        "frames": 914
+      },
+      {
+        "id": 14,
+        "label": "n",
+        "frames": 601
+      },
+      {
+        "id": 21,
+        "label": "u",
+        "frames": 482
+      },
+      {
+        "id": 19,
+        "label": "s",
+        "frames": 254
+      }
+    ],
+    "first_29s_pad29_fraction": 0.6337931034482759,
+    "first_29s_bar0_fraction": 0.0
+  },
+  "echora-stream2-logprobs": {
+    "top_argmax": [
+      {
+        "id": 29,
+        "label": "[PAD]",
+        "frames": 11578
+      },
+      {
+        "id": 1,
+        "label": "a",
+        "frames": 61
+      },
+      {
+        "id": 15,
+        "label": "o",
+        "frames": 32
+      },
+      {
+        "id": 5,
+        "label": "e",
+        "frames": 18
+      },
+      {
+        "id": 14,
+        "label": "n",
+        "frames": 16
+      },
+      {
+        "id": 9,
+        "label": "i",
+        "frames": 12
+      },
+      {
+        "id": 7,
+        "label": "g",
+        "frames": 3
+      },
+      {
+        "id": 23,
+        "label": "w",
+        "frames": 2
+      }
+    ],
+    "first_29s_pad29_fraction": 1.0,
+    "first_29s_bar0_fraction": 0.0
+  }
+}

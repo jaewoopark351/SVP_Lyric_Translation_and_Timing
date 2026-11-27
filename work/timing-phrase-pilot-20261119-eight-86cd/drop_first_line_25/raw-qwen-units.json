@@ -1,0 +1,62 @@
+{
+  "source": "official-qwen-returned-items-before-project-validation",
+  "duration": 4.5925,
+  "language": "Korean",
+  "items": [
+    {
+      "text": "운",
+      "start_time": 0.24,
+      "end_time": 0.24
+    },
+    {
+      "text": "명",
+      "start_time": 0.4,
+      "end_time": 0.64
+    },
+    {
+      "text": "을",
+      "start_time": 0.64,
+      "end_time": 0.8
+    },
+    {
+      "text": "찾",
+      "start_time": 0.88,
+      "end_time": 1.04
+    },
+    {
+      "text": "아",
+      "start_time": 1.04,
+      "end_time": 1.04
+    },
+    {
+      "text": "낸",
+      "start_time": 1.04,
+      "end_time": 1.84
+    },
+    {
+      "text": "둘",
+      "start_time": 1.84,
+      "end_time": 1.92
+    },
+    {
+      "text": "이",
+      "start_time": 2.24,
+      "end_time": 2.72
+    },
+    {
+      "text": "니",
+      "start_time": 2.72,
+      "end_time": 2.72
+    },
+    {
+      "text": "까",
+      "start_time": 2.72,
+      "end_time": 2.88
+    },
+    {
+      "text": "dna",
+      "start_time": 3.92,
+      "end_time": 4.4
+    }
+  ]
+}

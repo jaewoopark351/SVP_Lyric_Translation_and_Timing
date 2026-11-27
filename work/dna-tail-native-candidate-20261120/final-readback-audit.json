@@ -1,0 +1,13 @@
+{
+  "all4artifact_hashes": "PASS",
+  "allprotected_old_hashes": "PASS",
+  "review_context_semantics": "PASS",
+  "new_context_and_report_restricted_model_reference": "NONE",
+  "tail6_actions": "UNKNOWN_NEEDS_REVIEW",
+  "user_confirmed": false,
+  "analysis": "CACHED",
+  "fresh_analysis": "NOT_RUN",
+  "unresolved_notes": 23,
+  "unplaced_words": 17,
+  "symbol_risks": 0
+}

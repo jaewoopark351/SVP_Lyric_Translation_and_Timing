@@ -1,0 +1,87 @@
+{
+  "name": "chorus_first",
+  "variant": "broad",
+  "lines": [
+    13,
+    16
+  ],
+  "word_range": [
+    52,
+    66
+  ],
+  "crop_source_s": [
+    58.4,
+    73.0
+  ],
+  "expected_words": 15,
+  "expected_hangul_syllables": 32,
+  "model_input_units": 34,
+  "raw_units": 34,
+  "valid_raw_spans": 30,
+  "zero_spans": 4,
+  "raw_overlaps": 0,
+  "valid_words": 11,
+  "accepted_units": 28,
+  "full_qwen_valid_words": 9,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 16.389,
+  "zero_span_units": [
+    {
+      "text": "love",
+      "start_time": 0.96,
+      "end_time": 0.96,
+      "source_start_s": 59.36,
+      "source_end_s": 59.36
+    },
+    {
+      "text": "우",
+      "start_time": 7.68,
+      "end_time": 7.68,
+      "source_start_s": 66.08,
+      "source_end_s": 66.08
+    },
+    {
+      "text": "라",
+      "start_time": 9.92,
+      "end_time": 9.92,
+      "source_start_s": 68.32,
+      "source_end_s": 68.32
+    },
+    {
+      "text": "baby",
+      "start_time": 11.36,
+      "end_time": 11.36,
+      "source_start_s": 69.75999999999999,
+      "source_end_s": 69.75999999999999
+    }
+  ],
+  "large_model_disagreements": [
+    {
+      "word_index": 52,
+      "source": "걱정하지",
+      "start_delta_s": -0.31750000000000256,
+      "end_delta_s": -0.03750000000000142
+    },
+    {
+      "word_index": 55,
+      "source": "이",
+      "start_delta_s": -3.0174999999999983,
+      "end_delta_s": 0.0024999999999977263
+    },
+    {
+      "word_index": 59,
+      "source": "아니니까",
+      "start_delta_s": -0.05750000000000455,
+      "end_delta_s": 0.5625
+    },
+    {
+      "word_index": 66,
+      "source": "둘이니까",
+      "start_delta_s": -0.017499999999998295,
+      "end_delta_s": 0.42249999999999943
+    }
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

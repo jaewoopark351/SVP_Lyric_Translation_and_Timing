@@ -1,0 +1,476 @@
+{
+  "source_hashes_before": {
+    ".wav": "f44ac47287a2e00a97a2c4714a75cd41bc134b6775675b67d818bf398e8e0454",
+    ".txt": "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    ".svp": "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7"
+  },
+  "source_hashes_after": {
+    ".wav": "f44ac47287a2e00a97a2c4714a75cd41bc134b6775675b67d818bf398e8e0454",
+    ".txt": "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    ".svp": "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7"
+  },
+  "expected_words": 7,
+  "expected_syllables": 19,
+  "qwen_phrase_valid_words": 6,
+  "qwen_phrase_accepted_syllables": 17,
+  "qwen_phrase_raw_units": 19,
+  "qwen_phrase_raw_valid_spans": 18,
+  "qwen_phrase_raw_zero_spans": 1,
+  "qwen_full_valid_words_same_text": 2,
+  "qwen_full_raw_valid_spans_same_text": 14,
+  "qwen_full_raw_zero_spans_same_text": 5,
+  "actual_offset_s_applied_once_to_comparison": 29.025,
+  "provenance": {
+    "method": "QWEN_FORCED_ALIGNMENT",
+    "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+    "model_choice": "Qwen/Qwen3-ForcedAligner-0.6B",
+    "model_sha256": "45c4a57b2f9cbaea7344d0363e47fdb2e15dde660a6f6f2ac34961d3a2054fa8",
+    "wav_sha256": "cd56953354184ecdc9b008e5f75d30a41767da682b388714724d467b89ee27e9",
+    "text_sha256": "4eb87957db41730ea25a3154c6470a38921790c4fa0246456477b455be22b896",
+    "request_signature": "dffa76b47a170149baca2c54f50ee5d058a94a0ede01d0e37181c01416b5bffe",
+    "language": "kor",
+    "versions": {
+      "accelerate": "1.12.0",
+      "nagisa": "0.2.11",
+      "qwen-asr": "0.0.6",
+      "soynlp": "0.0.493",
+      "torch": "2.8.0+cu128",
+      "torchaudio": "2.8.0+cu128",
+      "transformers": "4.57.6"
+    },
+    "settings": {
+      "algorithm_version": 2,
+      "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "chunk_frames": 650,
+      "context_frames": 150,
+      "frame_center": 200,
+      "frame_samples": 320,
+      "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+      "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+      "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+      "receptive_samples": 400,
+      "sample_rate": 16000
+    },
+    "audio": {
+      "duration": 7.475,
+      "sample_rate": 16000,
+      "channels": 1,
+      "frames": 119600,
+      "subtype": "FLOAT",
+      "model_sample_rate": 16000
+    },
+    "device": "cuda:0",
+    "cache_reused": false,
+    "listening": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "word_count": 7,
+    "unsupported_words": 1,
+    "model_revision": "1c85775dfe71a2a90e6aeea682c6eb9df3d8848b",
+    "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+    "alignment_unit": "word",
+    "score_unavailable": true,
+    "korean_units": "hangul-syllable-spaces-latin-runs-v1",
+    "timestamp_postprocessing": "official-qwen-monotonic-fix; project-invalid-spans-unknown-only",
+    "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\timing-phrase-pilot-20261119-qwen-4e91\\audio\\attempt-9b76b3c04c0f43bbab62e643380aca43\\qwen-observations.json",
+    "raw_observations_sha256": "2f37097c109c5713aaa3f9eeeecafa63a18f43e50747cb9cfb0744c00a36f92f"
+  },
+  "rows": [
+    {
+      "word_index": 0,
+      "source": "첫눈에",
+      "qwen_phrase_status": "AUTO",
+      "qwen_phrase_start_s": 29.584999999999997,
+      "qwen_phrase_end_s": 30.384999999999998,
+      "qwen_phrase_units_source_time": [
+        {
+          "text": "첫",
+          "start": 29.584999999999997,
+          "end": 29.985
+        },
+        {
+          "text": "눈",
+          "start": 29.985,
+          "end": 30.305
+        },
+        {
+          "text": "에",
+          "start": 30.305,
+          "end": 30.384999999999998
+        }
+      ],
+      "qwen_full_status": "UNKNOWN",
+      "qwen_full_start_s": null,
+      "qwen_full_end_s": null,
+      "mms_start_s": 29.6375,
+      "mms_end_s": 30.2775,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 29.917499999999997,
+          "normalized": "ceos",
+          "observation_method": "CTC",
+          "p": 0.153221,
+          "start": 29.6375,
+          "text": "첫"
+        },
+        {
+          "char_end": 7,
+          "char_start": 4,
+          "end": 30.217499999999998,
+          "normalized": "nun",
+          "observation_method": "CTC",
+          "p": 0.278484,
+          "start": 30.0175,
+          "text": "눈"
+        },
+        {
+          "char_end": 8,
+          "char_start": 7,
+          "end": 30.2775,
+          "normalized": "e",
+          "observation_method": "CTC",
+          "p": 0.001686,
+          "start": 30.2575,
+          "text": "에"
+        }
+      ],
+      "mms_p": 0.181253
+    },
+    {
+      "word_index": 1,
+      "source": "널",
+      "qwen_phrase_status": "AUTO",
+      "qwen_phrase_start_s": 30.465,
+      "qwen_phrase_end_s": 30.705,
+      "qwen_phrase_units_source_time": [
+        {
+          "text": "널",
+          "start": 30.465,
+          "end": 30.705
+        }
+      ],
+      "qwen_full_status": "UNKNOWN",
+      "qwen_full_start_s": null,
+      "qwen_full_end_s": null,
+      "mms_start_s": 30.2975,
+      "mms_end_s": 30.6775,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 30.6775,
+          "normalized": "neol",
+          "observation_method": "CTC",
+          "p": 0.279389,
+          "start": 30.2975,
+          "text": "널"
+        }
+      ],
+      "mms_p": 0.279389
+    },
+    {
+      "word_index": 2,
+      "source": "알아보게",
+      "qwen_phrase_status": "AUTO",
+      "qwen_phrase_start_s": 30.705,
+      "qwen_phrase_end_s": 31.584999999999997,
+      "qwen_phrase_units_source_time": [
+        {
+          "text": "알",
+          "start": 30.705,
+          "end": 30.945
+        },
+        {
+          "text": "아",
+          "start": 31.025,
+          "end": 31.104999999999997
+        },
+        {
+          "text": "보",
+          "start": 31.104999999999997,
+          "end": 31.345
+        },
+        {
+          "text": "게",
+          "start": 31.345,
+          "end": 31.584999999999997
+        }
+      ],
+      "qwen_full_status": "UNKNOWN",
+      "qwen_full_start_s": null,
+      "qwen_full_end_s": null,
+      "mms_start_s": 30.8175,
+      "mms_end_s": 31.5175,
+      "mms_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 31.0175,
+          "normalized": "al",
+          "observation_method": "CTC",
+          "p": 0.497341,
+          "start": 30.8175,
+          "text": "알"
+        },
+        {
+          "char_end": 3,
+          "char_start": 2,
+          "end": 31.0775,
+          "normalized": "a",
+          "observation_method": "CTC",
+          "p": 0.939208,
+          "start": 31.057499999999997,
+          "text": "아"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 31.2975,
+          "normalized": "bo",
+          "observation_method": "CTC",
+          "p": 0.479352,
+          "start": 31.1775,
+          "text": "보"
+        },
+        {
+          "char_end": 7,
+          "char_start": 5,
+          "end": 31.5175,
+          "normalized": "ge",
+          "observation_method": "CTC",
+          "p": 0.471071,
+          "start": 31.417499999999997,
+          "text": "게"
+        }
+      ],
+      "mms_p": 0.547819
+    },
+    {
+      "word_index": 3,
+      "source": "됐어",
+      "qwen_phrase_status": "AUTO",
+      "qwen_phrase_start_s": 31.584999999999997,
+      "qwen_phrase_end_s": 32.144999999999996,
+      "qwen_phrase_units_source_time": [
+        {
+          "text": "됐",
+          "start": 31.584999999999997,
+          "end": 32.065
+        },
+        {
+          "text": "어",
+          "start": 32.065,
+          "end": 32.144999999999996
+        }
+      ],
+      "qwen_full_status": "AUTO",
+      "qwen_full_start_s": 31.52,
+      "qwen_full_end_s": 32.16,
+      "mms_start_s": 31.6375,
+      "mms_end_s": 33.2175,
+      "mms_units": [
+        {
+          "char_end": 6,
+          "char_start": 0,
+          "end": 32.0175,
+          "normalized": "dwaiss",
+          "observation_method": "CTC",
+          "p": 0.312962,
+          "start": 31.6375,
+          "text": "됐"
+        },
+        {
+          "char_end": 8,
+          "char_start": 6,
+          "end": 33.2175,
+          "normalized": "eo",
+          "observation_method": "CTC",
+          "p": 0.013055,
+          "start": 32.1175,
+          "text": "어"
+        }
+      ],
+      "mms_p": 0.237985
+    },
+    {
+      "word_index": 4,
+      "source": "서롤",
+      "qwen_phrase_status": "UNKNOWN",
+      "qwen_phrase_start_s": null,
+      "qwen_phrase_end_s": null,
+      "qwen_phrase_units_source_time": [],
+      "qwen_full_status": "UNKNOWN",
+      "qwen_full_start_s": null,
+      "qwen_full_end_s": null,
+      "mms_start_s": 33.4375,
+      "mms_end_s": 33.9175,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 33.5975,
+          "normalized": "seo",
+          "observation_method": "CTC",
+          "p": 0.648676,
+          "start": 33.4375,
+          "text": "서"
+        },
+        {
+          "char_end": 6,
+          "char_start": 3,
+          "end": 33.9175,
+          "normalized": "rol",
+          "observation_method": "CTC",
+          "p": 0.356074,
+          "start": 33.7375,
+          "text": "롤"
+        }
+      ],
+      "mms_p": 0.502375
+    },
+    {
+      "word_index": 5,
+      "source": "불러왔던",
+      "qwen_phrase_status": "AUTO",
+      "qwen_phrase_start_s": 33.905,
+      "qwen_phrase_end_s": 34.864999999999995,
+      "qwen_phrase_units_source_time": [
+        {
+          "text": "불",
+          "start": 33.905,
+          "end": 34.144999999999996
+        },
+        {
+          "text": "러",
+          "start": 34.144999999999996,
+          "end": 34.305
+        },
+        {
+          "text": "왔",
+          "start": 34.305,
+          "end": 34.625
+        },
+        {
+          "text": "던",
+          "start": 34.625,
+          "end": 34.864999999999995
+        }
+      ],
+      "qwen_full_status": "UNKNOWN",
+      "qwen_full_start_s": null,
+      "qwen_full_end_s": null,
+      "mms_start_s": 33.9775,
+      "mms_end_s": 34.8375,
+      "mms_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 34.1575,
+          "normalized": "bul",
+          "observation_method": "CTC",
+          "p": 0.695764,
+          "start": 33.9775,
+          "text": "불"
+        },
+        {
+          "char_end": 6,
+          "char_start": 3,
+          "end": 34.2175,
+          "normalized": "reo",
+          "observation_method": "CTC",
+          "p": 0.125775,
+          "start": 34.1575,
+          "text": "러"
+        },
+        {
+          "char_end": 10,
+          "char_start": 6,
+          "end": 34.5775,
+          "normalized": "wass",
+          "observation_method": "CTC",
+          "p": 0.295637,
+          "start": 34.2575,
+          "text": "왔"
+        },
+        {
+          "char_end": 14,
+          "char_start": 10,
+          "end": 34.8375,
+          "normalized": "deon",
+          "observation_method": "CTC",
+          "p": 0.288638,
+          "start": 34.637499999999996,
+          "text": "던"
+        }
+      ],
+      "mms_p": 0.34298
+    },
+    {
+      "word_index": 6,
+      "source": "것처럼",
+      "qwen_phrase_status": "AUTO",
+      "qwen_phrase_start_s": 34.864999999999995,
+      "qwen_phrase_end_s": 35.824999999999996,
+      "qwen_phrase_units_source_time": [
+        {
+          "text": "것",
+          "start": 34.864999999999995,
+          "end": 35.105
+        },
+        {
+          "text": "처",
+          "start": 35.105,
+          "end": 35.265
+        },
+        {
+          "text": "럼",
+          "start": 35.265,
+          "end": 35.824999999999996
+        }
+      ],
+      "qwen_full_status": "AUTO",
+      "qwen_full_start_s": 34.88,
+      "qwen_full_end_s": 35.28,
+      "mms_start_s": 34.8575,
+      "mms_end_s": 35.7375,
+      "mms_units": [
+        {
+          "char_end": 4,
+          "char_start": 0,
+          "end": 35.0175,
+          "normalized": "geos",
+          "observation_method": "CTC",
+          "p": 0.176133,
+          "start": 34.8575,
+          "text": "것"
+        },
+        {
+          "char_end": 7,
+          "char_start": 4,
+          "end": 35.1975,
+          "normalized": "ceo",
+          "observation_method": "CTC",
+          "p": 0.375516,
+          "start": 35.0775,
+          "text": "처"
+        },
+        {
+          "char_end": 11,
+          "char_start": 7,
+          "end": 35.7375,
+          "normalized": "reom",
+          "observation_method": "CTC",
+          "p": 0.414412,
+          "start": 35.2575,
+          "text": "럼"
+        }
+      ],
+      "mms_p": 0.317157
+    }
+  ],
+  "manual_listening": "NOT_RUN",
+  "accuracy": "NOT_VERIFIED",
+  "interpretation": "Valid spans and coverage measure structural output, not timing accuracy. No SVP has been written."
+}

@@ -1,0 +1,10 @@
+{
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN",
+  "parentheses_roles": "217 non-parenthetical and44 parenthetical tokens are textual categories only; parentheses do not prove voice role. The parenthetical DNA hook may be lead. Two-stream paths are diagnostic hypotheses, not export-ready singer assignments.",
+  "ctc_counts": "Positive CTC spans are guaranteed by forced-path construction, not accurate coverage.",
+  "model_scores": "CTC posterior means are model observations, not word accuracy probabilities. Cross-model score comparisons are not calibrated.",
+  "timing_reference": "Frame center200samples/16000Hz plus320sample strides; source window slices preserve original frame origin.",
+  "code_license": "Reviewed experimental phonological rules reference AGPL-3.0 app source; no production integration is authorized by this benchmark result.",
+  "model_license": "Echora model card states personal non-commercial use; no public GUI default integration performed."
+}

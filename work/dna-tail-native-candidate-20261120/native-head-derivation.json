@@ -1,0 +1,53 @@
+{
+  "basis": "Primary native fair-context source260 candidates matched to nearest original note onset over all625notes.",
+  "primary_raw": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-jamo-pilot-20261120-hyyoka-38a1\\ending_context\\raw.json",
+  "primary_sha256": "da4827b763a4fe32bcb434bc1db858201b59a6a3d37c9e631559c6be8a32d0d6",
+  "secondary_raw": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-jamo-pilot-20261120-hyyoka-38a1\\ending_context_wide\\raw.json",
+  "secondary_sha256": "43e45a088d40d2b93800b9b609a060af192ebf296267ec12d9cac70b9139a85b",
+  "model_id": "hyyoka/wav2vec2-xlsr-korean-senior",
+  "revision": "9c00dc1ccac66c7486406bbd8ab89a92d38966f7",
+  "parts": [
+    {
+      "source_word_index": 260,
+      "source_char_start": 0,
+      "native_text": "디",
+      "primary_measured_onset_s": 230.3725,
+      "secondary_measured_onset_s": 230.3725,
+      "original_note_number": 621,
+      "original_note_start_s": 230.3999999992914,
+      "absolute_difference_ms": 27.49999929139335,
+      "second_best_difference_ms": 222.49999929138653,
+      "primary_ctc_p": 0.24768086906988174,
+      "status": "UNCONFIRMED_MODEL_CANDIDATE"
+    },
+    {
+      "source_word_index": 260,
+      "source_char_start": 1,
+      "native_text": "엔",
+      "primary_measured_onset_s": 230.57250000000002,
+      "secondary_measured_onset_s": 230.4725,
+      "original_note_number": 622,
+      "original_note_start_s": 230.5949999992914,
+      "absolute_difference_ms": 22.499999291369477,
+      "second_best_difference_ms": 172.5000007086237,
+      "primary_ctc_p": 0.21820951675969505,
+      "status": "UNCONFIRMED_MODEL_CANDIDATE"
+    },
+    {
+      "source_word_index": 260,
+      "source_char_start": 2,
+      "native_text": "에",
+      "primary_measured_onset_s": 230.85250000000002,
+      "secondary_measured_onset_s": 230.8525,
+      "original_note_number": 623,
+      "original_note_start_s": 230.85499999929138,
+      "absolute_difference_ms": 2.499999291359245,
+      "second_best_difference_ms": 257.50000070863166,
+      "primary_ctc_p": 0.017144846846349537,
+      "status": "UNCONFIRMED_MODEL_CANDIDATE"
+    }
+  ],
+  "ambiguity": "Secondary context N starts100ms earlier. Low-scoring A diphthong and all long-tail release remain UNKNOWN.",
+  "note_timing": "UNCHANGED",
+  "user_confirmed": false
+}

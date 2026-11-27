@@ -1,0 +1,61 @@
+{
+  "words": [
+    {
+      "word_index": 0,
+      "line": 22,
+      "column": 2,
+      "source": "DNA",
+      "global_word_index": 92,
+      "normalized": "dna",
+      "status": "AUTO",
+      "reason": "",
+      "start": 0.32,
+      "end": 0.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "dna",
+          "start": 0.32,
+          "end": 0.56
+        }
+      ]
+    }
+  ],
+  "word_rows_source_time": [
+    {
+      "global_word_index": 92,
+      "line": 22,
+      "source": "DNA",
+      "phrase_status": "AUTO",
+      "reason": "",
+      "phrase_start_s": 88.21749999999999,
+      "phrase_end_s": 88.4575,
+      "phrase_units": [
+        {
+          "text": "dna",
+          "start": 88.21749999999999,
+          "end": 88.4575
+        }
+      ],
+      "full_qwen_status": "AUTO",
+      "full_qwen_start_s": 79.36,
+      "full_qwen_end_s": 79.44,
+      "mms_start_s": 88.19749999999999,
+      "mms_end_s": 88.7775,
+      "mms_p": 0.069971,
+      "mms_units": []
+    }
+  ],
+  "disagreements": [
+    {
+      "word_index": 92,
+      "source": "DNA",
+      "start_delta_s": 0.01999999999999602,
+      "end_delta_s": -0.3200000000000074
+    }
+  ]
+}

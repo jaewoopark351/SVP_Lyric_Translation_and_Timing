@@ -1,0 +1,18 @@
+Read-only DNA timing diagnosis (2026-11-19)
+
+Delivered file: outputs/66c32721-4b83-4918-9267-07fa77561b0f/*_LYRICS_FILLED.svp.
+Actual source and output SVPs were parsed and verified. All 625 notes retain exact original onset and duration; every non-lyrics field is preserved. This output is a lyrics-only draft, not a timing correction.
+
+435 attack rows have actual CTC syllable observations: absolute note/candidate delta median 37.5 ms, p90 112.5 ms, maximum 437.5 ms; 51 exceed 100 ms and 8 exceed 200 ms. Counting every assigned observed CTC syllable including compressed fragments gives 516 syllables: median 37.5 ms, p90 142.5 ms; 85 exceed 100 ms and 18 exceed 200 ms. These are candidate disagreements, not measured acoustic accuracy.
+
+First phrase: notes 1/2/3/4 begin at 29.775 / 30.065 / 30.315 / 30.525 seconds and contain first Hangul syllable / remaining two syllables / next word / sustain. CTC candidates for source word 0 are 29.6375 / 30.0175 / 30.2575 seconds; source word 1 begins at 30.2975. The third syllable and next word compete near note 3. Word-head matching is fixed before syllable layout, forcing compression rather than resolving that acoustic conflict. The candidates do not prove which note is correct.
+
+Rest case: note 451 begins at 164.390 and ends at 164.930. Notes 452 and 453 begin at 167.590 and 167.715 and are sustains of note 451, crossing a 2.660-second score rest. The model word 212 spans 164.3375-167.9775, with unit 0 ending at 164.4775 and unit 1 starting at 167.8175; word CTC score 0.034456. This is suspicious and remains UNKNOWN without listening. Code general_matching.py:86 stops a long score rest only after the whole word's candidate end, so a delayed internal unit can bypass the rest guard.
+
+The matching objective also prices a compressed selection using only its first observed syllable (general_matching.py:124); the remaining syllable onsets carry no explicit mismatch cost. There are 74 compressed attack notes; 150 observed CTC syllables belong to compressed notes. 624 notes need review, 23 notes remain original/unassigned.
+
+Model-size answer: changing model alone cannot fix a path that only writes lyrics. Existing comparison evidence has 57/261 timed source words with original Qwen input, 89/261 with syllable-separated Qwen input, and 45/261 with Qwen ASR 1.7B plus ForcedAligner 0.6B. These counts are source correspondence coverage, not timing accuracy; they give no evidence that the heavier route is better for this recording.
+
+No production edits, model inference, source changes, or corrected SVP writes were performed by this audit. Actual listening, Studio opening and synthesis remain NOT_RUN. Overall acoustic verification: NOT_VERIFIED. Existing dirty code and delivered output were preserved.
+
+DNA acronym audit: 12 source tokens contain DNA (one mixed token and 11 standalone); 11 are placed, one unplaced. All 12 parse DNA as a single spelling candidate because the Latin vowel-run heuristic sees only one vowel group. The mixed token has separate observed source units D/N/A followed by the Korean particle, yet source cuts merge D/N/A into one candidate before matching. Its four original la notes (26-29, pitches49/52/52/54) become DNA / - / - / Korean particle. Across 26 owned notes of placed DNA tokens there are 11 WORD_START, 14 CONTINUE and one TEXT_FRAGMENT action; no letter NEXT_SYLLABLE action exists. This is a representation limitation separate from model size. Actual letter-name pronunciation and voice dictionary behavior remain UNKNOWN; CTC characters do not establish phonemes or justify replacing sustains with + automatically. Full mappings: acronym-dna.json.

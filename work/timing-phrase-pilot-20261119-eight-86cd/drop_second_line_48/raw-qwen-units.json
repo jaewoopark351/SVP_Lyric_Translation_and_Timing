@@ -1,0 +1,12 @@
+{
+  "source": "official-qwen-returned-items-before-project-validation",
+  "duration": 2.1,
+  "language": "Korean",
+  "items": [
+    {
+      "text": "dna",
+      "start_time": 1.84,
+      "end_time": 2.0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Wrong audio selected by glob: an alternate NoReverb WAV, not the supplied 1_BTS (Vocals) WAV. Audio-derived evidence in this folder is alternate-input-only. Correct reference evidence is in the sibling folder timing-diagnosis-dna-whole-song-20261119.

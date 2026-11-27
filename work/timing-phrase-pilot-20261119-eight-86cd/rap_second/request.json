@@ -1,0 +1,502 @@
+{
+  "first_line": 33,
+  "last_line": 36,
+  "word_indices": [
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169
+  ],
+  "words": [
+    {
+      "word_index": 143,
+      "line": 33,
+      "column": 1,
+      "source": "그녀를",
+      "global_word_index": 143
+    },
+    {
+      "word_index": 144,
+      "line": 33,
+      "column": 5,
+      "source": "볼",
+      "global_word_index": 144
+    },
+    {
+      "word_index": 145,
+      "line": 33,
+      "column": 7,
+      "source": "때마다",
+      "global_word_index": 145
+    },
+    {
+      "word_index": 146,
+      "line": 33,
+      "column": 11,
+      "source": "소스라치게",
+      "global_word_index": 146
+    },
+    {
+      "word_index": 147,
+      "line": 33,
+      "column": 17,
+      "source": "놀라",
+      "global_word_index": 147
+    },
+    {
+      "word_index": 148,
+      "line": 34,
+      "column": 1,
+      "source": "신기하게",
+      "global_word_index": 148
+    },
+    {
+      "word_index": 149,
+      "line": 34,
+      "column": 6,
+      "source": "자꾸만",
+      "global_word_index": 149
+    },
+    {
+      "word_index": 150,
+      "line": 34,
+      "column": 10,
+      "source": "숨이",
+      "global_word_index": 150
+    },
+    {
+      "word_index": 151,
+      "line": 34,
+      "column": 13,
+      "source": "멎는",
+      "global_word_index": 151
+    },
+    {
+      "word_index": 152,
+      "line": 34,
+      "column": 16,
+      "source": "게",
+      "global_word_index": 152
+    },
+    {
+      "word_index": 153,
+      "line": 34,
+      "column": 18,
+      "source": "참",
+      "global_word_index": 153
+    },
+    {
+      "word_index": 154,
+      "line": 34,
+      "column": 20,
+      "source": "이상해",
+      "global_word_index": 154
+    },
+    {
+      "word_index": 155,
+      "line": 34,
+      "column": 25,
+      "source": "설마",
+      "global_word_index": 155
+    },
+    {
+      "word_index": 156,
+      "line": 35,
+      "column": 1,
+      "source": "이런",
+      "global_word_index": 156
+    },
+    {
+      "word_index": 157,
+      "line": 35,
+      "column": 4,
+      "source": "게",
+      "global_word_index": 157
+    },
+    {
+      "word_index": 158,
+      "line": 35,
+      "column": 6,
+      "source": "말로만",
+      "global_word_index": 158
+    },
+    {
+      "word_index": 159,
+      "line": 35,
+      "column": 10,
+      "source": "듣던",
+      "global_word_index": 159
+    },
+    {
+      "word_index": 160,
+      "line": 35,
+      "column": 13,
+      "source": "사랑이란",
+      "global_word_index": 160
+    },
+    {
+      "word_index": 161,
+      "line": 35,
+      "column": 18,
+      "source": "감정일까",
+      "global_word_index": 161
+    },
+    {
+      "word_index": 162,
+      "line": 35,
+      "column": 25,
+      "source": "Oh",
+      "global_word_index": 162
+    },
+    {
+      "word_index": 163,
+      "line": 35,
+      "column": 29,
+      "source": "yeah",
+      "global_word_index": 163
+    },
+    {
+      "word_index": 164,
+      "line": 36,
+      "column": 1,
+      "source": "애초부터",
+      "global_word_index": 164
+    },
+    {
+      "word_index": 165,
+      "line": 36,
+      "column": 6,
+      "source": "내",
+      "global_word_index": 165
+    },
+    {
+      "word_index": 166,
+      "line": 36,
+      "column": 8,
+      "source": "심장은",
+      "global_word_index": 166
+    },
+    {
+      "word_index": 167,
+      "line": 36,
+      "column": 12,
+      "source": "널",
+      "global_word_index": 167
+    },
+    {
+      "word_index": 168,
+      "line": 36,
+      "column": 14,
+      "source": "향해",
+      "global_word_index": 168
+    },
+    {
+      "word_index": 169,
+      "line": 36,
+      "column": 17,
+      "source": "뛰니까",
+      "global_word_index": 169
+    }
+  ],
+  "normalized_words": [
+    {
+      "word_index": 0,
+      "line": 33,
+      "column": 1,
+      "source": "그녀를",
+      "global_word_index": 143,
+      "normalized": "그녀를",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 1,
+      "line": 33,
+      "column": 5,
+      "source": "볼",
+      "global_word_index": 144,
+      "normalized": "볼",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 2,
+      "line": 33,
+      "column": 7,
+      "source": "때마다",
+      "global_word_index": 145,
+      "normalized": "때마다",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 3,
+      "line": 33,
+      "column": 11,
+      "source": "소스라치게",
+      "global_word_index": 146,
+      "normalized": "소스라치게",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 4,
+      "line": 33,
+      "column": 17,
+      "source": "놀라",
+      "global_word_index": 147,
+      "normalized": "놀라",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 5,
+      "line": 34,
+      "column": 1,
+      "source": "신기하게",
+      "global_word_index": 148,
+      "normalized": "신기하게",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 6,
+      "line": 34,
+      "column": 6,
+      "source": "자꾸만",
+      "global_word_index": 149,
+      "normalized": "자꾸만",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 7,
+      "line": 34,
+      "column": 10,
+      "source": "숨이",
+      "global_word_index": 150,
+      "normalized": "숨이",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 8,
+      "line": 34,
+      "column": 13,
+      "source": "멎는",
+      "global_word_index": 151,
+      "normalized": "멎는",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 9,
+      "line": 34,
+      "column": 16,
+      "source": "게",
+      "global_word_index": 152,
+      "normalized": "게",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 10,
+      "line": 34,
+      "column": 18,
+      "source": "참",
+      "global_word_index": 153,
+      "normalized": "참",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 11,
+      "line": 34,
+      "column": 20,
+      "source": "이상해",
+      "global_word_index": 154,
+      "normalized": "이상해",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 12,
+      "line": 34,
+      "column": 25,
+      "source": "설마",
+      "global_word_index": 155,
+      "normalized": "설마",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 13,
+      "line": 35,
+      "column": 1,
+      "source": "이런",
+      "global_word_index": 156,
+      "normalized": "이런",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 14,
+      "line": 35,
+      "column": 4,
+      "source": "게",
+      "global_word_index": 157,
+      "normalized": "게",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 15,
+      "line": 35,
+      "column": 6,
+      "source": "말로만",
+      "global_word_index": 158,
+      "normalized": "말로만",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 16,
+      "line": 35,
+      "column": 10,
+      "source": "듣던",
+      "global_word_index": 159,
+      "normalized": "듣던",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 17,
+      "line": 35,
+      "column": 13,
+      "source": "사랑이란",
+      "global_word_index": 160,
+      "normalized": "사랑이란",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 18,
+      "line": 35,
+      "column": 18,
+      "source": "감정일까",
+      "global_word_index": 161,
+      "normalized": "감정일까",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 19,
+      "line": 35,
+      "column": 25,
+      "source": "Oh",
+      "global_word_index": 162,
+      "normalized": "oh",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 20,
+      "line": 35,
+      "column": 29,
+      "source": "yeah",
+      "global_word_index": 163,
+      "normalized": "yeah",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 21,
+      "line": 36,
+      "column": 1,
+      "source": "애초부터",
+      "global_word_index": 164,
+      "normalized": "애초부터",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 22,
+      "line": 36,
+      "column": 6,
+      "source": "내",
+      "global_word_index": 165,
+      "normalized": "내",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 23,
+      "line": 36,
+      "column": 8,
+      "source": "심장은",
+      "global_word_index": 166,
+      "normalized": "심장은",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 24,
+      "line": 36,
+      "column": 12,
+      "source": "널",
+      "global_word_index": 167,
+      "normalized": "널",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 25,
+      "line": 36,
+      "column": 14,
+      "source": "향해",
+      "global_word_index": 168,
+      "normalized": "향해",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 26,
+      "line": 36,
+      "column": 17,
+      "source": "뛰니까",
+      "global_word_index": 169,
+      "normalized": "뛰니까",
+      "status": "AUTO",
+      "reason": ""
+    }
+  ],
+  "model_text": "그 녀 를 볼 때 마 다 소 스 라 치 게 놀 라 신 기 하 게 자 꾸 만 숨 이 멎 는 게 참 이 상 해 설 마 이 런 게 말 로 만 듣 던 사 랑 이 란 감 정 일 까 oh yeah 애 초 부 터 내 심 장 은 널 향 해 뛰 니 까",
+  "source_start_sample": 1916800,
+  "source_stop_sample": 2144000,
+  "offset_s": 119.8,
+  "duration_s": 14.2,
+  "variant": "broad"
+}

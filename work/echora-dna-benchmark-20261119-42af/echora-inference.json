@@ -1,0 +1,31 @@
+{
+  "loading": {
+    "missing_keys": [],
+    "unexpected_keys": [
+      "stream2_head.bias",
+      "stream2_head.weight"
+    ],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "feature_extractor": {
+    "do_normalize": true,
+    "feature_extractor_type": "Wav2Vec2FeatureExtractor",
+    "feature_size": 1,
+    "padding_side": "right",
+    "padding_value": 0.0,
+    "return_attention_mask": true,
+    "sampling_rate": 16000
+  },
+  "dtype": "float16 weights/compute; float32 log_softmax",
+  "frame_samples": 320,
+  "receptive_samples": 400,
+  "frame_center_samples": 200,
+  "chunk_frames": 650,
+  "context_frames": 150,
+  "blank_id": 29,
+  "stream2_method": "Separate trained linear CTC head applied to the same lm_head input. No posterior max/fusion.",
+  "stream2_limit": "All-transcript decode is diagnostic only; second head is trained for overlapping backing vocals.",
+  "model_id": "hcX02/echora-mms-300m-multilingual-lyrics-forced-aligner",
+  "revision": "701595f1be1125cce835d4e32fd432358ea8ed9f"
+}

@@ -1,0 +1,704 @@
+[
+  {
+    "template": "dna_source_250",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.0,
+    "start_s": 230.3625,
+    "end_s": 231.2825,
+    "cost_per_query_frame": 0.4790145945373183,
+    "mean_pair_cosine_distance": 0.4647864382639328,
+    "duration_ratio": 0.9489795918367347,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3625,
+        230.3625
+      ],
+      [
+        230.5925,
+        230.5925
+      ],
+      [
+        231.0225,
+        231.0225
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_250",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.03,
+    "start_s": 230.3625,
+    "end_s": 231.2825,
+    "cost_per_query_frame": 0.482381941476094,
+    "mean_pair_cosine_distance": 0.4647864382639328,
+    "duration_ratio": 0.9489795918367347,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3625,
+        230.3625
+      ],
+      [
+        230.5925,
+        230.5925
+      ],
+      [
+        231.0225,
+        231.0225
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_250",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.0,
+    "start_s": 230.3625,
+    "end_s": 231.3125,
+    "cost_per_query_frame": 0.42333702708357823,
+    "mean_pair_cosine_distance": 0.4233370270835782,
+    "duration_ratio": 0.9795918367346939,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3625,
+        230.3625
+      ],
+      [
+        230.6225,
+        230.6225
+      ],
+      [
+        231.0225,
+        231.0225
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_250",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.03,
+    "start_s": 230.3625,
+    "end_s": 231.3125,
+    "cost_per_query_frame": 0.4239492719815374,
+    "mean_pair_cosine_distance": 0.4233370270835782,
+    "duration_ratio": 0.9795918367346939,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3625,
+        230.3625
+      ],
+      [
+        230.6225,
+        230.6225
+      ],
+      [
+        231.0225,
+        231.0225
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_250",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.0,
+    "start_s": 230.3625,
+    "end_s": 231.1625,
+    "cost_per_query_frame": 0.4402350275641292,
+    "mean_pair_cosine_distance": 0.44023502756412913,
+    "duration_ratio": 0.826530612244898,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3625,
+        230.3625
+      ],
+      [
+        230.6225,
+        230.6225
+      ],
+      [
+        230.9625,
+        230.9625
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_250",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.03,
+    "start_s": 230.3625,
+    "end_s": 231.2825,
+    "cost_per_query_frame": 0.4451987115503572,
+    "mean_pair_cosine_distance": 0.44366809930545886,
+    "duration_ratio": 0.9489795918367347,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3625,
+        230.3625
+      ],
+      [
+        230.6225,
+        230.6225
+      ],
+      [
+        231.0225,
+        231.0225
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_10",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.0,
+    "start_s": 230.3825,
+    "end_s": 230.8625,
+    "cost_per_query_frame": 0.4342457860025849,
+    "mean_pair_cosine_distance": 0.4342457860025849,
+    "duration_ratio": 0.6712328767123288,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3825,
+        230.3825
+      ],
+      [
+        230.5725,
+        230.5725
+      ],
+      [
+        230.8125,
+        230.8125
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_10",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.03,
+    "start_s": 230.3825,
+    "end_s": 230.8725,
+    "cost_per_query_frame": 0.44387361225271293,
+    "mean_pair_cosine_distance": 0.4344215574581923,
+    "duration_ratio": 0.684931506849315,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3825,
+        230.3825
+      ],
+      [
+        230.5725,
+        230.5725
+      ],
+      [
+        230.8125,
+        230.8125
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_10",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.0,
+    "start_s": 230.3825,
+    "end_s": 230.8625,
+    "cost_per_query_frame": 0.5412279349759253,
+    "mean_pair_cosine_distance": 0.5412279349759251,
+    "duration_ratio": 0.6712328767123288,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3825,
+        230.3825
+      ],
+      [
+        230.5725,
+        230.5725
+      ],
+      [
+        230.8025,
+        230.8025
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_10",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.03,
+    "start_s": 230.3825,
+    "end_s": 230.8725,
+    "cost_per_query_frame": 0.5506838931298307,
+    "mean_pair_cosine_distance": 0.5412318383353096,
+    "duration_ratio": 0.684931506849315,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3825,
+        230.3825
+      ],
+      [
+        230.5725,
+        230.5725
+      ],
+      [
+        230.8125,
+        230.8125
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_10",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.0,
+    "start_s": 230.3525,
+    "end_s": 230.8825,
+    "cost_per_query_frame": 0.611611584615061,
+    "mean_pair_cosine_distance": 0.6116115846150609,
+    "duration_ratio": 0.7397260273972602,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3525,
+        230.3525
+      ],
+      [
+        230.5825,
+        230.5825
+      ],
+      [
+        230.8225,
+        230.8225
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_10",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.03,
+    "start_s": 230.3525,
+    "end_s": 230.8825,
+    "cost_per_query_frame": 0.6194198037931434,
+    "mean_pair_cosine_distance": 0.6116115846150609,
+    "duration_ratio": 0.7397260273972602,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3525,
+        230.3525
+      ],
+      [
+        230.5825,
+        230.5825
+      ],
+      [
+        230.8225,
+        230.8225
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_220",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.0,
+    "start_s": 230.3525,
+    "end_s": 231.2325,
+    "cost_per_query_frame": 0.2714117371549217,
+    "mean_pair_cosine_distance": 0.2684291905927797,
+    "duration_ratio": 0.9888888888888889,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3525,
+        230.3525
+      ],
+      [
+        230.3925,
+        230.3925
+      ],
+      [
+        231.2025,
+        231.2025
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_220",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.03,
+    "start_s": 230.3525,
+    "end_s": 231.2325,
+    "cost_per_query_frame": 0.27240021696439165,
+    "mean_pair_cosine_distance": 0.27206688363105835,
+    "duration_ratio": 0.9888888888888889,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3525,
+        230.3525
+      ],
+      [
+        230.3925,
+        230.3925
+      ],
+      [
+        231.2025,
+        231.2025
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_220",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.0,
+    "start_s": 230.3525,
+    "end_s": 231.2325,
+    "cost_per_query_frame": 0.2783305514363495,
+    "mean_pair_cosine_distance": 0.27833055143634955,
+    "duration_ratio": 0.9888888888888889,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3525,
+        230.3525
+      ],
+      [
+        230.3825,
+        230.3825
+      ],
+      [
+        231.2025,
+        231.2025
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_220",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.03,
+    "start_s": 230.3525,
+    "end_s": 231.2325,
+    "cost_per_query_frame": 0.27866388476968285,
+    "mean_pair_cosine_distance": 0.27833055143634955,
+    "duration_ratio": 0.9888888888888889,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3525,
+        230.3525
+      ],
+      [
+        230.3825,
+        230.3825
+      ],
+      [
+        231.2025,
+        231.2025
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_220",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.0,
+    "start_s": 230.3525,
+    "end_s": 231.2325,
+    "cost_per_query_frame": 0.3317082657376421,
+    "mean_pair_cosine_distance": 0.3317082657376421,
+    "duration_ratio": 0.9888888888888889,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3525,
+        230.3525
+      ],
+      [
+        230.3825,
+        230.3825
+      ],
+      [
+        231.2025,
+        231.2025
+      ]
+    ]
+  },
+  {
+    "template": "dna_source_220",
+    "category": "DNA_MODEL_CANDIDATE",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.03,
+    "start_s": 230.3525,
+    "end_s": 231.2325,
+    "cost_per_query_frame": 0.33204159907097547,
+    "mean_pair_cosine_distance": 0.3317082657376421,
+    "duration_ratio": 0.9888888888888889,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": [
+      [
+        230.3525,
+        230.3525
+      ],
+      [
+        230.3825,
+        230.3825
+      ],
+      [
+        231.2025,
+        231.2025
+      ]
+    ]
+  },
+  {
+    "template": "neighbor_before_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.0,
+    "start_s": 229.9725,
+    "end_s": 230.5125,
+    "cost_per_query_frame": 0.8794557184078721,
+    "mean_pair_cosine_distance": 0.8794557184078721,
+    "duration_ratio": 0.5612244897959183,
+    "starts_in_terminal_score_run": false,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.03,
+    "start_s": 229.9725,
+    "end_s": 230.5125,
+    "cost_per_query_frame": 0.8926189837139948,
+    "mean_pair_cosine_distance": 0.8794557184078721,
+    "duration_ratio": 0.5612244897959183,
+    "starts_in_terminal_score_run": false,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.0,
+    "start_s": 229.3225,
+    "end_s": 230.2925,
+    "cost_per_query_frame": 0.6107977755021564,
+    "mean_pair_cosine_distance": 0.5542424259186234,
+    "duration_ratio": 1.0,
+    "starts_in_terminal_score_run": false,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.03,
+    "start_s": 229.3225,
+    "end_s": 230.2925,
+    "cost_per_query_frame": 0.6151020208536998,
+    "mean_pair_cosine_distance": 0.5761538273429095,
+    "duration_ratio": 1.0,
+    "starts_in_terminal_score_run": false,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.0,
+    "start_s": 229.3425,
+    "end_s": 230.2125,
+    "cost_per_query_frame": 0.6819271347382541,
+    "mean_pair_cosine_distance": 0.6819271347382544,
+    "duration_ratio": 0.8979591836734694,
+    "starts_in_terminal_score_run": false,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.03,
+    "start_s": 229.3325,
+    "end_s": 230.2125,
+    "cost_per_query_frame": 0.6848595852892477,
+    "mean_pair_cosine_distance": 0.6821044832484318,
+    "duration_ratio": 0.9081632653061225,
+    "starts_in_terminal_score_run": false,
+    "onset_ranges": []
+  },
+  {
+    "template": "shifted_after_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.0,
+    "start_s": 231.6025,
+    "end_s": 232.2725,
+    "cost_per_query_frame": 0.4589396844729775,
+    "mean_pair_cosine_distance": 0.4589396844729776,
+    "duration_ratio": 0.6938775510204082,
+    "starts_in_terminal_score_run": false,
+    "onset_ranges": []
+  },
+  {
+    "template": "shifted_after_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.03,
+    "start_s": 231.6025,
+    "end_s": 232.3425,
+    "cost_per_query_frame": 0.46671535381935436,
+    "mean_pair_cosine_distance": 0.45967453749282355,
+    "duration_ratio": 0.7653061224489796,
+    "starts_in_terminal_score_run": false,
+    "onset_ranges": []
+  },
+  {
+    "template": "shifted_after_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.0,
+    "start_s": 231.2225,
+    "end_s": 231.9325,
+    "cost_per_query_frame": 0.39192053523723025,
+    "mean_pair_cosine_distance": 0.39192053523723036,
+    "duration_ratio": 0.7346938775510204,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  },
+  {
+    "template": "shifted_after_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.03,
+    "start_s": 231.2125,
+    "end_s": 231.9325,
+    "cost_per_query_frame": 0.39987187820799197,
+    "mean_pair_cosine_distance": 0.39221881698350214,
+    "duration_ratio": 0.7448979591836735,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  },
+  {
+    "template": "shifted_after_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.0,
+    "start_s": 231.4025,
+    "end_s": 232.0025,
+    "cost_per_query_frame": 0.5233838622931968,
+    "mean_pair_cosine_distance": 0.5233838622931968,
+    "duration_ratio": 0.6224489795918368,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  },
+  {
+    "template": "shifted_after_250",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.03,
+    "start_s": 231.3725,
+    "end_s": 232.0225,
+    "cost_per_query_frame": 0.5340523341830924,
+    "mean_pair_cosine_distance": 0.5242564158157453,
+    "duration_ratio": 0.673469387755102,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_10",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.0,
+    "start_s": 230.7125,
+    "end_s": 231.2325,
+    "cost_per_query_frame": 0.64557321210545,
+    "mean_pair_cosine_distance": 0.6455732121054498,
+    "duration_ratio": 0.5463917525773195,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_10",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_13",
+    "skip_penalty": 0.03,
+    "start_s": 230.7125,
+    "end_s": 231.2325,
+    "cost_per_query_frame": 0.6591814595281307,
+    "mean_pair_cosine_distance": 0.6455732121054498,
+    "duration_ratio": 0.5463917525773195,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_10",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.0,
+    "start_s": 230.4025,
+    "end_s": 230.9625,
+    "cost_per_query_frame": 0.7550554875676546,
+    "mean_pair_cosine_distance": 0.7550554875676543,
+    "duration_ratio": 0.5876288659793815,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_10",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "mfcc_1_20",
+    "skip_penalty": 0.03,
+    "start_s": 230.4025,
+    "end_s": 230.9725,
+    "cost_per_query_frame": 0.7672237807610962,
+    "mean_pair_cosine_distance": 0.7551619250909926,
+    "duration_ratio": 0.5979381443298969,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_10",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.0,
+    "start_s": 230.6825,
+    "end_s": 231.2325,
+    "cost_per_query_frame": 0.7542145276394264,
+    "mean_pair_cosine_distance": 0.7542145276394264,
+    "duration_ratio": 0.5773195876288659,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  },
+  {
+    "template": "neighbor_before_10",
+    "category": "NEGATIVE_CONTROL",
+    "feature": "logmel64_energy_removed",
+    "skip_penalty": 0.03,
+    "start_s": 230.6825,
+    "end_s": 231.3225,
+    "cost_per_query_frame": 0.7646199695962876,
+    "mean_pair_cosine_distance": 0.7547230623797927,
+    "duration_ratio": 0.6701030927835051,
+    "starts_in_terminal_score_run": true,
+    "onset_ranges": []
+  }
+]

@@ -1,0 +1,1372 @@
+{
+  "source_hashes_before": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "source_hashes_after": [
+    "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7",
+    "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19",
+    "e55c1e4259be717ffcf2ebac4e2cdd34117ada7f44bb8555533cb8937f5890a3"
+  ],
+  "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+  "model_sha256": "45c4a57b2f9cbaea7344d0363e47fdb2e15dde660a6f6f2ac34961d3a2054fa8",
+  "summaries": [
+    {
+      "name": "first_two",
+      "variant": "broad",
+      "lines": [
+        1,
+        2
+      ],
+      "word_range": [
+        0,
+        6
+      ],
+      "crop_source_s": [
+        29.025,
+        36.5
+      ],
+      "expected_words": 7,
+      "expected_hangul_syllables": 19,
+      "model_input_units": 19,
+      "raw_units": 19,
+      "valid_raw_spans": 18,
+      "zero_spans": 1,
+      "raw_overlaps": 0,
+      "valid_words": 6,
+      "accepted_units": 17,
+      "full_qwen_valid_words": 2,
+      "map_failure": "",
+      "seconds": 16.297,
+      "zero_span_units": [
+        {
+          "text": "서",
+          "start_time": 3.12,
+          "end_time": 3.12,
+          "source_start_s": 32.144999999999996,
+          "source_end_s": 32.144999999999996
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 3,
+          "source": "됐어",
+          "start_delta_s": -0.05250000000000199,
+          "end_delta_s": -1.0725000000000051
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "rap_first",
+      "variant": "broad",
+      "lines": [
+        5,
+        12
+      ],
+      "word_range": [
+        17,
+        51
+      ],
+      "crop_source_s": [
+        42.0,
+        58.9
+      ],
+      "expected_words": 35,
+      "expected_hangul_syllables": 68,
+      "model_input_units": 73,
+      "raw_units": 73,
+      "valid_raw_spans": 60,
+      "zero_spans": 13,
+      "raw_overlaps": 0,
+      "valid_words": 26,
+      "accepted_units": 53,
+      "full_qwen_valid_words": 14,
+      "raw_reused": true,
+      "map_failure": "",
+      "seconds": 0.002,
+      "zero_span_units": [
+        {
+          "text": "우",
+          "start_time": 0.0,
+          "end_time": 0.0,
+          "source_start_s": 42.0,
+          "source_end_s": 42.0
+        },
+        {
+          "text": "우",
+          "start_time": 3.68,
+          "end_time": 3.68,
+          "source_start_s": 45.68,
+          "source_end_s": 45.68
+        },
+        {
+          "text": "리",
+          "start_time": 3.68,
+          "end_time": 3.68,
+          "source_start_s": 45.68,
+          "source_end_s": 45.68
+        },
+        {
+          "text": "만",
+          "start_time": 3.68,
+          "end_time": 3.68,
+          "source_start_s": 45.68,
+          "source_end_s": 45.68
+        },
+        {
+          "text": "남",
+          "start_time": 3.68,
+          "end_time": 3.68,
+          "source_start_s": 45.68,
+          "source_end_s": 45.68
+        },
+        {
+          "text": "은",
+          "start_time": 3.68,
+          "end_time": 3.68,
+          "source_start_s": 45.68,
+          "source_end_s": 45.68
+        },
+        {
+          "text": "율",
+          "start_time": 7.04,
+          "end_time": 7.04,
+          "source_start_s": 49.04,
+          "source_end_s": 49.04
+        },
+        {
+          "text": "의",
+          "start_time": 7.76,
+          "end_time": 7.76,
+          "source_start_s": 49.76,
+          "source_end_s": 49.76
+        },
+        {
+          "text": "우",
+          "start_time": 8.24,
+          "end_time": 8.24,
+          "source_start_s": 50.24,
+          "source_end_s": 50.24
+        },
+        {
+          "text": "의",
+          "start_time": 8.48,
+          "end_time": 8.48,
+          "source_start_s": 50.480000000000004,
+          "source_end_s": 50.480000000000004
+        },
+        {
+          "text": "어",
+          "start_time": 9.92,
+          "end_time": 9.92,
+          "source_start_s": 51.92,
+          "source_end_s": 51.92
+        },
+        {
+          "text": "처",
+          "start_time": 13.12,
+          "end_time": 13.12,
+          "source_start_s": 55.12,
+          "source_end_s": 55.12
+        },
+        {
+          "text": "it",
+          "start_time": 13.92,
+          "end_time": 13.92,
+          "source_start_s": 55.92,
+          "source_end_s": 55.92
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 18,
+          "source": "만남은",
+          "start_delta_s": 1.7224999999999966,
+          "end_delta_s": 1.7225000000000037
+        },
+        {
+          "word_index": 21,
+          "source": "수학의",
+          "start_delta_s": 1.302500000000002,
+          "end_delta_s": 1.4624999999999986
+        },
+        {
+          "word_index": 22,
+          "source": "공식",
+          "start_delta_s": 1.3825000000000003,
+          "end_delta_s": 0.8625000000000043
+        },
+        {
+          "word_index": 23,
+          "source": "수학의",
+          "start_delta_s": 0.9425000000000026,
+          "end_delta_s": 1.1024999999999991
+        },
+        {
+          "word_index": 24,
+          "source": "공식",
+          "start_delta_s": 0.9624999999999986,
+          "end_delta_s": 0.8425000000000011
+        },
+        {
+          "word_index": 31,
+          "source": "섭리",
+          "start_delta_s": 0.34250000000000114,
+          "end_delta_s": -0.31750000000000256
+        },
+        {
+          "word_index": 42,
+          "source": "Take",
+          "start_delta_s": -0.4975000000000023,
+          "end_delta_s": 0.04250000000000398
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "chorus_first",
+      "variant": "broad",
+      "lines": [
+        13,
+        16
+      ],
+      "word_range": [
+        52,
+        66
+      ],
+      "crop_source_s": [
+        58.4,
+        73.0
+      ],
+      "expected_words": 15,
+      "expected_hangul_syllables": 32,
+      "model_input_units": 34,
+      "raw_units": 34,
+      "valid_raw_spans": 30,
+      "zero_spans": 4,
+      "raw_overlaps": 0,
+      "valid_words": 11,
+      "accepted_units": 28,
+      "full_qwen_valid_words": 9,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 16.389,
+      "zero_span_units": [
+        {
+          "text": "love",
+          "start_time": 0.96,
+          "end_time": 0.96,
+          "source_start_s": 59.36,
+          "source_end_s": 59.36
+        },
+        {
+          "text": "우",
+          "start_time": 7.68,
+          "end_time": 7.68,
+          "source_start_s": 66.08,
+          "source_end_s": 66.08
+        },
+        {
+          "text": "라",
+          "start_time": 9.92,
+          "end_time": 9.92,
+          "source_start_s": 68.32,
+          "source_end_s": 68.32
+        },
+        {
+          "text": "baby",
+          "start_time": 11.36,
+          "end_time": 11.36,
+          "source_start_s": 69.75999999999999,
+          "source_end_s": 69.75999999999999
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 52,
+          "source": "걱정하지",
+          "start_delta_s": -0.31750000000000256,
+          "end_delta_s": -0.03750000000000142
+        },
+        {
+          "word_index": 55,
+          "source": "이",
+          "start_delta_s": -3.0174999999999983,
+          "end_delta_s": 0.0024999999999977263
+        },
+        {
+          "word_index": 59,
+          "source": "아니니까",
+          "start_delta_s": -0.05750000000000455,
+          "end_delta_s": 0.5625
+        },
+        {
+          "word_index": 66,
+          "source": "둘이니까",
+          "start_delta_s": -0.017499999999998295,
+          "end_delta_s": 0.42249999999999943
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_first",
+      "variant": "broad",
+      "lines": [
+        22,
+        25
+      ],
+      "word_range": [
+        92,
+        102
+      ],
+      "crop_source_s": [
+        87.75,
+        103.65
+      ],
+      "expected_words": 11,
+      "expected_hangul_syllables": 21,
+      "model_input_units": 24,
+      "raw_units": 24,
+      "valid_raw_spans": 14,
+      "zero_spans": 10,
+      "raw_overlaps": 0,
+      "valid_words": 5,
+      "accepted_units": 6,
+      "full_qwen_valid_words": 5,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.118,
+      "zero_span_units": [
+        {
+          "text": "dna",
+          "start_time": 0.0,
+          "end_time": 0.0,
+          "source_start_s": 87.75,
+          "source_end_s": 87.75
+        },
+        {
+          "text": "연",
+          "start_time": 5.2,
+          "end_time": 5.2,
+          "source_start_s": 92.95,
+          "source_end_s": 92.95
+        },
+        {
+          "text": "이",
+          "start_time": 5.76,
+          "end_time": 5.76,
+          "source_start_s": 93.51,
+          "source_end_s": 93.51
+        },
+        {
+          "text": "니",
+          "start_time": 6.64,
+          "end_time": 6.64,
+          "source_start_s": 94.39,
+          "source_end_s": 94.39
+        },
+        {
+          "text": "운",
+          "start_time": 12.16,
+          "end_time": 12.16,
+          "source_start_s": 99.91,
+          "source_end_s": 99.91
+        },
+        {
+          "text": "명",
+          "start_time": 12.16,
+          "end_time": 12.16,
+          "source_start_s": 99.91,
+          "source_end_s": 99.91
+        },
+        {
+          "text": "을",
+          "start_time": 12.16,
+          "end_time": 12.16,
+          "source_start_s": 99.91,
+          "source_end_s": 99.91
+        },
+        {
+          "text": "아",
+          "start_time": 12.32,
+          "end_time": 12.32,
+          "source_start_s": 100.07,
+          "source_end_s": 100.07
+        },
+        {
+          "text": "낸",
+          "start_time": 12.32,
+          "end_time": 12.32,
+          "source_start_s": 100.07,
+          "source_end_s": 100.07
+        },
+        {
+          "text": "둘",
+          "start_time": 13.28,
+          "end_time": 13.28,
+          "source_start_s": 101.03,
+          "source_end_s": 101.03
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 93,
+          "source": "이",
+          "start_delta_s": 2.9724999999999966,
+          "end_delta_s": 3.112499999999997
+        },
+        {
+          "word_index": 94,
+          "source": "모든",
+          "start_delta_s": 3.092499999999987,
+          "end_delta_s": 1.0925000000000011
+        },
+        {
+          "word_index": 95,
+          "source": "건",
+          "start_delta_s": 1.052500000000009,
+          "end_delta_s": 0.9525000000000006
+        },
+        {
+          "word_index": 98,
+          "source": "DNA",
+          "start_delta_s": -0.00750000000000739,
+          "end_delta_s": 0.5525000000000091
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "mixed_second_verse",
+      "variant": "broad",
+      "lines": [
+        26,
+        32
+      ],
+      "word_range": [
+        103,
+        142
+      ],
+      "crop_source_s": [
+        103.55,
+        120.0
+      ],
+      "expected_words": 40,
+      "expected_hangul_syllables": 38,
+      "model_input_units": 62,
+      "raw_units": 62,
+      "valid_raw_spans": 52,
+      "zero_spans": 10,
+      "raw_overlaps": 0,
+      "valid_words": 31,
+      "accepted_units": 43,
+      "full_qwen_valid_words": 19,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.143,
+      "zero_span_units": [
+        {
+          "text": "ii",
+          "start_time": 3.84,
+          "end_time": 3.84,
+          "source_start_s": 107.39,
+          "source_end_s": 107.39
+        },
+        {
+          "text": "가",
+          "start_time": 11.04,
+          "end_time": 11.04,
+          "source_start_s": 114.59,
+          "source_end_s": 114.59
+        },
+        {
+          "text": "널",
+          "start_time": 11.04,
+          "end_time": 11.04,
+          "source_start_s": 114.59,
+          "source_end_s": 114.59
+        },
+        {
+          "text": "하",
+          "start_time": 11.12,
+          "end_time": 11.12,
+          "source_start_s": 114.67,
+          "source_end_s": 114.67
+        },
+        {
+          "text": "는",
+          "start_time": 11.6,
+          "end_time": 11.6,
+          "source_start_s": 115.14999999999999,
+          "source_end_s": 115.14999999999999
+        },
+        {
+          "text": "이",
+          "start_time": 12.8,
+          "end_time": 12.8,
+          "source_start_s": 116.35,
+          "source_end_s": 116.35
+        },
+        {
+          "text": "야",
+          "start_time": 13.6,
+          "end_time": 13.6,
+          "source_start_s": 117.14999999999999,
+          "source_end_s": 117.14999999999999
+        },
+        {
+          "text": "i",
+          "start_time": 13.68,
+          "end_time": 13.68,
+          "source_start_s": 117.22999999999999,
+          "source_end_s": 117.22999999999999
+        },
+        {
+          "text": "이",
+          "start_time": 15.44,
+          "end_time": 15.44,
+          "source_start_s": 118.99,
+          "source_end_s": 118.99
+        },
+        {
+          "text": "lovers",
+          "start_time": 16.32,
+          "end_time": 16.32,
+          "source_start_s": 119.87,
+          "source_end_s": 119.87
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 112,
+          "source": "it",
+          "start_delta_s": -0.22749999999999204,
+          "end_delta_s": -0.1875000000000142
+        },
+        {
+          "word_index": 114,
+          "source": "love",
+          "start_delta_s": 0.2325000000000017,
+          "end_delta_s": 0.3924999999999841
+        },
+        {
+          "word_index": 115,
+          "source": "real",
+          "start_delta_s": 0.3725000000000023,
+          "end_delta_s": 0.45250000000000057
+        },
+        {
+          "word_index": 116,
+          "source": "love",
+          "start_delta_s": 0.7325000000000017,
+          "end_delta_s": 0.35249999999999204
+        },
+        {
+          "word_index": 117,
+          "source": "난",
+          "start_delta_s": 0.3744999999999976,
+          "end_delta_s": 0.19750000000000512
+        },
+        {
+          "word_index": 126,
+          "source": "DNA",
+          "start_delta_s": 0.012500000000002842,
+          "end_delta_s": 0.9124999999999943
+        },
+        {
+          "word_index": 127,
+          "source": "DNA",
+          "start_delta_s": 0.9925000000000068,
+          "end_delta_s": 1.1324999999999932
+        },
+        {
+          "word_index": 131,
+          "source": "하는데",
+          "start_delta_s": 0.21250000000000568,
+          "end_delta_s": 0.012499999999988631
+        },
+        {
+          "word_index": 137,
+          "source": "love",
+          "start_delta_s": -0.30749999999999034,
+          "end_delta_s": -0.06750000000000966
+        },
+        {
+          "word_index": 141,
+          "source": "lovers",
+          "start_delta_s": 0.09250000000000114,
+          "end_delta_s": 0.512500000000017
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "rap_second",
+      "variant": "broad",
+      "lines": [
+        33,
+        36
+      ],
+      "word_range": [
+        143,
+        169
+      ],
+      "crop_source_s": [
+        119.8,
+        134.0
+      ],
+      "expected_words": 27,
+      "expected_hangul_syllables": 62,
+      "model_input_units": 64,
+      "raw_units": 64,
+      "valid_raw_spans": 59,
+      "zero_spans": 5,
+      "raw_overlaps": 0,
+      "valid_words": 22,
+      "accepted_units": 51,
+      "full_qwen_valid_words": 0,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.123,
+      "zero_span_units": [
+        {
+          "text": "스",
+          "start_time": 2.08,
+          "end_time": 2.08,
+          "source_start_s": 121.88,
+          "source_end_s": 121.88
+        },
+        {
+          "text": "자",
+          "start_time": 4.8,
+          "end_time": 4.8,
+          "source_start_s": 124.6,
+          "source_end_s": 124.6
+        },
+        {
+          "text": "해",
+          "start_time": 6.56,
+          "end_time": 6.56,
+          "source_start_s": 126.36,
+          "source_end_s": 126.36
+        },
+        {
+          "text": "oh",
+          "start_time": 11.36,
+          "end_time": 11.36,
+          "source_start_s": 131.16,
+          "source_end_s": 131.16
+        },
+        {
+          "text": "yeah",
+          "start_time": 11.44,
+          "end_time": 11.44,
+          "source_start_s": 131.24,
+          "source_end_s": 131.24
+        }
+      ],
+      "large_model_disagreements": [],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_second",
+      "variant": "broad",
+      "lines": [
+        46,
+        49
+      ],
+      "word_range": [
+        210,
+        220
+      ],
+      "crop_source_s": [
+        162.5,
+        182.2
+      ],
+      "expected_words": 11,
+      "expected_hangul_syllables": 21,
+      "model_input_units": 24,
+      "raw_units": 24,
+      "valid_raw_spans": 11,
+      "zero_spans": 13,
+      "raw_overlaps": 0,
+      "valid_words": 2,
+      "accepted_units": 2,
+      "full_qwen_valid_words": 0,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.117,
+      "zero_span_units": [
+        {
+          "text": "이",
+          "start_time": 5.04,
+          "end_time": 5.04,
+          "source_start_s": 167.54,
+          "source_end_s": 167.54
+        },
+        {
+          "text": "모",
+          "start_time": 5.28,
+          "end_time": 5.28,
+          "source_start_s": 167.78,
+          "source_end_s": 167.78
+        },
+        {
+          "text": "건",
+          "start_time": 5.76,
+          "end_time": 5.76,
+          "source_start_s": 168.26,
+          "source_end_s": 168.26
+        },
+        {
+          "text": "우",
+          "start_time": 5.76,
+          "end_time": 5.76,
+          "source_start_s": 168.26,
+          "source_end_s": 168.26
+        },
+        {
+          "text": "아",
+          "start_time": 7.68,
+          "end_time": 7.68,
+          "source_start_s": 170.18,
+          "source_end_s": 170.18
+        },
+        {
+          "text": "니",
+          "start_time": 7.68,
+          "end_time": 7.68,
+          "source_start_s": 170.18,
+          "source_end_s": 170.18
+        },
+        {
+          "text": "니",
+          "start_time": 7.68,
+          "end_time": 7.68,
+          "source_start_s": 170.18,
+          "source_end_s": 170.18
+        },
+        {
+          "text": "dna",
+          "start_time": 12.48,
+          "end_time": 12.48,
+          "source_start_s": 174.98,
+          "source_end_s": 174.98
+        },
+        {
+          "text": "운",
+          "start_time": 12.96,
+          "end_time": 12.96,
+          "source_start_s": 175.46,
+          "source_end_s": 175.46
+        },
+        {
+          "text": "명",
+          "start_time": 12.96,
+          "end_time": 12.96,
+          "source_start_s": 175.46,
+          "source_end_s": 175.46
+        },
+        {
+          "text": "아",
+          "start_time": 13.28,
+          "end_time": 13.28,
+          "source_start_s": 175.78,
+          "source_end_s": 175.78
+        },
+        {
+          "text": "낸",
+          "start_time": 13.28,
+          "end_time": 13.28,
+          "source_start_s": 175.78,
+          "source_end_s": 175.78
+        },
+        {
+          "text": "니",
+          "start_time": 14.96,
+          "end_time": 14.96,
+          "source_start_s": 177.46,
+          "source_end_s": 177.46
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 210,
+          "source": "DNA",
+          "start_delta_s": -0.5175000000000125,
+          "end_delta_s": -0.5774999999999864
+        },
+        {
+          "word_index": 220,
+          "source": "DNA",
+          "start_delta_s": -0.47750000000002046,
+          "end_delta_s": -3.217500000000001
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "ending",
+      "variant": "broad",
+      "lines": [
+        60,
+        66
+      ],
+      "word_range": [
+        251,
+        260
+      ],
+      "crop_source_s": [
+        216.4,
+        234.44762500000002
+      ],
+      "expected_words": 10,
+      "expected_hangul_syllables": 14,
+      "model_input_units": 20,
+      "raw_units": 20,
+      "valid_raw_spans": 11,
+      "zero_spans": 9,
+      "raw_overlaps": 0,
+      "valid_words": 5,
+      "accepted_units": 7,
+      "full_qwen_valid_words": 0,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.146,
+      "zero_span_units": [
+        {
+          "text": "우",
+          "start_time": 3.84,
+          "end_time": 3.84,
+          "source_start_s": 220.24,
+          "source_end_s": 220.24
+        },
+        {
+          "text": "아",
+          "start_time": 4.48,
+          "end_time": 4.48,
+          "source_start_s": 220.88,
+          "source_end_s": 220.88
+        },
+        {
+          "text": "니",
+          "start_time": 4.48,
+          "end_time": 4.48,
+          "source_start_s": 220.88,
+          "source_end_s": 220.88
+        },
+        {
+          "text": "니",
+          "start_time": 4.48,
+          "end_time": 4.48,
+          "source_start_s": 220.88,
+          "source_end_s": 220.88
+        },
+        {
+          "text": "lalalalala",
+          "start_time": 9.44,
+          "end_time": 9.44,
+          "source_start_s": 225.84,
+          "source_end_s": 225.84
+        },
+        {
+          "text": "아",
+          "start_time": 11.84,
+          "end_time": 11.84,
+          "source_start_s": 228.24,
+          "source_end_s": 228.24
+        },
+        {
+          "text": "니",
+          "start_time": 11.84,
+          "end_time": 11.84,
+          "source_start_s": 228.24,
+          "source_end_s": 228.24
+        },
+        {
+          "text": "까",
+          "start_time": 12.8,
+          "end_time": 12.8,
+          "source_start_s": 229.20000000000002,
+          "source_end_s": 229.20000000000002
+        },
+        {
+          "text": "dna",
+          "start_time": 12.8,
+          "end_time": 12.8,
+          "source_start_s": 229.20000000000002,
+          "source_end_s": 229.20000000000002
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 251,
+          "source": "La-la-la-la-la",
+          "start_delta_s": -0.3375000000000057,
+          "end_delta_s": 1.0425000000000182
+        },
+        {
+          "word_index": 252,
+          "source": "La-la-la-la-la",
+          "start_delta_s": 0.2224999999999966,
+          "end_delta_s": -0.6775000000000091
+        },
+        {
+          "word_index": 255,
+          "source": "DNA",
+          "start_delta_s": -2.257499999999993,
+          "end_delta_s": -1.397500000000008
+        },
+        {
+          "word_index": 256,
+          "source": "La-la-la-la-la",
+          "start_delta_s": -1.357500000000016,
+          "end_delta_s": -2.997499999999974
+        },
+        {
+          "word_index": 258,
+          "source": "우연이",
+          "start_delta_s": -0.7575000000000216,
+          "end_delta_s": -0.5174999999999841
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_first_line_22",
+      "variant": "single_line",
+      "lines": [
+        22,
+        22
+      ],
+      "word_range": [
+        92,
+        92
+      ],
+      "crop_source_s": [
+        87.8975,
+        89.0775
+      ],
+      "expected_words": 1,
+      "expected_hangul_syllables": 0,
+      "model_input_units": 1,
+      "raw_units": 1,
+      "valid_raw_spans": 1,
+      "zero_spans": 0,
+      "raw_overlaps": 0,
+      "valid_words": 1,
+      "accepted_units": 1,
+      "full_qwen_valid_words": 1,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.121,
+      "zero_span_units": [],
+      "large_model_disagreements": [],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_first_line_23",
+      "variant": "single_line",
+      "lines": [
+        23,
+        23
+      ],
+      "word_range": [
+        93,
+        97
+      ],
+      "crop_source_s": [
+        88.5575,
+        94.8775
+      ],
+      "expected_words": 5,
+      "expected_hangul_syllables": 11,
+      "model_input_units": 11,
+      "raw_units": 11,
+      "valid_raw_spans": 8,
+      "zero_spans": 3,
+      "raw_overlaps": 0,
+      "valid_words": 2,
+      "accepted_units": 5,
+      "full_qwen_valid_words": 1,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.113,
+      "zero_span_units": [
+        {
+          "text": "이",
+          "start_time": 0.0,
+          "end_time": 0.0,
+          "source_start_s": 88.5575,
+          "source_end_s": 88.5575
+        },
+        {
+          "text": "건",
+          "start_time": 4.0,
+          "end_time": 4.0,
+          "source_start_s": 92.5575,
+          "source_end_s": 92.5575
+        },
+        {
+          "text": "니",
+          "start_time": 5.84,
+          "end_time": 5.84,
+          "source_start_s": 94.39750000000001,
+          "source_end_s": 94.39750000000001
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 94,
+          "source": "모든",
+          "start_delta_s": 3.019999999999996,
+          "end_delta_s": 1.1000000000000085
+        },
+        {
+          "word_index": 96,
+          "source": "우연이",
+          "start_delta_s": 0.5,
+          "end_delta_s": 0.11999999999999034
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_first_line_24",
+      "variant": "single_line",
+      "lines": [
+        24,
+        24
+      ],
+      "word_range": [
+        98,
+        98
+      ],
+      "crop_source_s": [
+        98.9775,
+        99.65750000000001
+      ],
+      "expected_words": 1,
+      "expected_hangul_syllables": 0,
+      "model_input_units": 1,
+      "raw_units": 1,
+      "valid_raw_spans": 1,
+      "zero_spans": 0,
+      "raw_overlaps": 0,
+      "valid_words": 1,
+      "accepted_units": 1,
+      "full_qwen_valid_words": 1,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.133,
+      "zero_span_units": [],
+      "large_model_disagreements": [],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_first_line_25",
+      "variant": "single_line",
+      "lines": [
+        25,
+        25
+      ],
+      "word_range": [
+        99,
+        102
+      ],
+      "crop_source_s": [
+        99.0575,
+        103.65
+      ],
+      "expected_words": 4,
+      "expected_hangul_syllables": 10,
+      "model_input_units": 11,
+      "raw_units": 11,
+      "valid_raw_spans": 8,
+      "zero_spans": 3,
+      "raw_overlaps": 0,
+      "valid_words": 1,
+      "accepted_units": 1,
+      "full_qwen_valid_words": 2,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.125,
+      "zero_span_units": [
+        {
+          "text": "운",
+          "start_time": 0.24,
+          "end_time": 0.24,
+          "source_start_s": 99.2975,
+          "source_end_s": 99.2975
+        },
+        {
+          "text": "아",
+          "start_time": 1.04,
+          "end_time": 1.04,
+          "source_start_s": 100.09750000000001,
+          "source_end_s": 100.09750000000001
+        },
+        {
+          "text": "니",
+          "start_time": 2.72,
+          "end_time": 2.72,
+          "source_start_s": 101.7775,
+          "source_end_s": 101.7775
+        }
+      ],
+      "large_model_disagreements": [],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_second_line_46",
+      "variant": "single_line",
+      "lines": [
+        46,
+        46
+      ],
+      "word_range": [
+        210,
+        210
+      ],
+      "crop_source_s": [
+        162.7175,
+        164.3375
+      ],
+      "expected_words": 1,
+      "expected_hangul_syllables": 0,
+      "model_input_units": 1,
+      "raw_units": 1,
+      "valid_raw_spans": 1,
+      "zero_spans": 0,
+      "raw_overlaps": 0,
+      "valid_words": 1,
+      "accepted_units": 1,
+      "full_qwen_valid_words": 0,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.11,
+      "zero_span_units": [],
+      "large_model_disagreements": [
+        {
+          "word_index": 210,
+          "source": "DNA",
+          "start_delta_s": -0.30000000000001137,
+          "end_delta_s": -0.5999999999999943
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_second_line_47",
+      "variant": "single_line",
+      "lines": [
+        47,
+        47
+      ],
+      "word_range": [
+        211,
+        215
+      ],
+      "crop_source_s": [
+        163.8375,
+        172.13750000000002
+      ],
+      "expected_words": 5,
+      "expected_hangul_syllables": 11,
+      "model_input_units": 11,
+      "raw_units": 11,
+      "valid_raw_spans": 4,
+      "zero_spans": 7,
+      "raw_overlaps": 0,
+      "valid_words": 1,
+      "accepted_units": 2,
+      "full_qwen_valid_words": 0,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.116,
+      "zero_span_units": [
+        {
+          "text": "이",
+          "start_time": 0.0,
+          "end_time": 0.0,
+          "source_start_s": 163.8375,
+          "source_end_s": 163.8375
+        },
+        {
+          "text": "건",
+          "start_time": 4.4,
+          "end_time": 4.4,
+          "source_start_s": 168.2375,
+          "source_end_s": 168.2375
+        },
+        {
+          "text": "우",
+          "start_time": 4.72,
+          "end_time": 4.72,
+          "source_start_s": 168.5575,
+          "source_end_s": 168.5575
+        },
+        {
+          "text": "연",
+          "start_time": 4.8,
+          "end_time": 4.8,
+          "source_start_s": 168.63750000000002,
+          "source_end_s": 168.63750000000002
+        },
+        {
+          "text": "이",
+          "start_time": 5.36,
+          "end_time": 5.36,
+          "source_start_s": 169.19750000000002,
+          "source_end_s": 169.19750000000002
+        },
+        {
+          "text": "아",
+          "start_time": 5.36,
+          "end_time": 5.36,
+          "source_start_s": 169.19750000000002,
+          "source_end_s": 169.19750000000002
+        },
+        {
+          "text": "니",
+          "start_time": 6.24,
+          "end_time": 6.24,
+          "source_start_s": 170.07750000000001,
+          "source_end_s": 170.07750000000001
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 212,
+          "source": "모든",
+          "start_delta_s": 3.259999999999991,
+          "end_delta_s": 0.020000000000010232
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_second_line_48",
+      "variant": "single_line",
+      "lines": [
+        48,
+        48
+      ],
+      "word_range": [
+        216,
+        216
+      ],
+      "crop_source_s": [
+        172.2375,
+        174.3375
+      ],
+      "expected_words": 1,
+      "expected_hangul_syllables": 0,
+      "model_input_units": 1,
+      "raw_units": 1,
+      "valid_raw_spans": 1,
+      "zero_spans": 0,
+      "raw_overlaps": 0,
+      "valid_words": 1,
+      "accepted_units": 1,
+      "full_qwen_valid_words": 0,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.098,
+      "zero_span_units": [],
+      "large_model_disagreements": [
+        {
+          "word_index": 216,
+          "source": "DNA",
+          "start_delta_s": 1.5400000000000205,
+          "end_delta_s": 0.20000000000001705
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    },
+    {
+      "name": "drop_second_line_49",
+      "variant": "single_line",
+      "lines": [
+        49,
+        49
+      ],
+      "word_range": [
+        217,
+        220
+      ],
+      "crop_source_s": [
+        174.7175,
+        182.2
+      ],
+      "expected_words": 4,
+      "expected_hangul_syllables": 10,
+      "model_input_units": 11,
+      "raw_units": 11,
+      "valid_raw_spans": 8,
+      "zero_spans": 3,
+      "raw_overlaps": 0,
+      "valid_words": 1,
+      "accepted_units": 1,
+      "full_qwen_valid_words": 0,
+      "raw_reused": false,
+      "map_failure": "",
+      "seconds": 0.127,
+      "zero_span_units": [
+        {
+          "text": "운",
+          "start_time": 0.24,
+          "end_time": 0.24,
+          "source_start_s": 174.9575,
+          "source_end_s": 174.9575
+        },
+        {
+          "text": "아",
+          "start_time": 1.04,
+          "end_time": 1.04,
+          "source_start_s": 175.7575,
+          "source_end_s": 175.7575
+        },
+        {
+          "text": "이",
+          "start_time": 2.0,
+          "end_time": 2.0,
+          "source_start_s": 176.7175,
+          "source_end_s": 176.7175
+        }
+      ],
+      "large_model_disagreements": [
+        {
+          "word_index": 220,
+          "source": "DNA",
+          "start_delta_s": -0.5000000000000284,
+          "end_delta_s": -2.519999999999982
+        }
+      ],
+      "accuracy": "NOT_VERIFIED",
+      "listening": "NOT_RUN"
+    }
+  ],
+  "seconds": 21.384,
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN",
+  "interpretation": "Valid span coverage and cross-model disagreement; neither is heard timing accuracy. No SVP or production change."
+}

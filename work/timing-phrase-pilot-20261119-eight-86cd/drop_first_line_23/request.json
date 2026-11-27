@@ -1,0 +1,106 @@
+{
+  "first_line": 23,
+  "last_line": 23,
+  "word_indices": [
+    93,
+    94,
+    95,
+    96,
+    97
+  ],
+  "words": [
+    {
+      "word_index": 93,
+      "line": 23,
+      "column": 1,
+      "source": "이",
+      "global_word_index": 93
+    },
+    {
+      "word_index": 94,
+      "line": 23,
+      "column": 3,
+      "source": "모든",
+      "global_word_index": 94
+    },
+    {
+      "word_index": 95,
+      "line": 23,
+      "column": 6,
+      "source": "건",
+      "global_word_index": 95
+    },
+    {
+      "word_index": 96,
+      "line": 23,
+      "column": 8,
+      "source": "우연이",
+      "global_word_index": 96
+    },
+    {
+      "word_index": 97,
+      "line": 23,
+      "column": 12,
+      "source": "아니니까",
+      "global_word_index": 97
+    }
+  ],
+  "normalized_words": [
+    {
+      "word_index": 0,
+      "line": 23,
+      "column": 1,
+      "source": "이",
+      "global_word_index": 93,
+      "normalized": "이",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 1,
+      "line": 23,
+      "column": 3,
+      "source": "모든",
+      "global_word_index": 94,
+      "normalized": "모든",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 2,
+      "line": 23,
+      "column": 6,
+      "source": "건",
+      "global_word_index": 95,
+      "normalized": "건",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 3,
+      "line": 23,
+      "column": 8,
+      "source": "우연이",
+      "global_word_index": 96,
+      "normalized": "우연이",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 4,
+      "line": 23,
+      "column": 12,
+      "source": "아니니까",
+      "global_word_index": 97,
+      "normalized": "아니니까",
+      "status": "AUTO",
+      "reason": ""
+    }
+  ],
+  "model_text": "이 모 든 건 우 연 이 아 니 니 까",
+  "source_start_sample": 1416920,
+  "source_stop_sample": 1518040,
+  "offset_s": 88.5575,
+  "duration_s": 6.32,
+  "variant": "single_line"
+}

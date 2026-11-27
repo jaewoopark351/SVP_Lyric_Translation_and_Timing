@@ -1,0 +1,286 @@
+{
+  "first_line": 13,
+  "last_line": 16,
+  "word_indices": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+  ],
+  "words": [
+    {
+      "word_index": 52,
+      "line": 13,
+      "column": 1,
+      "source": "걱정하지",
+      "global_word_index": 52
+    },
+    {
+      "word_index": 53,
+      "line": 13,
+      "column": 6,
+      "source": "마",
+      "global_word_index": 53
+    },
+    {
+      "word_index": 54,
+      "line": 13,
+      "column": 8,
+      "source": "love",
+      "global_word_index": 54
+    },
+    {
+      "word_index": 55,
+      "line": 14,
+      "column": 1,
+      "source": "이",
+      "global_word_index": 55
+    },
+    {
+      "word_index": 56,
+      "line": 14,
+      "column": 3,
+      "source": "모든",
+      "global_word_index": 56
+    },
+    {
+      "word_index": 57,
+      "line": 14,
+      "column": 6,
+      "source": "건",
+      "global_word_index": 57
+    },
+    {
+      "word_index": 58,
+      "line": 14,
+      "column": 8,
+      "source": "우연이",
+      "global_word_index": 58
+    },
+    {
+      "word_index": 59,
+      "line": 14,
+      "column": 12,
+      "source": "아니니까",
+      "global_word_index": 59
+    },
+    {
+      "word_index": 60,
+      "line": 15,
+      "column": 1,
+      "source": "우린",
+      "global_word_index": 60
+    },
+    {
+      "word_index": 61,
+      "line": 15,
+      "column": 4,
+      "source": "완전",
+      "global_word_index": 61
+    },
+    {
+      "word_index": 62,
+      "line": 15,
+      "column": 7,
+      "source": "달라",
+      "global_word_index": 62
+    },
+    {
+      "word_index": 63,
+      "line": 15,
+      "column": 10,
+      "source": "baby",
+      "global_word_index": 63
+    },
+    {
+      "word_index": 64,
+      "line": 16,
+      "column": 1,
+      "source": "운명을",
+      "global_word_index": 64
+    },
+    {
+      "word_index": 65,
+      "line": 16,
+      "column": 5,
+      "source": "찾아낸",
+      "global_word_index": 65
+    },
+    {
+      "word_index": 66,
+      "line": 16,
+      "column": 9,
+      "source": "둘이니까",
+      "global_word_index": 66
+    }
+  ],
+  "normalized_words": [
+    {
+      "word_index": 0,
+      "line": 13,
+      "column": 1,
+      "source": "걱정하지",
+      "global_word_index": 52,
+      "normalized": "걱정하지",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 1,
+      "line": 13,
+      "column": 6,
+      "source": "마",
+      "global_word_index": 53,
+      "normalized": "마",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 2,
+      "line": 13,
+      "column": 8,
+      "source": "love",
+      "global_word_index": 54,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 3,
+      "line": 14,
+      "column": 1,
+      "source": "이",
+      "global_word_index": 55,
+      "normalized": "이",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 4,
+      "line": 14,
+      "column": 3,
+      "source": "모든",
+      "global_word_index": 56,
+      "normalized": "모든",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 5,
+      "line": 14,
+      "column": 6,
+      "source": "건",
+      "global_word_index": 57,
+      "normalized": "건",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 6,
+      "line": 14,
+      "column": 8,
+      "source": "우연이",
+      "global_word_index": 58,
+      "normalized": "우연이",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 7,
+      "line": 14,
+      "column": 12,
+      "source": "아니니까",
+      "global_word_index": 59,
+      "normalized": "아니니까",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 8,
+      "line": 15,
+      "column": 1,
+      "source": "우린",
+      "global_word_index": 60,
+      "normalized": "우린",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 9,
+      "line": 15,
+      "column": 4,
+      "source": "완전",
+      "global_word_index": 61,
+      "normalized": "완전",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 10,
+      "line": 15,
+      "column": 7,
+      "source": "달라",
+      "global_word_index": 62,
+      "normalized": "달라",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 11,
+      "line": 15,
+      "column": 10,
+      "source": "baby",
+      "global_word_index": 63,
+      "normalized": "baby",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 12,
+      "line": 16,
+      "column": 1,
+      "source": "운명을",
+      "global_word_index": 64,
+      "normalized": "운명을",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 13,
+      "line": 16,
+      "column": 5,
+      "source": "찾아낸",
+      "global_word_index": 65,
+      "normalized": "찾아낸",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 14,
+      "line": 16,
+      "column": 9,
+      "source": "둘이니까",
+      "global_word_index": 66,
+      "normalized": "둘이니까",
+      "status": "AUTO",
+      "reason": ""
+    }
+  ],
+  "model_text": "걱 정 하 지 마 love 이 모 든 건 우 연 이 아 니 니 까 우 린 완 전 달 라 baby 운 명 을 찾 아 낸 둘 이 니 까",
+  "source_start_sample": 934400,
+  "source_stop_sample": 1168000,
+  "offset_s": 58.4,
+  "duration_s": 14.6,
+  "variant": "broad"
+}

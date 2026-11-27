@@ -1,0 +1,736 @@
+{
+  "first_line": 26,
+  "last_line": 32,
+  "word_indices": [
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142
+  ],
+  "words": [
+    {
+      "word_index": 103,
+      "line": 26,
+      "column": 1,
+      "source": "I",
+      "global_word_index": 103
+    },
+    {
+      "word_index": 104,
+      "line": 26,
+      "column": 3,
+      "source": "want",
+      "global_word_index": 104
+    },
+    {
+      "word_index": 105,
+      "line": 26,
+      "column": 8,
+      "source": "it",
+      "global_word_index": 105
+    },
+    {
+      "word_index": 106,
+      "line": 26,
+      "column": 12,
+      "source": "this",
+      "global_word_index": 106
+    },
+    {
+      "word_index": 107,
+      "line": 26,
+      "column": 17,
+      "source": "love",
+      "global_word_index": 107
+    },
+    {
+      "word_index": 108,
+      "line": 26,
+      "column": 23,
+      "source": "this",
+      "global_word_index": 108
+    },
+    {
+      "word_index": 109,
+      "line": 26,
+      "column": 28,
+      "source": "love",
+      "global_word_index": 109
+    },
+    {
+      "word_index": 110,
+      "line": 27,
+      "column": 1,
+      "source": "I-I",
+      "global_word_index": 110
+    },
+    {
+      "word_index": 111,
+      "line": 27,
+      "column": 5,
+      "source": "want",
+      "global_word_index": 111
+    },
+    {
+      "word_index": 112,
+      "line": 27,
+      "column": 10,
+      "source": "it",
+      "global_word_index": 112
+    },
+    {
+      "word_index": 113,
+      "line": 27,
+      "column": 14,
+      "source": "real",
+      "global_word_index": 113
+    },
+    {
+      "word_index": 114,
+      "line": 27,
+      "column": 19,
+      "source": "love",
+      "global_word_index": 114
+    },
+    {
+      "word_index": 115,
+      "line": 27,
+      "column": 25,
+      "source": "real",
+      "global_word_index": 115
+    },
+    {
+      "word_index": 116,
+      "line": 27,
+      "column": 30,
+      "source": "love",
+      "global_word_index": 116
+    },
+    {
+      "word_index": 117,
+      "line": 28,
+      "column": 1,
+      "source": "난",
+      "global_word_index": 117
+    },
+    {
+      "word_index": 118,
+      "line": 28,
+      "column": 3,
+      "source": "너에게만",
+      "global_word_index": 118
+    },
+    {
+      "word_index": 119,
+      "line": 28,
+      "column": 8,
+      "source": "집중해",
+      "global_word_index": 119
+    },
+    {
+      "word_index": 120,
+      "line": 29,
+      "column": 1,
+      "source": "좀",
+      "global_word_index": 120
+    },
+    {
+      "word_index": 121,
+      "line": 29,
+      "column": 3,
+      "source": "더",
+      "global_word_index": 121
+    },
+    {
+      "word_index": 122,
+      "line": 29,
+      "column": 5,
+      "source": "세게",
+      "global_word_index": 122
+    },
+    {
+      "word_index": 123,
+      "line": 29,
+      "column": 8,
+      "source": "날",
+      "global_word_index": 123
+    },
+    {
+      "word_index": 124,
+      "line": 29,
+      "column": 10,
+      "source": "이끄네",
+      "global_word_index": 124
+    },
+    {
+      "word_index": 125,
+      "line": 30,
+      "column": 1,
+      "source": "태초의",
+      "global_word_index": 125
+    },
+    {
+      "word_index": 126,
+      "line": 30,
+      "column": 5,
+      "source": "DNA",
+      "global_word_index": 126
+    },
+    {
+      "word_index": 127,
+      "line": 30,
+      "column": 10,
+      "source": "DNA",
+      "global_word_index": 127
+    },
+    {
+      "word_index": 128,
+      "line": 30,
+      "column": 14,
+      "source": "가",
+      "global_word_index": 128
+    },
+    {
+      "word_index": 129,
+      "line": 30,
+      "column": 16,
+      "source": "널",
+      "global_word_index": 129
+    },
+    {
+      "word_index": 130,
+      "line": 30,
+      "column": 18,
+      "source": "원하는데",
+      "global_word_index": 130
+    },
+    {
+      "word_index": 131,
+      "line": 30,
+      "column": 24,
+      "source": "하는데",
+      "global_word_index": 131
+    },
+    {
+      "word_index": 132,
+      "line": 31,
+      "column": 1,
+      "source": "이건",
+      "global_word_index": 132
+    },
+    {
+      "word_index": 133,
+      "line": 31,
+      "column": 4,
+      "source": "필연이야",
+      "global_word_index": 133
+    },
+    {
+      "word_index": 134,
+      "line": 31,
+      "column": 9,
+      "source": "I",
+      "global_word_index": 134
+    },
+    {
+      "word_index": 135,
+      "line": 31,
+      "column": 11,
+      "source": "love",
+      "global_word_index": 135
+    },
+    {
+      "word_index": 136,
+      "line": 31,
+      "column": 16,
+      "source": "us",
+      "global_word_index": 136
+    },
+    {
+      "word_index": 137,
+      "line": 31,
+      "column": 20,
+      "source": "love",
+      "global_word_index": 137
+    },
+    {
+      "word_index": 138,
+      "line": 31,
+      "column": 25,
+      "source": "us",
+      "global_word_index": 138
+    },
+    {
+      "word_index": 139,
+      "line": 32,
+      "column": 1,
+      "source": "우리만이",
+      "global_word_index": 139
+    },
+    {
+      "word_index": 140,
+      "line": 32,
+      "column": 6,
+      "source": "true",
+      "global_word_index": 140
+    },
+    {
+      "word_index": 141,
+      "line": 32,
+      "column": 11,
+      "source": "lovers",
+      "global_word_index": 141
+    },
+    {
+      "word_index": 142,
+      "line": 32,
+      "column": 19,
+      "source": "lovers",
+      "global_word_index": 142
+    }
+  ],
+  "normalized_words": [
+    {
+      "word_index": 0,
+      "line": 26,
+      "column": 1,
+      "source": "I",
+      "global_word_index": 103,
+      "normalized": "i",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 1,
+      "line": 26,
+      "column": 3,
+      "source": "want",
+      "global_word_index": 104,
+      "normalized": "want",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 2,
+      "line": 26,
+      "column": 8,
+      "source": "it",
+      "global_word_index": 105,
+      "normalized": "it",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 3,
+      "line": 26,
+      "column": 12,
+      "source": "this",
+      "global_word_index": 106,
+      "normalized": "this",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 4,
+      "line": 26,
+      "column": 17,
+      "source": "love",
+      "global_word_index": 107,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 5,
+      "line": 26,
+      "column": 23,
+      "source": "this",
+      "global_word_index": 108,
+      "normalized": "this",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 6,
+      "line": 26,
+      "column": 28,
+      "source": "love",
+      "global_word_index": 109,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 7,
+      "line": 27,
+      "column": 1,
+      "source": "I-I",
+      "global_word_index": 110,
+      "normalized": "ii",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 8,
+      "line": 27,
+      "column": 5,
+      "source": "want",
+      "global_word_index": 111,
+      "normalized": "want",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 9,
+      "line": 27,
+      "column": 10,
+      "source": "it",
+      "global_word_index": 112,
+      "normalized": "it",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 10,
+      "line": 27,
+      "column": 14,
+      "source": "real",
+      "global_word_index": 113,
+      "normalized": "real",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 11,
+      "line": 27,
+      "column": 19,
+      "source": "love",
+      "global_word_index": 114,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 12,
+      "line": 27,
+      "column": 25,
+      "source": "real",
+      "global_word_index": 115,
+      "normalized": "real",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 13,
+      "line": 27,
+      "column": 30,
+      "source": "love",
+      "global_word_index": 116,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 14,
+      "line": 28,
+      "column": 1,
+      "source": "난",
+      "global_word_index": 117,
+      "normalized": "난",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 15,
+      "line": 28,
+      "column": 3,
+      "source": "너에게만",
+      "global_word_index": 118,
+      "normalized": "너에게만",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 16,
+      "line": 28,
+      "column": 8,
+      "source": "집중해",
+      "global_word_index": 119,
+      "normalized": "집중해",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 17,
+      "line": 29,
+      "column": 1,
+      "source": "좀",
+      "global_word_index": 120,
+      "normalized": "좀",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 18,
+      "line": 29,
+      "column": 3,
+      "source": "더",
+      "global_word_index": 121,
+      "normalized": "더",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 19,
+      "line": 29,
+      "column": 5,
+      "source": "세게",
+      "global_word_index": 122,
+      "normalized": "세게",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 20,
+      "line": 29,
+      "column": 8,
+      "source": "날",
+      "global_word_index": 123,
+      "normalized": "날",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 21,
+      "line": 29,
+      "column": 10,
+      "source": "이끄네",
+      "global_word_index": 124,
+      "normalized": "이끄네",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 22,
+      "line": 30,
+      "column": 1,
+      "source": "태초의",
+      "global_word_index": 125,
+      "normalized": "태초의",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 23,
+      "line": 30,
+      "column": 5,
+      "source": "DNA",
+      "global_word_index": 126,
+      "normalized": "dna",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 24,
+      "line": 30,
+      "column": 10,
+      "source": "DNA",
+      "global_word_index": 127,
+      "normalized": "dna",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 25,
+      "line": 30,
+      "column": 14,
+      "source": "가",
+      "global_word_index": 128,
+      "normalized": "가",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 26,
+      "line": 30,
+      "column": 16,
+      "source": "널",
+      "global_word_index": 129,
+      "normalized": "널",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 27,
+      "line": 30,
+      "column": 18,
+      "source": "원하는데",
+      "global_word_index": 130,
+      "normalized": "원하는데",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 28,
+      "line": 30,
+      "column": 24,
+      "source": "하는데",
+      "global_word_index": 131,
+      "normalized": "하는데",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 29,
+      "line": 31,
+      "column": 1,
+      "source": "이건",
+      "global_word_index": 132,
+      "normalized": "이건",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 30,
+      "line": 31,
+      "column": 4,
+      "source": "필연이야",
+      "global_word_index": 133,
+      "normalized": "필연이야",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 31,
+      "line": 31,
+      "column": 9,
+      "source": "I",
+      "global_word_index": 134,
+      "normalized": "i",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 32,
+      "line": 31,
+      "column": 11,
+      "source": "love",
+      "global_word_index": 135,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 33,
+      "line": 31,
+      "column": 16,
+      "source": "us",
+      "global_word_index": 136,
+      "normalized": "us",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 34,
+      "line": 31,
+      "column": 20,
+      "source": "love",
+      "global_word_index": 137,
+      "normalized": "love",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 35,
+      "line": 31,
+      "column": 25,
+      "source": "us",
+      "global_word_index": 138,
+      "normalized": "us",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 36,
+      "line": 32,
+      "column": 1,
+      "source": "우리만이",
+      "global_word_index": 139,
+      "normalized": "우리만이",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 37,
+      "line": 32,
+      "column": 6,
+      "source": "true",
+      "global_word_index": 140,
+      "normalized": "true",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 38,
+      "line": 32,
+      "column": 11,
+      "source": "lovers",
+      "global_word_index": 141,
+      "normalized": "lovers",
+      "status": "AUTO",
+      "reason": ""
+    },
+    {
+      "word_index": 39,
+      "line": 32,
+      "column": 19,
+      "source": "lovers",
+      "global_word_index": 142,
+      "normalized": "lovers",
+      "status": "AUTO",
+      "reason": ""
+    }
+  ],
+  "model_text": "i want it this love this love ii want it real love real love 난 너 에 게 만 집 중 해 좀 더 세 게 날 이 끄 네 태 초 의 dna dna 가 널 원 하 는 데 하 는 데 이 건 필 연 이 야 i love us love us 우 리 만 이 true lovers lovers",
+  "source_start_sample": 1656800,
+  "source_stop_sample": 1920000,
+  "offset_s": 103.55,
+  "duration_s": 16.45,
+  "variant": "broad"
+}

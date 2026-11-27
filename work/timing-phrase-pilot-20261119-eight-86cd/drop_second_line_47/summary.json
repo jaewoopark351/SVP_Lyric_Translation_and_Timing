@@ -1,0 +1,90 @@
+{
+  "name": "drop_second_line_47",
+  "variant": "single_line",
+  "lines": [
+    47,
+    47
+  ],
+  "word_range": [
+    211,
+    215
+  ],
+  "crop_source_s": [
+    163.8375,
+    172.13750000000002
+  ],
+  "expected_words": 5,
+  "expected_hangul_syllables": 11,
+  "model_input_units": 11,
+  "raw_units": 11,
+  "valid_raw_spans": 4,
+  "zero_spans": 7,
+  "raw_overlaps": 0,
+  "valid_words": 1,
+  "accepted_units": 2,
+  "full_qwen_valid_words": 0,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 0.116,
+  "zero_span_units": [
+    {
+      "text": "이",
+      "start_time": 0.0,
+      "end_time": 0.0,
+      "source_start_s": 163.8375,
+      "source_end_s": 163.8375
+    },
+    {
+      "text": "건",
+      "start_time": 4.4,
+      "end_time": 4.4,
+      "source_start_s": 168.2375,
+      "source_end_s": 168.2375
+    },
+    {
+      "text": "우",
+      "start_time": 4.72,
+      "end_time": 4.72,
+      "source_start_s": 168.5575,
+      "source_end_s": 168.5575
+    },
+    {
+      "text": "연",
+      "start_time": 4.8,
+      "end_time": 4.8,
+      "source_start_s": 168.63750000000002,
+      "source_end_s": 168.63750000000002
+    },
+    {
+      "text": "이",
+      "start_time": 5.36,
+      "end_time": 5.36,
+      "source_start_s": 169.19750000000002,
+      "source_end_s": 169.19750000000002
+    },
+    {
+      "text": "아",
+      "start_time": 5.36,
+      "end_time": 5.36,
+      "source_start_s": 169.19750000000002,
+      "source_end_s": 169.19750000000002
+    },
+    {
+      "text": "니",
+      "start_time": 6.24,
+      "end_time": 6.24,
+      "source_start_s": 170.07750000000001,
+      "source_end_s": 170.07750000000001
+    }
+  ],
+  "large_model_disagreements": [
+    {
+      "word_index": 212,
+      "source": "모든",
+      "start_delta_s": 3.259999999999991,
+      "end_delta_s": 0.020000000000010232
+    }
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

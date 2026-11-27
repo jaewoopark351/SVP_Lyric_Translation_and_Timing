@@ -1,0 +1,1969 @@
+{
+  "status": "ALTERNATE_INPUT_NOT_SUPPLIED_REFERENCE",
+  "latest_job": "954ab50c-49ac-4000-af47-14b4c61537ca",
+  "inputs": [
+    {
+      "path": "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 여자 커버.svp",
+      "sha256": "97cd39cee31e93b2682eef65fa130bc66496fba03525e8c1ce1d79134e8785e7"
+    },
+    {
+      "path": "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\BTS (방탄소년단) DNA 가사.txt",
+      "sha256": "d0e29358979b1b731b18a11e455040fb74a83efd44fdf7e4c214f1cdc39aff19"
+    },
+    {
+      "path": "E:\\동영상_편집\\AI_커버\\BTS(방탄소년단) - DNA ver 힝구\\1_1_1_BTS (방탄소년단) DNA_(Vocals)_(Vocals)_(No Reverb).wav",
+      "sha256": "f44ac47287a2e00a97a2c4714a75cd41bc134b6775675b67d818bf398e8e0454"
+    }
+  ],
+  "output": {
+    "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\954ab50c-49ac-4000-af47-14b4c61537ca\\BTS (방탄소년단) DNA 여자 커버_LYRICS_FILLED.svp",
+    "sha256": "d877941bae3702f9a80d2fbd6fa85720bc5802f71a9483caa3ac9a0545aaa7b4"
+  },
+  "cache": {
+    "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\korean-validation-dna-mms-20261119\\audio\\result.json",
+    "sha256": "cf85ccc4704225f326f5b504694ab4314a182a9f92e68ade93a620d752fce4f4"
+  },
+  "actual_non_lyrics_preservation": true,
+  "notes_before": 625,
+  "notes_after": 625,
+  "onset_edits": 0,
+  "duration_edits": 0,
+  "tempo": [
+    {
+      "position": 0,
+      "bpm": 120.0
+    }
+  ],
+  "track_count": 2,
+  "wav": {
+    "sample_rate": 44100,
+    "frames": 10339140,
+    "channels": 2,
+    "duration_s": 234.44761904761904
+  },
+  "text_lines": 66,
+  "source_tokens": 261,
+  "source_syllable_candidates": 620,
+  "parenthetical_tokens": 44,
+  "actions": {
+    "WORD_START": 253,
+    "TEXT_FRAGMENT": 249,
+    "UNASSIGNED_ORIGINAL": 29,
+    "CONTINUE": 73,
+    "NEXT_SYLLABLE": 21
+  },
+  "reviews": {
+    "NEEDS_REVIEW": 624,
+    "AUTO_CANDIDATE": 1
+  },
+  "placed_words": 253,
+  "unplaced_words": [
+    {
+      "word_index": 36,
+      "source": "yuh",
+      "line": 9,
+      "parenthetical": true,
+      "ctc_start_s": 53.3775,
+      "ctc_end_s": 53.5775,
+      "ctc_score": 0.009028,
+      "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "source_line": "내게 주어진 운명의 증거 (yuh)",
+      "context": [
+        "운명의",
+        "증거",
+        "yuh",
+        "너는",
+        "내"
+      ],
+      "nearby_notes": [
+        {
+          "note": "83",
+          "new_start_s": "52.75",
+          "new_end_s": "52.915",
+          "new_lyrics": "증",
+          "word_index": "35",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "84",
+          "new_start_s": "52.915",
+          "new_end_s": "53.05",
+          "new_lyrics": "거",
+          "word_index": "35",
+          "placement_action": "TEXT_FRAGMENT"
+        },
+        {
+          "note": "85",
+          "new_start_s": "53.825",
+          "new_end_s": "53.965",
+          "new_lyrics": "너",
+          "word_index": "37",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "86",
+          "new_start_s": "53.965",
+          "new_end_s": "54.12",
+          "new_lyrics": "는",
+          "word_index": "37",
+          "placement_action": "TEXT_FRAGMENT"
+        },
+        {
+          "note": "87",
+          "new_start_s": "54.12",
+          "new_end_s": "54.28",
+          "new_lyrics": "내",
+          "word_index": "38",
+          "placement_action": "WORD_START"
+        }
+      ]
+    },
+    {
+      "word_index": 41,
+      "source": "처",
+      "line": 10,
+      "parenthetical": true,
+      "ctc_start_s": 55.1575,
+      "ctc_end_s": 55.3775,
+      "ctc_score": 0.046638,
+      "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "source_line": "너는 내 꿈의 출처 (처)",
+      "context": [
+        "꿈의",
+        "출처",
+        "처",
+        "Take",
+        "it"
+      ],
+      "nearby_notes": [
+        {
+          "note": "89",
+          "new_start_s": "54.41",
+          "new_end_s": "54.59",
+          "new_lyrics": "의",
+          "word_index": "39",
+          "placement_action": "TEXT_FRAGMENT"
+        },
+        {
+          "note": "90",
+          "new_start_s": "54.59",
+          "new_end_s": "54.78",
+          "new_lyrics": "출",
+          "word_index": "40",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "91",
+          "new_start_s": "54.78",
+          "new_end_s": "54.93",
+          "new_lyrics": "처",
+          "word_index": "40",
+          "placement_action": "TEXT_FRAGMENT"
+        },
+        {
+          "note": "92",
+          "new_start_s": "55.665",
+          "new_end_s": "55.82",
+          "new_lyrics": "Take",
+          "word_index": "42",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "93",
+          "new_start_s": "55.82",
+          "new_end_s": "55.93",
+          "new_lyrics": "it",
+          "word_index": "43",
+          "placement_action": "WORD_START"
+        }
+      ]
+    },
+    {
+      "word_index": 80,
+      "source": "우린",
+      "line": 19,
+      "parenthetical": false,
+      "ctc_start_s": 78.9575,
+      "ctc_end_s": 79.0375,
+      "ctc_score": 0.025788,
+      "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "source_line": "우린 전생에도 (우린 전생에도)",
+      "context": [
+        "계속",
+        "ya",
+        "우린",
+        "전생에도",
+        "우린"
+      ],
+      "nearby_notes": [
+        {
+          "note": "166",
+          "new_start_s": "78.335",
+          "new_end_s": "78.555",
+          "new_lyrics": "계",
+          "word_index": "77",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "167",
+          "new_start_s": "78.555",
+          "new_end_s": "78.77",
+          "new_lyrics": "속",
+          "word_index": "77",
+          "placement_action": "TEXT_FRAGMENT"
+        },
+        {
+          "note": "168",
+          "new_start_s": "78.77",
+          "new_end_s": "78.925",
+          "new_lyrics": "계속",
+          "word_index": "78",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "169",
+          "new_start_s": "78.925",
+          "new_end_s": "79.115",
+          "new_lyrics": "ya",
+          "word_index": "79",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "170",
+          "new_start_s": "79.115",
+          "new_end_s": "79.46",
+          "new_lyrics": "전",
+          "word_index": "81",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "171",
+          "new_start_s": "79.46",
+          "new_end_s": "79.655",
+          "new_lyrics": "생",
+          "word_index": "81",
+          "placement_action": "TEXT_FRAGMENT"
+        }
+      ]
+    },
+    {
+      "word_index": 94,
+      "source": "모든",
+      "line": 23,
+      "parenthetical": false,
+      "ctc_start_s": 88.89750000000001,
+      "ctc_end_s": 91.2175,
+      "ctc_score": 0.035464,
+      "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "source_line": "이 모든 건 우연이 아니니까",
+      "context": [
+        "DNA",
+        "이",
+        "모든",
+        "건",
+        "우연이"
+      ],
+      "nearby_notes": [
+        {
+          "note": "198",
+          "new_start_s": "88.255",
+          "new_end_s": "88.7",
+          "new_lyrics": "DNA",
+          "word_index": "92",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "199",
+          "new_start_s": "88.7",
+          "new_end_s": "89.13",
+          "new_lyrics": "이",
+          "word_index": "93",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "200",
+          "new_start_s": "91.695",
+          "new_end_s": "91.89",
+          "new_lyrics": "la",
+          "word_index": "",
+          "placement_action": "UNASSIGNED_ORIGINAL"
+        }
+      ]
+    },
+    {
+      "word_index": 95,
+      "source": "건",
+      "line": 23,
+      "parenthetical": false,
+      "ctc_start_s": 91.2575,
+      "ctc_end_s": 91.5975,
+      "ctc_score": 0.024685,
+      "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+      "source_line": "이 모든 건 우연이 아니니까",
+      "context": [
+        "이",
+        "모든",
+        "건",
+        "우연이",
+        "아니니까"
+      ],
+      "nearby_notes": [
+        {
+          "note": "200",
+          "new_start_s": "91.695",
+          "new_end_s": "91.89",
+          "new_lyrics": "la",
+          "word_index": "",
+          "placement_action": "UNASSIGNED_ORIGINAL"
+        },
+        {
+          "note": "201",
+          "new_start_s": "91.89",
+          "new_end_s": "92.015",
+          "new_lyrics": "la",
+          "word_index": "",
+          "placement_action": "UNASSIGNED_ORIGINAL"
+        },
+        {
+          "note": "202",
+          "new_start_s": "92.015",
+          "new_end_s": "92.14",
+          "new_lyrics": "우",
+          "word_index": "96",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "203",
+          "new_start_s": "92.14",
+          "new_end_s": "92.35",
+          "new_lyrics": "연",
+          "word_index": "96",
+          "placement_action": "TEXT_FRAGMENT"
+        }
+      ]
+    },
+    {
+      "word_index": 111,
+      "source": "want",
+      "line": 27,
+      "parenthetical": false,
+      "ctc_start_s": 107.4375,
+      "ctc_end_s": 107.57749999999999,
+      "ctc_score": 0.544102,
+      "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "source_line": "I-I want it, real love (real love)",
+      "context": [
+        "love",
+        "I-I",
+        "want",
+        "it",
+        "real"
+      ],
+      "nearby_notes": [
+        {
+          "note": "236",
+          "new_start_s": "106.71",
+          "new_end_s": "106.96",
+          "new_lyrics": "this",
+          "word_index": "108",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "237",
+          "new_start_s": "106.96",
+          "new_end_s": "107.16",
+          "new_lyrics": "love",
+          "word_index": "109",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "238",
+          "new_start_s": "107.345",
+          "new_end_s": "107.58",
+          "new_lyrics": "I-I",
+          "word_index": "110",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "239",
+          "new_start_s": "107.81",
+          "new_end_s": "108.055",
+          "new_lyrics": "it",
+          "word_index": "112",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "240",
+          "new_start_s": "108.055",
+          "new_end_s": "108.295",
+          "new_lyrics": "love",
+          "word_index": "114",
+          "placement_action": "WORD_START"
+        }
+      ]
+    },
+    {
+      "word_index": 113,
+      "source": "real",
+      "line": 27,
+      "parenthetical": false,
+      "ctc_start_s": 107.89750000000001,
+      "ctc_end_s": 107.9975,
+      "ctc_score": 0.012899,
+      "reason": "단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.",
+      "source_line": "I-I want it, real love (real love)",
+      "context": [
+        "want",
+        "it",
+        "real",
+        "love",
+        "real"
+      ],
+      "nearby_notes": [
+        {
+          "note": "238",
+          "new_start_s": "107.345",
+          "new_end_s": "107.58",
+          "new_lyrics": "I-I",
+          "word_index": "110",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "239",
+          "new_start_s": "107.81",
+          "new_end_s": "108.055",
+          "new_lyrics": "it",
+          "word_index": "112",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "240",
+          "new_start_s": "108.055",
+          "new_end_s": "108.295",
+          "new_lyrics": "love",
+          "word_index": "114",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "241",
+          "new_start_s": "108.295",
+          "new_end_s": "108.52",
+          "new_lyrics": "real",
+          "word_index": "115",
+          "placement_action": "WORD_START"
+        },
+        {
+          "note": "242",
+          "new_start_s": "108.52",
+          "new_end_s": "108.735",
+          "new_lyrics": "love",
+          "word_index": "116",
+          "placement_action": "WORD_START"
+        }
+      ]
+    },
+    {
+      "word_index": 216,
+      "source": "DNA",
+      "line": 48,
+      "parenthetical": true,
+      "ctc_start_s": 172.5375,
+      "ctc_end_s": 174.0375,
+      "ctc_score": 0.002064,
+      "reason": "영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다.",
+      "source_line": "(DNA)",
+      "context": [
+        "우연이",
+        "아니니까",
+        "DNA",
+        "운명을",
+        "찾아낸"
+      ],
+      "nearby_notes": [
+        {
+          "note": "466",
+          "new_start_s": "171.775",
+          "new_end_s": "172.095",
+          "new_lyrics": "-",
+          "word_index": "215",
+          "placement_action": "CONTINUE"
+        }
+      ]
+    }
+  ],
+  "duplicate_attack_syllable_ids": [],
+  "assigned_syllable_candidates": 608,
+  "compressed_attack_notes": 71,
+  "unassigned_runs": [
+    {
+      "first_note": "11",
+      "last_note": "12",
+      "start_s": "32.9",
+      "end_s": "33.515",
+      "original_lyrics": [
+        "la",
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la",
+        "la"
+      ]
+    },
+    {
+      "first_note": "56",
+      "last_note": "58",
+      "start_s": "46.9",
+      "end_s": "47.565",
+      "original_lyrics": [
+        "la",
+        "la",
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la",
+        "la",
+        "la"
+      ]
+    },
+    {
+      "first_note": "183",
+      "last_note": "183",
+      "start_s": "83.21",
+      "end_s": "83.345",
+      "original_lyrics": [
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la"
+      ]
+    },
+    {
+      "first_note": "200",
+      "last_note": "201",
+      "start_s": "91.695",
+      "end_s": "92.015",
+      "original_lyrics": [
+        "la",
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la",
+        "la"
+      ]
+    },
+    {
+      "first_note": "215",
+      "last_note": "216",
+      "start_s": "95.66",
+      "end_s": "96.435",
+      "original_lyrics": [
+        "la",
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la",
+        "la"
+      ]
+    },
+    {
+      "first_note": "231",
+      "last_note": "231",
+      "start_s": "105.5",
+      "end_s": "105.62",
+      "original_lyrics": [
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la"
+      ]
+    },
+    {
+      "first_note": "339",
+      "last_note": "339",
+      "start_s": "130.41",
+      "end_s": "130.67",
+      "original_lyrics": [
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la"
+      ]
+    },
+    {
+      "first_note": "478",
+      "last_note": "479",
+      "start_s": "178.715",
+      "end_s": "179.175",
+      "original_lyrics": [
+        "la",
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la",
+        "la"
+      ]
+    },
+    {
+      "first_note": "519",
+      "last_note": "523",
+      "start_s": "197.165",
+      "end_s": "198.685",
+      "original_lyrics": [
+        "la",
+        "la",
+        "la",
+        "la",
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la",
+        "la",
+        "la",
+        "la",
+        "la"
+      ]
+    },
+    {
+      "first_note": "539",
+      "last_note": "541",
+      "start_s": "203.81",
+      "end_s": "204.515",
+      "original_lyrics": [
+        "la",
+        "la",
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la",
+        "la",
+        "la"
+      ]
+    },
+    {
+      "first_note": "598",
+      "last_note": "599",
+      "start_s": "222.995016",
+      "end_s": "223.475",
+      "original_lyrics": [
+        "la",
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la",
+        "la"
+      ]
+    },
+    {
+      "first_note": "621",
+      "last_note": "625",
+      "start_s": "230.4",
+      "end_s": "233.72",
+      "original_lyrics": [
+        "la",
+        "la",
+        "la",
+        "la",
+        "la"
+      ],
+      "unchanged_output_lyrics": [
+        "la",
+        "la",
+        "la",
+        "la",
+        "la"
+      ]
+    }
+  ],
+  "broad_ctc_windows": [
+    {
+      "word_index": 3,
+      "source": "됐어",
+      "line": 1,
+      "start_s": 31.6375,
+      "end_s": 33.2175,
+      "duration_s": 1.5800000000000018,
+      "score": 0.237985,
+      "max_internal_candidate_gap_s": 0.10000000000000142,
+      "observed_units": [
+        {
+          "char_end": 6,
+          "char_start": 0,
+          "end": 32.0175,
+          "normalized": "dwaiss",
+          "observation_method": "CTC",
+          "p": 0.312962,
+          "start": 31.6375,
+          "text": "됐"
+        },
+        {
+          "char_end": 8,
+          "char_start": 6,
+          "end": 33.2175,
+          "normalized": "eo",
+          "observation_method": "CTC",
+          "p": 0.013055,
+          "start": 32.1175,
+          "text": "어"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 11,
+      "source": "말해줘",
+      "line": 3,
+      "start_s": 38.777499999999996,
+      "end_s": 40.7175,
+      "duration_s": 1.9400000000000048,
+      "score": 0.330251,
+      "max_internal_candidate_gap_s": 0.1599999999999966,
+      "observed_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 38.957499999999996,
+          "normalized": "mal",
+          "observation_method": "CTC",
+          "p": 0.640411,
+          "start": 38.777499999999996,
+          "text": "말"
+        },
+        {
+          "char_end": 6,
+          "char_start": 3,
+          "end": 39.1575,
+          "normalized": "hae",
+          "observation_method": "CTC",
+          "p": 0.40286,
+          "start": 39.0175,
+          "text": "해"
+        },
+        {
+          "char_end": 10,
+          "char_start": 6,
+          "end": 40.7175,
+          "normalized": "jweo",
+          "observation_method": "CTC",
+          "p": 0.043174,
+          "start": 39.317499999999995,
+          "text": "줘"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 18,
+      "source": "만남은",
+      "line": 5,
+      "start_s": 42.3575,
+      "end_s": 43.957499999999996,
+      "duration_s": 1.5999999999999943,
+      "score": 0.236085,
+      "max_internal_candidate_gap_s": 0.12000000000000455,
+      "observed_units": [
+        {
+          "char_end": 3,
+          "char_start": 0,
+          "end": 42.5175,
+          "normalized": "man",
+          "observation_method": "CTC",
+          "p": 0.523229,
+          "start": 42.3575,
+          "text": "만"
+        },
+        {
+          "char_end": 6,
+          "char_start": 3,
+          "end": 42.817499999999995,
+          "normalized": "nam",
+          "observation_method": "CTC",
+          "p": 0.073944,
+          "start": 42.6375,
+          "text": "남"
+        },
+        {
+          "char_end": 9,
+          "char_start": 6,
+          "end": 43.957499999999996,
+          "normalized": "eun",
+          "observation_method": "CTC",
+          "p": 0.111082,
+          "start": 42.8775,
+          "text": "은"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 94,
+      "source": "모든",
+      "line": 23,
+      "start_s": 88.89750000000001,
+      "end_s": 91.2175,
+      "duration_s": 2.319999999999993,
+      "score": 0.035464,
+      "max_internal_candidate_gap_s": 0.21999999999999886,
+      "observed_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 90.8175,
+          "normalized": "mo",
+          "observation_method": "CTC",
+          "p": 0.064403,
+          "start": 88.89750000000001,
+          "text": "모"
+        },
+        {
+          "char_end": 6,
+          "char_start": 2,
+          "end": 91.2175,
+          "normalized": "deun",
+          "observation_method": "CTC",
+          "p": 0.020994,
+          "start": 91.0375,
+          "text": "든"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 96,
+      "source": "우연이",
+      "line": 23,
+      "start_s": 92.0575,
+      "end_s": 93.39750000000001,
+      "duration_s": 1.3400000000000034,
+      "score": 0.0377,
+      "max_internal_candidate_gap_s": 0.8599999999999994,
+      "observed_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 92.0775,
+          "normalized": "u",
+          "observation_method": "CTC",
+          "p": 0.026711,
+          "start": 92.0575,
+          "text": "우"
+        },
+        {
+          "char_end": 5,
+          "char_start": 1,
+          "end": 92.5175,
+          "normalized": "yeon",
+          "observation_method": "CTC",
+          "p": 0.044127,
+          "start": 92.1575,
+          "text": "연"
+        },
+        {
+          "char_end": 6,
+          "char_start": 5,
+          "end": 93.39750000000001,
+          "normalized": "i",
+          "observation_method": "CTC",
+          "p": 0.022979,
+          "start": 93.3775,
+          "text": "이"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 172,
+      "source": "love",
+      "line": 37,
+      "start_s": 135.7775,
+      "end_s": 138.0575,
+      "duration_s": 2.280000000000001,
+      "score": 0.390721,
+      "max_internal_candidate_gap_s": null,
+      "observed_units": [],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 185,
+      "source": "우주가",
+      "line": 41,
+      "start_s": 148.1975,
+      "end_s": 149.6775,
+      "duration_s": 1.4800000000000182,
+      "score": 0.12192,
+      "max_internal_candidate_gap_s": 1.1399999999999864,
+      "observed_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 148.2175,
+          "normalized": "u",
+          "observation_method": "CTC",
+          "p": 0.000103,
+          "start": 148.1975,
+          "text": "우"
+        },
+        {
+          "char_end": 3,
+          "char_start": 1,
+          "end": 149.4575,
+          "normalized": "ju",
+          "observation_method": "CTC",
+          "p": 0.003142,
+          "start": 149.3575,
+          "text": "주"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 149.6775,
+          "normalized": "ga",
+          "observation_method": "CTC",
+          "p": 0.301605,
+          "start": 149.5975,
+          "text": "가"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 212,
+      "source": "모든",
+      "line": 47,
+      "start_s": 164.3375,
+      "end_s": 167.9775,
+      "duration_s": 3.6399999999999864,
+      "score": 0.034456,
+      "max_internal_candidate_gap_s": 3.3400000000000034,
+      "observed_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 164.4775,
+          "normalized": "mo",
+          "observation_method": "CTC",
+          "p": 0.054,
+          "start": 164.3375,
+          "text": "모"
+        },
+        {
+          "char_end": 6,
+          "char_start": 2,
+          "end": 167.9775,
+          "normalized": "deun",
+          "observation_method": "CTC",
+          "p": 0.024684,
+          "start": 167.8175,
+          "text": "든"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 215,
+      "source": "아니니까",
+      "line": 47,
+      "start_s": 169.2975,
+      "end_s": 171.8375,
+      "duration_s": 2.539999999999992,
+      "score": 0.020535,
+      "max_internal_candidate_gap_s": 1.6200000000000045,
+      "observed_units": [
+        {
+          "char_end": 1,
+          "char_start": 0,
+          "end": 169.3175,
+          "normalized": "a",
+          "observation_method": "CTC",
+          "p": 0.04969,
+          "start": 169.2975,
+          "text": "아"
+        },
+        {
+          "char_end": 3,
+          "char_start": 1,
+          "end": 169.69750000000002,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.016882,
+          "start": 169.5975,
+          "text": "니"
+        },
+        {
+          "char_end": 5,
+          "char_start": 3,
+          "end": 170.0375,
+          "normalized": "ni",
+          "observation_method": "CTC",
+          "p": 0.020229,
+          "start": 169.9375,
+          "text": "니"
+        },
+        {
+          "char_end": 8,
+          "char_start": 5,
+          "end": 171.8375,
+          "normalized": "gga",
+          "observation_method": "CTC",
+          "p": 0.013456,
+          "start": 171.6575,
+          "text": "까"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 216,
+      "source": "DNA",
+      "line": 48,
+      "start_s": 172.5375,
+      "end_s": 174.0375,
+      "duration_s": 1.5,
+      "score": 0.002064,
+      "max_internal_candidate_gap_s": null,
+      "observed_units": [],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 220,
+      "source": "DNA",
+      "line": 49,
+      "start_s": 179.13750000000002,
+      "end_s": 182.0375,
+      "duration_s": 2.8999999999999773,
+      "score": 0.010726,
+      "max_internal_candidate_gap_s": null,
+      "observed_units": [],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 236,
+      "source": "love",
+      "line": 56,
+      "start_s": 202.2375,
+      "end_s": 204.5975,
+      "duration_s": 2.359999999999985,
+      "score": 0.103005,
+      "max_internal_candidate_gap_s": null,
+      "observed_units": [],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 247,
+      "source": "운명을",
+      "line": 59,
+      "start_s": 210.5575,
+      "end_s": 212.4975,
+      "duration_s": 1.9399999999999977,
+      "score": 0.2208,
+      "max_internal_candidate_gap_s": 0.03999999999999204,
+      "observed_units": [
+        {
+          "char_end": 2,
+          "char_start": 0,
+          "end": 210.7575,
+          "normalized": "un",
+          "observation_method": "CTC",
+          "p": 0.177228,
+          "start": 210.5575,
+          "text": "운"
+        },
+        {
+          "char_end": 8,
+          "char_start": 2,
+          "end": 212.35750000000002,
+          "normalized": "myeong",
+          "observation_method": "CTC",
+          "p": 0.332336,
+          "start": 210.7575,
+          "text": "명"
+        },
+        {
+          "char_end": 11,
+          "char_start": 8,
+          "end": 212.4975,
+          "normalized": "eul",
+          "observation_method": "CTC",
+          "p": 0.026775,
+          "start": 212.3975,
+          "text": "을"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "word_index": 256,
+      "source": "La-la-la-la-la",
+      "line": 64,
+      "start_s": 224.7975,
+      "end_s": 226.7575,
+      "duration_s": 1.9599999999999795,
+      "score": 0.018325,
+      "max_internal_candidate_gap_s": null,
+      "observed_units": [],
+      "status": "UNKNOWN"
+    }
+  ],
+  "dna_contexts": [
+    {
+      "word_index": 10,
+      "source": "DNA가",
+      "line": 3,
+      "ctc_start_s": 37.8575,
+      "ctc_end_s": 38.677499999999995,
+      "ctc_score": 0.585744,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "26",
+          "pitch": "49",
+          "new_start_s": "37.895",
+          "new_end_s": "38.145",
+          "new_lyrics": "D",
+          "placement_action": "WORD_START",
+          "syllable_ids": "23"
+        },
+        {
+          "note": "27",
+          "pitch": "52",
+          "new_start_s": "38.145",
+          "new_end_s": "38.385",
+          "new_lyrics": "N",
+          "placement_action": "TEXT_FRAGMENT",
+          "syllable_ids": "24"
+        },
+        {
+          "note": "28",
+          "pitch": "52",
+          "new_start_s": "38.385",
+          "new_end_s": "38.585",
+          "new_lyrics": "A",
+          "placement_action": "TEXT_FRAGMENT",
+          "syllable_ids": "25"
+        },
+        {
+          "note": "29",
+          "pitch": "54",
+          "new_start_s": "38.585",
+          "new_end_s": "38.82",
+          "new_lyrics": "가",
+          "placement_action": "TEXT_FRAGMENT",
+          "syllable_ids": "26"
+        }
+      ]
+    },
+    {
+      "word_index": 92,
+      "source": "DNA",
+      "line": 22,
+      "ctc_start_s": 88.19749999999999,
+      "ctc_end_s": 88.7775,
+      "ctc_score": 0.069971,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "198",
+          "pitch": "59",
+          "new_start_s": "88.255",
+          "new_end_s": "88.7",
+          "new_lyrics": "DNA",
+          "placement_action": "WORD_START",
+          "syllable_ids": "211 212 213"
+        }
+      ]
+    },
+    {
+      "word_index": 98,
+      "source": "DNA",
+      "line": 24,
+      "ctc_start_s": 99.2775,
+      "ctc_end_s": 99.35749999999999,
+      "ctc_score": 0.134854,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "217",
+          "pitch": "61",
+          "new_start_s": "99.31",
+          "new_end_s": "99.525",
+          "new_lyrics": "DNA",
+          "placement_action": "WORD_START",
+          "syllable_ids": "225 226 227"
+        }
+      ]
+    },
+    {
+      "word_index": 102,
+      "source": "DNA",
+      "line": 25,
+      "ctc_start_s": 102.97749999999999,
+      "ctc_end_s": 103.5575,
+      "ctc_score": 0.484415,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "228",
+          "pitch": "59",
+          "new_start_s": "103.01",
+          "new_end_s": "103.205",
+          "new_lyrics": "D",
+          "placement_action": "WORD_START",
+          "syllable_ids": "238"
+        },
+        {
+          "note": "229",
+          "pitch": "59",
+          "new_start_s": "103.205",
+          "new_end_s": "103.455",
+          "new_lyrics": "NA",
+          "placement_action": "TEXT_FRAGMENT",
+          "syllable_ids": "239 240"
+        }
+      ]
+    },
+    {
+      "word_index": 126,
+      "source": "DNA",
+      "line": 30,
+      "ctc_start_s": 112.8175,
+      "ctc_end_s": 112.8775,
+      "ctc_score": 0.015835,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "260",
+          "pitch": "59",
+          "new_start_s": "112.93",
+          "new_end_s": "113.135",
+          "new_lyrics": "DNA",
+          "placement_action": "WORD_START",
+          "syllable_ids": "274 275 276"
+        }
+      ]
+    },
+    {
+      "word_index": 127,
+      "source": "DNA",
+      "line": 30,
+      "ctc_start_s": 112.8775,
+      "ctc_end_s": 113.45750000000001,
+      "ctc_score": 0.311597,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "261",
+          "pitch": "61",
+          "new_start_s": "113.135",
+          "new_end_s": "113.38",
+          "new_lyrics": "DNA",
+          "placement_action": "WORD_START",
+          "syllable_ids": "277"
+        },
+        {
+          "note": "262",
+          "pitch": "61",
+          "new_start_s": "113.38",
+          "new_end_s": "113.585",
+          "new_lyrics": "+",
+          "placement_action": "NEXT_SYLLABLE",
+          "syllable_ids": "278"
+        },
+        {
+          "note": "263",
+          "pitch": "59",
+          "new_start_s": "113.585",
+          "new_end_s": "113.875",
+          "new_lyrics": "+",
+          "placement_action": "NEXT_SYLLABLE",
+          "syllable_ids": "279"
+        },
+        {
+          "note": "264",
+          "pitch": "61",
+          "new_start_s": "113.875",
+          "new_end_s": "114.07",
+          "new_lyrics": "-",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "279"
+        }
+      ]
+    },
+    {
+      "word_index": 210,
+      "source": "DNA",
+      "line": 46,
+      "ctc_start_s": 163.0175,
+      "ctc_end_s": 164.0375,
+      "ctc_score": 0.026441,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "449",
+          "pitch": "61",
+          "new_start_s": "162.98",
+          "new_end_s": "163.535",
+          "new_lyrics": "DNA",
+          "placement_action": "WORD_START",
+          "syllable_ids": "470 471 472"
+        }
+      ]
+    },
+    {
+      "word_index": 216,
+      "source": "DNA",
+      "line": 48,
+      "ctc_start_s": 172.5375,
+      "ctc_end_s": 174.0375,
+      "ctc_score": 0.002064,
+      "placement": "UNPLACED",
+      "notes": []
+    },
+    {
+      "word_index": 220,
+      "source": "DNA",
+      "line": 49,
+      "ctc_start_s": 179.13750000000002,
+      "ctc_end_s": 182.0375,
+      "ctc_score": 0.010726,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "480",
+          "pitch": "61",
+          "new_start_s": "179.175",
+          "new_end_s": "179.65",
+          "new_lyrics": "DNA",
+          "placement_action": "WORD_START",
+          "syllable_ids": "497 498 499"
+        }
+      ]
+    },
+    {
+      "word_index": 250,
+      "source": "DNA",
+      "line": 59,
+      "ctc_start_s": 215.63750000000002,
+      "ctc_end_s": 216.1775,
+      "ctc_score": 0.286403,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "575",
+          "pitch": "59",
+          "new_start_s": "215.64",
+          "new_end_s": "215.84",
+          "new_lyrics": "DNA",
+          "placement_action": "WORD_START",
+          "syllable_ids": "577"
+        },
+        {
+          "note": "576",
+          "pitch": "59",
+          "new_start_s": "215.84",
+          "new_end_s": "216.085",
+          "new_lyrics": "+",
+          "placement_action": "NEXT_SYLLABLE",
+          "syllable_ids": "578"
+        },
+        {
+          "note": "577",
+          "pitch": "61",
+          "new_start_s": "216.085",
+          "new_end_s": "216.325",
+          "new_lyrics": "+",
+          "placement_action": "NEXT_SYLLABLE",
+          "syllable_ids": "579"
+        },
+        {
+          "note": "578",
+          "pitch": "61",
+          "new_start_s": "216.325",
+          "new_end_s": "216.745",
+          "new_lyrics": "-",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "579"
+        }
+      ]
+    },
+    {
+      "word_index": 255,
+      "source": "DNA",
+      "line": 63,
+      "ctc_start_s": 223.4575,
+      "ctc_end_s": 224.19750000000002,
+      "ctc_score": 0.004527,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "600",
+          "pitch": "49",
+          "new_start_s": "223.475",
+          "new_end_s": "223.925",
+          "new_lyrics": "DNA",
+          "placement_action": "WORD_START",
+          "syllable_ids": "597"
+        },
+        {
+          "note": "601",
+          "pitch": "61",
+          "new_start_s": "223.925",
+          "new_end_s": "224.12",
+          "new_lyrics": "-",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "597"
+        },
+        {
+          "note": "602",
+          "pitch": "61",
+          "new_start_s": "224.12",
+          "new_end_s": "224.355",
+          "new_lyrics": "+",
+          "placement_action": "NEXT_SYLLABLE",
+          "syllable_ids": "598"
+        },
+        {
+          "note": "603",
+          "pitch": "61",
+          "new_start_s": "224.355",
+          "new_end_s": "224.585",
+          "new_lyrics": "+",
+          "placement_action": "NEXT_SYLLABLE",
+          "syllable_ids": "599"
+        },
+        {
+          "note": "604",
+          "pitch": "61",
+          "new_start_s": "224.585",
+          "new_end_s": "224.81",
+          "new_lyrics": "-",
+          "placement_action": "CONTINUE",
+          "syllable_ids": "599"
+        }
+      ]
+    },
+    {
+      "word_index": 260,
+      "source": "DNA",
+      "line": 66,
+      "ctc_start_s": 229.41750000000002,
+      "ctc_end_s": 229.57750000000001,
+      "ctc_score": 0.053091,
+      "placement": "PLACED",
+      "notes": [
+        {
+          "note": "620",
+          "pitch": "61",
+          "new_start_s": "229.44",
+          "new_end_s": "229.9",
+          "new_lyrics": "DNA",
+          "placement_action": "WORD_START",
+          "syllable_ids": "617 618 619"
+        }
+      ]
+    }
+  ],
+  "score_rests": [
+    {
+      "after_note": 10,
+      "before_note": 11,
+      "start_s": 32.29,
+      "end_s": 32.9,
+      "duration_s": 0.6099999999999994
+    },
+    {
+      "after_note": 21,
+      "before_note": 22,
+      "start_s": 35.79,
+      "end_s": 37.005,
+      "duration_s": 1.2150000000000034
+    },
+    {
+      "after_note": 32,
+      "before_note": 33,
+      "start_s": 39.934230628543084,
+      "end_s": 40.655,
+      "duration_s": 0.7207693714569174
+    },
+    {
+      "after_note": 43,
+      "before_note": 44,
+      "start_s": 43.1,
+      "end_s": 43.9,
+      "duration_s": 0.7999999999999972
+    },
+    {
+      "after_note": 84,
+      "before_note": 85,
+      "start_s": 53.05,
+      "end_s": 53.825,
+      "duration_s": 0.7750000000000057
+    },
+    {
+      "after_note": 91,
+      "before_note": 92,
+      "start_s": 54.93,
+      "end_s": 55.665,
+      "duration_s": 0.7349999999999994
+    },
+    {
+      "after_note": 114,
+      "before_note": 115,
+      "start_s": 60.795,
+      "end_s": 62.35,
+      "duration_s": 1.5549999999999997
+    },
+    {
+      "after_note": 126,
+      "before_note": 127,
+      "start_s": 65.58,
+      "end_s": 66.07,
+      "duration_s": 0.4899999999999949
+    },
+    {
+      "after_note": 134,
+      "before_note": 135,
+      "start_s": 69.19,
+      "end_s": 69.75,
+      "duration_s": 0.5600000000000023
+    },
+    {
+      "after_note": 147,
+      "before_note": 148,
+      "start_s": 72.96,
+      "end_s": 73.445,
+      "duration_s": 0.48499999999999943
+    },
+    {
+      "after_note": 159,
+      "before_note": 160,
+      "start_s": 76.69484564342403,
+      "end_s": 77.135,
+      "duration_s": 0.4401543565759738
+    },
+    {
+      "after_note": 176,
+      "before_note": 177,
+      "start_s": 80.585,
+      "end_s": 81.52,
+      "duration_s": 0.9350000000000023
+    },
+    {
+      "after_note": 182,
+      "before_note": 183,
+      "start_s": 82.7704464944728,
+      "end_s": 83.21,
+      "duration_s": 0.4395535055272006
+    },
+    {
+      "after_note": 189,
+      "before_note": 190,
+      "start_s": 84.60765108985261,
+      "end_s": 85.22,
+      "duration_s": 0.6123489101473893
+    },
+    {
+      "after_note": 197,
+      "before_note": 198,
+      "start_s": 87.87,
+      "end_s": 88.255,
+      "duration_s": 0.3849999999999909
+    },
+    {
+      "after_note": 199,
+      "before_note": 200,
+      "start_s": 89.13,
+      "end_s": 91.695,
+      "duration_s": 2.5649999999999977
+    },
+    {
+      "after_note": 216,
+      "before_note": 217,
+      "start_s": 96.435,
+      "end_s": 99.31,
+      "duration_s": 2.875
+    },
+    {
+      "after_note": 227,
+      "before_note": 228,
+      "start_s": 102.49,
+      "end_s": 103.01,
+      "duration_s": 0.5200000000000102
+    },
+    {
+      "after_note": 230,
+      "before_note": 231,
+      "start_s": 103.79,
+      "end_s": 105.49999999929139,
+      "duration_s": 1.7099999992913837
+    },
+    {
+      "after_note": 338,
+      "before_note": 339,
+      "start_s": 129.82999999929137,
+      "end_s": 130.4099999992914,
+      "duration_s": 0.5800000000000125
+    },
+    {
+      "after_note": 353,
+      "before_note": 354,
+      "start_s": 133.3699999992914,
+      "end_s": 134.3699999992914,
+      "duration_s": 1.0
+    },
+    {
+      "after_note": 360,
+      "before_note": 361,
+      "start_s": 136.4099999992914,
+      "end_s": 138.07499999929138,
+      "duration_s": 1.664999999999992
+    },
+    {
+      "after_note": 373,
+      "before_note": 374,
+      "start_s": 141.29999999929137,
+      "end_s": 141.73999999929137,
+      "duration_s": 0.4399999999999977
+    },
+    {
+      "after_note": 382,
+      "before_note": 383,
+      "start_s": 144.8699999992914,
+      "end_s": 145.4399999992914,
+      "duration_s": 0.5699999999999932
+    },
+    {
+      "after_note": 394,
+      "before_note": 395,
+      "start_s": 148.66999999929138,
+      "end_s": 149.14499999929137,
+      "duration_s": 0.4749999999999943
+    },
+    {
+      "after_note": 439,
+      "before_note": 440,
+      "start_s": 160.23999999929137,
+      "end_s": 160.73499999929138,
+      "duration_s": 0.49500000000000455
+    },
+    {
+      "after_note": 449,
+      "before_note": 450,
+      "start_s": 163.5349999992914,
+      "end_s": 163.94999999929138,
+      "duration_s": 0.41499999999999204
+    },
+    {
+      "after_note": 451,
+      "before_note": 452,
+      "start_s": 164.9299999992914,
+      "end_s": 167.5899999992914,
+      "duration_s": 2.6599999999999966
+    },
+    {
+      "after_note": 464,
+      "before_note": 465,
+      "start_s": 170.9299999992914,
+      "end_s": 171.3734051225907,
+      "duration_s": 0.44340512329929993
+    },
+    {
+      "after_note": 466,
+      "before_note": 467,
+      "start_s": 172.0949999992914,
+      "end_s": 174.9949999992914,
+      "duration_s": 2.9000000000000057
+    },
+    {
+      "after_note": 477,
+      "before_note": 478,
+      "start_s": 178.1799999992914,
+      "end_s": 178.7149999992914,
+      "duration_s": 0.5349999999999966
+    },
+    {
+      "after_note": 480,
+      "before_note": 481,
+      "start_s": 179.6499999992914,
+      "end_s": 182.3399999992914,
+      "duration_s": 2.6899999999999977
+    },
+    {
+      "after_note": 486,
+      "before_note": 487,
+      "start_s": 184.31999999929138,
+      "end_s": 186.04499999929138,
+      "duration_s": 1.7249999999999943
+    },
+    {
+      "after_note": 497,
+      "before_note": 498,
+      "start_s": 188.95499999929137,
+      "end_s": 189.7449999992914,
+      "duration_s": 0.7900000000000205
+    },
+    {
+      "after_note": 529,
+      "before_note": 530,
+      "start_s": 200.29999999929137,
+      "end_s": 200.75604417091836,
+      "duration_s": 0.45604417162698496
+    },
+    {
+      "after_note": 538,
+      "before_note": 539,
+      "start_s": 202.8699999992914,
+      "end_s": 203.8099999992914,
+      "duration_s": 0.9399999999999977
+    },
+    {
+      "after_note": 562,
+      "before_note": 563,
+      "start_s": 211.38999999929138,
+      "end_s": 211.88499999929138,
+      "duration_s": 0.49500000000000455
+    },
+    {
+      "after_note": 574,
+      "before_note": 575,
+      "start_s": 215.0299999992914,
+      "end_s": 215.63999999929138,
+      "duration_s": 0.6099999999999852
+    },
+    {
+      "after_note": 583,
+      "before_note": 584,
+      "start_s": 217.97999999929138,
+      "end_s": 218.54999999929137,
+      "duration_s": 0.5699999999999932
+    },
+    {
+      "after_note": 606,
+      "before_note": 607,
+      "start_s": 225.37999999929139,
+      "end_s": 225.9649999992914,
+      "duration_s": 0.585000000000008
+    },
+    {
+      "after_note": 620,
+      "before_note": 621,
+      "start_s": 229.8999999992914,
+      "end_s": 230.3999999992914,
+      "duration_s": 0.5
+    }
+  ],
+  "energy_sections": [
+    {
+      "section": "first_verse",
+      "start_s": 29.7,
+      "end_s": 42.2,
+      "note_count": 40,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.6043119717156568,
+      "best_support": 0.6043119717156568,
+      "top_shifts_ms": [
+        0.0,
+        -10.0,
+        10.0,
+        20.0,
+        -20.0
+      ],
+      "nearest_flux_peak_delta_median_ms": 0.204,
+      "nearest_flux_peak_absolute_p90_ms": 87.731,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "first_rap",
+      "start_s": 42.2,
+      "end_s": 58.6,
+      "note_count": 68,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.6079196938632415,
+      "best_support": 0.6079196938632415,
+      "top_shifts_ms": [
+        0.0,
+        10.0,
+        20.0,
+        -10.0,
+        -140.0
+      ],
+      "nearest_flux_peak_delta_median_ms": 6.531,
+      "nearest_flux_peak_absolute_p90_ms": 235.569,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "first_chorus",
+      "start_s": 58.6,
+      "end_s": 88.1,
+      "note_count": 89,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.8394418794534378,
+      "best_support": 0.8394418794534378,
+      "top_shifts_ms": [
+        0.0,
+        10.0,
+        -10.0,
+        20.0,
+        -20.0
+      ],
+      "nearest_flux_peak_delta_median_ms": 0.998,
+      "nearest_flux_peak_absolute_p90_ms": 45.084,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "first_dna_hooks",
+      "start_s": 88.1,
+      "end_s": 103.6,
+      "note_count": 33,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.7037625272550274,
+      "best_support": 0.7037625272550274,
+      "top_shifts_ms": [
+        0.0,
+        10.0,
+        -10.0,
+        20.0,
+        -20.0
+      ],
+      "nearest_flux_peak_delta_median_ms": -0.85,
+      "nearest_flux_peak_absolute_p90_ms": 195.132,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "second_verse_and_rap",
+      "start_s": 103.6,
+      "end_s": 133.9,
+      "note_count": 123,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 1.0124088613746325,
+      "best_support": 1.0124088613746325,
+      "top_shifts_ms": [
+        0.0,
+        10.0,
+        -10.0,
+        20.0,
+        30.0
+      ],
+      "nearest_flux_peak_delta_median_ms": -0.147,
+      "nearest_flux_peak_absolute_p90_ms": 33.079,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "second_chorus",
+      "start_s": 133.9,
+      "end_s": 162.98,
+      "note_count": 96,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.7794503579771916,
+      "best_support": 0.7794503579771916,
+      "top_shifts_ms": [
+        0.0,
+        10.0,
+        -10.0,
+        20.0,
+        -20.0
+      ],
+      "nearest_flux_peak_delta_median_ms": 0.414,
+      "nearest_flux_peak_absolute_p90_ms": 140.771,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "second_dna_hooks",
+      "start_s": 162.98,
+      "end_s": 182.9,
+      "note_count": 35,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.6888730134835259,
+      "best_support": 0.6888730134835259,
+      "top_shifts_ms": [
+        0.0,
+        -10.0,
+        10.0,
+        -20.0,
+        -30.0
+      ],
+      "nearest_flux_peak_delta_median_ms": -2.222,
+      "nearest_flux_peak_absolute_p90_ms": 89.063,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "bridge",
+      "start_s": 182.9,
+      "end_s": 200.5,
+      "note_count": 45,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.6416804855251805,
+      "best_support": 0.6416804855251805,
+      "top_shifts_ms": [
+        0.0,
+        10.0,
+        -10.0,
+        20.0,
+        30.0
+      ],
+      "nearest_flux_peak_delta_median_ms": 1.304,
+      "nearest_flux_peak_absolute_p90_ms": 181.091,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 200.5,
+      "end_s": 216.8,
+      "note_count": 50,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.6784667580593542,
+      "best_support": 0.6784667580593542,
+      "top_shifts_ms": [
+        0.0,
+        -10.0,
+        10.0,
+        20.0,
+        240.0
+      ],
+      "nearest_flux_peak_delta_median_ms": -0.845,
+      "nearest_flux_peak_absolute_p90_ms": 86.8,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "outro",
+      "start_s": 216.8,
+      "end_s": 234.44762,
+      "note_count": 46,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.32314813659659913,
+      "best_support": 0.32314813659659913,
+      "top_shifts_ms": [
+        0.0,
+        10.0,
+        -10.0,
+        280.0,
+        270.0
+      ],
+      "nearest_flux_peak_delta_median_ms": 1.763,
+      "nearest_flux_peak_absolute_p90_ms": 1066.695,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    },
+    {
+      "section": "whole_score",
+      "start_s": 29.775,
+      "end_s": 233.7199999992914,
+      "note_count": 625,
+      "best_energy_support_shift_ms": 0.0,
+      "zero_shift_support": 0.7433173800703305,
+      "best_support": 0.7433173800703305,
+      "top_shifts_ms": [
+        0.0,
+        10.0,
+        -10.0,
+        20.0,
+        -20.0
+      ],
+      "nearest_flux_peak_delta_median_ms": 0.692,
+      "nearest_flux_peak_absolute_p90_ms": 139.342,
+      "limitation": "Spectral flux and energy are not phonetic boundaries, syllable identity, or ground-truth timing."
+    }
+  ],
+  "listening": "NOT_RUN",
+  "studio_open": "NOT_RUN",
+  "synthesis": "NOT_RUN",
+  "caution": "No scalar CTC residual, spectral-flux alignment, score prior, or preserved source token proves actual sung phonetic correctness. Parentheses remain exact source tokens; potential backing-vocal ownership is unresolved.",
+  "input_error": "This audit accidentally selected an alternate NoReverb WAV by glob. Its audio-derived findings do not apply to the user-supplied Vocals WAV. Original SVP/TXT source accounting remains valid."
+}

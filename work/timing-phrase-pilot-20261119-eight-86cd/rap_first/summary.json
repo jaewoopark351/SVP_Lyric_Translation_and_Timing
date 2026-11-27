@@ -1,0 +1,168 @@
+{
+  "name": "rap_first",
+  "variant": "broad",
+  "lines": [
+    5,
+    12
+  ],
+  "word_range": [
+    17,
+    51
+  ],
+  "crop_source_s": [
+    42.0,
+    58.9
+  ],
+  "expected_words": 35,
+  "expected_hangul_syllables": 68,
+  "model_input_units": 73,
+  "raw_units": 73,
+  "valid_raw_spans": 60,
+  "zero_spans": 13,
+  "raw_overlaps": 0,
+  "valid_words": 26,
+  "accepted_units": 53,
+  "full_qwen_valid_words": 14,
+  "raw_reused": true,
+  "map_failure": "",
+  "seconds": 0.002,
+  "zero_span_units": [
+    {
+      "text": "우",
+      "start_time": 0.0,
+      "end_time": 0.0,
+      "source_start_s": 42.0,
+      "source_end_s": 42.0
+    },
+    {
+      "text": "우",
+      "start_time": 3.68,
+      "end_time": 3.68,
+      "source_start_s": 45.68,
+      "source_end_s": 45.68
+    },
+    {
+      "text": "리",
+      "start_time": 3.68,
+      "end_time": 3.68,
+      "source_start_s": 45.68,
+      "source_end_s": 45.68
+    },
+    {
+      "text": "만",
+      "start_time": 3.68,
+      "end_time": 3.68,
+      "source_start_s": 45.68,
+      "source_end_s": 45.68
+    },
+    {
+      "text": "남",
+      "start_time": 3.68,
+      "end_time": 3.68,
+      "source_start_s": 45.68,
+      "source_end_s": 45.68
+    },
+    {
+      "text": "은",
+      "start_time": 3.68,
+      "end_time": 3.68,
+      "source_start_s": 45.68,
+      "source_end_s": 45.68
+    },
+    {
+      "text": "율",
+      "start_time": 7.04,
+      "end_time": 7.04,
+      "source_start_s": 49.04,
+      "source_end_s": 49.04
+    },
+    {
+      "text": "의",
+      "start_time": 7.76,
+      "end_time": 7.76,
+      "source_start_s": 49.76,
+      "source_end_s": 49.76
+    },
+    {
+      "text": "우",
+      "start_time": 8.24,
+      "end_time": 8.24,
+      "source_start_s": 50.24,
+      "source_end_s": 50.24
+    },
+    {
+      "text": "의",
+      "start_time": 8.48,
+      "end_time": 8.48,
+      "source_start_s": 50.480000000000004,
+      "source_end_s": 50.480000000000004
+    },
+    {
+      "text": "어",
+      "start_time": 9.92,
+      "end_time": 9.92,
+      "source_start_s": 51.92,
+      "source_end_s": 51.92
+    },
+    {
+      "text": "처",
+      "start_time": 13.12,
+      "end_time": 13.12,
+      "source_start_s": 55.12,
+      "source_end_s": 55.12
+    },
+    {
+      "text": "it",
+      "start_time": 13.92,
+      "end_time": 13.92,
+      "source_start_s": 55.92,
+      "source_end_s": 55.92
+    }
+  ],
+  "large_model_disagreements": [
+    {
+      "word_index": 18,
+      "source": "만남은",
+      "start_delta_s": 1.7224999999999966,
+      "end_delta_s": 1.7225000000000037
+    },
+    {
+      "word_index": 21,
+      "source": "수학의",
+      "start_delta_s": 1.302500000000002,
+      "end_delta_s": 1.4624999999999986
+    },
+    {
+      "word_index": 22,
+      "source": "공식",
+      "start_delta_s": 1.3825000000000003,
+      "end_delta_s": 0.8625000000000043
+    },
+    {
+      "word_index": 23,
+      "source": "수학의",
+      "start_delta_s": 0.9425000000000026,
+      "end_delta_s": 1.1024999999999991
+    },
+    {
+      "word_index": 24,
+      "source": "공식",
+      "start_delta_s": 0.9624999999999986,
+      "end_delta_s": 0.8425000000000011
+    },
+    {
+      "word_index": 31,
+      "source": "섭리",
+      "start_delta_s": 0.34250000000000114,
+      "end_delta_s": -0.31750000000000256
+    },
+    {
+      "word_index": 42,
+      "source": "Take",
+      "start_delta_s": -0.4975000000000023,
+      "end_delta_s": 0.04250000000000398
+    }
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

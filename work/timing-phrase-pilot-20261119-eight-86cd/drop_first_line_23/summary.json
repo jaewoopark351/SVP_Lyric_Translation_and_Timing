@@ -1,0 +1,68 @@
+{
+  "name": "drop_first_line_23",
+  "variant": "single_line",
+  "lines": [
+    23,
+    23
+  ],
+  "word_range": [
+    93,
+    97
+  ],
+  "crop_source_s": [
+    88.5575,
+    94.8775
+  ],
+  "expected_words": 5,
+  "expected_hangul_syllables": 11,
+  "model_input_units": 11,
+  "raw_units": 11,
+  "valid_raw_spans": 8,
+  "zero_spans": 3,
+  "raw_overlaps": 0,
+  "valid_words": 2,
+  "accepted_units": 5,
+  "full_qwen_valid_words": 1,
+  "raw_reused": false,
+  "map_failure": "",
+  "seconds": 0.113,
+  "zero_span_units": [
+    {
+      "text": "이",
+      "start_time": 0.0,
+      "end_time": 0.0,
+      "source_start_s": 88.5575,
+      "source_end_s": 88.5575
+    },
+    {
+      "text": "건",
+      "start_time": 4.0,
+      "end_time": 4.0,
+      "source_start_s": 92.5575,
+      "source_end_s": 92.5575
+    },
+    {
+      "text": "니",
+      "start_time": 5.84,
+      "end_time": 5.84,
+      "source_start_s": 94.39750000000001,
+      "source_end_s": 94.39750000000001
+    }
+  ],
+  "large_model_disagreements": [
+    {
+      "word_index": 94,
+      "source": "모든",
+      "start_delta_s": 3.019999999999996,
+      "end_delta_s": 1.1000000000000085
+    },
+    {
+      "word_index": 96,
+      "source": "우연이",
+      "start_delta_s": 0.5,
+      "end_delta_s": 0.11999999999999034
+    }
+  ],
+  "accuracy": "NOT_VERIFIED",
+  "listening": "NOT_RUN"
+}

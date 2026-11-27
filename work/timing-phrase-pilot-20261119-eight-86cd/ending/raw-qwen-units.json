@@ -1,0 +1,107 @@
+{
+  "source": "official-qwen-returned-items-before-project-validation",
+  "duration": 18.047625,
+  "language": "Korean",
+  "items": [
+    {
+      "text": "lalalalala",
+      "start_time": 0.0,
+      "end_time": 2.4
+    },
+    {
+      "text": "lalalalala",
+      "start_time": 2.4,
+      "end_time": 2.56
+    },
+    {
+      "text": "우",
+      "start_time": 3.84,
+      "end_time": 3.84
+    },
+    {
+      "text": "연",
+      "start_time": 3.92,
+      "end_time": 4.24
+    },
+    {
+      "text": "이",
+      "start_time": 4.32,
+      "end_time": 4.48
+    },
+    {
+      "text": "아",
+      "start_time": 4.48,
+      "end_time": 4.48
+    },
+    {
+      "text": "니",
+      "start_time": 4.48,
+      "end_time": 4.48
+    },
+    {
+      "text": "니",
+      "start_time": 4.48,
+      "end_time": 4.48
+    },
+    {
+      "text": "까",
+      "start_time": 4.48,
+      "end_time": 4.8
+    },
+    {
+      "text": "dna",
+      "start_time": 4.8,
+      "end_time": 6.4
+    },
+    {
+      "text": "lalalalala",
+      "start_time": 7.04,
+      "end_time": 7.36
+    },
+    {
+      "text": "lalalalala",
+      "start_time": 9.44,
+      "end_time": 9.44
+    },
+    {
+      "text": "우",
+      "start_time": 11.04,
+      "end_time": 11.2
+    },
+    {
+      "text": "연",
+      "start_time": 11.28,
+      "end_time": 11.68
+    },
+    {
+      "text": "이",
+      "start_time": 11.68,
+      "end_time": 11.84
+    },
+    {
+      "text": "아",
+      "start_time": 11.84,
+      "end_time": 11.84
+    },
+    {
+      "text": "니",
+      "start_time": 11.84,
+      "end_time": 11.84
+    },
+    {
+      "text": "니",
+      "start_time": 11.84,
+      "end_time": 12.72
+    },
+    {
+      "text": "까",
+      "start_time": 12.8,
+      "end_time": 12.8
+    },
+    {
+      "text": "dna",
+      "start_time": 12.8,
+      "end_time": 12.8
+    }
+  ]
+}
