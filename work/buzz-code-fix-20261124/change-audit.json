@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "baseline_count": 134,
+  "modified_existing": [
+    "README.md",
+    "svp_alignment/alignment/general_matching.py",
+    "svp_alignment/general_pipeline.py",
+    "svp_alignment/jobs/artifacts.py",
+    "svp_alignment/jobs/manager.py",
+    "svp_alignment/jobs/review_summary.py",
+    "svp_alignment/multitrack_pipeline.py",
+    "svp_alignment/ui/callbacks.py",
+    "svp_alignment/ui/presentation.py",
+    "svp_alignment/verification/general_reporting.py",
+    "svp_alignment/verification/job_result.py"
+  ],
+  "unchanged_count": 123,
+  "new_code_tests_fixtures": [
+    "svp_alignment/verification/observation_consistency.py",
+    "svp_alignment/verification/observation_reporting.py",
+    "tests/test_observed_syllable_placement.py",
+    "tests/test_observation_consistency.py",
+    "tests/test_observation_export.py",
+    "tests/test_observation_ui.py",
+    "tests/fixtures/buzz_syllable_placement.json",
+    "tests/fixtures/buzz_observation_consistency.json"
+  ],
+  "unrelated_existing_changes": 0
+}

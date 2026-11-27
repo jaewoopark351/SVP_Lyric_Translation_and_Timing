@@ -1,0 +1,37 @@
+{
+  "command": [
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_*.py"
+  ],
+  "cwd": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing",
+  "python": "3.10.22",
+  "started_utc": "2026-11-23T19:19:00.661053+00:00",
+  "completed_utc": "2026-11-23T19:20:28.114727+00:00",
+  "elapsed_s": 87.453,
+  "returncode": 1,
+  "tests_run": 518,
+  "unittest_elapsed_s": 82.902,
+  "status": "FAIL",
+  "failures": [
+    {
+      "kind": "FAIL",
+      "test": "test_blocked_run_and_recovery_explain_the_disabled_button (test_export_hold_guidance.ExportHoldGuidanceTests)"
+    },
+    {
+      "kind": "FAIL",
+      "test": "test_save_guidance_distinguishes_partial_drafts_and_explains_txt_replacement (test_export_hold_guidance.ExportHoldGuidanceTests)"
+    },
+    {
+      "kind": "FAIL",
+      "test": "test_attempted_export_keeps_the_review_and_explains_the_hold (test_observation_ui.ObservationUiTests)"
+    }
+  ],
+  "log_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\case-driven-implementation-20261124\\full-unittest-20261123T191900.661053Z-8edbaf0c.log",
+  "summary_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\case-driven-implementation-20261124\\full-unittest-20261123T191900.661053Z-8edbaf0c.json"
+}

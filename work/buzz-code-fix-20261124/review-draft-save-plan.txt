@@ -1,0 +1,100 @@
+2026-11-24 review-draft publication plan (before production edits)
+
+Authorization: /root approved implementation after baseline ready. Original inputs,
+existing drafts and completed outputs remain immutable. No move/delete/overwrite of
+existing artifacts. Root owns UI and the new lyrics_preparation workflow; inspect
+input creation is reserved for root to avoid concurrent edits.
+
+All paths below resolve under C:\Vtuber_Souorce_Code\SVP_Lyric_Translation_and_Timing.
+Creation: this record; tests/test_review_draft_publication.py if existing focused
+tests cannot express a distinct required case. No production file moves planned.
+
+| Before owner and source | Responsibility and placement | After owner and actual path | State/write/lifetime transfer | Callers/compatibility/validation | Remaining responsibility and verdict |
+| --- | --- | --- | --- | --- | --- |
+| observation_consistency.assessment | Raw observed inconsistency measurement | svp_alignment/verification/observation_consistency.py unchanged | No mutation or ownership transfer; v1/BLOCKING/issues preserved | Existing detector fixtures and single/multi-lane semantics unchanged | Raw measurement only; NO_SPLIT_REQUIRED |
+| placement_quality.summarize_quality plus duplicated publication interpretation | Shared quality disposition | svp_alignment/verification/placement_quality.py | Pure derived values only; no filesystem/state writes | Add optional observation_result=None, preserve two positional arguments; warning forces placement_complete=False, export_warning=True, export_blocked=False | Cohesive quality policy; NO_SPLIT_REQUIRED |
+| review_summary.summarize_review | Persistable review summary | svp_alignment/jobs/review_summary.py | Keeps raw assessment and NOT_VERIFIED; summary gets shared quality flags | Manager and recovered snapshots consume unchanged established keys plus export_warning | Summary projection only; NO_SPLIT_REQUIRED |
+| JobManager export/correction and ArtifactStore | Job/revision coordination delegates filesystem persistence | svp_alignment/jobs/manager.py; svp_alignment/jobs/artifacts.py unchanged unless a concrete storage defect requires delegation | Manager reuses one cohesive candidate-revision commit sequence; ArtifactStore retains exclusive create/hash/rename ownership | restore_song(edit=None), validate current bundle, create fresh revision if report changes, validate/commit, publish. Locks/cancellation/current-revision checks retained | Policy remains in verification; persistence remains ArtifactStore; NO_SPLIT_REQUIRED |
+| validate_job_result publication hold | Result integrity and fresh assessment | svp_alignment/verification/job_result.py | No source/observed-data writes; only BLOCKING quality rejection removed | Missing context, original hashes, model, structure, note/source ownership, suffix and prepared result checks remain hard errors; publication needs consistent diagnostic report | Semantic validation only; NO_SPLIT_REQUIRED |
+| general and observation reporting | Current truthful diagnostic report | svp_alignment/verification/general_reporting.py; svp_alignment/verification/observation_reporting.py | Pure rendering; old MD is never edited | Shared quality policy; BLOCKING remains visible as a review-draft warning; report never claims listening/studio/overall verification | Rendering delegates quality decision; NO_SPLIT_REQUIRED |
+
+Revision design: export rebuilds general results from validated persisted context
+without acoustic inference. Validate rebuilt SVP/context against the current draft.
+If the generated report differs, write a new unused draft-NNNNNN and atomically
+commit its manifest using the correction revision pattern, leaving all old files
+unchanged. Publish only the current revision. Completed jobs are not regenerated.
+
+Meaningful checks: contradictory but structurally valid assignments save four
+review-draft artifacts and retain raw BLOCKING after restart; fully placed bad
+observations never claim placement_complete; forged PASS summaries are reassessed;
+old hold-report/context bytes survive report-revision regeneration; no acoustic
+inference on restored export; partial and normal outputs retain previous behavior;
+single/multi-track source ordering and physical note preservation remain strict;
+missing context, modified inputs/results, wrong model/selection or structural
+corruption still fail publication; cancellation/no-overwrite behavior is retained.
+
+Implementation completion (2026-11-24):
+- Added no new production module/type and moved no production files. The existing
+  quality owner, result validator, report renderer, artifact owner and lifecycle
+  coordinator retain their separate responsibilities. Shared revision commit is
+  JobManager._commit_review_revision; it delegates all file writes/validation to
+  ArtifactStore and is called under the established revision/job locks.
+- Created tests/test_review_draft_publication.py with six distinct behavior tests.
+  Updated tests/test_observation_export.py to the authorized warning-draft policy.
+- Parent-supplied lyrics_review lineage is rendered by general_reporting without
+  changing the inspected source/hash/evidence contract. The root agent owns its
+  creation/validation and all UI integration.
+- Direct publication still performs a fresh assessment. Missing/stale/forged
+  persisted diagnostics or an MD different from prepared.report require a new
+  coherent review revision. BLOCKING severity alone does not reject publication.
+- Focused validation: python -m unittest tests.test_observation_export
+  tests.test_review_draft_publication tests.test_review_summary
+  tests.test_general_jobs tests.test_review_jobs tests.test_multitrack_jobs
+  -> 54 tests, 9.075 seconds, OK, process exit 0.
+- Verified in those tests: old held-report draft bytes unchanged; new revision's
+  SVP and both CSV bytes identical; raw BLOCKING preserved across export/recovery;
+  no acoustic inference on restored export; parallel source identities and
+  lyrics-only preservation; rehashed pitch tamper and cancellation still block.
+- Whole-suite/UI verification belongs to root/baseline_validation. Listening,
+  actual Studio opening and synthesis were not performed by this code task.
+- Structure status: NO_SPLIT_REQUIRED. Behavior focused tests: PASS. Actual
+  singing/Studio validation: NOT_RUN; overall singing quality: NOT_VERIFIED.
+
+Follow-up plan approved by root (before lineage validator edits):
+- Direct ArtifactStore.publish bypasses manager._revalidate; accepted TXT input
+  hashes alone do not protect the original TXT, review sidecar or preparation
+  evidence. Add a publication-only call to the existing reviewed_lyrics owner in
+  verification/job_result.py. Require its verified lineage to equal input_summary
+  and require both evidence_hashes entries. An ordinary TXT returns None and
+  keeps its current behavior; stripping a reviewed source's summary cannot skip
+  validation because the dedicated accepted-source path is inspected too.
+- Existing job_result integrity responsibility remains one cohesive owner;
+  reviewed_lyrics retains lineage validation and ArtifactStore retains writes.
+  No production move/new type. The responsibility table's validator row applies.
+- Create tests/test_reviewed_lyrics_publication.py at the confirmed project root
+  for direct-publication provenance integrity and ordinary-TXT compatibility.
+
+Follow-up completion:
+- Root delegated tests/test_export_hold_guidance.py and tests/test_observation_ui.py.
+  Updated fixtures to raw BLOCKING/export_warning=True/export_blocked=False;
+  save enabled with warning label. Added legacy raw-evidence fallback, separate
+  REVIEW_READY mock versus COMPLETED four-file response, persistent recovered
+  warning, unchanged report/table content, ordinary partial draft and text-review
+  guidance checks. No UI production file was edited by this agent.
+- UI focus: test_export_hold_guidance + test_observation_ui + test_gui_review,
+  23 tests PASS; unique log/JSON in work/case-driven-implementation-20261124/
+  ui-warning-draft-focused-20261123T192346.699543Z-cac3ffd2.*.
+- Confirmed the direct-publication provenance bypass before the fix: changing
+  only the original TXT did not raise ValueError in the new regression test.
+- Added _verify_reviewed_source to the existing job_result integrity owner. It
+  delegates lineage evidence validation to reviewed_lyrics and compares actual
+  source lineage and both evidence hashes with the inspected input summary.
+  A removed summary entry cannot bypass validation of a dedicated accepted path.
+- Final focused new-process run: test_reviewed_lyrics_publication,
+  test_observation_export, test_review_draft_publication,
+  test_lyrics_preparation, test_lyrics_preparation_artifacts,
+  test_export_hold_guidance, test_observation_ui, test_gui_review.
+  Result: 63 tests in 4.164 seconds, OK, process exit 0. This includes the final
+  service/artifact split plus seven real direct-publication lineage cases.
+- No new production module/type or move; integrity checks strengthened, quality
+  warnings still permit review-draft saving. Structural verdict unchanged.

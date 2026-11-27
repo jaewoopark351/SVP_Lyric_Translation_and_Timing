@@ -1,0 +1,102 @@
+{
+  "check": "PASS",
+  "repeated_inference": false,
+  "originals_unchanged": true,
+  "existing_fixed_unchanged": true,
+  "cases": [
+    {
+      "label": "original_incomplete_txt",
+      "job_id": "e62985e8-a953-4e7e-8c90-501e1d9e76ad",
+      "check": "PASS",
+      "status": "REVIEW_READY",
+      "assessment": {
+        "policy": "observed-note-consistency-v1",
+        "status": "BLOCKING",
+        "blocking_issues": [
+          {
+            "code": "WORD_HEADS_IN_SCORE_REST",
+            "word_indices": [
+              84,
+              85,
+              86,
+              87
+            ],
+            "sources": [
+              "테니",
+              "누군가",
+              "앞서",
+              "달린"
+            ],
+            "onsets_s": [
+              178.73749999999998,
+              179.4175,
+              180.9375,
+              181.9175
+            ],
+            "interval_start_s": 156.6599999992914,
+            "interval_end_s": 189.50999999929138,
+            "score_rest_duration_s": 32.85,
+            "note_before_index": 359,
+            "note_after_index": 360,
+            "margin_s": 0.55
+          }
+        ],
+        "diagnostics": {
+          "assessed_syllables": 223,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.5125,
+          "assessed_word_heads": 109,
+          "word_heads_inside_rests": 4,
+          "interior_rest_run_count": 1
+        }
+      },
+      "source_of_observations": "Fresh local MMS inference; replay only for recovery checks"
+    },
+    {
+      "label": "reconstructed_complete_txt",
+      "job_id": "880276e9-54dc-4457-86fe-bb1d04365905",
+      "check": "PASS",
+      "status": "REVIEW_READY",
+      "assessment": {
+        "policy": "observed-note-consistency-v1",
+        "status": "BLOCKING",
+        "blocking_issues": [
+          {
+            "code": "WORD_HEADS_IN_SCORE_REST",
+            "word_indices": [
+              140,
+              141
+            ],
+            "sources": [
+              "지켜",
+              "봐"
+            ],
+            "onsets_s": [
+              178.73749999999998,
+              180.39749999999998
+            ],
+            "interval_start_s": 156.6599999992914,
+            "interval_end_s": 189.50999999929138,
+            "score_rest_duration_s": 32.85,
+            "note_before_index": 359,
+            "note_after_index": 360,
+            "margin_s": 0.55
+          }
+        ],
+        "diagnostics": {
+          "assessed_syllables": 419,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.3725,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 2,
+          "interior_rest_run_count": 1
+        }
+      },
+      "source_of_observations": "Fresh local MMS inference; replay only for recovery checks"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "signature": "7f9a7e4beb0555982ca5d3120256e1b3e7c7b36dfe6e6f9f46f2e83ecf57bc98",
+  "words": [
+    {
+      "column": 1,
+      "line": 35,
+      "normalization_units": [
+        {
+          "normalized": "na",
+          "normalized_end": 2,
+          "normalized_start": 0,
+          "source_end": 1,
+          "source_start": 0
+        },
+        {
+          "normalized": "reul",
+          "normalized_end": 6,
+          "normalized_start": 2,
+          "source_end": 2,
+          "source_start": 1
+        }
+      ],
+      "normalized": "nareul",
+      "reason": "",
+      "source": "나를",
+      "status": "AUTO",
+      "word_index": 0,
+      "start": 153.8974375,
+      "end": 154.4174375,
+      "p": 0.458427,
+      "chars": [
+        {
+          "char": "n",
+          "label": "n",
+          "start": 153.8974375,
+          "end": 153.9174375,
+          "p": 0.961393
+        },
+        {
+          "char": "a",
+          "label": "a",
+          "start": 153.9974375,
+          "end": 154.0174375,
+          "p": 0.953105
+        },
+        {
+          "char": "r",
+          "label": "r",
+          "start": 154.2974375,
+          "end": 154.3174375,
+          "p": 0.796421
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 154.3574375,
+          "end": 154.3774375,
+          "p": 0.00167
+        },
+        {
+          "char": "u",
+          "label": "u",
+          "start": 154.3774375,
+          "end": 154.3974375,
+          "p": 0.037523
+        },
+        {
+          "char": "l",
+          "label": "l",
+          "start": 154.3974375,
+          "end": 154.4174375,
+          "p": 0.000452
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "나",
+          "start": 153.8974375,
+          "end": 154.0174375,
+          "p": 0.957249,
+          "char_start": 0,
+          "char_end": 2,
+          "normalized": "na",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "를",
+          "start": 154.2974375,
+          "end": 154.4174375,
+          "p": 0.209016,
+          "char_start": 2,
+          "char_end": 6,
+          "normalized": "reul",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "column": 4,
+      "line": 35,
+      "normalization_units": [
+        {
+          "normalized": "ji",
+          "normalized_end": 2,
+          "normalized_start": 0,
+          "source_end": 1,
+          "source_start": 0
+        },
+        {
+          "normalized": "kyeo",
+          "normalized_end": 6,
+          "normalized_start": 2,
+          "source_end": 2,
+          "source_start": 1
+        }
+      ],
+      "normalized": "jikyeo",
+      "reason": "",
+      "source": "지켜",
+      "status": "AUTO",
+      "word_index": 1,
+      "start": 154.4774375,
+      "end": 154.9974375,
+      "p": 0.441365,
+      "chars": [
+        {
+          "char": "j",
+          "label": "j",
+          "start": 154.4774375,
+          "end": 154.4974375,
+          "p": 0.145553
+        },
+        {
+          "char": "i",
+          "label": "i",
+          "start": 154.6174375,
+          "end": 154.6374375,
+          "p": 0.881504
+        },
+        {
+          "char": "k",
+          "label": "k",
+          "start": 154.7974375,
+          "end": 154.8174375,
+          "p": 0.611326
+        },
+        {
+          "char": "y",
+          "label": "y",
+          "start": 154.8774375,
+          "end": 154.8974375,
+          "p": 0.07051
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 154.8974375,
+          "end": 154.9174375,
+          "p": 0.005474
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 154.9774375,
+          "end": 154.9974375,
+          "p": 0.933825
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "지",
+          "start": 154.4774375,
+          "end": 154.6374375,
+          "p": 0.513528,
+          "char_start": 0,
+          "char_end": 2,
+          "normalized": "ji",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "켜",
+          "start": 154.7974375,
+          "end": 154.9974375,
+          "p": 0.405284,
+          "char_start": 2,
+          "char_end": 6,
+          "normalized": "kyeo",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "column": 7,
+      "line": 35,
+      "normalization_units": [
+        {
+          "normalized": "bwa",
+          "normalized_end": 3,
+          "normalized_start": 0,
+          "source_end": 1,
+          "source_start": 0
+        }
+      ],
+      "normalized": "bwa",
+      "reason": "",
+      "source": "봐",
+      "status": "AUTO",
+      "word_index": 2,
+      "start": 155.1774375,
+      "end": 155.3374375,
+      "p": 0.327119,
+      "chars": [
+        {
+          "char": "b",
+          "label": "b",
+          "start": 155.1774375,
+          "end": 155.1974375,
+          "p": 0.049716
+        },
+        {
+          "char": "w",
+          "label": "w",
+          "start": 155.2374375,
+          "end": 155.2574375,
+          "p": 0.001254
+        },
+        {
+          "char": "a",
+          "label": "a",
+          "start": 155.3174375,
+          "end": 155.3374375,
+          "p": 0.930386
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "봐",
+          "start": 155.1774375,
+          "end": 155.3374375,
+          "p": 0.327119,
+          "char_start": 0,
+          "char_end": 3,
+          "normalized": "bwa",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    }
+  ],
+  "provenance": {
+    "method": "CTC_FORCED_ALIGNMENT",
+    "model_id": "MMS_FA",
+    "model_choice": "auto",
+    "model_sha256": "20ef12963ab4924bef49ac4fc7f58ad5da2ee43b2c11bc8c853c9b90ecdbc680",
+    "wav_sha256": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+    "text_sha256": "4fbea745503173c8b674f4c421cf09b18370e950689ee4623c1fa3aa379739eb",
+    "request_signature": "7f9a7e4beb0555982ca5d3120256e1b3e7c7b36dfe6e6f9f46f2e83ecf57bc98",
+    "language": "auto",
+    "versions": {
+      "torch": "2.8.0+cu128",
+      "torchaudio": "2.8.0+cu128",
+      "uroman": "1.3.1.1"
+    },
+    "settings": {
+      "algorithm_version": 2,
+      "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "chunk_frames": 650,
+      "context_frames": 150,
+      "frame_center": 200,
+      "frame_samples": 320,
+      "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+      "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+      "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+      "receptive_samples": 400,
+      "sample_rate": 16000
+    },
+    "audio": {
+      "duration": 248.91,
+      "sample_rate": 44100,
+      "channels": 2,
+      "frames": 10976931,
+      "subtype": "PCM_16",
+      "model_sample_rate": 16000
+    },
+    "device": "cuda:0",
+    "cache_reused": false,
+    "listening": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "word_count": 3,
+    "unsupported_words": 0,
+    "observation_window": {
+      "policy": "mms-source-sample-window-v1",
+      "basis": "original-score-search-window",
+      "requested": {
+        "start_s": 153.5449999992914,
+        "end_s": 156.85999999929138
+      },
+      "sample_rate": 16000,
+      "source_sample_count": 3982560,
+      "start_sample": 2456719,
+      "stop_sample": 2509760,
+      "applied_offset_s": 153.5449375,
+      "duration_s": 3.3150625,
+      "end_s": 156.86
+    },
+    "korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+    "observed_syllable_count": 5
+  }
+}

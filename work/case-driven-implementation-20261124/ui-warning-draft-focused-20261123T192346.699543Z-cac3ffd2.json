@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "tests.test_export_hold_guidance",
+    "tests.test_observation_ui",
+    "tests.test_gui_review"
+  ],
+  "returncode": 0,
+  "tests_run": 23,
+  "elapsed_s": 3.624,
+  "status": "PASS",
+  "log": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\case-driven-implementation-20261124\\ui-warning-draft-focused-20261123T192346.699543Z-cac3ffd2.log",
+  "summary": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\case-driven-implementation-20261124\\ui-warning-draft-focused-20261123T192346.699543Z-cac3ffd2.json",
+  "failures": []
+}

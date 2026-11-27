@@ -1,0 +1,672 @@
+[
+    {
+        "Path":  "app.py",
+        "Bytes":  1370,
+        "Sha256":  "4443C70F0DC095B00333ADDE9BDA7CB5C20AD974EC41356CA3826D10A184A13D"
+    },
+    {
+        "Path":  "docs\\counting-stars-vocal-alignment.md",
+        "Bytes":  6226,
+        "Sha256":  "31CF2B835E8A9042A724049E29D7972D7F183CC126BC10736DB38222D1DE5CB7"
+    },
+    {
+        "Path":  "docs\\dna-end-to-end-validation.md",
+        "Bytes":  24195,
+        "Sha256":  "4A4297D7C6B1314397C5148AF9C44D694EA79991DE946DC159E75B0319D1386C"
+    },
+    {
+        "Path":  "docs\\gradio-gui-implementation.md",
+        "Bytes":  62936,
+        "Sha256":  "A52C0DF79E43B6869A75A42B9481E8CF0036338A0D43F05A2B172CF5A52E0EB3"
+    },
+    {
+        "Path":  "docs\\gradio-gui-plan.md",
+        "Bytes":  33014,
+        "Sha256":  "2BF6A2418E3BEA5837D496D87BC5CED0A394138FFAF0063E2A12ACCFE4AA273D"
+    },
+    {
+        "Path":  "docs\\heavy-model-experiment.md",
+        "Bytes":  18339,
+        "Sha256":  "B15FA925FEB8A7B9F1EDC604A6D82106C29C8FF56B04782C9FBC756B77CD0118"
+    },
+    {
+        "Path":  "docs\\korean-alignment.md",
+        "Bytes":  14286,
+        "Sha256":  "43E03486E0401A3ACCC18C6B5E07BF1D0417BBD4188C922C6900A242207444A1"
+    },
+    {
+        "Path":  "docs\\korean-placement-timing-fix.md",
+        "Bytes":  7856,
+        "Sha256":  "3A9C0D8CD203D6F07C1D1C5509AED07D4CA52F12555F991FF1185209A960FEFF"
+    },
+    {
+        "Path":  "docs\\lyrics-placement-improvement-plan.md",
+        "Bytes":  35161,
+        "Sha256":  "E737613E0DED309F83EEE32873185BBFABAD9A535E9EBC0AEB3FD482991094C2"
+    },
+    {
+        "Path":  "docs\\multi-track-lyrics-plan.md",
+        "Bytes":  34918,
+        "Sha256":  "82D8C649DF77CBEF9F9EE2BA7F0877D5FD6F6C4B93890AA152C315DF9EC7D604"
+    },
+    {
+        "Path":  "docs\\python-environment.md",
+        "Bytes":  13652,
+        "Sha256":  "02CE0D6277891F7EF5B754182A4CD8BE1ABA08F319052377C9ADACE28A9EEC28"
+    },
+    {
+        "Path":  "README.md",
+        "Bytes":  20689,
+        "Sha256":  "03DD2556D2760DFA13A784B0D289D912A816B72281B6F296D32E49C1641E66D7"
+    },
+    {
+        "Path":  "requirements.txt",
+        "Bytes":  2391,
+        "Sha256":  "6BE2C1085E301E9BD9D7A1095C38195F6E938A9FB0072A4969173ED532978A59"
+    },
+    {
+        "Path":  "svp_alignment\\__init__.py",
+        "Bytes":  68,
+        "Sha256":  "2A0A14F9B381764EB41E28BC2661096D063C07AE2E43E8EA59473772040B3173"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\__init__.py",
+        "Bytes":  46,
+        "Sha256":  "F4264391EB0F1DA5627DEBABF9A1E421EA2516BABEF60645163D6D90E69466DB"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\evidence.py",
+        "Bytes":  1714,
+        "Sha256":  "D3B7867E01F828F1DDE48C1095D5B6CCA9CB3727A7F72CA3A8B207C66B4D334E"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\general_lyrics.py",
+        "Bytes":  11424,
+        "Sha256":  "FB5147017523CE0D7A5D967CEE92FEEFB1604E7799373CCE8CBE3E8EEDAFEBDF"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\general_matching.py",
+        "Bytes":  16678,
+        "Sha256":  "29F1CC215931CB6D79D0B7324BC571ACC225175CA2BA0D4704ECAA5F8E11425E"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\general_timing.py",
+        "Bytes":  3526,
+        "Sha256":  "89805B3CD5E5412FFA1E692BBEAF9CED4D41B0DBE419E61CD2C87EE94A5DF05B"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\lyric_symbols.py",
+        "Bytes":  4250,
+        "Sha256":  "ED2C5F763137220D38A6815B62E06D3E9927E7A66DF1F3366961B10D5FD7ECED"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\lyrics.py",
+        "Bytes":  3943,
+        "Sha256":  "6758653BACB6DFE1FBB98837244647B04E884F770434703B95F8E7BCBAEC248F"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\matching.py",
+        "Bytes":  5242,
+        "Sha256":  "D29E35EB75112BA4CA5F2C0396CA8B85F9411618D5D7F39EC010FC4B7BABB227"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\multitrack.py",
+        "Bytes":  8256,
+        "Sha256":  "7D2D4F476A6E4DF822E9C499D05742C6EB4A3374F9A35276BBB81A5306D81AAC"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\pronunciation.py",
+        "Bytes":  6398,
+        "Sha256":  "BF0288A7EED026DF3FA13DC7BB4DA7B0ED5CC069088C92654BEF467A3E45E43D"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\review_edits.py",
+        "Bytes":  8787,
+        "Sha256":  "7B3801B524C0D016C4C859BF771C68013E584B9937BB624F00DD0C09AF6DB1EB"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\score_window.py",
+        "Bytes":  1504,
+        "Sha256":  "BB1A9D292E425A99D3EADF4BC7561DC228446A7DE43844C3BB465EC8193C0C41"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\source_lyrics.py",
+        "Bytes":  1566,
+        "Sha256":  "B215F41BB42577AC1BF884A94ABE681795300702631EE3C2B42B478DD36D0B41"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\timing.py",
+        "Bytes":  4871,
+        "Sha256":  "019BDFCA589E07A28E6FC0AEBF7788DAE1EDE82367BABF0A69E150ADCFFC8DDB"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\track_review.py",
+        "Bytes":  5046,
+        "Sha256":  "179637F4DA3274E7EBC99D4A1C8DB518CD2D8C4D98AA4513D1A9E3CEF7CD943E"
+    },
+    {
+        "Path":  "svp_alignment\\alignment\\track_selection.py",
+        "Bytes":  7276,
+        "Sha256":  "C0DE9ABCEB7F8414347539E2BE3598190A18B08D7ECC8DAF04B2BD431D4DDDA6"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\__init__.py",
+        "Bytes":  199,
+        "Sha256":  "AA64F343536A05A997980F78B054E127352B774D47D2A1B16BE442E81D796A33"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\alignment.py",
+        "Bytes":  17300,
+        "Sha256":  "1EB613C9F4324CF8903EF7CA2AF423706B4A7E09F8BA5A32748C9D2BE68F9976"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\asr_cache.py",
+        "Bytes":  6420,
+        "Sha256":  "DC3A2D65797D786B61706A460D8C37FCCC854E6C1BA2FBC3B90E79CE33094131"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\asr_inference.py",
+        "Bytes":  6049,
+        "Sha256":  "E053D48EAD79B1583AE9220AE0EE216B4A1A53ECD76EC309C55D62AFD7CB6D17"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\asr_observations.py",
+        "Bytes":  1862,
+        "Sha256":  "3A7C768C92AEEFED09EAB819B8A8522C026A0FCF1970E0D050324BFE1DB19C44"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\asr_reference.py",
+        "Bytes":  7562,
+        "Sha256":  "E765CDEB1FB40A4B4F8A1AB98309BB9DBE4B01A54D516AA5610ED84428C1B630"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\ctc_decoding.py",
+        "Bytes":  2832,
+        "Sha256":  "2C570CA117E92F0B53704223084C33C1768821CA1BCC8AD894EAB48B79DA2073"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\heavy_bundle.py",
+        "Bytes":  2716,
+        "Sha256":  "40C9AD08934AC8A8E57EC806666C445C4E0559AAEAC71E7B81A4F6EEF9A11F6A"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\inference.py",
+        "Bytes":  2737,
+        "Sha256":  "F536408E3CD001F6A4CCB6F075B24D085DE3A4094BF19777A31D875172A3A6D8"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\korean_aligner.py",
+        "Bytes":  1289,
+        "Sha256":  "15028E3FD741AE1373D22D1393AF334CE9945565316F90A20AE220A0A14501CD"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\mms_normalization.py",
+        "Bytes":  3972,
+        "Sha256":  "90C4E0A6DED040DCB1AA88781D1D34D7AC3BD50899B0056767E21115CB016DF3"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\model_catalog.py",
+        "Bytes":  5033,
+        "Sha256":  "403D63162E0E1B676A052117F00CE271C58B74AAB3BF8D3DB375E1AA614BD30C"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\model_fingerprint.py",
+        "Bytes":  343,
+        "Sha256":  "4654FEB1BCE6026E79D1A61376EF4A8CE0A2B0069DD9A18ABC6078D6BC0624F7"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\models.py",
+        "Bytes":  5851,
+        "Sha256":  "441BDB924706AD946999A8C12A2B2982769F6CE53809331E39621D4B8DBAA2FB"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\observation_window.py",
+        "Bytes":  5082,
+        "Sha256":  "A8FD2ED76E60E037A61241675DF622D84D1E383E5F38F1ECD184B5ED13AEA95D"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\qwen_cache.py",
+        "Bytes":  5607,
+        "Sha256":  "C103491DE046AFD736EA67F16475FF7719155905F956520FE3FFFA5E021870A1"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\qwen_inference.py",
+        "Bytes":  2743,
+        "Sha256":  "246CCEE4DD113149B37896DD82435520604B752BF46D7E8E07264AD1FF801BB9"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\qwen_observations.py",
+        "Bytes":  1216,
+        "Sha256":  "9D378708F2A82960D888936F3E91AB3378C9AC15A83B61E78CB633BD074F12BB"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\qwen_reference.py",
+        "Bytes":  3828,
+        "Sha256":  "731004D951CC52F26CC9ABDFF833DE1A12E8C21BE39F9EE581FECAA3E4ADF700"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\transcript.py",
+        "Bytes":  4206,
+        "Sha256":  "ABFC8CAE2AC2B0A1D8C27A5808B158A3A1C5C8AD4977210DBDCEE3854CB8BABB"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\waveform.py",
+        "Bytes":  1292,
+        "Sha256":  "18C44597422941BE908F8AB046D96E8B2EEBE5ED1A40F3BBBB77038DCFB9C636"
+    },
+    {
+        "Path":  "svp_alignment\\audio\\worker.py",
+        "Bytes":  7522,
+        "Sha256":  "ADBB7AFFB4658C7493AB2435BF150292BA2FA34134EE566EDC578B78ADEFF44B"
+    },
+    {
+        "Path":  "svp_alignment\\cached_lyrics.py",
+        "Bytes":  4372,
+        "Sha256":  "B35BE4D15EB68B3C62C75826B80E0C37AA97BD211AED5D02A813AD9CD6318F7D"
+    },
+    {
+        "Path":  "svp_alignment\\cli.py",
+        "Bytes":  721,
+        "Sha256":  "E6BAC1148D995656C351F81486210157B728833B5947CA6106C36A5C9E92F89B"
+    },
+    {
+        "Path":  "svp_alignment\\general_pipeline.py",
+        "Bytes":  7368,
+        "Sha256":  "11AB58F04B6330836099AB07FF40ED2F2A74B5F6BFD735E388DA530181978E70"
+    },
+    {
+        "Path":  "svp_alignment\\general_prepared.py",
+        "Bytes":  543,
+        "Sha256":  "F3064E42B2A1720DC125090DBB601D627D0AC726F0004CE27F44CE8C2ECD6001"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\__init__.py",
+        "Bytes":  48,
+        "Sha256":  "9D2196022AF9276F4A423385684403ACC871C05C9BCC06E224C04C30AA980EDE"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\artifacts.py",
+        "Bytes":  11890,
+        "Sha256":  "8D4011D8725E8FF6E3D416F6A9F3EC7175A371C76AB307032D035B86BCB2B8DC"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\input_selection.py",
+        "Bytes":  5620,
+        "Sha256":  "4032755AD0CB123047CBED30D6F02364D0CCD94B7109C93442DEBAFAE6D91EEE"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\legacy_bundle.py",
+        "Bytes":  1870,
+        "Sha256":  "40B5A8180D688AF1A11BE69AAB96C79058A99844B20E43BA12668E2DFAEF215C"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\manager.py",
+        "Bytes":  21994,
+        "Sha256":  "7496D044815CBF7F1F117398A9A8A39B945005894E8205521DF19CD7A86212D5"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\preview.py",
+        "Bytes":  2824,
+        "Sha256":  "3916E62C477091A2F274F9EF1EB00F02940511AAF87B5E18E78072F9506B26B2"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\processing.py",
+        "Bytes":  3028,
+        "Sha256":  "DB297CED57C2D237BB921DF2016E63956DA6C863E9E6C0CFF21503127A8AB431"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\review_summary.py",
+        "Bytes":  1721,
+        "Sha256":  "04D4F009D5D467EC669471D06459372C1A506A31E118D02D44521E5CF3B279A5"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\sessions.py",
+        "Bytes":  1227,
+        "Sha256":  "44E3C8AFD2E54B67BCC9EB0E640CAA17D0155A621C6F35CD2AFEE22EAC1C30BD"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\song_inputs.py",
+        "Bytes":  5530,
+        "Sha256":  "392D7AEE6E0F04020DE048F622F2F682169AFE3902980A0E31A097DD2D761F41"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\state.py",
+        "Bytes":  2834,
+        "Sha256":  "A3984F8418230119C8863FBD6CFF86492C2FDA5D972EB4813C80F1C1A422BED9"
+    },
+    {
+        "Path":  "svp_alignment\\jobs\\uploads.py",
+        "Bytes":  6720,
+        "Sha256":  "AAD893F18649B994700DB3B307F84205A9D4C0D607E7AFDFEC2E67522188A856"
+    },
+    {
+        "Path":  "svp_alignment\\legacy.py",
+        "Bytes":  3016,
+        "Sha256":  "F4EDB386391B7F8EF0C314B51A0A38E84C0484924186D56C8F0FE53CB889465C"
+    },
+    {
+        "Path":  "svp_alignment\\multitrack_pipeline.py",
+        "Bytes":  4769,
+        "Sha256":  "FC0E5B5E8A5E90314CDDC814A009C07664C93A51D8D1EC196D2195571EC5C362"
+    },
+    {
+        "Path":  "svp_alignment\\pipeline.py",
+        "Bytes":  6034,
+        "Sha256":  "031F0328AD9046443B83589F3AAD06E15474DE5B594BDFBD3841868FE8F1A784"
+    },
+    {
+        "Path":  "svp_alignment\\prepared_alignment.py",
+        "Bytes":  666,
+        "Sha256":  "2BBD7D3832B65C06EA73B79DF269E9631CA5FB25C64635AB66D8556C70773633"
+    },
+    {
+        "Path":  "svp_alignment\\profiles\\__init__.py",
+        "Bytes":  42,
+        "Sha256":  "F58AB5F472868F0DFE9775D8C29F47E8D65993A8B732681BA21714F84B3F5970"
+    },
+    {
+        "Path":  "svp_alignment\\profiles\\counting_stars.py",
+        "Bytes":  10554,
+        "Sha256":  "36C7F2B39A36ABB6B7DB81721E657DD36136608A909AC28F0618E5366BC322E1"
+    },
+    {
+        "Path":  "svp_alignment\\project\\__init__.py",
+        "Bytes":  249,
+        "Sha256":  "A7622DECB00D0F4A04758A89E79411A627C5215FE854B5F89001054EC289A242"
+    },
+    {
+        "Path":  "svp_alignment\\project\\document.py",
+        "Bytes":  22106,
+        "Sha256":  "571235A740E7564E31607285364B05A8261C78FDD07B027BE47C8EBCE988D0E9"
+    },
+    {
+        "Path":  "svp_alignment\\project\\tempo_map.py",
+        "Bytes":  2820,
+        "Sha256":  "A6480D952673081C472FCB0FEA5F97BBE62CB563625AF66F752B5982434CA736"
+    },
+    {
+        "Path":  "svp_alignment\\svp.py",
+        "Bytes":  3195,
+        "Sha256":  "C886BA1437372C8E555E77F640D6A4DAE48C1C12C7233CB26022EC6AC1241BEF"
+    },
+    {
+        "Path":  "svp_alignment\\ui\\__init__.py",
+        "Bytes":  52,
+        "Sha256":  "50ED9FB46D6986B946A7A385F789BF3DFD637B49E7692FC9FED3E38C161DAFA0"
+    },
+    {
+        "Path":  "svp_alignment\\ui\\callbacks.py",
+        "Bytes":  20192,
+        "Sha256":  "A989342D71D6A1D9FDBF69F5CC30C4B60642624B373B9979CA1AB1CFD11D3054"
+    },
+    {
+        "Path":  "svp_alignment\\ui\\gradio_app.py",
+        "Bytes":  19214,
+        "Sha256":  "E31F556570F4703A44C860AE9A0B8BDCB50055F7D2492891788DD640D5B44134"
+    },
+    {
+        "Path":  "svp_alignment\\ui\\presentation.py",
+        "Bytes":  19335,
+        "Sha256":  "085477E0DBECAB7E4872B1A30BC1E246350431CB7883116B21E4FED9CD8E74FE"
+    },
+    {
+        "Path":  "svp_alignment\\ui\\track_callbacks.py",
+        "Bytes":  4567,
+        "Sha256":  "1155F9415BABD8EB0CE698C5E34AEF351ACB4E8F6EAA9E627845818FE808D8F6"
+    },
+    {
+        "Path":  "svp_alignment\\ui\\track_selection.py",
+        "Bytes":  6539,
+        "Sha256":  "BFEA687B6A3FFB44FD321932120373E2E9847158273486C7AD1CED798AA94278"
+    },
+    {
+        "Path":  "svp_alignment\\ui\\upload_callbacks.py",
+        "Bytes":  3792,
+        "Sha256":  "24353AE8EE43B056CFDAADA03F896021365A0C206A9C9A1ABEA517432A93C2EE"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\__init__.py",
+        "Bytes":  54,
+        "Sha256":  "D9036A0329FBBE863D122A3E62941506508F7481E7F8F173AFA4E5C0E009B03C"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\general_lyrics.py",
+        "Bytes":  10271,
+        "Sha256":  "2E7155CC88E7D4FB9B29FF51E580480B9DDB0A5253A7622C5ED7EC6061188FC5"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\general_reporting.py",
+        "Bytes":  21949,
+        "Sha256":  "00682766AE7E4D2F9C4FDD05E20875F9DD938D03FE914E122713FFE5250F84E3"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\job_result.py",
+        "Bytes":  4944,
+        "Sha256":  "36F2BDE92A52C1F944C1B9C1D5F9F848161758EB48672C311E0AC8331CEA86E9"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\lyrics.py",
+        "Bytes":  965,
+        "Sha256":  "D447476B0F5E0B310D2B6F1E0907EBBA459255937114458F5BCCA34B29C7FA54"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\lyrics_only.py",
+        "Bytes":  1298,
+        "Sha256":  "F7A9654F66B81AEE7DBADA6A0AC33647E8376DDA7722669D34F103150533B827"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\multitrack.py",
+        "Bytes":  8420,
+        "Sha256":  "B955A5B08AE448303E2137EC0843986CC5A4EAB940FC7665F368E178856346AC"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\multitrack_reporting.py",
+        "Bytes":  3659,
+        "Sha256":  "8031A5C7B1169E764F299765A40A1A2067F544125AEC30842DCBC67E1608CBB6"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\placement_quality.py",
+        "Bytes":  1721,
+        "Sha256":  "AD244F915EB4B2710C81F96989B03E29080871FBC150AFF061BF2D9CA250C911"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\preservation.py",
+        "Bytes":  2249,
+        "Sha256":  "9EADE0546005556AA4939FDA5CB3B107D78276CB305595B6B14FC66E00DC67F6"
+    },
+    {
+        "Path":  "svp_alignment\\verification\\reporting.py",
+        "Bytes":  16746,
+        "Sha256":  "CAAC0BDBADF89702227B23D6B12E9458C58B2324539161E3EB1873C98ED1584C"
+    },
+    {
+        "Path":  "tests\\fixtures\\korean_word_boundary_dna.json",
+        "Bytes":  20739,
+        "Sha256":  "7957563EDE55F52AA0A44CFEC84FA7C7259DB068B77CDBE361314E0DBD00DD2F"
+    },
+    {
+        "Path":  "tests\\fixtures\\lyrics_placement_run_boy_run.json",
+        "Bytes":  122167,
+        "Sha256":  "5567B6772733FB08B4319B04D850626FBF75DB39CF8BE25005ECC9B10EDE3ABD"
+    },
+    {
+        "Path":  "tests\\test_asr_reference.py",
+        "Bytes":  5866,
+        "Sha256":  "1EECFA87DA6FF0086F8B7DD0B6B75B908CF97C3DBB54C25FA89DB3978662DD4C"
+    },
+    {
+        "Path":  "tests\\test_asr_runtime.py",
+        "Bytes":  11965,
+        "Sha256":  "17132680257CC6169ECD0ABCBFCFACDC1E58D28B3A9A1C2DFECC5B5C616867EC"
+    },
+    {
+        "Path":  "tests\\test_audio_alignment.py",
+        "Bytes":  23189,
+        "Sha256":  "D02F6550EC619CD381C1834D3EF93961312500805CA2B38290AB34F719651650"
+    },
+    {
+        "Path":  "tests\\test_audio_preview.py",
+        "Bytes":  4453,
+        "Sha256":  "6FB531B809A1D62EECD8C9A53151A0E3C83A9A6681CE4ECAF69853153DC74FED"
+    },
+    {
+        "Path":  "tests\\test_general_alignment.py",
+        "Bytes":  22781,
+        "Sha256":  "CC2507E2ABE7E72553D9BA07ADF41C6B07B468429C18FB52E5E54A515D39BEA1"
+    },
+    {
+        "Path":  "tests\\test_general_jobs.py",
+        "Bytes":  23111,
+        "Sha256":  "E95FF4E27CD0D6F95D007A4A96926978CA7CEB9FC19E4F1CE96ABD0DF7511027"
+    },
+    {
+        "Path":  "tests\\test_general_svp.py",
+        "Bytes":  12515,
+        "Sha256":  "0D2D34978FF20B40F1A368115A8466BA0669BB6263C0FCF3F05DBE279A966E61"
+    },
+    {
+        "Path":  "tests\\test_gui_jobs.py",
+        "Bytes":  12955,
+        "Sha256":  "B9BA4719D3B63B7981EA095A810CD0F22A6981A808ADE3BA7A818E462CC6FABC"
+    },
+    {
+        "Path":  "tests\\test_gui_review.py",
+        "Bytes":  10810,
+        "Sha256":  "5A07F29EE899D7ECF91D563E73837BDB3C69942FB8451F0ACEB1A75AAFFB4D2D"
+    },
+    {
+        "Path":  "tests\\test_gui_ui.py",
+        "Bytes":  31639,
+        "Sha256":  "F3717B6FEC8E6FE3E9F9C71321358CE42B742A7666C1AC352E8F4A04B41B56AE"
+    },
+    {
+        "Path":  "tests\\test_gui_upload_transport.py",
+        "Bytes":  14513,
+        "Sha256":  "71FBFEC7BEAD0F1483A6E8957868ED86971A9EFE49AA75C6CCF2C843A9E38928"
+    },
+    {
+        "Path":  "tests\\test_gui_uploads.py",
+        "Bytes":  9063,
+        "Sha256":  "29B9E8A91C346FCFC69C1F1B9FB1336CB88B44399D4976E940134B211D192421"
+    },
+    {
+        "Path":  "tests\\test_heavy_model.py",
+        "Bytes":  11939,
+        "Sha256":  "2626DE04417AE9473E487491F4FDC4466AB23B6724EBA2682694B9F4F467F776"
+    },
+    {
+        "Path":  "tests\\test_heavy_reporting.py",
+        "Bytes":  4850,
+        "Sha256":  "E54AA62D2E7B022225AD23DF06BAE1D8996CC446C465F7875EDBA73A38B70C72"
+    },
+    {
+        "Path":  "tests\\test_initialism_lyrics.py",
+        "Bytes":  6831,
+        "Sha256":  "BEF237EF4F366363EB8F59B90785AE48E5066A00843AEF69924720CED686F26A"
+    },
+    {
+        "Path":  "tests\\test_input_selection.py",
+        "Bytes":  8683,
+        "Sha256":  "92F4CBA089CC460D8B0B6CB973566336B95C71DDA8AE05D59C8D91A5B599A4BC"
+    },
+    {
+        "Path":  "tests\\test_joint_word_placement.py",
+        "Bytes":  8661,
+        "Sha256":  "6CFC25EB6A49D2889527B6BFECDAB9E99DCB4C307F0D369128B95FA3F21717FA"
+    },
+    {
+        "Path":  "tests\\test_korean_aligner.py",
+        "Bytes":  6447,
+        "Sha256":  "7E33E6FF4BDE57EFE60AC7FF4B167CA8EC091A81FDED7B5C4277B460555399D4"
+    },
+    {
+        "Path":  "tests\\test_korean_lyrics.py",
+        "Bytes":  10574,
+        "Sha256":  "205BA20F0EB10ADA25EEB8724AAEEEEB784DAEFE5B287A6E5FFC8094322CFC2F"
+    },
+    {
+        "Path":  "tests\\test_korean_models.py",
+        "Bytes":  4303,
+        "Sha256":  "F5A5FF2CEAE39DE615EBC7E5F53AEACA8AE8F2A9C2E7522D61A09FBB5BA940C7"
+    },
+    {
+        "Path":  "tests\\test_korean_observations.py",
+        "Bytes":  4614,
+        "Sha256":  "4E22D09FD3BCDBDF56EAF48284B594F2648090B2E3866EC7C130E7B95DA277D5"
+    },
+    {
+        "Path":  "tests\\test_korean_reporting.py",
+        "Bytes":  8380,
+        "Sha256":  "5C00D11E0376FA9616B65E2410F4CDD4535221DD619C0DB0AA9351CF8716D9B2"
+    },
+    {
+        "Path":  "tests\\test_legacy_cli.py",
+        "Bytes":  3297,
+        "Sha256":  "F605621BF39A46B8253A958AF19FB313C376C5014264689C271F7FAC9E4AA8BD"
+    },
+    {
+        "Path":  "tests\\test_mms_korean.py",
+        "Bytes":  6880,
+        "Sha256":  "625B1B30420CB9B6A04DB9F5B58612DC1080C8572951F680F54E067A3DF208E1"
+    },
+    {
+        "Path":  "tests\\test_multitrack_alignment.py",
+        "Bytes":  20912,
+        "Sha256":  "237AE5A877618145151BC1D1270A622D21A47CC19B1F489950C4B6C924EDF23B"
+    },
+    {
+        "Path":  "tests\\test_multitrack_dna_compatibility.py",
+        "Bytes":  5593,
+        "Sha256":  "EE8CB90C2F087149C097CB48082957C109BB26D1223FAE77E0F5207A3954CD9A"
+    },
+    {
+        "Path":  "tests\\test_multitrack_jobs.py",
+        "Bytes":  10735,
+        "Sha256":  "FE261827966A4D54D0730E80A4417604611195A0F739124E767457E7D99697ED"
+    },
+    {
+        "Path":  "tests\\test_multitrack_project.py",
+        "Bytes":  10354,
+        "Sha256":  "8A4D08B79AC562C09E38491E34F82D242C1FD7327C1AD4FA226A03BD0D1E2470"
+    },
+    {
+        "Path":  "tests\\test_multitrack_repeat_compatibility.py",
+        "Bytes":  4773,
+        "Sha256":  "B851C38A107933D1E0B19D14B9A9BACBCD9A926CC2AFECB148C1F05AA3357CAC"
+    },
+    {
+        "Path":  "tests\\test_multitrack_ui.py",
+        "Bytes":  16527,
+        "Sha256":  "A9B14FAA3606A18ADEA6202E370BB1188B6A31EEF7841DEFDB60792C2AA1B99D"
+    },
+    {
+        "Path":  "tests\\test_observation_window.py",
+        "Bytes":  11572,
+        "Sha256":  "4CBED1ED706BBB1BEC58619F9B43B1DB3D39FF62C463AA6A69CF8A1CE97BB74B"
+    },
+    {
+        "Path":  "tests\\test_placement_regression.py",
+        "Bytes":  13897,
+        "Sha256":  "B364CF8F2503D014D6737CFBE4102EB61E7E61F495E3DBB42A64D74E9EDA818D"
+    },
+    {
+        "Path":  "tests\\test_repeated_lyrics.py",
+        "Bytes":  5782,
+        "Sha256":  "1669BCA7EEDB1592FFE74EEC1037455AE881C7BF26CF7B2ACC9A3195FE87DB42"
+    },
+    {
+        "Path":  "tests\\test_review_jobs.py",
+        "Bytes":  10503,
+        "Sha256":  "95DDCAE97690D058FA38930B92E46D48F33AB858B5ABF6A1B09025F886657DC4"
+    },
+    {
+        "Path":  "tests\\test_review_summary.py",
+        "Bytes":  1590,
+        "Sha256":  "BFBF42C48D1EFD7D57ADD3514B8B1525C3B5976E0614FF39F6FD586468EC2B3D"
+    },
+    {
+        "Path":  "tests\\test_score_window.py",
+        "Bytes":  6329,
+        "Sha256":  "E987177F9C474485DED6447B1C2DAAD0CEBE71F9DB57E533744B49951B4433D9"
+    }
+]

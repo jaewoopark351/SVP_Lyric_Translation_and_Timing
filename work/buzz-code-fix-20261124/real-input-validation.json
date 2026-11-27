@@ -1,0 +1,129 @@
+{
+  "source_paths": [
+    "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버.svp",
+    "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 가사.txt",
+    "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\1_버즈(Buzz) - 활주 (Opening) 나루토_(Vocals).wav"
+  ],
+  "source_hashes": [
+    "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+    "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+    "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+  ],
+  "existing_fixed_hash": "7be2d76a229511c2fd02cee9c30ff750e699de29667f8e95d24a8ce6a025e704",
+  "cases": [
+    {
+      "label": "original_incomplete_txt",
+      "job_id": "e62985e8-a953-4e7e-8c90-501e1d9e76ad",
+      "seconds": 31.86,
+      "txt_path": "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 가사.txt",
+      "txt_hash": "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+      "status": "REVIEW_READY",
+      "stage": "가사·음원 대응 확인 필요 · 저장 보류",
+      "error": "가사와 음원·악보의 대응에 큰 불일치가 있어 결과 저장을 보류합니다.\nTXT에 전곡 가사와 후렴 반복이 포함됐는지, WAV와 SVP가 같은 곡·구간인지 확인하세요. 표와 원본 보컬을 검토해 잘못된 대응을 교정할 수 있습니다.\n- 156.660–189.510초 악보 쉼에 연속된 원문 단어 관측이 있습니다: 테니 누군가 앞서 달린.\n모델 관측은 실제 가창의 정답이 아니므로 가사를 자동으로 추가하거나 음표를 이동하지 않습니다.",
+      "assessment": {
+        "policy": "observed-note-consistency-v1",
+        "status": "BLOCKING",
+        "blocking_issues": [
+          {
+            "code": "WORD_HEADS_IN_SCORE_REST",
+            "word_indices": [
+              84,
+              85,
+              86,
+              87
+            ],
+            "sources": [
+              "테니",
+              "누군가",
+              "앞서",
+              "달린"
+            ],
+            "onsets_s": [
+              178.73749999999998,
+              179.4175,
+              180.9375,
+              181.9175
+            ],
+            "interval_start_s": 156.6599999992914,
+            "interval_end_s": 189.50999999929138,
+            "score_rest_duration_s": 32.85,
+            "note_before_index": 359,
+            "note_after_index": 360,
+            "margin_s": 0.55
+          }
+        ],
+        "diagnostics": {
+          "assessed_syllables": 223,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.5125,
+          "assessed_word_heads": 109,
+          "word_heads_inside_rests": 4,
+          "interior_rest_run_count": 1
+        }
+      },
+      "placement_complete": false,
+      "unresolved_notes": 101,
+      "unplaced_words": 9,
+      "files": [],
+      "cache_reused": false,
+      "request_signature": "d42f4d3bcb0fe7647b3c55e645b74bcb9f2616dc4b5bf23ceb728718e8ff5b04"
+    },
+    {
+      "label": "reconstructed_complete_txt",
+      "job_id": "880276e9-54dc-4457-86fe-bb1d04365905",
+      "seconds": 32.75,
+      "txt_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\buzz-hwalju-20261124\\활주_음원기준_전곡가사.txt",
+      "txt_hash": "27914cf1e44cd3f1e453742e557d86a02f52ee8c835c172b9288ac561d10012b",
+      "status": "REVIEW_READY",
+      "stage": "가사·음원 대응 확인 필요 · 저장 보류",
+      "error": "가사와 음원·악보의 대응에 큰 불일치가 있어 결과 저장을 보류합니다.\nTXT에 전곡 가사와 후렴 반복이 포함됐는지, WAV와 SVP가 같은 곡·구간인지 확인하세요. 표와 원본 보컬을 검토해 잘못된 대응을 교정할 수 있습니다.\n- 156.660–189.510초 악보 쉼에 연속된 원문 단어 관측이 있습니다: 지켜 봐.\n모델 관측은 실제 가창의 정답이 아니므로 가사를 자동으로 추가하거나 음표를 이동하지 않습니다.",
+      "assessment": {
+        "policy": "observed-note-consistency-v1",
+        "status": "BLOCKING",
+        "blocking_issues": [
+          {
+            "code": "WORD_HEADS_IN_SCORE_REST",
+            "word_indices": [
+              140,
+              141
+            ],
+            "sources": [
+              "지켜",
+              "봐"
+            ],
+            "onsets_s": [
+              178.73749999999998,
+              180.39749999999998
+            ],
+            "interval_start_s": 156.6599999992914,
+            "interval_end_s": 189.50999999929138,
+            "score_rest_duration_s": 32.85,
+            "note_before_index": 359,
+            "note_after_index": 360,
+            "margin_s": 0.55
+          }
+        ],
+        "diagnostics": {
+          "assessed_syllables": 419,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.3725,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 2,
+          "interior_rest_run_count": 1
+        }
+      },
+      "placement_complete": false,
+      "unresolved_notes": 2,
+      "unplaced_words": 3,
+      "files": [],
+      "cache_reused": false,
+      "request_signature": "1d4ec25dbb79039cf59ca60207daa2b975e6a37969c16246ff115a8a7006b2bc"
+    }
+  ],
+  "sources_unchanged": true,
+  "existing_fixed_unchanged": true
+}

@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-23T19:21:48.250510+00:00",
+  "full_unittest_summary": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\case-driven-implementation-20261124\\full-unittest-20261123T191900.661053Z-8edbaf0c.json",
+  "tests_run": 518,
+  "returncode": 1,
+  "failures": [
+    {
+      "kind": "FAIL",
+      "test": "test_blocked_run_and_recovery_explain_the_disabled_button (test_export_hold_guidance.ExportHoldGuidanceTests)",
+      "category": "UI_LEGACY_SAVE_HOLD_EXPECTATION",
+      "owner": "root",
+      "backend_regression": false,
+      "action": "Update old hold/disabled-button expectations to the authorized warning-draft contract; this agent did not edit these UI tests."
+    },
+    {
+      "kind": "FAIL",
+      "test": "test_save_guidance_distinguishes_partial_drafts_and_explains_txt_replacement (test_export_hold_guidance.ExportHoldGuidanceTests)",
+      "category": "UI_LEGACY_SAVE_HOLD_EXPECTATION",
+      "owner": "root",
+      "backend_regression": false,
+      "action": "Update old hold/disabled-button expectations to the authorized warning-draft contract; this agent did not edit these UI tests."
+    },
+    {
+      "kind": "FAIL",
+      "test": "test_attempted_export_keeps_the_review_and_explains_the_hold (test_observation_ui.ObservationUiTests)",
+      "category": "UI_LEGACY_SAVE_HOLD_EXPECTATION",
+      "owner": "root",
+      "backend_regression": false,
+      "action": "Update old hold/disabled-button expectations to the authorized warning-draft contract; this agent did not edit these UI tests."
+    }
+  ],
+  "import_errors": 0,
+  "backend_failures": 0,
+  "api_structure_review": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\case-driven-implementation-20261124\\api-structure-review-20261123T192130.555364Z-4b9570b9.json",
+  "concurrent_change_limit": "Whole suite ran while UI and lyrics preparation service/artifact separation were being completed. Later edits need their focused final-process validation.",
+  "status": "FAIL_PENDING_ROOT_UI_TEST_UPDATE"
+}

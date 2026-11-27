@@ -1,0 +1,18 @@
+{
+  "basis": "Supplied full WAV transcription, original TXT spelling where present, original note phrase boundaries. Web lyric listings used only to cross-check uncertain spelling; the provided audio is the source performance.",
+  "spelling_references": ["https://music.bugs.co.kr/track/31790546", "https://www.akbobada.com/musicDetail.html?musicID=14671"],
+  "phrases": [
+    {"first": 0, "stop": 35, "text": "내게 허락된 건 힘겹기만 한\n거친 미래라 해도\n나를 깨운 꿈에 모든 걸 걸고\n달려갈 거야", "source": "TXT lines 1-4"},
+    {"first": 35, "stop": 82, "text": "나뭇잎 끝에 흩어지는 바람에\n나의 꿈이 흔들려\n하지만 아직 내게 깃든 운명을\n탓할 필요는 없지", "source": "TXT lines 6-9"},
+    {"first": 82, "stop": 123, "text": "모두가 날 알아줄 그 날이\n언젠가 찾아올 테니\n누군가 앞서 달린 이 길을 가네 예", "source": "TXT lines 11-13"},
+    {"first": 123, "stop": 159, "text": "내게 허락된 건 힘겹기만 한\n거친 미래라 해도\n나를 깨운 꿈에 모든 걸 걸고\n달려갈 거야", "source": "TXT lines 17-20, WAV repeat"},
+    {"first": 159, "stop": 195, "text": "헛된 일이라고 말하지는 마\n나는 남들과 달라\n모든 힘을 다해 이뤄낼 거야\n나를 지켜 봐", "source": "WAV, omitted from TXT"},
+    {"first": 195, "stop": 239, "text": "고독과 시련 긴 싸움의 끝에서\n나는 볼 수 있었어\n누구나 홀로 저마다의 상처를\n짊어지고 가는 걸", "source": "WAV verse 2, TXT repeated verse 1 is inapplicable"},
+    {"first": 239, "stop": 280, "text": "그렇게 살아가는 일인 걸\n투정은 할 수 없잖아\n뜨겁게 살아가는 자신을 믿어 예", "source": "WAV verse 2, omitted from TXT"},
+    {"first": 280, "stop": 315, "text": "내게 허락된 건 힘겹기만 한\n거친 미래라 해도\n나를 깨운 꿈에 모든 걸 걸고\n달려갈 거야", "source": "WAV repeat of TXT lines 1-4"},
+    {"first": 315, "stop": 360, "text": "헛된 일이라고 말하지는 마\n나는 남들과 달라\n모든 힘을 다해 이뤄낼 거야\n난 해낼 수 있어\n나를 지켜 봐", "source": "WAV, omitted from TXT"},
+    {"first": 360, "stop": 397, "text": "외로운 이 길을 함께 걸어가는\n소중한 사람들\n그래 나 이제는 살아있음을\n절실하게 느껴", "source": "WAV bridge, omitted from TXT"},
+    {"first": 397, "stop": 432, "text": "내게 허락된 건 힘겹기만 한\n거친 미래라 해도\n나를 깨운 꿈에 모든 걸 걸고\n달려갈 거야", "source": "WAV repeat of TXT lines 1-4"},
+    {"first": 432, "stop": 477, "text": "끝이 없는 도전을 이겨내고서\n날아올라 보겠어\n그때까지 모두 나를 믿어줘\n난 해낼 수 있어\n나를 지켜 봐", "source": "TXT lines 31-35"}
+  ]
+}

@@ -1,0 +1,21 @@
+Export hold guidance review — 2026-11-24 Asia/Seoul
+
+Scope
+- The existing observation-consistency publication gate remains in place. No workflow, override, source rewrite, model execution or output publication was added.
+- Existing dirty changes in callbacks.py and gradio_app.py were preserved; only export-button presentation, its reset and the static explanation were changed.
+- Verified new absolute targets: C:\Vtuber_Souorce_Code\SVP_Lyric_Translation_and_Timing\tests\test_export_hold_guidance.py and C:\Vtuber_Souorce_Code\SVP_Lyric_Translation_and_Timing\work\buzz-code-fix-20261124\export-hold-guidance-review.txt.
+
+Responsibility review
+| Before owner and source evidence | Responsibility and placement | After owner and actual path | State/write/lifetime transfer | Callers/compatibility/verification | Remaining responsibility and decision |
+| ui/callbacks.py::make_callbacks.render and clear own the ordered Gradio view updates | Display the existing publication-block state on its disabled button and restore the ordinary label on normal rendering/input reset | Same owner/path, export update in slot 11 | No state, write ownership or lifetime moved; manager remains authoritative for publication eligibility | OUTPUT_COUNT stays 19; run/recover/filter/reset still return the original positional contract | NO_SPLIT_REQUIRED — cohesive event/view binding; policy remains delegated to the manager |
+| ui/gradio_app.py::build_app defines controls and explanatory copy | Explain partial-draft export versus contradictory-observation hold, point to the reported words/time ranges and the existing TXT replacement/input-inspection action | Same owner/path, export-guidance Markdown immediately below export button | Component composition and event wiring remain with build_app; no new action or resource owner | Existing export event and label unchanged for normal operation; new focused tests inspect the built screen and callback updates | NO_SPLIT_REQUIRED — existing UI composition responsibility |
+
+User-facing behavior
+- Blocked button: 저장 보류 · 가사·음원 대응 확인 필요.
+- Normal/reset button: 새 결과 저장 · 다운로드 준비. Input reset keeps export disabled.
+- Copy states that ordinary unresolved items may be saved as a partial draft, but large correspondence conflicts hold publication. Users are directed to the upper notice's words/time ranges and, for missing lyrics, to replace TXT with full lyrics in step 1 and repeat input inspection.
+
+Validation
+- tests.test_export_hold_guidance: 4 tests PASS.
+- tests.test_export_hold_guidance, tests.test_observation_ui, tests.test_gui_review and tests.test_gui_ui.GuiUiDisplayTests: 27 tests PASS in 0.546 seconds.
+- Actual Chrome/server reload is handled by root; this unit does not control or restart the active user session.

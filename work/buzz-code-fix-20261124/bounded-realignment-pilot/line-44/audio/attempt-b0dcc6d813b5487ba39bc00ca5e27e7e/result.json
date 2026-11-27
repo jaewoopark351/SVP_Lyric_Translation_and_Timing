@@ -1,0 +1,597 @@
+{
+  "signature": "e4da015aafa9b7c5e0d5f390c5e8e541db80d502f18f6793147a7faedde2875a",
+  "words": [
+    {
+      "column": 1,
+      "line": 44,
+      "normalization_units": [
+        {
+          "normalized": "ggeut",
+          "normalized_end": 5,
+          "normalized_start": 0,
+          "source_end": 1,
+          "source_start": 0
+        },
+        {
+          "normalized": "i",
+          "normalized_end": 6,
+          "normalized_start": 5,
+          "source_end": 2,
+          "source_start": 1
+        }
+      ],
+      "normalized": "ggeuti",
+      "reason": "",
+      "source": "끝이",
+      "status": "AUTO",
+      "word_index": 0,
+      "start": 229.7874375,
+      "end": 230.1474375,
+      "p": 0.232717,
+      "chars": [
+        {
+          "char": "g",
+          "label": "g",
+          "start": 229.7874375,
+          "end": 229.80743750000002,
+          "p": 7.6e-05
+        },
+        {
+          "char": "g",
+          "label": "g",
+          "start": 229.86743750000002,
+          "end": 229.8874375,
+          "p": 0.001946
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 229.8874375,
+          "end": 229.90743750000001,
+          "p": 0.000139
+        },
+        {
+          "char": "u",
+          "label": "u",
+          "start": 229.9274375,
+          "end": 229.9474375,
+          "p": 0.108732
+        },
+        {
+          "char": "t",
+          "label": "t",
+          "start": 230.0074375,
+          "end": 230.02743750000002,
+          "p": 0.418797
+        },
+        {
+          "char": "i",
+          "label": "i",
+          "start": 230.1274375,
+          "end": 230.1474375,
+          "p": 0.866615
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "끝",
+          "start": 229.7874375,
+          "end": 230.02743750000002,
+          "p": 0.105938,
+          "char_start": 0,
+          "char_end": 5,
+          "normalized": "ggeut",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "이",
+          "start": 230.1274375,
+          "end": 230.1474375,
+          "p": 0.866615,
+          "char_start": 5,
+          "char_end": 6,
+          "normalized": "i",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "column": 4,
+      "line": 44,
+      "normalization_units": [
+        {
+          "normalized": "eobs",
+          "normalized_end": 4,
+          "normalized_start": 0,
+          "source_end": 1,
+          "source_start": 0
+        },
+        {
+          "normalized": "neun",
+          "normalized_end": 8,
+          "normalized_start": 4,
+          "source_end": 2,
+          "source_start": 1
+        }
+      ],
+      "normalized": "eobsneun",
+      "reason": "",
+      "source": "없는",
+      "status": "AUTO",
+      "word_index": 1,
+      "start": 230.24743750000002,
+      "end": 230.7674375,
+      "p": 0.215809,
+      "chars": [
+        {
+          "char": "e",
+          "label": "e",
+          "start": 230.24743750000002,
+          "end": 230.2674375,
+          "p": 0.002254
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 230.30743750000002,
+          "end": 230.3274375,
+          "p": 0.024835
+        },
+        {
+          "char": "b",
+          "label": "b",
+          "start": 230.5074375,
+          "end": 230.52743750000002,
+          "p": 0.002007
+        },
+        {
+          "char": "s",
+          "label": "s",
+          "start": 230.5674375,
+          "end": 230.58743750000002,
+          "p": 6.9e-05
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 230.6074375,
+          "end": 230.6274375,
+          "p": 0.536802
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 230.68743750000002,
+          "end": 230.7074375,
+          "p": 0.211838
+        },
+        {
+          "char": "u",
+          "label": "u",
+          "start": 230.7274375,
+          "end": 230.74743750000002,
+          "p": 8e-05
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 230.74743750000002,
+          "end": 230.7674375,
+          "p": 0.948588
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "없",
+          "start": 230.24743750000002,
+          "end": 230.58743750000002,
+          "p": 0.007291,
+          "char_start": 0,
+          "char_end": 4,
+          "normalized": "eobs",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "는",
+          "start": 230.6074375,
+          "end": 230.7674375,
+          "p": 0.424327,
+          "char_start": 4,
+          "char_end": 8,
+          "normalized": "neun",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "column": 7,
+      "line": 44,
+      "normalization_units": [
+        {
+          "normalized": "do",
+          "normalized_end": 2,
+          "normalized_start": 0,
+          "source_end": 1,
+          "source_start": 0
+        },
+        {
+          "normalized": "jeon",
+          "normalized_end": 6,
+          "normalized_start": 2,
+          "source_end": 2,
+          "source_start": 1
+        },
+        {
+          "normalized": "eul",
+          "normalized_end": 9,
+          "normalized_start": 6,
+          "source_end": 3,
+          "source_start": 2
+        }
+      ],
+      "normalized": "dojeoneul",
+      "reason": "",
+      "source": "도전을",
+      "status": "AUTO",
+      "word_index": 2,
+      "start": 230.8274375,
+      "end": 231.7074375,
+      "p": 0.346149,
+      "chars": [
+        {
+          "char": "d",
+          "label": "d",
+          "start": 230.8274375,
+          "end": 230.8474375,
+          "p": 0.831575
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 230.9274375,
+          "end": 230.9474375,
+          "p": 0.807635
+        },
+        {
+          "char": "j",
+          "label": "j",
+          "start": 231.2074375,
+          "end": 231.2274375,
+          "p": 0.488632
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 231.2674375,
+          "end": 231.2874375,
+          "p": 0.018098
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 231.36743750000002,
+          "end": 231.3874375,
+          "p": 0.035881
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 231.5474375,
+          "end": 231.5674375,
+          "p": 0.696182
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 231.5674375,
+          "end": 231.58743750000002,
+          "p": 0.001174
+        },
+        {
+          "char": "u",
+          "label": "u",
+          "start": 231.6274375,
+          "end": 231.6474375,
+          "p": 0.087229
+        },
+        {
+          "char": "l",
+          "label": "l",
+          "start": 231.68743750000002,
+          "end": 231.7074375,
+          "p": 0.148937
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "도",
+          "start": 230.8274375,
+          "end": 230.9474375,
+          "p": 0.819605,
+          "char_start": 0,
+          "char_end": 2,
+          "normalized": "do",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "전",
+          "start": 231.2074375,
+          "end": 231.5674375,
+          "p": 0.309698,
+          "char_start": 2,
+          "char_end": 6,
+          "normalized": "jeon",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "을",
+          "start": 231.5674375,
+          "end": 231.7074375,
+          "p": 0.079113,
+          "char_start": 6,
+          "char_end": 9,
+          "normalized": "eul",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    },
+    {
+      "column": 11,
+      "line": 44,
+      "normalization_units": [
+        {
+          "normalized": "i",
+          "normalized_end": 1,
+          "normalized_start": 0,
+          "source_end": 1,
+          "source_start": 0
+        },
+        {
+          "normalized": "gyeo",
+          "normalized_end": 5,
+          "normalized_start": 1,
+          "source_end": 2,
+          "source_start": 1
+        },
+        {
+          "normalized": "nae",
+          "normalized_end": 8,
+          "normalized_start": 5,
+          "source_end": 3,
+          "source_start": 2
+        },
+        {
+          "normalized": "go",
+          "normalized_end": 10,
+          "normalized_start": 8,
+          "source_end": 4,
+          "source_start": 3
+        },
+        {
+          "normalized": "seo",
+          "normalized_end": 13,
+          "normalized_start": 10,
+          "source_end": 5,
+          "source_start": 4
+        }
+      ],
+      "normalized": "igyeonaegoseo",
+      "reason": "",
+      "source": "이겨내고서",
+      "status": "AUTO",
+      "word_index": 3,
+      "start": 231.80743750000002,
+      "end": 232.74743750000002,
+      "p": 0.40007,
+      "chars": [
+        {
+          "char": "i",
+          "label": "i",
+          "start": 231.80743750000002,
+          "end": 231.8274375,
+          "p": 0.878311
+        },
+        {
+          "char": "g",
+          "label": "g",
+          "start": 231.9274375,
+          "end": 231.9474375,
+          "p": 0.635554
+        },
+        {
+          "char": "y",
+          "label": "y",
+          "start": 231.9874375,
+          "end": 232.0074375,
+          "p": 0.005419
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 232.0074375,
+          "end": 232.02743750000002,
+          "p": 0.085439
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 232.08743750000002,
+          "end": 232.1074375,
+          "p": 0.015646
+        },
+        {
+          "char": "n",
+          "label": "n",
+          "start": 232.1274375,
+          "end": 232.1474375,
+          "p": 0.546226
+        },
+        {
+          "char": "a",
+          "label": "a",
+          "start": 232.2074375,
+          "end": 232.2274375,
+          "p": 0.233504
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 232.24743750000002,
+          "end": 232.2674375,
+          "p": 0.065248
+        },
+        {
+          "char": "g",
+          "label": "g",
+          "start": 232.3274375,
+          "end": 232.3474375,
+          "p": 0.915331
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 232.40743750000001,
+          "end": 232.4274375,
+          "p": 0.724835
+        },
+        {
+          "char": "s",
+          "label": "s",
+          "start": 232.6474375,
+          "end": 232.6674375,
+          "p": 0.736002
+        },
+        {
+          "char": "e",
+          "label": "e",
+          "start": 232.6674375,
+          "end": 232.68743750000002,
+          "p": 0.00121
+        },
+        {
+          "char": "o",
+          "label": "o",
+          "start": 232.7274375,
+          "end": 232.74743750000002,
+          "p": 0.358191
+        }
+      ],
+      "observed_units": [
+        {
+          "text": "이",
+          "start": 231.80743750000002,
+          "end": 231.8274375,
+          "p": 0.878311,
+          "char_start": 0,
+          "char_end": 1,
+          "normalized": "i",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "겨",
+          "start": 231.9274375,
+          "end": 232.1074375,
+          "p": 0.185514,
+          "char_start": 1,
+          "char_end": 5,
+          "normalized": "gyeo",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "내",
+          "start": 232.1274375,
+          "end": 232.2674375,
+          "p": 0.281659,
+          "char_start": 5,
+          "char_end": 8,
+          "normalized": "nae",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "고",
+          "start": 232.3274375,
+          "end": 232.4274375,
+          "p": 0.820083,
+          "char_start": 8,
+          "char_end": 10,
+          "normalized": "go",
+          "observation_method": "CTC"
+        },
+        {
+          "text": "서",
+          "start": 232.6474375,
+          "end": 232.74743750000002,
+          "p": 0.365134,
+          "char_start": 10,
+          "char_end": 13,
+          "normalized": "seo",
+          "observation_method": "CTC"
+        }
+      ],
+      "observation_method": "CTC"
+    }
+  ],
+  "provenance": {
+    "method": "CTC_FORCED_ALIGNMENT",
+    "model_id": "MMS_FA",
+    "model_choice": "auto",
+    "model_sha256": "20ef12963ab4924bef49ac4fc7f58ad5da2ee43b2c11bc8c853c9b90ecdbc680",
+    "wav_sha256": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+    "text_sha256": "cceb19b35171de16c8539c4fdd1faf2a1d46e9d15519e2ea75005bbdc712aa27",
+    "request_signature": "e4da015aafa9b7c5e0d5f390c5e8e541db80d502f18f6793147a7faedde2875a",
+    "language": "auto",
+    "versions": {
+      "torch": "2.8.0+cu128",
+      "torchaudio": "2.8.0+cu128",
+      "uroman": "1.3.1.1"
+    },
+    "settings": {
+      "algorithm_version": 2,
+      "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "chunk_frames": 650,
+      "context_frames": 150,
+      "frame_center": 200,
+      "frame_samples": 320,
+      "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+      "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+      "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+      "receptive_samples": 400,
+      "sample_rate": 16000
+    },
+    "audio": {
+      "duration": 248.91,
+      "sample_rate": 44100,
+      "channels": 2,
+      "frames": 10976931,
+      "subtype": "PCM_16",
+      "model_sample_rate": 16000
+    },
+    "device": "cuda:0",
+    "cache_reused": false,
+    "listening": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "word_count": 4,
+    "unsupported_words": 0,
+    "observation_window": {
+      "policy": "mms-source-sample-window-v1",
+      "basis": "original-score-search-window",
+      "requested": {
+        "start_s": 229.69499999929138,
+        "end_s": 233.04999999929137
+      },
+      "sample_rate": 16000,
+      "source_sample_count": 3982560,
+      "start_sample": 3675119,
+      "stop_sample": 3728800,
+      "applied_offset_s": 229.6949375,
+      "duration_s": 3.3550625,
+      "end_s": 233.05
+    },
+    "korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+    "observed_syllable_count": 12
+  }
+}

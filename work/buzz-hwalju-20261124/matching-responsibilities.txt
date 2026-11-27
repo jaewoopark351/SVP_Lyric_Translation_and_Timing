@@ -1,0 +1,53 @@
+Matcher responsibility review — 2026-11-24
+
+Scope and preserved state
+- Root: C:\Vtuber_Souorce_Code\SVP_Lyric_Translation_and_Timing
+- main / origin/main; pre-existing staged/unstaged/untracked user work retained.
+- Production edit: svp_alignment/alignment/general_matching.py only.
+- Added: tests/test_observed_syllable_placement.py and tests/fixtures/buzz_syllable_placement.json.
+- Added this report under the already existing work/buzz-hwalju-20261124 directory.
+- No files were moved, and no source SVP/TXT/WAV or previous result was written.
+
+| 변경 전 담당자와 소스 근거 | 책임과 배치 | 변경 후 담당자와 실제 경로 | 상태·쓰기·수명 이전 | 호출자·호환성·검증 | 남은 책임과 판정 |
+| --- | --- | --- | --- | --- | --- |
+| general_matching.py: _word_heads, _word_group, _syllable_layout, _attack_cost jointly score one source token's contiguous notes | Source-token ownership and its syllable/sustain layout are jointly optimized; the head search evaluates the same layout before accepting a token. They have one assignment-policy responsibility. | Same svp_alignment/alignment/general_matching.py; no move or new production layer | Pure per-call candidate state; no resource lifetime, file writing, model state, or ownership moved | match_words_to_notes positional API and result keys, private helper paths, integer index ledgers and PLACEMENT_POLICY retained; general_pipeline and multitrack still call the same function | NO_SPLIT_REQUIRED; separating the head search merely by function count would split one coupled assignment policy |
+| general_lyrics.py: syllable_evidence and exact source/unit correspondence | Read-only acoustic/source evidence preparation | Existing svp_alignment/alignment/general_lyrics.py unchanged by this agent | Original onset/end/probability/source offsets remain unchanged; no fabricated observation timestamp | New tests compare observations and notes before/after every match; word-only English retains its shared window and absent probability | NO_SPLIT_REQUIRED; already delegated evidence responsibility |
+| lyric_symbols.py: render_word_group; verification/general_lyrics.py: verify_placement | Existing serialization and ownership validation boundaries | Existing files unchanged by this agent | No new writer or confirmation state | Impossible layouts are withheld before calling the renderer; independent verification checks source accounting and final symbol chains | NO_SPLIT_REQUIRED; existing renderer and checker remain owners |
+
+Policy changes
+- Measured internal character/syllable attacks no longer saturate at a cost of 4.
+- A single measured attack farther than the existing 0.55-second search tolerance
+  from the candidate note start is infeasible, matching the existing word-head bound.
+- A packed later syllable must lie within its actual note interval plus the
+  0.18-second matching-scale margin. The first syllable retains the head tolerance.
+- Evenly spaced positions inside a note are only a candidate-layout cost prior.
+  They are never stored as observed syllable times or used to edit note timing.
+- Head search treats an impossible layout as infinite cost. A defensive second
+  check withholds an entire infeasible reconstructed word, preserving its original
+  notes and the neighboring word's existing ownership boundary.
+- Word-only evidence has no measured internal attacks and keeps its old UNKNOWN
+  ranking/serialization behavior. Character termination still does not define a
+  sung release, and all note onset/duration/pitch/detune values remain untouched.
+
+Saved regression material
+- Fixture cases come from the supplied Buzz WAV's already saved local CTC candidates
+  and original SVP notes. Runtime code contains no title, lyric, note index or song
+  timing special cases.
+- The two cases preserve the existing correct in-note 그런 / 거친 compression and
+  the following words' heads. The last unused note in the second case is explicitly
+  null in expected_lyric_fields, preserving the existing conservative terminal-tail
+  policy rather than manufacturing a continuation from a CTC end.
+
+Validation
+- 97 focused alignment/source/serialization regression tests: PASS.
+- 55 multitrack, review, and reporting compatibility tests: PASS.
+- New tests cover distant internal observations, safe whole-word rejection,
+  neighbor isolation, infeasible reconstruction, valid/invalid in-note compression,
+  rest boundaries, saved Korean cases and unchanged word-only English observations.
+- Full integration suite is delegated to the root agent after all owned changes merge.
+- Studio open, synthesis and listening: NOT_RUN for this production-code change.
+
+Integration boundary
+- Existing public configuration keys, result schema and helper import locations are
+  preserved. Matching-policy versioning and stale draft lifecycle checks belong to
+  the root's jobs/verification/UI integration scope, not this agent's files.

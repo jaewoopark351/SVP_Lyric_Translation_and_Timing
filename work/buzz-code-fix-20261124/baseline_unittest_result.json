@@ -1,0 +1,18 @@
+{
+  "cwd": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing",
+  "command": [
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "started_utc": "2026-11-23T17:39:09.230799+00:00",
+  "finished_utc": "2026-11-23T17:40:37.937644+00:00",
+  "elapsed_seconds": 88.70300000000134,
+  "exit_code": 0,
+  "log_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\buzz-code-fix-20261124\\baseline_unittest_run.log"
+}

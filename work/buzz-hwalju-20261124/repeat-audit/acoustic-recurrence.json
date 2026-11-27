@@ -1,0 +1,109 @@
+{
+  "feature": "64 log-spaced STFT magnitudes 70–3500 Hz, per-frame spectrum-centered L2 normalized, no time warping",
+  "template_seconds": [
+    2.295,
+    13.81
+  ],
+  "peaks": [
+    {
+      "start_s": 2.299,
+      "end_s": 13.814,
+      "cosine_mean": 1.0
+    },
+    {
+      "start_s": 57.585,
+      "end_s": 69.1,
+      "cosine_mean": 0.8808
+    },
+    {
+      "start_s": 127.408,
+      "end_s": 138.923,
+      "cosine_mean": 0.879
+    },
+    {
+      "start_s": 215.412,
+      "end_s": 226.927,
+      "cosine_mean": 0.8728
+    },
+    {
+      "start_s": 72.121,
+      "end_s": 83.636,
+      "cosine_mean": 0.6961
+    },
+    {
+      "start_s": 229.947,
+      "end_s": 241.462,
+      "cosine_mean": 0.6792
+    },
+    {
+      "start_s": 141.92,
+      "end_s": 153.435,
+      "cosine_mean": 0.6788
+    },
+    {
+      "start_s": 112.779,
+      "end_s": 124.294,
+      "cosine_mean": 0.4567
+    },
+    {
+      "start_s": 133.399,
+      "end_s": 144.914,
+      "cosine_mean": 0.4328
+    },
+    {
+      "start_s": 63.762,
+      "end_s": 75.277,
+      "cosine_mean": 0.4264
+    },
+    {
+      "start_s": 42.934,
+      "end_s": 54.449,
+      "cosine_mean": 0.4098
+    },
+    {
+      "start_s": 51.432,
+      "end_s": 62.947,
+      "cosine_mean": 0.4097
+    },
+    {
+      "start_s": 221.588,
+      "end_s": 233.103,
+      "cosine_mean": 0.4065
+    },
+    {
+      "start_s": 148.376,
+      "end_s": 159.891,
+      "cosine_mean": 0.3909
+    },
+    {
+      "start_s": 121.255,
+      "end_s": 132.77,
+      "cosine_mean": 0.3849
+    },
+    {
+      "start_s": 200.945,
+      "end_s": 212.46,
+      "cosine_mean": 0.3812
+    },
+    {
+      "start_s": 235.961,
+      "end_s": 247.476,
+      "cosine_mean": 0.3762
+    },
+    {
+      "start_s": 209.258,
+      "end_s": 220.773,
+      "cosine_mean": 0.3625
+    },
+    {
+      "start_s": 106.463,
+      "end_s": 117.978,
+      "cosine_mean": 0.318
+    },
+    {
+      "start_s": 191.75,
+      "end_s": 203.265,
+      "cosine_mean": 0.3143
+    }
+  ]
+}

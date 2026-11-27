@@ -1,0 +1,1033 @@
+{
+  "index_base": 0,
+  "source_note_count": 477,
+  "phrases": [
+    {
+      "start_note_index": 0,
+      "end_note_index": 11,
+      "note_count": 12,
+      "start_s": 2.295,
+      "end_s": 5.23,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        61,
+        64,
+        59,
+        59,
+        64,
+        64,
+        64
+      ],
+      "raw_asr_in_score_window": "내게허락된거힘겹기만한",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 12,
+      "end_note_index": 18,
+      "note_count": 7,
+      "start_s": 5.55,
+      "end_s": 7.75,
+      "pitches": [
+        65,
+        65,
+        65,
+        66,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "걱심미래라해도",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 19,
+      "end_note_index": 29,
+      "note_count": 11,
+      "start_s": 8.07,
+      "end_s": 11.01,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        64,
+        59,
+        61,
+        64,
+        63,
+        63
+      ],
+      "raw_asr_in_score_window": "나를깨운꿈에모든걸걸고",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 30,
+      "end_note_index": 34,
+      "note_count": 5,
+      "start_s": 11.33,
+      "end_s": 13.81,
+      "pitches": [
+        65,
+        65,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "달려갈거야",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 35,
+      "end_note_index": 47,
+      "note_count": 13,
+      "start_s": 20.82,
+      "end_s": 25.71,
+      "pitches": [
+        53,
+        54,
+        56,
+        56,
+        58,
+        59,
+        61,
+        58,
+        54,
+        54,
+        58,
+        56,
+        56
+      ],
+      "raw_asr_in_score_window": "나뭇잎그대흩어지는파라메",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 48,
+      "end_note_index": 58,
+      "note_count": 11,
+      "start_s": 26.655,
+      "end_s": 29.83,
+      "pitches": [
+        53,
+        53,
+        54,
+        54,
+        56,
+        58,
+        56,
+        49,
+        49,
+        49,
+        49
+      ],
+      "raw_asr_in_score_window": "나의구미를들려",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 59,
+      "end_note_index": 73,
+      "note_count": 15,
+      "start_s": 32.46,
+      "end_s": 37.49,
+      "pitches": [
+        53,
+        53,
+        54,
+        56,
+        56,
+        58,
+        59,
+        61,
+        56,
+        54,
+        58,
+        56,
+        56,
+        54,
+        56
+      ],
+      "raw_asr_in_score_window": "하지만아직내게기둥은면은",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 74,
+      "end_note_index": 81,
+      "note_count": 8,
+      "start_s": 38.26,
+      "end_s": 41.05,
+      "pitches": [
+        53,
+        54,
+        56,
+        58,
+        56,
+        49,
+        49,
+        49
+      ],
+      "raw_asr_in_score_window": "닿을필요는없지",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 82,
+      "end_note_index": 95,
+      "note_count": 14,
+      "start_s": 42.815,
+      "end_s": 45.72,
+      "pitches": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        58,
+        58,
+        58,
+        56,
+        56,
+        56,
+        56
+      ],
+      "raw_asr_in_score_window": "모두가날아라줄그날이",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 96,
+      "end_note_index": 103,
+      "note_count": 8,
+      "start_s": 46.01,
+      "end_s": 48.115,
+      "pitches": [
+        56,
+        61,
+        61,
+        61,
+        61,
+        61,
+        64,
+        61
+      ],
+      "raw_asr_in_score_window": "언제인가찾아올테",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 104,
+      "end_note_index": 118,
+      "note_count": 15,
+      "start_s": 48.115,
+      "end_s": 51.4,
+      "pitches": [
+        61,
+        61,
+        61,
+        61,
+        61,
+        61,
+        61,
+        60,
+        60,
+        58,
+        58,
+        58,
+        56,
+        56,
+        56
+      ],
+      "raw_asr_in_score_window": "올테니누군가앞서달리기를",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 119,
+      "end_note_index": 122,
+      "note_count": 4,
+      "start_s": 51.75,
+      "end_s": 55.32,
+      "pitches": [
+        61,
+        61,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "가네내게허락된",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 123,
+      "end_note_index": 133,
+      "note_count": 11,
+      "start_s": 57.575,
+      "end_s": 60.52,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        64,
+        59,
+        59,
+        64,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "거힘겹기만한",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 134,
+      "end_note_index": 140,
+      "note_count": 7,
+      "start_s": 60.835,
+      "end_s": 63.03,
+      "pitches": [
+        65,
+        65,
+        65,
+        66,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "걱심미래라해도",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 141,
+      "end_note_index": 153,
+      "note_count": 13,
+      "start_s": 63.375,
+      "end_s": 66.32,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        64,
+        59,
+        59,
+        64,
+        64,
+        63,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "나를깨운꿈에모든걸걸고",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 154,
+      "end_note_index": 158,
+      "note_count": 5,
+      "start_s": 66.65,
+      "end_s": 69.09,
+      "pitches": [
+        65,
+        65,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "달려갈거야허태",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 159,
+      "end_note_index": 170,
+      "note_count": 12,
+      "start_s": 72.075,
+      "end_s": 74.98,
+      "pitches": [
+        61,
+        64,
+        64,
+        64,
+        63,
+        64,
+        59,
+        59,
+        59,
+        64,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "니라고말하지는마",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 171,
+      "end_note_index": 177,
+      "note_count": 7,
+      "start_s": 75.335,
+      "end_s": 77.52,
+      "pitches": [
+        65,
+        65,
+        65,
+        66,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "나는남들과달라",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 178,
+      "end_note_index": 189,
+      "note_count": 12,
+      "start_s": 77.865,
+      "end_s": 80.85,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        64,
+        59,
+        59,
+        59,
+        64,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "모든힘을다해일어낼거야",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 190,
+      "end_note_index": 194,
+      "note_count": 5,
+      "start_s": 81.185,
+      "end_s": 83.910508,
+      "pitches": [
+        65,
+        65,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "나를지켜봐고",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 195,
+      "end_note_index": 208,
+      "note_count": 14,
+      "start_s": 90.66,
+      "end_s": 95.69,
+      "pitches": [
+        53,
+        54,
+        56,
+        56,
+        56,
+        56,
+        58,
+        59,
+        61,
+        56,
+        54,
+        58,
+        56,
+        56
+      ],
+      "raw_asr_in_score_window": "과시련길사우네그대속",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 209,
+      "end_note_index": 216,
+      "note_count": 8,
+      "start_s": 96.455,
+      "end_s": 99.72,
+      "pitches": [
+        53,
+        53,
+        54,
+        56,
+        58,
+        56,
+        49,
+        49
+      ],
+      "raw_asr_in_score_window": "나는볼수있었어",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 217,
+      "end_note_index": 230,
+      "note_count": 14,
+      "start_s": 102.28,
+      "end_s": 107.48,
+      "pitches": [
+        53,
+        53,
+        54,
+        56,
+        56,
+        58,
+        59,
+        61,
+        56,
+        54,
+        54,
+        58,
+        56,
+        56
+      ],
+      "raw_asr_in_score_window": "누군가호루조만타협처럼",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 231,
+      "end_note_index": 238,
+      "note_count": 8,
+      "start_s": 108.09,
+      "end_s": 112.12,
+      "pitches": [
+        53,
+        54,
+        54,
+        56,
+        56,
+        56,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "주머지고가는것그",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 239,
+      "end_note_index": 249,
+      "note_count": 11,
+      "start_s": 112.68,
+      "end_s": 115.46,
+      "pitches": [
+        61,
+        61,
+        60,
+        60,
+        60,
+        58,
+        58,
+        58,
+        56,
+        56,
+        56
+      ],
+      "raw_asr_in_score_window": "런게살아가는일이고",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 250,
+      "end_note_index": 259,
+      "note_count": 10,
+      "start_s": 115.9,
+      "end_s": 118.28,
+      "pitches": [
+        56,
+        61,
+        61,
+        61,
+        61,
+        61,
+        64,
+        61,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "두려운날수없잖아뜨",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 260,
+      "end_note_index": 272,
+      "note_count": 13,
+      "start_s": 118.505,
+      "end_s": 121.22,
+      "pitches": [
+        61,
+        61,
+        61,
+        61,
+        60,
+        60,
+        60,
+        58,
+        58,
+        58,
+        58,
+        56,
+        56
+      ],
+      "raw_asr_in_score_window": "뜨겁게살아가는자신을",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 273,
+      "end_note_index": 279,
+      "note_count": 7,
+      "start_s": 121.57,
+      "end_s": 125.16,
+      "pitches": [
+        61,
+        61,
+        61,
+        61,
+        61,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "믿어내게허락",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 280,
+      "end_note_index": 291,
+      "note_count": 12,
+      "start_s": 127.395,
+      "end_s": 130.33,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        64,
+        64,
+        59,
+        59,
+        64,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "힘겹기만한",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 292,
+      "end_note_index": 298,
+      "note_count": 7,
+      "start_s": 130.655,
+      "end_s": 132.85,
+      "pitches": [
+        65,
+        65,
+        65,
+        66,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "걱심미래라해도",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 299,
+      "end_note_index": 309,
+      "note_count": 11,
+      "start_s": 133.195,
+      "end_s": 136.14,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        64,
+        59,
+        61,
+        64,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "나를깨운꿈에모든걸걸고",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 310,
+      "end_note_index": 314,
+      "note_count": 5,
+      "start_s": 136.485,
+      "end_s": 138.92,
+      "pitches": [
+        65,
+        65,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "달려갈거야허태니",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 315,
+      "end_note_index": 326,
+      "note_count": 12,
+      "start_s": 141.895,
+      "end_s": 144.8,
+      "pitches": [
+        61,
+        64,
+        64,
+        64,
+        63,
+        64,
+        59,
+        59,
+        59,
+        64,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "지는마나는남",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 327,
+      "end_note_index": 334,
+      "note_count": 8,
+      "start_s": 145.155,
+      "end_s": 147.33,
+      "pitches": [
+        65,
+        65,
+        65,
+        65,
+        66,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "들과달라",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 335,
+      "end_note_index": 347,
+      "note_count": 13,
+      "start_s": 147.685,
+      "end_s": 151.03,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        64,
+        59,
+        59,
+        59,
+        64,
+        63,
+        64,
+        63
+      ],
+      "raw_asr_in_score_window": "모든힘을다해일어낼거야나내",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 348,
+      "end_note_index": 353,
+      "note_count": 6,
+      "start_s": 151.03,
+      "end_s": 153.4,
+      "pitches": [
+        65,
+        65,
+        65,
+        61,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "나내낼수있어",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 354,
+      "end_note_index": 359,
+      "note_count": 6,
+      "start_s": 153.745,
+      "end_s": 156.66,
+      "pitches": [
+        65,
+        65,
+        65,
+        65,
+        65,
+        65
+      ],
+      "raw_asr_in_score_window": "나를지켜봐",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 360,
+      "end_note_index": 372,
+      "note_count": 13,
+      "start_s": 189.51,
+      "end_s": 194.83,
+      "pitches": [
+        54,
+        56,
+        58,
+        59,
+        61,
+        62,
+        62,
+        62,
+        64,
+        61,
+        59,
+        59,
+        57
+      ],
+      "raw_asr_in_score_window": "외로운길을함께걸어가는",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 373,
+      "end_note_index": 379,
+      "note_count": 7,
+      "start_s": 195.595,
+      "end_s": 200.05,
+      "pitches": [
+        60,
+        60,
+        60,
+        59,
+        57,
+        57,
+        59
+      ],
+      "raw_asr_in_score_window": "소중한사람들",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 380,
+      "end_note_index": 390,
+      "note_count": 11,
+      "start_s": 201.61,
+      "end_s": 206.87,
+      "pitches": [
+        54,
+        56,
+        58,
+        59,
+        61,
+        62,
+        64,
+        61,
+        59,
+        59,
+        57
+      ],
+      "raw_asr_in_score_window": "그런날이자늘살아있음결실",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 391,
+      "end_note_index": 396,
+      "note_count": 6,
+      "start_s": 207.59,
+      "end_s": 212.475,
+      "pitches": [
+        60,
+        60,
+        60,
+        62,
+        60,
+        59
+      ],
+      "raw_asr_in_score_window": "게느껴",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 397,
+      "end_note_index": 407,
+      "note_count": 11,
+      "start_s": 215.395,
+      "end_s": 218.34,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        64,
+        64,
+        59,
+        59,
+        64,
+        64,
+        64
+      ],
+      "raw_asr_in_score_window": "내게허락된것빈격기만한",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 408,
+      "end_note_index": 414,
+      "note_count": 7,
+      "start_s": 218.655,
+      "end_s": 220.86,
+      "pitches": [
+        65,
+        65,
+        66,
+        65,
+        61,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "걱심미래라해도",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 415,
+      "end_note_index": 425,
+      "note_count": 11,
+      "start_s": 221.205,
+      "end_s": 224.14,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        64,
+        59,
+        59,
+        64,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "나를깨운꿈에모든걸걸고",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 426,
+      "end_note_index": 431,
+      "note_count": 6,
+      "start_s": 224.47,
+      "end_s": 226.92,
+      "pitches": [
+        65,
+        65,
+        65,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "달려다일거야",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 432,
+      "end_note_index": 444,
+      "note_count": 13,
+      "start_s": 229.895,
+      "end_s": 232.85,
+      "pitches": [
+        61,
+        64,
+        64,
+        64,
+        63,
+        64,
+        64,
+        64,
+        59,
+        59,
+        64,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "끝이없는도전을이어내고서",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 445,
+      "end_note_index": 453,
+      "note_count": 9,
+      "start_s": 233.175,
+      "end_s": 235.38,
+      "pitches": [
+        65,
+        65,
+        65,
+        65,
+        65,
+        66,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "날아올라보겠어",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 454,
+      "end_note_index": 464,
+      "note_count": 11,
+      "start_s": 235.748535,
+      "end_s": 238.61,
+      "pitches": [
+        61,
+        63,
+        64,
+        64,
+        63,
+        64,
+        59,
+        59,
+        64,
+        63,
+        64
+      ],
+      "raw_asr_in_score_window": "그때까지모두나를믿어줘",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 465,
+      "end_note_index": 470,
+      "note_count": 6,
+      "start_s": 238.835,
+      "end_s": 241.37,
+      "pitches": [
+        65,
+        65,
+        65,
+        65,
+        61,
+        61
+      ],
+      "raw_asr_in_score_window": "난해낼수있어",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    },
+    {
+      "start_note_index": 471,
+      "end_note_index": 476,
+      "note_count": 6,
+      "start_s": 241.91,
+      "end_s": 244.465,
+      "pitches": [
+        65,
+        65,
+        65,
+        66,
+        68,
+        68
+      ],
+      "raw_asr_in_score_window": "나를지켜봐",
+      "status": "SCORE_BOUNDARY_OBSERVATION; raw ASR is unverified and crosses phrase boundaries"
+    }
+  ]
+}

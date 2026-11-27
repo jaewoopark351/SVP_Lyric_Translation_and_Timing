@@ -1,0 +1,425 @@
+{
+  "job_id": "23bfc8fc-e79a-4de8-b3ac-772494cedf72",
+  "status": "COMPLETED",
+  "result_folder": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\23bfc8fc-e79a-4de8-b3ac-772494cedf72",
+  "files": [
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp",
+      "bytes": 356986,
+      "sha256": "05c5280ccd337e77656ca2b116ad2adfc1bc2bdbc92d7288e833948756fb405d"
+    },
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv",
+      "bytes": 298125,
+      "sha256": "9a3f8429e5dabc9e000164beb343aebc78e8e9dd8e41f77b047ff7f800645ae6"
+    },
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv",
+      "bytes": 158179,
+      "sha256": "1e823b11c1d1858c0384df9582725ccb5227386cd34c6b85ed253cfce0b02366"
+    },
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Verification.md",
+      "bytes": 161143,
+      "sha256": "d479005e1c1ba32333917032c02205d2430266b0e8749db8c9ecdc0db739a35d"
+    }
+  ],
+  "summary": {
+    "note_count": 477,
+    "word_count": 188,
+    "unknown_notes": 477,
+    "unknown_words": 188,
+    "unplaced_words": 0,
+    "parse": "PASS",
+    "preservation": "PASS",
+    "operation": "lyrics_only",
+    "lyrics_only_preservation": "PASS",
+    "timing": "UNCHANGED",
+    "model_choice": "auto",
+    "model_id": "MMS_FA",
+    "analysis": "FRESH",
+    "fresh_analysis": "COMPLETED",
+    "provenance": {
+      "method": "CTC_FORCED_ALIGNMENT",
+      "model_id": "MMS_FA",
+      "model_choice": "auto",
+      "model_sha256": "20ef12963ab4924bef49ac4fc7f58ad5da2ee43b2c11bc8c853c9b90ecdbc680",
+      "wav_sha256": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+      "text_sha256": "2e5968a8e229076db02e240592d7440b5575b32a0dd07c601743963dbdbe335d",
+      "request_signature": "1d4ec25dbb79039cf59ca60207daa2b975e6a37969c16246ff115a8a7006b2bc",
+      "language": "auto",
+      "versions": {
+        "torch": "2.8.0+cu128",
+        "torchaudio": "2.8.0+cu128",
+        "uroman": "1.3.1.1"
+      },
+      "settings": {
+        "algorithm_version": 2,
+        "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+        "chunk_frames": 650,
+        "context_frames": 150,
+        "frame_center": 200,
+        "frame_samples": 320,
+        "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+        "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+        "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+        "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+        "receptive_samples": 400,
+        "sample_rate": 16000
+      },
+      "audio": {
+        "duration": 248.91,
+        "sample_rate": 44100,
+        "channels": 2,
+        "frames": 10976931,
+        "subtype": "PCM_16",
+        "model_sample_rate": 16000
+      },
+      "device": "cuda:0",
+      "cache_reused": false,
+      "listening": "NOT_RUN",
+      "overall": "NOT_VERIFIED",
+      "word_count": 188,
+      "unsupported_words": 0,
+      "observation_window": {
+        "policy": "mms-source-sample-window-v1",
+        "basis": "original-score-search-window",
+        "requested": {
+          "start_s": 1.545,
+          "end_s": 245.2149999992914
+        },
+        "sample_rate": 16000,
+        "source_sample_count": 3982560,
+        "start_sample": 24720,
+        "stop_sample": 3923440,
+        "applied_offset_s": 1.545,
+        "duration_s": 243.67,
+        "end_s": 245.21499999999997
+      },
+      "korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+      "observed_syllable_count": 424,
+      "full_observation_cache_reused": false,
+      "score_recovery": {
+        "policy": "score-bounded-suspect-ctc-recovery-v1",
+        "status": "REFINED",
+        "attempts": [
+          {
+            "plan": {
+              "line": 35,
+              "source_indices": [
+                139,
+                140,
+                141
+              ],
+              "suspect_indices": [
+                139,
+                140,
+                141
+              ],
+              "first_note": 354,
+              "stop_note": 360,
+              "previous_anchor": 138,
+              "following_anchor": 142,
+              "previous_span": [
+                351,
+                352,
+                353
+              ],
+              "following_span": [
+                360,
+                361,
+                362
+              ],
+              "window": {
+                "start_s": 153.5449999992914,
+                "end_s": 156.85999999929138
+              },
+              "audio_offset": 0.0,
+              "audio_duration": 248.91
+            },
+            "status": "ACCEPTED",
+            "inference_requested": true,
+            "inference_completed": true,
+            "cache_reused": false,
+            "full_result": {
+              "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\audio\\result.json",
+              "sha256": "6db048d295acd95f95095a1fbed3a1b57ecc26a24b9e2599a3e6e5930d3f3b9b"
+            },
+            "request_signature": "7f9a7e4beb0555982ca5d3120256e1b3e7c7b36dfe6e6f9f46f2e83ecf57bc98",
+            "local_provenance": {
+              "method": "CTC_FORCED_ALIGNMENT",
+              "model_id": "MMS_FA",
+              "model_choice": "auto",
+              "model_sha256": "20ef12963ab4924bef49ac4fc7f58ad5da2ee43b2c11bc8c853c9b90ecdbc680",
+              "wav_sha256": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+              "text_sha256": "4fbea745503173c8b674f4c421cf09b18370e950689ee4623c1fa3aa379739eb",
+              "request_signature": "7f9a7e4beb0555982ca5d3120256e1b3e7c7b36dfe6e6f9f46f2e83ecf57bc98",
+              "language": "auto",
+              "versions": {
+                "torch": "2.8.0+cu128",
+                "torchaudio": "2.8.0+cu128",
+                "uroman": "1.3.1.1"
+              },
+              "settings": {
+                "algorithm_version": 2,
+                "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+                "chunk_frames": 650,
+                "context_frames": 150,
+                "frame_center": 200,
+                "frame_samples": 320,
+                "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+                "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+                "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+                "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+                "receptive_samples": 400,
+                "sample_rate": 16000
+              },
+              "audio": {
+                "duration": 248.91,
+                "sample_rate": 44100,
+                "channels": 2,
+                "frames": 10976931,
+                "subtype": "PCM_16",
+                "model_sample_rate": 16000
+              },
+              "device": "cuda:0",
+              "cache_reused": false,
+              "listening": "NOT_RUN",
+              "overall": "NOT_VERIFIED",
+              "word_count": 3,
+              "unsupported_words": 0,
+              "observation_window": {
+                "policy": "mms-source-sample-window-v1",
+                "basis": "original-score-search-window",
+                "requested": {
+                  "start_s": 153.5449999992914,
+                  "end_s": 156.85999999929138
+                },
+                "sample_rate": 16000,
+                "source_sample_count": 3982560,
+                "start_sample": 2456719,
+                "stop_sample": 2509760,
+                "applied_offset_s": 153.5449375,
+                "duration_s": 3.3150625,
+                "end_s": 156.86
+              },
+              "korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+              "observed_syllable_count": 5
+            },
+            "local_result": {
+              "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\score-recovery\\source-139-141\\audio\\result.json",
+              "sha256": "b6242d49d9cc64d9fc27d72923272eaa976155a5fa0998e475ec218fa65b39c6"
+            },
+            "local_requests": [
+              {
+                "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\score-recovery\\source-139-141\\audio\\attempt-5801ea9b52d147abaf41b64649e0f901\\request.json",
+                "sha256": "b65892d41585ebd84fb8c0ea5d0feabe9b333ae599a4336013e44b95e9e4adc2"
+              }
+            ],
+            "decision": {
+              "accepted": true,
+              "reasons": [],
+              "old_character_mean": 0.3098338666666667,
+              "new_character_mean": 0.4253408,
+              "score_meaning": "CTC character model scores, not pronunciation probabilities",
+              "assigned_syllables_before": 419,
+              "assigned_syllables_after": 422
+            },
+            "before_observations_sha256": "b18af073671af61629f57527add77e033a9fc15c72a210d70d86ff574c7586c9",
+            "candidate_observations_sha256": "8092e23883b5620203f308062363c20032e1e6afb179b53a9d93112b48d905a6"
+          },
+          {
+            "plan": {
+              "line": 44,
+              "source_indices": [
+                171,
+                172,
+                173,
+                174
+              ],
+              "suspect_indices": [
+                171
+              ],
+              "first_note": 432,
+              "stop_note": 445,
+              "previous_anchor": 170,
+              "following_anchor": 175,
+              "previous_span": [
+                430,
+                431
+              ],
+              "following_span": [
+                445,
+                446,
+                447,
+                448,
+                449,
+                450
+              ],
+              "window": {
+                "start_s": 229.69499999929138,
+                "end_s": 233.04999999929137
+              },
+              "audio_offset": 0.0,
+              "audio_duration": 248.91
+            },
+            "status": "ACCEPTED",
+            "inference_requested": true,
+            "inference_completed": true,
+            "cache_reused": false,
+            "full_result": {
+              "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\audio\\result.json",
+              "sha256": "6db048d295acd95f95095a1fbed3a1b57ecc26a24b9e2599a3e6e5930d3f3b9b"
+            },
+            "request_signature": "e4da015aafa9b7c5e0d5f390c5e8e541db80d502f18f6793147a7faedde2875a",
+            "local_provenance": {
+              "method": "CTC_FORCED_ALIGNMENT",
+              "model_id": "MMS_FA",
+              "model_choice": "auto",
+              "model_sha256": "20ef12963ab4924bef49ac4fc7f58ad5da2ee43b2c11bc8c853c9b90ecdbc680",
+              "wav_sha256": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+              "text_sha256": "cceb19b35171de16c8539c4fdd1faf2a1d46e9d15519e2ea75005bbdc712aa27",
+              "request_signature": "e4da015aafa9b7c5e0d5f390c5e8e541db80d502f18f6793147a7faedde2875a",
+              "language": "auto",
+              "versions": {
+                "torch": "2.8.0+cu128",
+                "torchaudio": "2.8.0+cu128",
+                "uroman": "1.3.1.1"
+              },
+              "settings": {
+                "algorithm_version": 2,
+                "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+                "chunk_frames": 650,
+                "context_frames": 150,
+                "frame_center": 200,
+                "frame_samples": 320,
+                "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+                "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+                "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+                "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+                "receptive_samples": 400,
+                "sample_rate": 16000
+              },
+              "audio": {
+                "duration": 248.91,
+                "sample_rate": 44100,
+                "channels": 2,
+                "frames": 10976931,
+                "subtype": "PCM_16",
+                "model_sample_rate": 16000
+              },
+              "device": "cuda:0",
+              "cache_reused": false,
+              "listening": "NOT_RUN",
+              "overall": "NOT_VERIFIED",
+              "word_count": 4,
+              "unsupported_words": 0,
+              "observation_window": {
+                "policy": "mms-source-sample-window-v1",
+                "basis": "original-score-search-window",
+                "requested": {
+                  "start_s": 229.69499999929138,
+                  "end_s": 233.04999999929137
+                },
+                "sample_rate": 16000,
+                "source_sample_count": 3982560,
+                "start_sample": 3675119,
+                "stop_sample": 3728800,
+                "applied_offset_s": 229.6949375,
+                "duration_s": 3.3550625,
+                "end_s": 233.05
+              },
+              "korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+              "observed_syllable_count": 12
+            },
+            "local_result": {
+              "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\score-recovery\\source-171-174\\audio\\result.json",
+              "sha256": "9867e717a218d737194f8fc5b134e153271da72f65f65f71205d1e7e3a92bd0d"
+            },
+            "local_requests": [
+              {
+                "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\score-recovery\\source-171-174\\audio\\attempt-798cac068cad4149ba4af220be8211b1\\request.json",
+                "sha256": "a35833ce6fae4a9a156cd023beaeb215f9f8bd206d3134604f0075186cb4c450"
+              }
+            ],
+            "decision": {
+              "accepted": true,
+              "reasons": [],
+              "old_character_mean": 0.114282,
+              "new_character_mean": 0.2327175,
+              "score_meaning": "CTC character model scores, not pronunciation probabilities",
+              "assigned_syllables_before": 422,
+              "assigned_syllables_after": 424
+            },
+            "before_observations_sha256": "8092e23883b5620203f308062363c20032e1e6afb179b53a9d93112b48d905a6",
+            "candidate_observations_sha256": "625842107026f849bbe57c3518c976e5395f81481857778ff7d2c6aaaa298cdf"
+          }
+        ],
+        "accepted_count": 2,
+        "total_requested_duration_s": 6.669999999999959,
+        "local_fresh_inference_attempted": true,
+        "local_fresh_inference_completed": true,
+        "original_observations_sha256": "b18af073671af61629f57527add77e033a9fc15c72a210d70d86ff574c7586c9",
+        "refined_observations_sha256": "625842107026f849bbe57c3518c976e5395f81481857778ff7d2c6aaaa298cdf",
+        "max_attempts": 4,
+        "max_total_duration_s": 60.0,
+        "listening": "NOT_RUN",
+        "overall": "NOT_VERIFIED",
+        "score_meaning": "CTC character model scores, not pronunciation probabilities",
+        "full_result": {
+          "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\audio\\result.json",
+          "sha256": "6db048d295acd95f95095a1fbed3a1b57ecc26a24b9e2599a3e6e5930d3f3b9b"
+        }
+      },
+      "placement_policy": "word_note_groups_v1",
+      "symbol_chains": "PASS",
+      "source_accounting": "PASS",
+      "observation_consistency": {
+        "policy": "observed-note-consistency-v1",
+        "status": "PASS",
+        "blocking_issues": [],
+        "diagnostics": {
+          "assessed_syllables": 424,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.3725,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 0,
+          "interior_rest_run_count": 0
+        }
+      },
+      "review_edit_count": 0
+    },
+    "observation_consistency": {
+      "policy": "observed-note-consistency-v1",
+      "status": "PASS",
+      "blocking_issues": [],
+      "diagnostics": {
+        "assessed_syllables": 424,
+        "outside_note_count": 0,
+        "unconfirmed_outside_note_count": 0,
+        "confirmed_outside_note_count": 0,
+        "max_outside_note_gap_s": 0.3725,
+        "assessed_word_heads": 188,
+        "word_heads_inside_rests": 0,
+        "interior_rest_run_count": 0
+      }
+    },
+    "export_blocked": false,
+    "placement_policy": "word_note_groups_v1",
+    "draft_revision": 0,
+    "quality_known": true,
+    "unresolved_notes": 0,
+    "review_required_notes": 477,
+    "confirmed_notes": 0,
+    "symbol_risks": 0,
+    "placement_complete": true,
+    "listening": "NOT_RUN",
+    "studio": "NOT_RUN",
+    "synthesis": "NOT_RUN",
+    "overall": "NOT_VERIFIED"
+  },
+  "completed_recovery": "PASS",
+  "originals_unchanged": true
+}

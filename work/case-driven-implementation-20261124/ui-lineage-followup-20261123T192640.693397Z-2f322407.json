@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-23T19:26:40.693397+00:00",
+  "status": "PASS",
+  "tests_run": 63,
+  "unittest_elapsed_s": 4.164,
+  "process_exit_code": 0,
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "unittest",
+    "tests.test_reviewed_lyrics_publication",
+    "tests.test_observation_export",
+    "tests.test_review_draft_publication",
+    "tests.test_lyrics_preparation",
+    "tests.test_lyrics_preparation_artifacts",
+    "tests.test_export_hold_guidance",
+    "tests.test_observation_ui",
+    "tests.test_gui_review"
+  ],
+  "evidence": "Observed exec_command result chunk 38ad12: Ran 63 tests in 4.164s / OK / exit 0.",
+  "regression_before_fix": {
+    "test": "ReviewedLyricsPublicationTests.test_original_txt_change_cannot_bypass_direct_publication",
+    "result": "FAIL: ValueError not raised",
+    "effect": "Direct publication allowed original TXT mutation while accepted input hashes remained unchanged."
+  },
+  "changed_files": [
+    "tests/test_export_hold_guidance.py",
+    "tests/test_observation_ui.py",
+    "svp_alignment/verification/job_result.py",
+    "tests/test_reviewed_lyrics_publication.py"
+  ],
+  "contracts": [
+    "Raw BLOCKING preserved as review warning",
+    "Review draft save enabled with warning label",
+    "Completed response renders all four files and recovered warning",
+    "Ordinary partial draft and report remain visible",
+    "Direct publication revalidates source lineage/originals/sidecar/preparation hashes",
+    "Ordinary TXT publication unchanged"
+  ],
+  "limits": "Focused follow-up replaces the three old UI-expectation failures from the earlier 518-test run; the entire suite was not repeated. No server control or model inference was performed."
+}

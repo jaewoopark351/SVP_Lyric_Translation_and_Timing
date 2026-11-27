@@ -1,0 +1,863 @@
+[
+  {
+    "coefficient": 0.0,
+    "newly_unplaced": [],
+    "newly_placed": [],
+    "changes": []
+  },
+  {
+    "coefficient": 1.0,
+    "newly_unplaced": [],
+    "newly_placed": [],
+    "changes": []
+  },
+  {
+    "coefficient": 2.0,
+    "newly_unplaced": [],
+    "newly_placed": [],
+    "changes": [
+      {
+        "note_index": 6,
+        "before": "-",
+        "after": "힘"
+      },
+      {
+        "note_index": 7,
+        "before": "힘",
+        "after": "-"
+      },
+      {
+        "note_index": 49,
+        "before": "-",
+        "after": "의"
+      },
+      {
+        "note_index": 50,
+        "before": "의",
+        "after": "꿈"
+      },
+      {
+        "note_index": 51,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 257,
+        "before": "-",
+        "after": "잖"
+      },
+      {
+        "note_index": 258,
+        "before": "잖",
+        "after": "아"
+      },
+      {
+        "note_index": 259,
+        "before": "아",
+        "after": "뜨"
+      },
+      {
+        "note_index": 260,
+        "before": "뜨",
+        "after": "겁"
+      },
+      {
+        "note_index": 261,
+        "before": "겁",
+        "after": "-"
+      }
+    ]
+  },
+  {
+    "coefficient": 2.5,
+    "newly_unplaced": [
+      {
+        "word_index": 79,
+        "source": "긴",
+        "line": 20,
+        "previous_note_indices": [
+          202
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 152,
+        "source": "살아있음을",
+        "line": 38,
+        "previous_note_indices": [
+          386,
+          387,
+          388,
+          389,
+          390
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      }
+    ],
+    "newly_placed": [],
+    "changes": [
+      {
+        "note_index": 6,
+        "before": "-",
+        "after": "힘"
+      },
+      {
+        "note_index": 7,
+        "before": "힘",
+        "after": "-"
+      },
+      {
+        "note_index": 43,
+        "before": "-",
+        "after": "는"
+      },
+      {
+        "note_index": 44,
+        "before": "는",
+        "after": "바"
+      },
+      {
+        "note_index": 45,
+        "before": "바",
+        "after": "-"
+      },
+      {
+        "note_index": 49,
+        "before": "-",
+        "after": "의"
+      },
+      {
+        "note_index": 50,
+        "before": "의",
+        "after": "꿈"
+      },
+      {
+        "note_index": 51,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 202,
+        "before": "긴",
+        "after": "싸"
+      },
+      {
+        "note_index": 203,
+        "before": "싸",
+        "after": "-"
+      },
+      {
+        "note_index": 257,
+        "before": "-",
+        "after": "잖"
+      },
+      {
+        "note_index": 258,
+        "before": "잖",
+        "after": "아"
+      },
+      {
+        "note_index": 259,
+        "before": "아",
+        "after": "뜨"
+      },
+      {
+        "note_index": 260,
+        "before": "뜨",
+        "after": "겁"
+      },
+      {
+        "note_index": 261,
+        "before": "겁",
+        "after": "-"
+      },
+      {
+        "note_index": 386,
+        "before": "살",
+        "after": "la"
+      },
+      {
+        "note_index": 387,
+        "before": "아",
+        "after": "la"
+      },
+      {
+        "note_index": 388,
+        "before": "있",
+        "after": "la"
+      },
+      {
+        "note_index": 389,
+        "before": "음",
+        "after": "la"
+      },
+      {
+        "note_index": 390,
+        "before": "을",
+        "after": "la"
+      }
+    ]
+  },
+  {
+    "coefficient": 3.0,
+    "newly_unplaced": [
+      {
+        "word_index": 79,
+        "source": "긴",
+        "line": 20,
+        "previous_note_indices": [
+          202
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 92,
+        "source": "걸",
+        "line": 23,
+        "previous_note_indices": [
+          238
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 152,
+        "source": "살아있음을",
+        "line": 38,
+        "previous_note_indices": [
+          386,
+          387,
+          388,
+          389,
+          390
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      }
+    ],
+    "newly_placed": [],
+    "changes": [
+      {
+        "note_index": 6,
+        "before": "-",
+        "after": "힘"
+      },
+      {
+        "note_index": 7,
+        "before": "힘",
+        "after": "-"
+      },
+      {
+        "note_index": 43,
+        "before": "-",
+        "after": "는"
+      },
+      {
+        "note_index": 44,
+        "before": "는",
+        "after": "바"
+      },
+      {
+        "note_index": 45,
+        "before": "바",
+        "after": "-"
+      },
+      {
+        "note_index": 49,
+        "before": "-",
+        "after": "의"
+      },
+      {
+        "note_index": 50,
+        "before": "의",
+        "after": "꿈"
+      },
+      {
+        "note_index": 51,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 202,
+        "before": "긴",
+        "after": "싸"
+      },
+      {
+        "note_index": 203,
+        "before": "싸",
+        "after": "-"
+      },
+      {
+        "note_index": 238,
+        "before": "걸",
+        "after": "la"
+      },
+      {
+        "note_index": 257,
+        "before": "-",
+        "after": "잖"
+      },
+      {
+        "note_index": 258,
+        "before": "잖",
+        "after": "아"
+      },
+      {
+        "note_index": 259,
+        "before": "아",
+        "after": "뜨"
+      },
+      {
+        "note_index": 260,
+        "before": "뜨",
+        "after": "겁"
+      },
+      {
+        "note_index": 261,
+        "before": "겁",
+        "after": "-"
+      },
+      {
+        "note_index": 286,
+        "before": "-",
+        "after": "힘"
+      },
+      {
+        "note_index": 287,
+        "before": "힘",
+        "after": "-"
+      },
+      {
+        "note_index": 386,
+        "before": "살",
+        "after": "la"
+      },
+      {
+        "note_index": 387,
+        "before": "아",
+        "after": "la"
+      },
+      {
+        "note_index": 388,
+        "before": "있",
+        "after": "la"
+      },
+      {
+        "note_index": 389,
+        "before": "음",
+        "after": "la"
+      },
+      {
+        "note_index": 390,
+        "before": "을",
+        "after": "la"
+      }
+    ]
+  },
+  {
+    "coefficient": 3.6875,
+    "newly_unplaced": [
+      {
+        "word_index": 79,
+        "source": "긴",
+        "line": 20,
+        "previous_note_indices": [
+          202
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 92,
+        "source": "걸",
+        "line": 23,
+        "previous_note_indices": [
+          238
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 116,
+        "source": "깨운",
+        "line": 29,
+        "previous_note_indices": [
+          301,
+          302
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 152,
+        "source": "살아있음을",
+        "line": 38,
+        "previous_note_indices": [
+          386,
+          387,
+          388,
+          389,
+          390
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      }
+    ],
+    "newly_placed": [],
+    "changes": [
+      {
+        "note_index": 6,
+        "before": "-",
+        "after": "힘"
+      },
+      {
+        "note_index": 7,
+        "before": "힘",
+        "after": "-"
+      },
+      {
+        "note_index": 19,
+        "before": "나",
+        "after": "나를"
+      },
+      {
+        "note_index": 20,
+        "before": "를",
+        "after": "깨"
+      },
+      {
+        "note_index": 21,
+        "before": "깨",
+        "after": "운"
+      },
+      {
+        "note_index": 22,
+        "before": "운",
+        "after": "꿈"
+      },
+      {
+        "note_index": 23,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 43,
+        "before": "-",
+        "after": "는"
+      },
+      {
+        "note_index": 44,
+        "before": "는",
+        "after": "바"
+      },
+      {
+        "note_index": 45,
+        "before": "바",
+        "after": "-"
+      },
+      {
+        "note_index": 49,
+        "before": "-",
+        "after": "의"
+      },
+      {
+        "note_index": 50,
+        "before": "의",
+        "after": "꿈"
+      },
+      {
+        "note_index": 51,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 199,
+        "before": "-",
+        "after": "시"
+      },
+      {
+        "note_index": 200,
+        "before": "시",
+        "after": "-"
+      },
+      {
+        "note_index": 202,
+        "before": "긴",
+        "after": "싸"
+      },
+      {
+        "note_index": 203,
+        "before": "싸",
+        "after": "-"
+      },
+      {
+        "note_index": 238,
+        "before": "걸",
+        "after": "la"
+      },
+      {
+        "note_index": 257,
+        "before": "-",
+        "after": "잖"
+      },
+      {
+        "note_index": 258,
+        "before": "잖",
+        "after": "아"
+      },
+      {
+        "note_index": 259,
+        "before": "아",
+        "after": "뜨"
+      },
+      {
+        "note_index": 260,
+        "before": "뜨",
+        "after": "겁"
+      },
+      {
+        "note_index": 261,
+        "before": "겁",
+        "after": "게"
+      },
+      {
+        "note_index": 262,
+        "before": "게",
+        "after": "살"
+      },
+      {
+        "note_index": 263,
+        "before": "살",
+        "after": "-"
+      },
+      {
+        "note_index": 286,
+        "before": "-",
+        "after": "힘"
+      },
+      {
+        "note_index": 287,
+        "before": "힘",
+        "after": "-"
+      },
+      {
+        "note_index": 301,
+        "before": "깨",
+        "after": "la"
+      },
+      {
+        "note_index": 302,
+        "before": "운",
+        "after": "꿈"
+      },
+      {
+        "note_index": 303,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 354,
+        "before": "la",
+        "after": "나"
+      },
+      {
+        "note_index": 355,
+        "before": "나",
+        "after": "-"
+      },
+      {
+        "note_index": 386,
+        "before": "살",
+        "after": "la"
+      },
+      {
+        "note_index": 387,
+        "before": "아",
+        "after": "la"
+      },
+      {
+        "note_index": 388,
+        "before": "있",
+        "after": "la"
+      },
+      {
+        "note_index": 389,
+        "before": "음",
+        "after": "la"
+      },
+      {
+        "note_index": 390,
+        "before": "을",
+        "after": "la"
+      }
+    ]
+  },
+  {
+    "coefficient": 4.0,
+    "newly_unplaced": [
+      {
+        "word_index": 55,
+        "source": "깨운",
+        "line": 14,
+        "previous_note_indices": [
+          143,
+          144
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 79,
+        "source": "긴",
+        "line": 20,
+        "previous_note_indices": [
+          202
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 92,
+        "source": "걸",
+        "line": 23,
+        "previous_note_indices": [
+          238
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 116,
+        "source": "깨운",
+        "line": 29,
+        "previous_note_indices": [
+          301,
+          302
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      },
+      {
+        "word_index": 152,
+        "source": "살아있음을",
+        "line": 38,
+        "previous_note_indices": [
+          386,
+          387,
+          388,
+          389,
+          390
+        ],
+        "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다."
+      }
+    ],
+    "newly_placed": [],
+    "changes": [
+      {
+        "note_index": 6,
+        "before": "-",
+        "after": "힘"
+      },
+      {
+        "note_index": 7,
+        "before": "힘",
+        "after": "-"
+      },
+      {
+        "note_index": 19,
+        "before": "나",
+        "after": "나를"
+      },
+      {
+        "note_index": 20,
+        "before": "를",
+        "after": "깨"
+      },
+      {
+        "note_index": 21,
+        "before": "깨",
+        "after": "운"
+      },
+      {
+        "note_index": 22,
+        "before": "운",
+        "after": "꿈"
+      },
+      {
+        "note_index": 23,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 43,
+        "before": "-",
+        "after": "는"
+      },
+      {
+        "note_index": 44,
+        "before": "는",
+        "after": "바"
+      },
+      {
+        "note_index": 45,
+        "before": "바",
+        "after": "-"
+      },
+      {
+        "note_index": 49,
+        "before": "-",
+        "after": "의"
+      },
+      {
+        "note_index": 50,
+        "before": "의",
+        "after": "꿈"
+      },
+      {
+        "note_index": 51,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 143,
+        "before": "깨",
+        "after": "la"
+      },
+      {
+        "note_index": 144,
+        "before": "운",
+        "after": "꿈"
+      },
+      {
+        "note_index": 145,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 199,
+        "before": "-",
+        "after": "시"
+      },
+      {
+        "note_index": 200,
+        "before": "시",
+        "after": "-"
+      },
+      {
+        "note_index": 202,
+        "before": "긴",
+        "after": "싸"
+      },
+      {
+        "note_index": 203,
+        "before": "싸",
+        "after": "-"
+      },
+      {
+        "note_index": 226,
+        "before": "-",
+        "after": "의"
+      },
+      {
+        "note_index": 227,
+        "before": "의",
+        "after": "상"
+      },
+      {
+        "note_index": 228,
+        "before": "상",
+        "after": "-"
+      },
+      {
+        "note_index": 238,
+        "before": "걸",
+        "after": "la"
+      },
+      {
+        "note_index": 257,
+        "before": "-",
+        "after": "잖"
+      },
+      {
+        "note_index": 258,
+        "before": "잖",
+        "after": "아"
+      },
+      {
+        "note_index": 259,
+        "before": "아",
+        "after": "뜨"
+      },
+      {
+        "note_index": 260,
+        "before": "뜨",
+        "after": "겁"
+      },
+      {
+        "note_index": 261,
+        "before": "겁",
+        "after": "게"
+      },
+      {
+        "note_index": 262,
+        "before": "게",
+        "after": "살"
+      },
+      {
+        "note_index": 263,
+        "before": "살",
+        "after": "-"
+      },
+      {
+        "note_index": 286,
+        "before": "-",
+        "after": "힘"
+      },
+      {
+        "note_index": 287,
+        "before": "힘",
+        "after": "-"
+      },
+      {
+        "note_index": 301,
+        "before": "깨",
+        "after": "la"
+      },
+      {
+        "note_index": 302,
+        "before": "운",
+        "after": "꿈"
+      },
+      {
+        "note_index": 303,
+        "before": "꿈",
+        "after": "-"
+      },
+      {
+        "note_index": 354,
+        "before": "la",
+        "after": "나"
+      },
+      {
+        "note_index": 355,
+        "before": "나",
+        "after": "-"
+      },
+      {
+        "note_index": 386,
+        "before": "살",
+        "after": "la"
+      },
+      {
+        "note_index": 387,
+        "before": "아",
+        "after": "la"
+      },
+      {
+        "note_index": 388,
+        "before": "있",
+        "after": "la"
+      },
+      {
+        "note_index": 389,
+        "before": "음",
+        "after": "la"
+      },
+      {
+        "note_index": 390,
+        "before": "을",
+        "after": "la"
+      }
+    ]
+  }
+]

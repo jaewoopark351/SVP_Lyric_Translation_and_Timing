@@ -1,0 +1,24 @@
+{
+  "blocked_job": "73ce7998-de46-4bac-8467-5f09480d035f",
+  "blocked_words": 109,
+  "completed_job": "23bfc8fc-e79a-4de8-b3ac-772494cedf72",
+  "completed_words": 188,
+  "downloads": [
+    {
+      "name": "활주_음원기준_전곡가사.txt",
+      "url": "http://127.0.0.1:28670/gradio_api/file=C:%5CVtuber_Souorce_Code%5CSVP_Lyric_Translation_and_Timing%5Cwork%5Cgradio_cache%5C44ba6d4bdfe168b071292de21ea70af591c9765cf8498d70b1e4ec09f3957c5b%5C%ED%99%9C%EC%A3%BC_%EC%9D%8C%EC%9B%90%EA%B8%B0%EC%A4%80_%EC%A0%84%EA%B3%A1%EA%B0%80%EC%82%AC.txt",
+      "status": 200,
+      "sha256": "27914cf1e44cd3f1e453742e557d86a02f52ee8c835c172b9288ac561d10012b",
+      "bytes": 1508
+    },
+    {
+      "name": "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp",
+      "url": "http://127.0.0.1:28670/gradio_api/file=C:%5CVtuber_Souorce_Code%5CSVP_Lyric_Translation_and_Timing%5Cwork%5Cgradio_cache%5Cbc6a7ef21de2e9d8039c7b3d14b721986ab1c05a4172ba1a7e8f1f5ab522d5f1%5C%EB%B2%84%EC%A6%88%28Buzz%29%20-%20%ED%99%9C%EC%A3%BC%20%28Opening%29%20%EB%82%98%EB%A3%A8%ED%86%A0%20%EC%97%AC%EC%9E%90%20%EC%BB%A4%EB%B2%84_LYRICS_FILLED.svp",
+      "status": 200,
+      "sha256": "05c5280ccd337e77656ca2b116ad2adfc1bc2bdbc92d7288e833948756fb405d",
+      "bytes": 356986
+    }
+  ],
+  "original_inputs_changed": false,
+  "production_code_changed": false
+}

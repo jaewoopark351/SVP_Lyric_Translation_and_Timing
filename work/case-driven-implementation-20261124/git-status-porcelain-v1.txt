@@ -1,0 +1,127 @@
+ M README.md
+ M docs/gradio-gui-implementation.md
+ M docs/gradio-gui-plan.md
+ M docs/lyrics-placement-improvement-plan.md
+ M svp_alignment/alignment/general_lyrics.py
+ M svp_alignment/alignment/general_matching.py
+ M svp_alignment/alignment/lyric_symbols.py
+ M svp_alignment/audio/alignment.py
+ M svp_alignment/audio/asr_inference.py
+ M svp_alignment/audio/inference.py
+ M svp_alignment/audio/model_catalog.py
+ M svp_alignment/audio/qwen_inference.py
+ M svp_alignment/audio/transcript.py
+ M svp_alignment/audio/worker.py
+ M svp_alignment/general_pipeline.py
+ M svp_alignment/jobs/artifacts.py
+ M svp_alignment/jobs/input_selection.py
+ M svp_alignment/jobs/manager.py
+ M svp_alignment/jobs/processing.py
+ M svp_alignment/jobs/song_inputs.py
+ M svp_alignment/project/document.py
+ M svp_alignment/ui/callbacks.py
+ M svp_alignment/ui/gradio_app.py
+ M svp_alignment/ui/presentation.py
+ M svp_alignment/ui/upload_callbacks.py
+ M svp_alignment/verification/general_reporting.py
+ M svp_alignment/verification/lyrics_only.py
+ M svp_alignment/verification/placement_quality.py
+ M tests/test_audio_alignment.py
+ M tests/test_gui_ui.py
+ M tests/test_gui_upload_transport.py
+ M tests/test_heavy_model.py
+?? docs/dna-end-to-end-validation.md
+?? docs/korean-alignment.md
+?? docs/korean-placement-timing-fix.md
+?? docs/multi-track-lyrics-plan.md
+?? svp_alignment/alignment/multitrack.py
+?? svp_alignment/alignment/pronunciation.py
+?? svp_alignment/alignment/score_recovery_plan.py
+?? svp_alignment/alignment/score_window.py
+?? svp_alignment/alignment/track_review.py
+?? svp_alignment/alignment/track_selection.py
+?? svp_alignment/audio/asr_observations.py
+?? svp_alignment/audio/ctc_decoding.py
+?? svp_alignment/audio/korean_aligner.py
+?? svp_alignment/audio/mms_normalization.py
+?? svp_alignment/audio/observation_window.py
+?? svp_alignment/audio/qwen_observations.py
+?? svp_alignment/audio/qwen_reference.py
+?? svp_alignment/audio/score_recovery.py
+?? svp_alignment/jobs/legacy_bundle.py
+?? svp_alignment/jobs/review_summary.py
+?? svp_alignment/multitrack_pipeline.py
+?? svp_alignment/ui/track_callbacks.py
+?? svp_alignment/ui/track_selection.py
+?? svp_alignment/verification/job_result.py
+?? svp_alignment/verification/multitrack.py
+?? svp_alignment/verification/multitrack_reporting.py
+?? svp_alignment/verification/observation_consistency.py
+?? svp_alignment/verification/observation_reporting.py
+?? tests/fixtures/buzz_observation_consistency.json
+?? tests/fixtures/buzz_syllable_placement.json
+?? tests/fixtures/korean_word_boundary_dna.json
+?? tests/test_export_hold_guidance.py
+?? tests/test_initialism_lyrics.py
+?? tests/test_joint_word_placement.py
+?? tests/test_korean_aligner.py
+?? tests/test_korean_lyrics.py
+?? tests/test_korean_models.py
+?? tests/test_korean_observations.py
+?? tests/test_korean_reporting.py
+?? tests/test_mms_korean.py
+?? tests/test_multitrack_alignment.py
+?? tests/test_multitrack_dna_compatibility.py
+?? tests/test_multitrack_jobs.py
+?? tests/test_multitrack_project.py
+?? tests/test_multitrack_repeat_compatibility.py
+?? tests/test_multitrack_ui.py
+?? tests/test_observation_consistency.py
+?? tests/test_observation_export.py
+?? tests/test_observation_ui.py
+?? tests/test_observation_window.py
+?? tests/test_observed_syllable_placement.py
+?? tests/test_phrase_head_extension.py
+?? tests/test_repeated_lyrics.py
+?? tests/test_review_summary.py
+?? tests/test_score_recovery.py
+?? tests/test_score_recovery_plan.py
+?? tests/test_score_window.py
+?? tests/test_single_lane_score_recovery.py
+?? work/buzz-code-fix-20261124/
+?? work/buzz-hwalju-20261124/
+?? work/canonical-pronunciation-20261119/
+?? work/ctc-anchor-prior-pilot-20261120-cpu/
+?? work/dna-acoustic-recurrence-cpu-20261120/
+?? work/dna-consensus-anchors-20261119/
+?? work/dna-end-to-end-20261119/
+?? work/dna-line-anchor-prototype-20261119/
+?? work/dna-localized-mms-cpu-20261120/
+?? work/dna-placement-rootcause-20261119/
+?? work/dna-real-gui-transport-20261119/
+?? work/dna-tail-candidate-20261120/
+?? work/dna-tail-native-candidate-20261120/
+?? work/echora-dna-benchmark-20261119-42af/
+?? work/korean-ctc-edge-prototype.json
+?? work/korean-ctc-edge-prototype.py
+?? work/korean-ctc-normalization-prototype.json
+?? work/korean-ctc-normalization-prototype.py
+?? work/korean-jamo-pilot-20261120-hyyoka-38a1/
+?? work/korean-placement-joint-baseline-20261119.json
+?? work/korean-placement-joint-comparison-20261119.json
+?? work/korean-placement-timing-fix-20261119/
+?? work/korean-validation-dna-baseline-20261119/
+?? work/korean-validation-dna-heavy-20261119/
+?? work/korean-validation-dna-mms-20261119/
+?? work/korean-validation-dna-mms-cropped-20261119/
+?? work/korean-validation-dna-revised-20261119/
+?? work/korean-validation-gui-20261119/
+?? work/multitrack-validation/
+?? work/qwen-explicit-unit-pilot-20261119/
+?? work/save-review-draft-20261124/
+?? work/timing-diagnosis-dna-20261119-cached-audit/
+?? work/timing-diagnosis-dna-whole-song-20261119-alternate-dry-stem/
+?? work/timing-diagnosis-dna-whole-song-20261119/
+?? work/timing-phrase-pilot-20261119-eight-86cd/
+?? work/timing-phrase-pilot-20261119-qwen-4e91/
+?? work/timing-phrase-pilot-20261119-qwen-exact-518f/

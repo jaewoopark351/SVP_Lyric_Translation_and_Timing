@@ -1,0 +1,19 @@
+Browser download completed — 2026-11-24 Asia/Seoul
+
+The user's current server at 127.0.0.1:28670 (listener PID 56040) was left running.
+No production code, original input, blocked job draft or existing output was changed.
+
+Confirmed latest held job 73ce7998-de46-4bac-8467-5f09480d035f:
+- Uploaded original TXT: 109 words/247 syllables/27 nonempty lines, original hash b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811.
+- Nine unplaced words, 100 unassigned notes. Four consecutive word-head observations inside 156.660–189.510 second score rest. The consistency hold was expected; this was not a failed file transfer.
+- The complete TXT used by completed job 23bfc8fc-e79a-4de8-b3ac-772494cedf72 contains 188 words/424 syllables/48 lines. Its normal File-processing download and SVP response were rechecked against the user's running server (HTTP 200, exact hashes); see current-user-download-check.json.
+
+Actual Chrome UI verification through CUA:
+- Selected the SVP tab, searched within the page for the saved-job accordion so the control was visible, expanded it and entered completed job ID 23bfc8fc-e79a-4de8-b3ac-772494cedf72.
+- Clicked the existing recover button. Observed COMPLETED, the correct job ID, 188 TXT words, zero unplaced words and all four result download links.
+- Located the SVP result in the visible download list and clicked its 348.6 KB download link.
+- Observed Chrome recent-download UI: '버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED (1).svp', '349KB · 완료'. An older same-named download was preserved by Chrome's normal duplicate suffix.
+- Browser/UI download: PASS. This supersedes earlier NOT_VERIFIED status for the completed-job download screen only.
+
+Synthesizer V actual opening, synthesis and whole-song listening of this output remain NOT_RUN. Overall singing verification remains NOT_VERIFIED.
+No additional unit tests were needed: this turn changed work evidence only and exercised the existing production recovery and download UI on the actual server.

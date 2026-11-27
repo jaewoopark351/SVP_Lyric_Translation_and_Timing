@@ -1,0 +1,431 @@
+--- baseline/README.md
++++ current/README.md
+@@ -83,7 +83,7 @@
+ 2. **기존 음표에 가사 넣기**를 누릅니다. WAV·TXT의 관측을 바탕으로 단어가 사용할 연속 음표를 정하고 음절·지속음을 함께 배치합니다. **기존 음표의 위치와 길이는 바꾸지 않습니다.** 음표가 적으면 원문 조각으로 압축한 후보를 만들며 실제 발음 확인 전에는 검토 대상으로 남깁니다.
+ 3. 미대응·미배치·배치 후 검토·기호 위험 등의 필터로 표를 확인합니다. 행을 선택하거나 시작·끝 초를 지정해 원본 보컬 구간을 최대 30초까지 들을 수 있습니다.
+ 4. 새 일반 곡 초안에서는 원문 단어와 음표 범위를 선택해 단어 시작·다음 음절 `+`·지속음 `-`를 교정하거나 확인합니다. 적용하면 새 초안 버전으로 저장하고 원문 순서·기호 연결·가사 외 보존을 다시 검사합니다. 비교표 자체는 읽기 전용이며 음표 시간·음높이 편집은 제공하지 않습니다.
+-5. **새 결과 저장 · 다운로드 준비**를 눌러 `outputs/<작업 ID>/`에 새 SVP·CSV 2개·보고서를 저장합니다. 미대응 음표나 미배치 단어가 남으면 **부분 초안 저장 완료**로 표시합니다. 자동 배치 완료 후보도 청취·합성 확인 완료를 뜻하지 않습니다.
++5. **새 결과 저장 · 다운로드 준비**를 눌러 `outputs/<작업 ID>/`에 새 SVP·CSV 2개·보고서를 저장합니다. 실측 음절 시작이 배치 음표에서 크게 벗어나거나 연속된 원문 단어의 발음 시작이 악보의 긴 쉼 안으로 들어가면 **가사·음원 대응 확인 필요 · 저장 보류**로 표시하고 저장을 막습니다. 이때도 표 검토·원본 미리듣기·가사 교정은 가능합니다. TXT에 전곡과 반복이 들어 있는지, 세 파일이 같은 곡·버전인지 확인해 입력을 고치거나 근거를 확인한 배치를 교정합니다. 그 밖의 미대응 음표나 미배치 단어가 남으면 **부분 초안 저장 완료**로 표시합니다. 자동 배치 완료 후보도 청취·합성 확인 완료를 뜻하지 않습니다.
+ 6. 새로고침 뒤에는 복사해 둔 작업 ID로 작업을 불러옵니다. 업로드 칸은 비워지지만 현재 정책 작업은 저장된 입력·모델·언어·대상 트랙·가사 관계·TXT 범위·초안 버전으로 계속 진행할 수 있습니다. 이전 배치 정책이나 모델 기록이 없는 일반 곡 미완료 작업은 세 파일을 다시 올려 검사합니다. 보관 경로는 검사 상세에 표시됩니다. 새 입력 검사는 세 파일을 다시 올려 시작합니다.
+ 
+ 업로드한 파일은 매번 새 폴더에 저장해 같은 이름의 파일도 덮어쓰지 않습니다. 외부 원본은 수정하지 않으며, 입력을 교체하거나 앱을 종료해도 저장된 복사본을 자동으로 삭제하지 않습니다. SVP 내부의 오디오 경로 문자열도 보존합니다. 일반 곡은 연결 파일이 없거나 원래 상대 경로를 확인할 수 없어도 경고를 표시하고 업로드 WAV로 분석합니다. 저장한 SVP에서 연결 오디오를 재생하려면 기존 참조 위치를 확인해야 합니다. 기본 **자동** 모델은 Counting Stars도 새로 분석합니다. **Counting Stars 기존 분석 자료** 옵션은 해당 입력의 해시·기존 관측 자료·연결 오디오까지 확인한 뒤에만 사용합니다. 조건에 맞지 않으면 사유를 표시하고 중단하며 다른 모델로 자동 전환하지 않습니다. 기존 CLI는 원래 검증 계약을 유지합니다.
+--- baseline/svp_alignment/alignment/general_matching.py
++++ current/svp_alignment/alignment/general_matching.py
+@@ -9,6 +9,8 @@
+ 
+ 
+ PLACEMENT_POLICY = 'word_note_groups_v1'
++OBSERVED_ATTACK_TOLERANCE_SECONDS = .55
++PACKED_ATTACK_MARGIN_SECONDS = .18
+ 
+ 
+ def _head_cost(item, note):
+@@ -18,7 +20,7 @@
+     distance = abs(float(note['start_s']) - start)
+     gap = max(0., float(note['start_s']) - end, start - float(note['end_s']))
+     # This is a search/uncertainty bound, never a correction to observed time.
+-    if distance > .55 or gap > .35:
++    if distance > OBSERVED_ATTACK_TOLERANCE_SECONDS or gap > .35:
+         return math.inf
+     return distance / .18 + gap / .18
+ 
+@@ -37,6 +39,8 @@
+     def finish(word, lead, stop, consecutive):
+         group, _ = _word_group(word, lead, stop, by_word, syllables, notes, consecutive)
+         layout, cost = _syllable_layout(by_word[word], group, syllables, notes)
++        if not layout or not math.isfinite(cost):
++            return group[-1] + 1, math.inf
+         # Continuation fees only break ties inside a chosen word layout. They
+         # are not evidence against observing the word and must not make an
+         # admissible head more expensive than skipping its whole source token.
+@@ -161,11 +165,29 @@
+     return groups, rejected
+ 
+ 
+-def _attack_cost(item, note, part, count, position, note_count):
++def _attack_cost(item, note, part, count, position, note_count, *, packed=False,
++                 packed_position=0, packed_count=1):
++    if item.get('boundary_basis') in ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION'):
++        start, end = float(note['start_s']), float(note['end_s'])
++        if packed:
++            # A measured later syllable may share a pitched note. Test its
++            # actual note interval. Evenly spaced positions are a layout cost
++            # prior only; they never replace measured onsets or note fields.
++            gap = max(0., start - item['onset'], item['onset'] - end)
++            tolerance = (OBSERVED_ATTACK_TOLERANCE_SECONDS if part == 0
++                         else PACKED_ATTACK_MARGIN_SECONDS)
++            if gap > tolerance:
++                return math.inf
++            candidate = start + (end - start) * packed_position / packed_count
++            distance = abs(candidate - item['onset'])
++        else:
++            distance = abs(start - item['onset'])
++            tolerance = OBSERVED_ATTACK_TOLERANCE_SECONDS
++        if not packed and distance > tolerance:
++            return math.inf
++        return 0. if part == 0 else distance / .18
+     if part == 0:
+         return 0.
+-    if item.get('boundary_basis') in ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION'):
+-        return min(4., abs(float(note['start_s']) - item['onset']) / .18)
+     # Without character boundaries, use score order only as a candidate prior.
+     # No estimated timestamp or probability is manufactured or returned.
+     rank = part * note_count / count
+@@ -196,7 +218,9 @@
+                 # boundary disagreements. Word-only windows remain one shared
+                 # constraint and never become invented internal timestamps.
+                 attack = sum(_attack_cost(syllables[syllable], notes[note_index],
+-                                          consumed + offset, count, position, len(group))
++                                          consumed + offset, count, position, len(group),
++                                          packed=amount > 1, packed_position=offset,
++                                          packed_count=amount)
+                              for offset, syllable in enumerate(selection)
+                              if offset == 0 or syllables[syllable].get('boundary_basis') in
+                              ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION'))
+@@ -245,6 +269,16 @@
+         by_word[item['word']].append(index)
+     heads = _word_heads(by_word, syllables, notes)
+     groups, rejected = _word_groups(by_word, syllables, notes, heads)
++    layouts, infeasible = {}, {}
++    for word, group in list(groups.items()):
++        layout, cost = _syllable_layout(by_word[word], group, syllables, notes)
++        if not layout or not math.isfinite(cost):
++            reason = '관측된 내부 음절을 기존 음표 구간에 안전하게 배치할 수 없어 단어 전체를 보류합니다.'
++            infeasible[word] = reason
++            groups.pop(word)
++            rejected.update({index: reason for index in group})
++        else:
++            layouts[word] = layout
+     assignments, continuations, unknown, unplaced, lyric_fields, actions = {}, {}, {}, {}, {}, {}
+     for word, ids in enumerate(by_word):
+         if word in groups:
+@@ -253,11 +287,14 @@
+         if item['word_start'] is not None and (item['word_start'] > notes[-1]['end_s'] + .55
+                                               or item['word_end'] < notes[0]['start_s'] - .55):
+             reason = '모델 단어 관측이 선택한 보컬 음표 범위 밖입니다. 입력 적용 범위·모델 오정렬을 확인해야 합니다.'
++        elif item['word_start'] is not None:
++            reason = infeasible.get(word, '단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.')
++            reason = ' '.join(value for value in (item['reason'], reason) if value)
+         else:
+             reason = item['reason'] or '단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.'
+         unplaced[word] = reason
+     for word, group in groups.items():
+-        layout, _ = _syllable_layout(by_word[word], group, syllables, notes)
++        layout = layouts[word]
+         compressed = any(len(selection) > 1 for selection in layout)
+         attacks = {note: list(selection) for note, selection in zip(group, layout) if selection}
+         reasons = {note: _review_reason(syllables[ids[0]], notes[note], compressed)
+--- baseline/svp_alignment/general_pipeline.py
++++ current/svp_alignment/general_pipeline.py
+@@ -15,6 +15,7 @@
+ from .verification.general_lyrics import verify_placement
+ from .verification.lyrics_only import verify_lyrics_only
+ from .verification.preservation import file_hash
++from .verification.observation_consistency import assessment
+ 
+ 
+ def _finish(document, summary, alignment, provenance, edits=()):
+@@ -29,6 +30,7 @@
+     provenance = {**deepcopy(provenance), 'placement_policy': alignment['placement_policy'],
+                   'symbol_chains': verification['symbol_chains'],
+                   'source_accounting': verification['source_accounting'],
++                  'observation_consistency': assessment(alignment, before),
+                   'review_edit_count': len(edits), 'overall': 'NOT_VERIFIED'}
+     rows = note_rows(before, after, alignment, evidence)
+     lyrics = lyric_rows(alignment['words'], alignment, after, model_id=provenance['model_id'])
+--- baseline/svp_alignment/jobs/artifacts.py
++++ current/svp_alignment/jobs/artifacts.py
+@@ -169,7 +169,7 @@
+         hashes = {name: digest_file(folder / name) for name in names}
+         return rows, lyrics, report, hashes
+ 
+-    def validate_bundle(self, job, completed=False, prepared=None):
++    def validate_bundle(self, job, completed=False, prepared=None, *, for_publication=False):
+         folder = (self.result_folder(job.job_id) if completed else
+                   self.draft_folder(job))
+         names = self.names(job)
+@@ -193,12 +193,21 @@
+                     or digest_file(path) != job.review_context_hash):
+                 raise ValueError('결과의 교정 근거 파일이 없거나 변경됐습니다.')
+             persisted = json.loads(path.read_text(encoding='utf-8'))
+-            if context is not None and persisted != json.loads(json.dumps(context)):
+-                raise ValueError('교정 근거 파일이 이 작업의 계산 결과와 다릅니다.')
++            if context is not None:
++                expected = json.loads(json.dumps(context))
++                actual = json.loads(json.dumps(persisted))
++                # Rebuilding an older draft may add this derived assessment.
++                # All source observations, edits and identity remain exact;
++                # publication recomputes the assessment from persisted evidence.
++                for candidate in (actual, expected):
++                    candidate.get('provenance', {}).pop('observation_consistency', None)
++                if actual != expected:
++                    raise ValueError('교정 근거 파일이 이 작업의 계산 결과와 다릅니다.')
+             context = persisted
+         validate_job_result(job.input_summary, project, suffix, prepared=prepared,
+                             context=context, result_path=folder / names[0],
+-                            result_policy=job.summary.get('placement_policy'))
++                            result_policy=job.summary.get('placement_policy'),
++                            for_publication=for_publication)
+         return folder
+ 
+     def read_review(self, job, completed=False):
+@@ -212,7 +221,7 @@
+ 
+     def publish(self, job, prepared):
+         """Commit an entire validated folder by same-volume rename."""
+-        draft = self.validate_bundle(job, prepared=prepared)
++        draft = self.validate_bundle(job, prepared=prepared, for_publication=True)
+         names = self.names(job)
+         target = self.result_folder(job.job_id)
+         if target.exists():
+--- baseline/svp_alignment/jobs/manager.py
++++ current/svp_alignment/jobs/manager.py
+@@ -17,6 +17,8 @@
+ from svp_alignment.alignment.general_matching import PLACEMENT_POLICY
+ from svp_alignment.alignment.multitrack import MULTITRACK_POLICY
+ from .review_summary import summarize_review
++from svp_alignment.verification.job_result import result_observation_assessment
++from svp_alignment.verification.observation_reporting import blocking_message
+ 
+ 
+ REVIEW_STATUSES = frozenset({'REVIEW_READY', 'EXPORTING', 'COMPLETED'})
+@@ -125,6 +127,13 @@
+     def _review_summary(job, prepared, rows, lyrics):
+         return summarize_review(job, prepared, rows, lyrics)
+ 
++    def _refresh_observation_summary(self, job):
++        context = self.store.read_context(job) if job.review_context_hash else None
++        result = result_observation_assessment(job.input_summary, context)
++        job.summary['observation_consistency'] = result
++        job.summary['export_blocked'] = result.get('status') == 'BLOCKING'
++        return result
++
+     def _require_current_revision(self, job):
+         persisted = JobState.from_manifest(self.store.load_manifest(job.job_id))
+         if any(getattr(persisted, key) != getattr(job, key) for key in
+@@ -193,7 +202,9 @@
+                 job.review_context_hash = (self.store.context_hash(job)
+                                            if getattr(prepared, 'review_context', None) is not None else '')
+                 job.summary = self._review_summary(job, prepared, rows, lyrics)
+-                self._save(job, status='REVIEW_READY', stage='검토 준비 완료 · UNKNOWN 확인 필요', progress=1.0)
++                stage = ('가사·음원 대응 확인 필요 · 저장 보류' if job.summary.get('export_blocked')
++                         else '검토 준비 완료 · UNKNOWN 확인 필요')
++                self._save(job, status='REVIEW_READY', stage=stage, progress=1.0)
+         except Exception as error:
+             self._failure(job, error)
+         return self.snapshot(job_id)
+@@ -247,6 +258,11 @@
+                                            progress=self._progress(job, None),
+                                            cancelled=job.cancel_event.is_set)
+             self.store.validate_bundle(job, prepared=prepared)
++            result = self._refresh_observation_summary(job)
++            if result.get('status') == 'BLOCKING':
++                self._save(job, status='REVIEW_READY', stage='가사·음원 대응 확인 필요 · 저장 보류',
++                           progress=1.0, error=blocking_message(result))
++                return self.snapshot(job_id)
+             self._revalidate(job)
+             # Cancel owns this same lock. A request arriving after commit sees
+             # COMPLETED and cannot relabel a published result as CANCELLED.
+@@ -256,7 +272,8 @@
+                 job.prepared = prepared
+                 partial = job.summary.get('placement_complete') is False
+                 self._save(job, status='COMPLETED',
+-                           stage='부분 초안 저장 완료' if partial else '새 결과 폴더 저장 완료', progress=1.0)
++                           stage='부분 초안 저장 완료' if partial else '새 결과 폴더 저장 완료',
++                           progress=1.0, error='')
+         except Exception as error:
+             # A manifest write failure after commit still must not pretend a
+             # cancellation removed the published directory. Recovery is strict.
+@@ -299,7 +316,9 @@
+             candidate.artifact_hashes = hashes
+             candidate.review_context_hash = self.store.context_hash(candidate)
+             candidate.summary = self._review_summary(candidate, prepared, rows, lyrics)
+-            candidate.stage, candidate.progress, candidate.error = '가사 교정 초안 검증 완료', 1.0, ''
++            candidate.stage = ('가사·음원 대응 확인 필요 · 저장 보류'
++                               if candidate.summary.get('export_blocked') else '가사 교정 초안 검증 완료')
++            candidate.progress, candidate.error = 1.0, ''
+             self.store.validate_bundle(candidate, prepared=prepared)
+             self._revalidate(job)
+             self._cancelled(job)
+@@ -319,6 +338,8 @@
+             if job.status in REVIEW_STATUSES:
+                 try:
+                     self.store.validate_bundle(job, completed=job.status == 'COMPLETED')
++                    if job.status == 'REVIEW_READY':
++                        self._refresh_observation_summary(job)
+                 except Exception as error:
+                     self._failure(job, error)
+             paths = job.input_summary.get('paths', [])
+--- baseline/svp_alignment/jobs/review_summary.py
++++ current/svp_alignment/jobs/review_summary.py
+@@ -5,6 +5,7 @@
+ 
+ def summarize_review(job, prepared, rows, lyrics):
+     provenance = getattr(prepared, 'provenance', {})
++    consistency = provenance.get('observation_consistency', {})
+     fresh = (job.input_summary.get('mode') == 'general'
+              and not provenance.get('cache_reused'))
+     summary = {
+@@ -19,6 +20,8 @@
+         'analysis': 'FRESH' if fresh else 'CACHED',
+         'fresh_analysis': 'COMPLETED' if fresh else 'NOT_RUN',
+         'provenance': provenance,
++        'observation_consistency': consistency,
++        'export_blocked': consistency.get('status') == 'BLOCKING',
+         'placement_policy': job.input_summary.get('placement_policy', ''),
+         'draft_revision': job.draft_revision,
+         **summarize_quality(rows, lyrics),
+--- baseline/svp_alignment/multitrack_pipeline.py
++++ current/svp_alignment/multitrack_pipeline.py
+@@ -12,6 +12,7 @@
+ from .verification.multitrack import verify_tracks
+ from .verification.multitrack_reporting import build_track_report
+ from .verification.preservation import file_hash
++from .verification.observation_consistency import assessment
+ 
+ 
+ def _proposed_notes(notes, alignment):
+@@ -35,6 +36,7 @@
+                   'selection_signature': selection['signature'],
+                   'symbol_chains': verified.get('symbol_chains', 'PASS'),
+                   'source_accounting': verified.get('source_accounting', 'PASS'),
++                  'observation_consistency': assessment(alignment, before),
+                   'review_edit_count': len(edits), 'overall': 'NOT_VERIFIED'}
+     rows, lyrics, report = build_track_report(before, after, alignment, summary, provenance)
+     context = dict(schema=2, input_hashes=list(summary['input_hashes']),
+--- baseline/svp_alignment/ui/callbacks.py
++++ current/svp_alignment/ui/callbacks.py
+@@ -53,7 +53,8 @@
+             report_text(snapshot) if reviewed else "",
+             snapshot.get("files", []) if state == "COMPLETED" else None,
+             gr.update(interactive=state == "READY" and lyrics_only(snapshot) and selected_model(snapshot) and current_placement_policy(snapshot)),
+-            gr.update(interactive=state == "REVIEW_READY" and lyrics_only(snapshot) and selected_model(snapshot) and current_placement_policy(snapshot)),
++            gr.update(interactive=state == "REVIEW_READY" and lyrics_only(snapshot) and selected_model(snapshot) and current_placement_policy(snapshot)
++                      and not snapshot.get("summary", {}).get("export_blocked")),
+             gr.update(interactive=state in {"READY", "RUNNING", "CANCEL_REQUESTED"}),
+             None,
+             *path_values,
+--- baseline/svp_alignment/ui/presentation.py
++++ current/svp_alignment/ui/presentation.py
+@@ -133,6 +133,8 @@
+     status = snapshot.get("status", "CREATED")
+     label = STATUS_LABELS.get(status, status)
+     quality = snapshot.get("summary", {})
++    if status == "REVIEW_READY" and quality.get("export_blocked"):
++        label = "가사·음원 대응 확인 필요 · 저장 보류"
+     if status == "COMPLETED":
+         if not quality.get("quality_known"):
+             label = "이전 결과 저장 완료 · 가사 완성도 확인 불가"
+@@ -156,7 +158,10 @@
+         text += "\n\n**이전 타이밍 수정 작업**입니다. 가사 전용 결과를 만들려면 입력 검사를 다시 실행하세요."
+     if snapshot.get("input_summary", {}).get("filename_mismatches"):
+         text += "\n\n선택한 파일명이 AGENTS.md 계약과 다릅니다. 내용은 고정 프로필 해시와 일치하며, 원래 파일명을 보존합니다. 검사 상세를 확인하세요."
+-    if snapshot.get("error"):
++    if quality.get("export_blocked"):
++        from ..verification.observation_reporting import blocking_message
++        text += "\n\n" + fenced(blocking_message(quality.get("observation_consistency", {})))
++    elif snapshot.get("error"):
+         text += "\n\n오류 사유:\n\n" + fenced(snapshot["error"])
+     return text
+ 
+@@ -246,6 +251,11 @@
+     unknown_words = sum(row.get("status") == "UNKNOWN" for row in lyrics)
+     missing = sum(not str(row.get("note_numbers", "")).strip() for row in lyrics)
+     summary = snapshot.get("summary", {})
++    if summary.get("export_blocked"):
++        from ..verification.observation_reporting import blocking_message
++        hold = "**저장 보류**\n\n" + fenced(blocking_message(summary.get("observation_consistency", {}))) + "\n\n"
++    else:
++        hold = ""
+     information = snapshot.get("input_summary", {})
+     multiple_tracks = bool(information.get("selection"))
+     source_words = summary.get("source_word_count", information.get("word_count", len(lyrics)))
+@@ -320,7 +330,7 @@
+             f"사용자 확인 {summary.get('confirmed_notes', 0)}개\n\n"
+         )
+     return (
+-        operation + quality_text + "**가사 대응 전체 판정: NOT_VERIFIED**\n\n"
++        hold + operation + quality_text + "**가사 대응 전체 판정: NOT_VERIFIED**\n\n"
+         f"음표 {len(notes)}개 · UNKNOWN 음표 {unknown}개 · "
+         + word_counts
+         + model_text(snapshot) + "\n\n" + analysis +
+--- baseline/svp_alignment/verification/general_reporting.py
++++ current/svp_alignment/verification/general_reporting.py
+@@ -176,6 +176,7 @@
+ 
+ 
+ def markdown(rows, lyrics, input_summary, provenance):
++    from .observation_reporting import markdown_lines
+     lyrics_only = input_summary.get('operation') == 'lyrics_only'
+     cached = input_summary.get('mode') == 'counting_stars'
+     reused = bool(provenance.get('cache_reused')) and not cached
+@@ -256,6 +257,7 @@
+          + f"기호 연결 이상 {quality['symbol_risks']}곳. 기술적 파일 저장과 가창 확인은 별도입니다."
+          if quality['quality_known'] else
+          '- 배치 품질: 이전 정책 자료로 세부 행동·기호 연결을 복원할 수 없어 미상입니다. 확인 완료로 승격하지 않습니다.'),
++        *markdown_lines(provenance.get('observation_consistency')),
+         '', '## 입력 및 새 분석 이력', '',
+         '```json', json.dumps(dict(inputs=input_summary, analysis=provenance), ensure_ascii=False,
+                               indent=2, default=str).replace('```', "'''"), '```',
+--- baseline/svp_alignment/verification/job_result.py
++++ current/svp_alignment/verification/job_result.py
+@@ -4,6 +4,7 @@
+ from ..alignment.multitrack import MULTITRACK_POLICY
+ from ..alignment.track_review import restore_tracks
+ from ..alignment.track_selection import normalize_selection
++from ..alignment.review_edits import restore_alignment
+ from ..project import read_project
+ from ..profiles.counting_stars import UNPLACED
+ from .general_lyrics import verify_placement
+@@ -11,10 +12,36 @@
+ from .lyrics_only import verify_lyrics_only
+ from .multitrack import verify_tracks
+ from .preservation import file_hash, verify_svp
++from .observation_consistency import assessment
++from .observation_reporting import blocking_message
++
++
++def result_observation_assessment(summary, context):
++    """Recompute review/publication policy from persisted source and note evidence."""
++    if (summary.get('mode') != 'general' or summary.get('operation') != 'lyrics_only'
++            or context is None):
++        return dict(status='NOT_ASSESSED', blocking_issues=[], diagnostics={})
++    paths, hashes = summary.get('paths', []), summary.get('input_hashes', [])
++    if len(paths) != 3 or len(hashes) != 3 or [file_hash(path) for path in paths] != hashes:
++        raise ValueError('발음 관측 검사에 연결된 원본 SVP·TXT·WAV가 변경됐습니다.')
++    if (context.get('input_hashes') != hashes
++            or context.get('model_id') != summary.get('model_id')):
++        raise ValueError('발음 관측 검사의 입력·모델과 저장된 교정 근거가 다릅니다.')
++    document = read_project(paths[0], uploaded=True)
++    selection = summary.get('selection')
++    if selection is not None:
++        alignment = restore_tracks(context['alignment'])
++        notes = document.target_notes(track_indices=selection['track_indices'])
++    else:
++        alignment = restore_alignment(context['alignment'])
++        if alignment['words'] != read_words(paths[1]):
++            raise ValueError('발음 관측 검사의 원문이 현재 TXT와 다릅니다.')
++        notes = document.target_notes()
++    return assessment(alignment, notes)
+ 
+ 
+ def validate_job_result(summary, project, suffix, *, prepared=None, context=None,
+-                        result_path=None, result_policy=None):
++                        result_path=None, result_policy=None, for_publication=False):
+     selection = summary.get('selection')
+     multi = (selection is not None or summary.get('placement_policy') == MULTITRACK_POLICY
+              or result_policy == MULTITRACK_POLICY
+@@ -57,6 +84,13 @@
+                 if new.get('lyrics', '') != alignment['lyric_fields'].get(index, old.get('lyrics', '')):
+                     raise ValueError('다중 트랙 결과의 원문 유지 또는 가사 변경 기록과 저장된 음표가 다릅니다.')
+             verify_tracks(words, alignment, after, selection)
++    if for_publication:
++        if (summary.get('mode') == 'general' and summary.get('operation') == 'lyrics_only'
++                and context is None):
++            raise ValueError('저장 전 발음 관측을 다시 검사할 교정 근거가 없습니다. 입력을 다시 검사하세요.')
++        result = result_observation_assessment(summary, context)
++        if result.get('status') == 'BLOCKING':
++            raise ValueError(blocking_message(result))
+     if prepared is None:
+         return True
+     if getattr(prepared, 'mode', None) == 'general':

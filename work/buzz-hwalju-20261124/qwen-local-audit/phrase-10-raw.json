@@ -1,0 +1,177 @@
+{
+  "source": "official-qwen-returned-items-before-project-validation",
+  "duration": 11.925,
+  "language": "Korean",
+  "items": [
+    {
+      "text": "내",
+      "start_time": 0.08,
+      "end_time": 0.32
+    },
+    {
+      "text": "게",
+      "start_time": 0.32,
+      "end_time": 0.48
+    },
+    {
+      "text": "허",
+      "start_time": 0.48,
+      "end_time": 0.48
+    },
+    {
+      "text": "락",
+      "start_time": 0.96,
+      "end_time": 1.04
+    },
+    {
+      "text": "된",
+      "start_time": 1.04,
+      "end_time": 1.12
+    },
+    {
+      "text": "건",
+      "start_time": 1.44,
+      "end_time": 1.52
+    },
+    {
+      "text": "힘",
+      "start_time": 1.92,
+      "end_time": 2.16
+    },
+    {
+      "text": "겹",
+      "start_time": 2.16,
+      "end_time": 2.32
+    },
+    {
+      "text": "기",
+      "start_time": 2.32,
+      "end_time": 2.56
+    },
+    {
+      "text": "만",
+      "start_time": 2.56,
+      "end_time": 2.64
+    },
+    {
+      "text": "한",
+      "start_time": 2.64,
+      "end_time": 3.2
+    },
+    {
+      "text": "거",
+      "start_time": 3.36,
+      "end_time": 3.68
+    },
+    {
+      "text": "친",
+      "start_time": 3.68,
+      "end_time": 4.0
+    },
+    {
+      "text": "미",
+      "start_time": 4.0,
+      "end_time": 4.32
+    },
+    {
+      "text": "래",
+      "start_time": 4.32,
+      "end_time": 4.32
+    },
+    {
+      "text": "라",
+      "start_time": 4.64,
+      "end_time": 4.96
+    },
+    {
+      "text": "해",
+      "start_time": 4.96,
+      "end_time": 5.28
+    },
+    {
+      "text": "도",
+      "start_time": 5.28,
+      "end_time": 5.36
+    },
+    {
+      "text": "나",
+      "start_time": 5.92,
+      "end_time": 6.16
+    },
+    {
+      "text": "를",
+      "start_time": 6.16,
+      "end_time": 6.32
+    },
+    {
+      "text": "깨",
+      "start_time": 6.32,
+      "end_time": 6.4
+    },
+    {
+      "text": "운",
+      "start_time": 6.8,
+      "end_time": 6.88
+    },
+    {
+      "text": "꿈",
+      "start_time": 6.88,
+      "end_time": 7.28
+    },
+    {
+      "text": "에",
+      "start_time": 7.28,
+      "end_time": 7.28
+    },
+    {
+      "text": "모",
+      "start_time": 7.76,
+      "end_time": 8.0
+    },
+    {
+      "text": "든",
+      "start_time": 8.0,
+      "end_time": 8.16
+    },
+    {
+      "text": "걸",
+      "start_time": 8.16,
+      "end_time": 8.32
+    },
+    {
+      "text": "걸",
+      "start_time": 8.4,
+      "end_time": 8.72
+    },
+    {
+      "text": "고",
+      "start_time": 8.72,
+      "end_time": 8.96
+    },
+    {
+      "text": "달",
+      "start_time": 9.2,
+      "end_time": 9.2
+    },
+    {
+      "text": "려",
+      "start_time": 9.6,
+      "end_time": 9.76
+    },
+    {
+      "text": "갈",
+      "start_time": 9.76,
+      "end_time": 10.16
+    },
+    {
+      "text": "거",
+      "start_time": 10.16,
+      "end_time": 10.48
+    },
+    {
+      "text": "야",
+      "start_time": 10.56,
+      "end_time": 11.76
+    }
+  ]
+}

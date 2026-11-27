@@ -1,0 +1,1982 @@
+{
+  "basis": "Saved supplied-WAV CTC candidates and original SVP notes; listening and synthesized pronunciation NOT_VERIFIED",
+  "source_sha256": [
+    "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+    "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+    "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+  ],
+  "cases": [
+    {
+      "name": "adjacent_short_word_after_two_syllable_note",
+      "source_phrase_index": 6,
+      "source_line_index": 0,
+      "source_note_first": 239,
+      "words": [
+        {
+          "word_index": 0,
+          "line": 1,
+          "column": 1,
+          "source": "그런"
+        },
+        {
+          "word_index": 1,
+          "line": 1,
+          "column": 4,
+          "source": "게"
+        },
+        {
+          "word_index": 2,
+          "line": 1,
+          "column": 6,
+          "source": "살아가는"
+        },
+        {
+          "word_index": 3,
+          "line": 1,
+          "column": 11,
+          "source": "일인"
+        },
+        {
+          "word_index": 4,
+          "line": 1,
+          "column": 14,
+          "source": "걸"
+        }
+      ],
+      "aligned_words": [
+        {
+          "word_index": 0,
+          "line": 1,
+          "column": 1,
+          "source": "그런",
+          "normalized": "geureon",
+          "status": "AUTO",
+          "reason": "",
+          "normalization_units": [
+            {
+              "source_start": 0,
+              "source_end": 1,
+              "normalized_start": 0,
+              "normalized_end": 3,
+              "normalized": "geu"
+            },
+            {
+              "source_start": 1,
+              "source_end": 2,
+              "normalized_start": 3,
+              "normalized_end": 7,
+              "normalized": "reon"
+            }
+          ],
+          "start": 112.6325,
+          "end": 112.9525,
+          "p": 0.409506,
+          "chars": [
+            {
+              "char": "g",
+              "label": "g",
+              "start": 112.6325,
+              "end": 112.6525,
+              "p": 0.270493
+            },
+            {
+              "char": "e",
+              "label": "e",
+              "start": 112.6925,
+              "end": 112.7125,
+              "p": 0.00011
+            },
+            {
+              "char": "u",
+              "label": "u",
+              "start": 112.7125,
+              "end": 112.7325,
+              "p": 0.525971
+            },
+            {
+              "char": "r",
+              "label": "r",
+              "start": 112.7925,
+              "end": 112.8125,
+              "p": 0.915531
+            },
+            {
+              "char": "e",
+              "label": "e",
+              "start": 112.8325,
+              "end": 112.8525,
+              "p": 0.000262
+            },
+            {
+              "char": "o",
+              "label": "o",
+              "start": 112.8525,
+              "end": 112.8725,
+              "p": 0.272539
+            },
+            {
+              "char": "n",
+              "label": "n",
+              "start": 112.9125,
+              "end": 112.9525,
+              "p": 0.881633
+            }
+          ],
+          "observed_units": [
+            {
+              "text": "그",
+              "start": 112.6325,
+              "end": 112.7325,
+              "p": 0.265525,
+              "char_start": 0,
+              "char_end": 3,
+              "normalized": "geu",
+              "observation_method": "CTC"
+            },
+            {
+              "text": "런",
+              "start": 112.7925,
+              "end": 112.9525,
+              "p": 0.517491,
+              "char_start": 3,
+              "char_end": 7,
+              "normalized": "reon",
+              "observation_method": "CTC"
+            }
+          ],
+          "observation_method": "CTC"
+        },
+        {
+          "word_index": 1,
+          "line": 1,
+          "column": 4,
+          "source": "게",
+          "normalized": "ge",
+          "status": "AUTO",
+          "reason": "",
+          "normalization_units": [
+            {
+              "source_start": 0,
+              "source_end": 1,
+              "normalized_start": 0,
+              "normalized_end": 2,
+              "normalized": "ge"
+            }
+          ],
+          "start": 112.9925,
+          "end": 113.0525,
+          "p": 0.787558,
+          "chars": [
+            {
+              "char": "g",
+              "label": "g",
+              "start": 112.9925,
+              "end": 113.0125,
+              "p": 0.799169
+            },
+            {
+              "char": "e",
+              "label": "e",
+              "start": 113.0325,
+              "end": 113.0525,
+              "p": 0.775946
+            }
+          ],
+          "observed_units": [
+            {
+              "text": "게",
+              "start": 112.9925,
+              "end": 113.0525,
+              "p": 0.787558,
+              "char_start": 0,
+              "char_end": 2,
+              "normalized": "ge",
+              "observation_method": "CTC"
+            }
+          ],
+          "observation_method": "CTC"
+        },
+        {
+          "word_index": 2,
+          "line": 1,
+          "column": 6,
+          "source": "살아가는",
+          "normalized": "salaganeun",
+          "status": "AUTO",
+          "reason": "",
+          "normalization_units": [
+            {
+              "source_start": 0,
+              "source_end": 1,
+              "normalized_start": 0,
+              "normalized_end": 3,
+              "normalized": "sal"
+            },
+            {
+              "source_start": 1,
+              "source_end": 2,
+              "normalized_start": 3,
+              "normalized_end": 4,
+              "normalized": "a"
+            },
+            {
+              "source_start": 2,
+              "source_end": 3,
+              "normalized_start": 4,
+              "normalized_end": 6,
+              "normalized": "ga"
+            },
+            {
+              "source_start": 3,
+              "source_end": 4,
+              "normalized_start": 6,
+              "normalized_end": 10,
+              "normalized": "neun"
+            }
+          ],
+          "start": 113.1725,
+          "end": 114.5125,
+          "p": 0.672341,
+          "chars": [
+            {
+              "char": "s",
+              "label": "s",
+              "start": 113.1725,
+              "end": 113.1925,
+              "p": 0.983529
+            },
+            {
+              "char": "a",
+              "label": "a",
+              "start": 113.2925,
+              "end": 113.3125,
+              "p": 0.942305
+            },
+            {
+              "char": "l",
+              "label": "l",
+              "start": 113.5725,
+              "end": 113.5925,
+              "p": 0.000273
+            },
+            {
+              "char": "a",
+              "label": "a",
+              "start": 113.6525,
+              "end": 113.6725,
+              "p": 0.944757
+            },
+            {
+              "char": "g",
+              "label": "g",
+              "start": 113.7925,
+              "end": 113.8125,
+              "p": 0.907083
+            },
+            {
+              "char": "a",
+              "label": "a",
+              "start": 113.9125,
+              "end": 113.9325,
+              "p": 0.923544
+            },
+            {
+              "char": "n",
+              "label": "n",
+              "start": 114.2725,
+              "end": 114.2925,
+              "p": 0.936804
+            },
+            {
+              "char": "e",
+              "label": "e",
+              "start": 114.2925,
+              "end": 114.3125,
+              "p": 0.000485
+            },
+            {
+              "char": "u",
+              "label": "u",
+              "start": 114.3725,
+              "end": 114.3925,
+              "p": 0.161683
+            },
+            {
+              "char": "n",
+              "label": "n",
+              "start": 114.4925,
+              "end": 114.5125,
+              "p": 0.922947
+            }
+          ],
+          "observed_units": [
+            {
+              "text": "살",
+              "start": 113.1725,
+              "end": 113.5925,
+              "p": 0.642036,
+              "char_start": 0,
+              "char_end": 3,
+              "normalized": "sal",
+              "observation_method": "CTC"
+            },
+            {
+              "text": "아",
+              "start": 113.6525,
+              "end": 113.6725,
+              "p": 0.944757,
+              "char_start": 3,
+              "char_end": 4,
+              "normalized": "a",
+              "observation_method": "CTC"
+            },
+            {
+              "text": "가",
+              "start": 113.7925,
+              "end": 113.9325,
+              "p": 0.915314,
+              "char_start": 4,
+              "char_end": 6,
+              "normalized": "ga",
+              "observation_method": "CTC"
+            },
+            {
+              "text": "는",
+              "start": 114.2725,
+              "end": 114.5125,
+              "p": 0.50548,
+              "char_start": 6,
+              "char_end": 10,
+              "normalized": "neun",
+              "observation_method": "CTC"
+            }
+          ],
+          "observation_method": "CTC"
+        },
+        {
+          "word_index": 3,
+          "line": 1,
+          "column": 11,
+          "source": "일인",
+          "normalized": "ilin",
+          "status": "AUTO",
+          "reason": "",
+          "normalization_units": [
+            {
+              "source_start": 0,
+              "source_end": 1,
+              "normalized_start": 0,
+              "normalized_end": 2,
+              "normalized": "il"
+            },
+            {
+              "source_start": 1,
+              "source_end": 2,
+              "normalized_start": 2,
+              "normalized_end": 4,
+              "normalized": "in"
+            }
+          ],
+          "start": 114.5725,
+          "end": 115.1525,
+          "p": 0.647425,
+          "chars": [
+            {
+              "char": "i",
+              "label": "i",
+              "start": 114.5725,
+              "end": 114.5925,
+              "p": 0.704672
+            },
+            {
+              "char": "l",
+              "label": "l",
+              "start": 114.9925,
+              "end": 115.0125,
+              "p": 0.003628
+            },
+            {
+              "char": "i",
+              "label": "i",
+              "start": 115.0525,
+              "end": 115.0725,
+              "p": 0.944426
+            },
+            {
+              "char": "n",
+              "label": "n",
+              "start": 115.1325,
+              "end": 115.1525,
+              "p": 0.936975
+            }
+          ],
+          "observed_units": [
+            {
+              "text": "일",
+              "start": 114.5725,
+              "end": 115.0125,
+              "p": 0.35415,
+              "char_start": 0,
+              "char_end": 2,
+              "normalized": "il",
+              "observation_method": "CTC"
+            },
+            {
+              "text": "인",
+              "start": 115.0525,
+              "end": 115.1525,
+              "p": 0.9407,
+              "char_start": 2,
+              "char_end": 4,
+              "normalized": "in",
+              "observation_method": "CTC"
+            }
+          ],
+          "observation_method": "CTC"
+        },
+        {
+          "word_index": 4,
+          "line": 1,
+          "column": 14,
+          "source": "걸",
+          "normalized": "geol",
+          "status": "AUTO",
+          "reason": "",
+          "normalization_units": [
+            {
+              "source_start": 0,
+              "source_end": 1,
+              "normalized_start": 0,
+              "normalized_end": 4,
+              "normalized": "geol"
+            }
+          ],
+          "start": 115.2125,
+          "end": 115.4125,
+          "p": 0.337622,
+          "chars": [
+            {
+              "char": "g",
+              "label": "g",
+              "start": 115.2125,
+              "end": 115.2325,
+              "p": 0.982158
+            },
+            {
+              "char": "e",
+              "label": "e",
+              "start": 115.2525,
+              "end": 115.2725,
+              "p": 5.7e-05
+            },
+            {
+              "char": "o",
+              "label": "o",
+              "start": 115.2925,
+              "end": 115.3125,
+              "p": 0.318342
+            },
+            {
+              "char": "l",
+              "label": "l",
+              "start": 115.3925,
+              "end": 115.4125,
+              "p": 0.04993
+            }
+          ],
+          "observed_units": [
+            {
+              "text": "걸",
+              "start": 115.2125,
+              "end": 115.4125,
+              "p": 0.337622,
+              "char_start": 0,
+              "char_end": 4,
+              "normalized": "geol",
+              "observation_method": "CTC"
+            }
+          ],
+          "observation_method": "CTC"
+        }
+      ],
+      "notes": [
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            239
+          ],
+          "noteID": "e04b0d64b94943bf",
+          "note_id": "e04b0d64b94943bf",
+          "note": {
+            "uuid": "e04b0d64b94943bf",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 159014016000,
+            "duration": 458640000,
+            "pitch": 61,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 239,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 159014016000,
+          "duration": 458640000,
+          "pitch": 61,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 61,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 112.68,
+          "end_s": 113.005,
+          "globalindex": 0,
+          "note_index": 0
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            240
+          ],
+          "noteID": "bdc46db7c93f437f",
+          "note_id": "bdc46db7c93f437f",
+          "note": {
+            "uuid": "bdc46db7c93f437f",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 159472656000,
+            "duration": 331632000,
+            "pitch": 61,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 240,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 159472656000,
+          "duration": 331632000,
+          "pitch": 61,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 61,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 113.005,
+          "end_s": 113.24,
+          "globalindex": 1,
+          "note_index": 1
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            241
+          ],
+          "noteID": "869041070c274325",
+          "note_id": "869041070c274325",
+          "note": {
+            "uuid": "869041070c274325",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 159804288000,
+            "duration": 479808000,
+            "pitch": 60,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 241,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 159804288000,
+          "duration": 479808000,
+          "pitch": 60,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 60,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 113.24,
+          "end_s": 113.58,
+          "globalindex": 2,
+          "note_index": 2
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            242
+          ],
+          "noteID": "7ad2850fd09740b3",
+          "note_id": "7ad2850fd09740b3",
+          "note": {
+            "uuid": "7ad2850fd09740b3",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 160284096000,
+            "duration": 331632000,
+            "pitch": 60,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 242,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 160284096000,
+          "duration": 331632000,
+          "pitch": 60,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 60,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 113.58,
+          "end_s": 113.815,
+          "globalindex": 3,
+          "note_index": 3
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            243
+          ],
+          "noteID": "500dbde992d842ae",
+          "note_id": "500dbde992d842ae",
+          "note": {
+            "uuid": "500dbde992d842ae",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 160615728000,
+            "duration": 409248000,
+            "pitch": 60,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 243,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 160615728000,
+          "duration": 409248000,
+          "pitch": 60,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 60,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 113.815,
+          "end_s": 114.105,
+          "globalindex": 4,
+          "note_index": 4
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            244
+          ],
+          "noteID": "6a827ae7fef349fa",
+          "note_id": "6a827ae7fef349fa",
+          "note": {
+            "uuid": "6a827ae7fef349fa",
+            "musicalType": "singing",
+            "lyrics": "-",
+            "phonemes": "",
+            "accent": "",
+            "onset": 161024976000,
+            "duration": 268128000,
+            "pitch": 58,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 244,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 161024976000,
+          "duration": 268128000,
+          "pitch": 58,
+          "detune": 0,
+          "lyrics": "-",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 58,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 114.105,
+          "end_s": 114.295,
+          "globalindex": 5,
+          "note_index": 5
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            245
+          ],
+          "noteID": "f001a10613974830",
+          "note_id": "f001a10613974830",
+          "note": {
+            "uuid": "f001a10613974830",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 161293104000,
+            "duration": 289296000,
+            "pitch": 58,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 245,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 161293104000,
+          "duration": 289296000,
+          "pitch": 58,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 58,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 114.295,
+          "end_s": 114.5,
+          "globalindex": 6,
+          "note_index": 6
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            246
+          ],
+          "noteID": "1198e5b79a0d44b7",
+          "note_id": "1198e5b79a0d44b7",
+          "note": {
+            "uuid": "1198e5b79a0d44b7",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 161582400000,
+            "duration": 437472000,
+            "pitch": 58,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 246,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 161582400000,
+          "duration": 437472000,
+          "pitch": 58,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 58,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 114.5,
+          "end_s": 114.81,
+          "globalindex": 7,
+          "note_index": 7
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            247
+          ],
+          "noteID": "b10b310a02d6402d",
+          "note_id": "b10b310a02d6402d",
+          "note": {
+            "uuid": "b10b310a02d6402d",
+            "musicalType": "singing",
+            "lyrics": "-",
+            "phonemes": "",
+            "accent": "",
+            "onset": 162019872000,
+            "duration": 289296000,
+            "pitch": 56,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 247,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 162019872000,
+          "duration": 289296000,
+          "pitch": 56,
+          "detune": 0,
+          "lyrics": "-",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 56,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 114.81,
+          "end_s": 115.015,
+          "globalindex": 8,
+          "note_index": 8
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            248
+          ],
+          "noteID": "12d4ca3f5a814c9d",
+          "note_id": "12d4ca3f5a814c9d",
+          "note": {
+            "uuid": "12d4ca3f5a814c9d",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 162309168000,
+            "duration": 275184000,
+            "pitch": 56,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 248,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 162309168000,
+          "duration": 275184000,
+          "pitch": 56,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 56,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 115.015,
+          "end_s": 115.21,
+          "globalindex": 9,
+          "note_index": 9
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            249
+          ],
+          "noteID": "a8ac5a8cd82848ba",
+          "note_id": "a8ac5a8cd82848ba",
+          "note": {
+            "uuid": "a8ac5a8cd82848ba",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 162584352000,
+            "duration": 352800000,
+            "pitch": 56,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 249,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 162584352000,
+          "duration": 352800000,
+          "pitch": 56,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 56,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 115.21,
+          "end_s": 115.46,
+          "globalindex": 10,
+          "note_index": 10
+        }
+      ],
+      "expected_lyric_fields": [
+        "그런",
+        "게",
+        "살",
+        "아",
+        "가",
+        "-",
+        "는",
+        "일",
+        "-",
+        "인",
+        "걸"
+      ],
+      "compressed_attacks": {
+        "0": "그런"
+      }
+    },
+    {
+      "name": "next_word_after_two_syllable_long_note",
+      "source_phrase_index": 10,
+      "source_line_index": 1,
+      "source_note_first": 408,
+      "words": [
+        {
+          "word_index": 0,
+          "line": 1,
+          "column": 1,
+          "source": "거친"
+        },
+        {
+          "word_index": 1,
+          "line": 1,
+          "column": 4,
+          "source": "미래라"
+        },
+        {
+          "word_index": 2,
+          "line": 1,
+          "column": 8,
+          "source": "해도"
+        }
+      ],
+      "aligned_words": [
+        {
+          "word_index": 0,
+          "line": 1,
+          "column": 1,
+          "source": "거친",
+          "normalized": "geocin",
+          "status": "AUTO",
+          "reason": "",
+          "normalization_units": [
+            {
+              "source_start": 0,
+              "source_end": 1,
+              "normalized_start": 0,
+              "normalized_end": 3,
+              "normalized": "geo"
+            },
+            {
+              "source_start": 1,
+              "source_end": 2,
+              "normalized_start": 3,
+              "normalized_end": 6,
+              "normalized": "cin"
+            }
+          ],
+          "start": 218.6125,
+          "end": 219.0925,
+          "p": 0.238384,
+          "chars": [
+            {
+              "char": "g",
+              "label": "g",
+              "start": 218.6125,
+              "end": 218.6325,
+              "p": 0.007328
+            },
+            {
+              "char": "e",
+              "label": "e",
+              "start": 218.6525,
+              "end": 218.6725,
+              "p": 0.002089
+            },
+            {
+              "char": "o",
+              "label": "o",
+              "start": 218.7125,
+              "end": 218.7325,
+              "p": 0.933431
+            },
+            {
+              "char": "c",
+              "label": "c",
+              "start": 218.9525,
+              "end": 218.9725,
+              "p": 0.19788
+            },
+            {
+              "char": "i",
+              "label": "i",
+              "start": 219.0525,
+              "end": 219.0725,
+              "p": 0.289008
+            },
+            {
+              "char": "n",
+              "label": "n",
+              "start": 219.0725,
+              "end": 219.0925,
+              "p": 0.000569
+            }
+          ],
+          "observed_units": [
+            {
+              "text": "거",
+              "start": 218.6125,
+              "end": 218.7325,
+              "p": 0.314283,
+              "char_start": 0,
+              "char_end": 3,
+              "normalized": "geo",
+              "observation_method": "CTC"
+            },
+            {
+              "text": "친",
+              "start": 218.9525,
+              "end": 219.0925,
+              "p": 0.162486,
+              "char_start": 3,
+              "char_end": 6,
+              "normalized": "cin",
+              "observation_method": "CTC"
+            }
+          ],
+          "observation_method": "CTC"
+        },
+        {
+          "word_index": 1,
+          "line": 1,
+          "column": 4,
+          "source": "미래라",
+          "normalized": "miraera",
+          "status": "AUTO",
+          "reason": "",
+          "normalization_units": [
+            {
+              "source_start": 0,
+              "source_end": 1,
+              "normalized_start": 0,
+              "normalized_end": 2,
+              "normalized": "mi"
+            },
+            {
+              "source_start": 1,
+              "source_end": 2,
+              "normalized_start": 2,
+              "normalized_end": 5,
+              "normalized": "rae"
+            },
+            {
+              "source_start": 2,
+              "source_end": 3,
+              "normalized_start": 5,
+              "normalized_end": 7,
+              "normalized": "ra"
+            }
+          ],
+          "start": 219.1925,
+          "end": 220.0325,
+          "p": 0.59295,
+          "chars": [
+            {
+              "char": "m",
+              "label": "m",
+              "start": 219.1925,
+              "end": 219.2125,
+              "p": 0.990752
+            },
+            {
+              "char": "i",
+              "label": "i",
+              "start": 219.2725,
+              "end": 219.2925,
+              "p": 0.991972
+            },
+            {
+              "char": "r",
+              "label": "r",
+              "start": 219.5525,
+              "end": 219.5725,
+              "p": 0.306331
+            },
+            {
+              "char": "a",
+              "label": "a",
+              "start": 219.6325,
+              "end": 219.6525,
+              "p": 0.031971
+            },
+            {
+              "char": "e",
+              "label": "e",
+              "start": 219.7725,
+              "end": 219.7925,
+              "p": 0.044856
+            },
+            {
+              "char": "r",
+              "label": "r",
+              "start": 219.9125,
+              "end": 219.9325,
+              "p": 0.789368
+            },
+            {
+              "char": "a",
+              "label": "a",
+              "start": 220.0125,
+              "end": 220.0325,
+              "p": 0.995401
+            }
+          ],
+          "observed_units": [
+            {
+              "text": "미",
+              "start": 219.1925,
+              "end": 219.2925,
+              "p": 0.991362,
+              "char_start": 0,
+              "char_end": 2,
+              "normalized": "mi",
+              "observation_method": "CTC"
+            },
+            {
+              "text": "래",
+              "start": 219.5525,
+              "end": 219.7925,
+              "p": 0.127719,
+              "char_start": 2,
+              "char_end": 5,
+              "normalized": "rae",
+              "observation_method": "CTC"
+            },
+            {
+              "text": "라",
+              "start": 219.9125,
+              "end": 220.0325,
+              "p": 0.892384,
+              "char_start": 5,
+              "char_end": 7,
+              "normalized": "ra",
+              "observation_method": "CTC"
+            }
+          ],
+          "observation_method": "CTC"
+        },
+        {
+          "word_index": 2,
+          "line": 1,
+          "column": 8,
+          "source": "해도",
+          "normalized": "haedo",
+          "status": "AUTO",
+          "reason": "",
+          "normalization_units": [
+            {
+              "source_start": 0,
+              "source_end": 1,
+              "normalized_start": 0,
+              "normalized_end": 3,
+              "normalized": "hae"
+            },
+            {
+              "source_start": 1,
+              "source_end": 2,
+              "normalized_start": 3,
+              "normalized_end": 5,
+              "normalized": "do"
+            }
+          ],
+          "start": 220.2525,
+          "end": 220.5725,
+          "p": 0.759047,
+          "chars": [
+            {
+              "char": "h",
+              "label": "h",
+              "start": 220.2525,
+              "end": 220.2725,
+              "p": 0.993493
+            },
+            {
+              "char": "a",
+              "label": "a",
+              "start": 220.2725,
+              "end": 220.2925,
+              "p": 0.000943
+            },
+            {
+              "char": "e",
+              "label": "e",
+              "start": 220.3325,
+              "end": 220.3525,
+              "p": 0.98759
+            },
+            {
+              "char": "d",
+              "label": "d",
+              "start": 220.4725,
+              "end": 220.4925,
+              "p": 0.986165
+            },
+            {
+              "char": "o",
+              "label": "o",
+              "start": 220.5525,
+              "end": 220.5725,
+              "p": 0.827045
+            }
+          ],
+          "observed_units": [
+            {
+              "text": "해",
+              "start": 220.2525,
+              "end": 220.3525,
+              "p": 0.660675,
+              "char_start": 0,
+              "char_end": 3,
+              "normalized": "hae",
+              "observation_method": "CTC"
+            },
+            {
+              "text": "도",
+              "start": 220.4725,
+              "end": 220.5725,
+              "p": 0.906605,
+              "char_start": 3,
+              "char_end": 5,
+              "normalized": "do",
+              "observation_method": "CTC"
+            }
+          ],
+          "observation_method": "CTC"
+        }
+      ],
+      "notes": [
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            408
+          ],
+          "noteID": "508e08c5b54e479f",
+          "note_id": "508e08c5b54e479f",
+          "note": {
+            "uuid": "508e08c5b54e479f",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 308565935999,
+            "duration": 790272000,
+            "pitch": 65,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 408,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 308565935999,
+          "duration": 790272000,
+          "pitch": 65,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 65,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 218.6549999992914,
+          "end_s": 219.2149999992914,
+          "globalindex": 0,
+          "note_index": 0
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            409
+          ],
+          "noteID": "c0af3ac84b474ea9",
+          "note_id": "c0af3ac84b474ea9",
+          "note": {
+            "uuid": "c0af3ac84b474ea9",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 309356207999,
+            "duration": 472752000,
+            "pitch": 65,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 409,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 309356207999,
+          "duration": 472752000,
+          "pitch": 65,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 65,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 219.2149999992914,
+          "end_s": 219.54999999929137,
+          "globalindex": 1,
+          "note_index": 1
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            410
+          ],
+          "noteID": "982fc04257d14ee3",
+          "note_id": "982fc04257d14ee3",
+          "note": {
+            "uuid": "982fc04257d14ee3",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 309828959999,
+            "duration": 543312000,
+            "pitch": 66,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 410,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 309828959999,
+          "duration": 543312000,
+          "pitch": 66,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 66,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 219.54999999929137,
+          "end_s": 219.9349999992914,
+          "globalindex": 2,
+          "note_index": 2
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            411
+          ],
+          "noteID": "565e893330244ab3",
+          "note_id": "565e893330244ab3",
+          "note": {
+            "uuid": "565e893330244ab3",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 310372271999,
+            "duration": 493920000,
+            "pitch": 65,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 411,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 310372271999,
+          "duration": 493920000,
+          "pitch": 65,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 65,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 219.9349999992914,
+          "end_s": 220.2849999992914,
+          "globalindex": 3,
+          "note_index": 3
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            412
+          ],
+          "noteID": "5e00f47b99f9418c",
+          "note_id": "5e00f47b99f9418c",
+          "note": {
+            "uuid": "5e00f47b99f9418c",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 310866191999,
+            "duration": 268128000,
+            "pitch": 61,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 412,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 310866191999,
+          "duration": 268128000,
+          "pitch": 61,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 61,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 220.2849999992914,
+          "end_s": 220.47499999929138,
+          "globalindex": 4,
+          "note_index": 4
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            413
+          ],
+          "noteID": "69407b1982eb47d7",
+          "note_id": "69407b1982eb47d7",
+          "note": {
+            "uuid": "69407b1982eb47d7",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 311134319999,
+            "duration": 246960000,
+            "pitch": 61,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 413,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 311134319999,
+          "duration": 246960000,
+          "pitch": 61,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 61,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 220.47499999929138,
+          "end_s": 220.6499999992914,
+          "globalindex": 5,
+          "note_index": 5
+        },
+        {
+          "locator": [
+            "library",
+            0,
+            "notes",
+            414
+          ],
+          "noteID": "ca2404b4482e43f9",
+          "note_id": "ca2404b4482e43f9",
+          "note": {
+            "uuid": "ca2404b4482e43f9",
+            "musicalType": "singing",
+            "lyrics": "la",
+            "phonemes": "",
+            "accent": "",
+            "onset": 311381279999,
+            "duration": 296352000,
+            "pitch": 61,
+            "detune": 0,
+            "attributes": {
+              "muted": false,
+              "evenSyllableDuration": true
+            },
+            "takes": {
+              "activeTakeId": 0,
+              "takes": [
+                {
+                  "id": 0,
+                  "seedDuration": 0,
+                  "seedPitch": 0,
+                  "seedTimbre": 0,
+                  "liked": false
+                }
+              ]
+            }
+          },
+          "track_index": 0,
+          "group_id": "daf8ab59-134d-4912-b7ad-3acbb5cbb527",
+          "ref_id": "b54f7a35-1183-4508-83a3-f883f9192723",
+          "group_kind": "library",
+          "original_note_index": 414,
+          "reference_path": [
+            "tracks",
+            0,
+            "groups",
+            0
+          ],
+          "onset": 311381279999,
+          "duration": 296352000,
+          "pitch": 61,
+          "detune": 0,
+          "lyrics": "la",
+          "blick_offset": 0,
+          "pitch_offset": 0,
+          "effective_pitch": 61,
+          "clip_begin": 0,
+          "clip_end": 351261792000,
+          "start_s": 220.6499999992914,
+          "end_s": 220.85999999929138,
+          "globalindex": 6,
+          "note_index": 6
+        }
+      ],
+      "expected_lyric_fields": [
+        "거친",
+        "미",
+        "래",
+        "라",
+        "해",
+        "도",
+        null
+      ],
+      "compressed_attacks": {
+        "0": "거친"
+      }
+    }
+  ]
+}

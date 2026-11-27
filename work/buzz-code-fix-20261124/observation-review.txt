@@ -1,0 +1,34 @@
+Observation consistency review — 2026-11-24 Asia/Seoul
+
+Scope and preservation
+- Original SVP/TXT/WAV and existing dirty work were read only.
+- Baseline validation completed before implementation: 389 tests passed; the baseline agent confirmed 134 source-file hashes unchanged.
+- Verified absolute creation targets: svp_alignment/verification/observation_consistency.py, tests/test_observation_consistency.py, tests/fixtures/buzz_observation_consistency.json, and this record under C:\Vtuber_Souorce_Code\SVP_Lyric_Translation_and_Timing.
+
+Responsibility and placement review
+| Before owner and source evidence | Responsibility and placement | After owner and actual path | State/write/lifetime transfer | Callers/compatibility/verification | Remaining responsibility and decision |
+| general_matching.py _head_cost bounds only word heads; _attack_cost caps internal attack costs; verification/general_lyrics.py verifies source and symbol accounting | Independent score/observation consistency assessment is a verification policy, separate from correspondence search and artifact persistence | svp_alignment/verification/observation_consistency.py::assessment | No mutable state or resources introduced. Inputs remain unchanged. No original policy, model lifetime, filesystem ownership or matching behavior moved | Pure assessment(alignment, notes); handles single alignment and multitrack lane mappings, preserves global note/source identities, accepts persisted numeric map keys; focused tests cover the actual failed source observations and existing DNA/English cases | Matching retains search/ownership; source verification retains accounting; new module owns only independent consistency review. NO_SPLIT_REQUIRED for existing owners; new independent responsibility placed in verification |
+| Existing tests and work/gradio/1790a62b-7fcf-40e6-9a27-9ad49c9e5d9c/draft/review-context.json | Immutable regression evidence and behavior checks | tests/fixtures/buzz_observation_consistency.json and tests/test_observation_consistency.py | Source context SHA256 and input hashes retained; observations, source text and timing values copied without replacement | Real internal syllable starts 5.1975 seconds after its assigned note onset and 3.0275 seconds outside the note interval; source words 84–87 enter the 156.660–189.510 second score rest even when unplaced | Test/fixture placement complete. COMPLETE |
+
+Policy contract
+- policy: observed-note-consistency-v1; status: BLOCKING, PASS, NOT_ASSESSED.
+- SYLLABLE_OUTSIDE_NOTE: actual MODEL_SYLLABLE_OBSERVATION or MODEL_CHARACTER_OBSERVATION onset outside its assigned original note interval by more than 0.55 seconds; USER_CONFIRMED excludes that placement from blocking, while retaining diagnostics and original observations.
+- WORD_HEADS_IN_SCORE_REST: at least two consecutive source-word heads lie strictly more than 0.55 seconds inside the same original internal score rest of at least 3 seconds. Evaluated independently of placement, so skipping bad tokens cannot erase the inconsistency. A note confirmation does not rewrite conflicting input observations.
+- A union of overlapping selected score notes prevents artificial rests. Independent lanes are inspected separately; mapped source indices determine consecutiveness.
+- Word-only shared windows, CTC/model endings, continuation timing, long word duration and syllable/note ratio alone never create placement blockers. This is not a claim of heard phonetic correctness.
+
+Validation
+- python -X utf8 -m unittest tests.test_observation_consistency -v: 13 tests PASS.
+- Existing saved DNA boundary/rest cases and eight Run Boy Run cases: no new blockers.
+- Tests cover strict margins, compressed syllables inside one note, long endings/melisma, word-only observations, continuation exclusion, user confirmation, rest boundaries and score extent, isolated/nonconsecutive heads, overlapping notes, lane/global identity and lack of observations.
+- Production pipeline/export/report/UI integration is assigned to root; this unit does not write or publish user results.
+- Studio opening and vocal listening are outside this code-verification scope: NOT_RUN.
+
+Parallel flow correction after independent integration review
+- Reproduced a false block where the lead sings at 4 and 5 seconds while harmony rests between 0.3 and 10 seconds. Common WAV observations cannot prove missing lyrics from the harmony lane alone.
+- The same observation-consistency owner now groups parallel lanes by their declared flow_id. It checks shared source-word heads once against that flow's combined selected notes, preserves the observed times and source indices, and reports all participating lane IDs with global boundary-note indices.
+- Assigned syllable attacks remain checked against their actual owner lane. Sequence and independent lanes retain their prior local scope. Other flows cannot provide score support for a rest in this flow.
+- No responsibilities, state or resource lifetimes moved; this is the same consistency policy's score context. NO_SPLIT_REQUIRED.
+- Focused tests cover one voice singing while the other rests, a true shared rest counted once, global boundary-note IDs, separate flow isolation, retained lane-local attack blockers, and unchanged independent/sequence behavior.
+- Updated focused suite: tests.test_observation_consistency, 17 tests PASS.
+- Related integration suites: tests.test_multitrack_alignment, tests.test_multitrack_jobs, tests.test_observation_export and tests.test_observation_ui, 51 tests PASS in 3.268 seconds.

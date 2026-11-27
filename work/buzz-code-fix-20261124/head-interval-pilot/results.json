@@ -1,0 +1,1385 @@
+{
+  "cwd": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing",
+  "source": "Original full MMS observations plus line 35 local observations only",
+  "new_model_inference": "NOT_RUN",
+  "modified_production_files": [],
+  "original_head_cost": "distance/.18 + word-window-gap/.18",
+  "proposed_addition": "coefficient * max(0,note.start-word_start,word_start-note.end)/.18",
+  "word_139": {
+    "word_index": 139,
+    "line": 35,
+    "column": 1,
+    "source": "나를"
+  },
+  "local_observation_139": {
+    "column": 1,
+    "line": 35,
+    "normalization_units": [
+      {
+        "normalized": "na",
+        "normalized_end": 2,
+        "normalized_start": 0,
+        "source_end": 1,
+        "source_start": 0
+      },
+      {
+        "normalized": "reul",
+        "normalized_end": 6,
+        "normalized_start": 2,
+        "source_end": 2,
+        "source_start": 1
+      }
+    ],
+    "normalized": "nareul",
+    "reason": "",
+    "source": "나를",
+    "status": "AUTO",
+    "word_index": 139,
+    "start": 153.8974375,
+    "end": 154.4174375,
+    "p": 0.458427,
+    "chars": [
+      {
+        "char": "n",
+        "label": "n",
+        "start": 153.8974375,
+        "end": 153.9174375,
+        "p": 0.961393
+      },
+      {
+        "char": "a",
+        "label": "a",
+        "start": 153.9974375,
+        "end": 154.0174375,
+        "p": 0.953105
+      },
+      {
+        "char": "r",
+        "label": "r",
+        "start": 154.2974375,
+        "end": 154.3174375,
+        "p": 0.796421
+      },
+      {
+        "char": "e",
+        "label": "e",
+        "start": 154.3574375,
+        "end": 154.3774375,
+        "p": 0.00167
+      },
+      {
+        "char": "u",
+        "label": "u",
+        "start": 154.3774375,
+        "end": 154.3974375,
+        "p": 0.037523
+      },
+      {
+        "char": "l",
+        "label": "l",
+        "start": 154.3974375,
+        "end": 154.4174375,
+        "p": 0.000452
+      }
+    ],
+    "observed_units": [
+      {
+        "text": "나",
+        "start": 153.8974375,
+        "end": 154.0174375,
+        "p": 0.957249,
+        "char_start": 0,
+        "char_end": 2,
+        "normalized": "na",
+        "observation_method": "CTC"
+      },
+      {
+        "text": "를",
+        "start": 154.2974375,
+        "end": 154.4174375,
+        "p": 0.209016,
+        "char_start": 2,
+        "char_end": 6,
+        "normalized": "reul",
+        "observation_method": "CTC"
+      }
+    ],
+    "observation_method": "CTC"
+  },
+  "coefficient_results": [
+    {
+      "coefficient": 0.0,
+      "elapsed_seconds": 0.2180000000007567,
+      "head_139": 355,
+      "span_139": [
+        355,
+        356
+      ],
+      "unplaced_words": 1,
+      "assigned_notes": 475,
+      "consistency": {
+        "policy": "observed-note-consistency-v1",
+        "status": "PASS",
+        "blocking_issues": [],
+        "diagnostics": {
+          "assessed_syllables": 422,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.3725,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 0,
+          "interior_rest_run_count": 0
+        }
+      },
+      "verification": {
+        "placed_words": 187,
+        "unplaced_words": 1,
+        "source_order": "PASS",
+        "pronunciation": "NOT_VERIFIED",
+        "placement_policy": "word_note_groups_v1",
+        "symbol_chains": "PASS",
+        "source_accounting": "PASS"
+      },
+      "notes_350_361": [
+        {
+          "index": 350,
+          "number": 351,
+          "start_s": 151.66499999929138,
+          "end_s": 151.94999999929138,
+          "text": "수",
+          "action": "WORD_START",
+          "source_word": 137
+        },
+        {
+          "index": 351,
+          "number": 352,
+          "start_s": 151.94999999929138,
+          "end_s": 152.29499999929138,
+          "text": "있",
+          "action": "WORD_START",
+          "source_word": 138
+        },
+        {
+          "index": 352,
+          "number": 353,
+          "start_s": 152.29499999929138,
+          "end_s": 153.16999999929138,
+          "text": "어",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 138
+        },
+        {
+          "index": 353,
+          "number": 354,
+          "start_s": 153.16999999929138,
+          "end_s": 153.3999999992914,
+          "text": "-",
+          "action": "CONTINUE",
+          "source_word": 138
+        },
+        {
+          "index": 354,
+          "number": 355,
+          "start_s": 153.7449999992914,
+          "end_s": 153.9299999992914,
+          "text": "la",
+          "action": "UNASSIGNED_ORIGINAL",
+          "source_word": null
+        },
+        {
+          "index": 355,
+          "number": 356,
+          "start_s": 153.9299999992914,
+          "end_s": 154.29999999929137,
+          "text": "나",
+          "action": "WORD_START",
+          "source_word": 139
+        },
+        {
+          "index": 356,
+          "number": 357,
+          "start_s": 154.29999999929137,
+          "end_s": 154.54999999929137,
+          "text": "를",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 139
+        },
+        {
+          "index": 357,
+          "number": 358,
+          "start_s": 154.54999999929137,
+          "end_s": 154.88499999929138,
+          "text": "지",
+          "action": "WORD_START",
+          "source_word": 140
+        },
+        {
+          "index": 358,
+          "number": 359,
+          "start_s": 154.88499999929138,
+          "end_s": 155.22499999929138,
+          "text": "켜",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 140
+        },
+        {
+          "index": 359,
+          "number": 360,
+          "start_s": 155.22499999929138,
+          "end_s": 156.6599999992914,
+          "text": "봐",
+          "action": "WORD_START",
+          "source_word": 141
+        },
+        {
+          "index": 360,
+          "number": 361,
+          "start_s": 189.50999999929138,
+          "end_s": 190.00999999929138,
+          "text": "외",
+          "action": "WORD_START",
+          "source_word": 142
+        },
+        {
+          "index": 361,
+          "number": 362,
+          "start_s": 190.00999999929138,
+          "end_s": 190.25999999929138,
+          "text": "로",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 142
+        }
+      ]
+    },
+    {
+      "coefficient": 1.0,
+      "elapsed_seconds": 0.23500000000058208,
+      "head_139": 355,
+      "span_139": [
+        355,
+        356
+      ],
+      "unplaced_words": 1,
+      "assigned_notes": 475,
+      "consistency": {
+        "policy": "observed-note-consistency-v1",
+        "status": "PASS",
+        "blocking_issues": [],
+        "diagnostics": {
+          "assessed_syllables": 422,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.3725,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 0,
+          "interior_rest_run_count": 0
+        }
+      },
+      "verification": {
+        "placed_words": 187,
+        "unplaced_words": 1,
+        "source_order": "PASS",
+        "pronunciation": "NOT_VERIFIED",
+        "placement_policy": "word_note_groups_v1",
+        "symbol_chains": "PASS",
+        "source_accounting": "PASS"
+      },
+      "notes_350_361": [
+        {
+          "index": 350,
+          "number": 351,
+          "start_s": 151.66499999929138,
+          "end_s": 151.94999999929138,
+          "text": "수",
+          "action": "WORD_START",
+          "source_word": 137
+        },
+        {
+          "index": 351,
+          "number": 352,
+          "start_s": 151.94999999929138,
+          "end_s": 152.29499999929138,
+          "text": "있",
+          "action": "WORD_START",
+          "source_word": 138
+        },
+        {
+          "index": 352,
+          "number": 353,
+          "start_s": 152.29499999929138,
+          "end_s": 153.16999999929138,
+          "text": "어",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 138
+        },
+        {
+          "index": 353,
+          "number": 354,
+          "start_s": 153.16999999929138,
+          "end_s": 153.3999999992914,
+          "text": "-",
+          "action": "CONTINUE",
+          "source_word": 138
+        },
+        {
+          "index": 354,
+          "number": 355,
+          "start_s": 153.7449999992914,
+          "end_s": 153.9299999992914,
+          "text": "la",
+          "action": "UNASSIGNED_ORIGINAL",
+          "source_word": null
+        },
+        {
+          "index": 355,
+          "number": 356,
+          "start_s": 153.9299999992914,
+          "end_s": 154.29999999929137,
+          "text": "나",
+          "action": "WORD_START",
+          "source_word": 139
+        },
+        {
+          "index": 356,
+          "number": 357,
+          "start_s": 154.29999999929137,
+          "end_s": 154.54999999929137,
+          "text": "를",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 139
+        },
+        {
+          "index": 357,
+          "number": 358,
+          "start_s": 154.54999999929137,
+          "end_s": 154.88499999929138,
+          "text": "지",
+          "action": "WORD_START",
+          "source_word": 140
+        },
+        {
+          "index": 358,
+          "number": 359,
+          "start_s": 154.88499999929138,
+          "end_s": 155.22499999929138,
+          "text": "켜",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 140
+        },
+        {
+          "index": 359,
+          "number": 360,
+          "start_s": 155.22499999929138,
+          "end_s": 156.6599999992914,
+          "text": "봐",
+          "action": "WORD_START",
+          "source_word": 141
+        },
+        {
+          "index": 360,
+          "number": 361,
+          "start_s": 189.50999999929138,
+          "end_s": 190.00999999929138,
+          "text": "외",
+          "action": "WORD_START",
+          "source_word": 142
+        },
+        {
+          "index": 361,
+          "number": 362,
+          "start_s": 190.00999999929138,
+          "end_s": 190.25999999929138,
+          "text": "로",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 142
+        }
+      ]
+    },
+    {
+      "coefficient": 2.0,
+      "elapsed_seconds": 0.20300000000133878,
+      "head_139": 355,
+      "span_139": [
+        355,
+        356
+      ],
+      "unplaced_words": 1,
+      "assigned_notes": 475,
+      "consistency": {
+        "policy": "observed-note-consistency-v1",
+        "status": "PASS",
+        "blocking_issues": [],
+        "diagnostics": {
+          "assessed_syllables": 422,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.3725,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 0,
+          "interior_rest_run_count": 0
+        }
+      },
+      "verification": {
+        "placed_words": 187,
+        "unplaced_words": 1,
+        "source_order": "PASS",
+        "pronunciation": "NOT_VERIFIED",
+        "placement_policy": "word_note_groups_v1",
+        "symbol_chains": "PASS",
+        "source_accounting": "PASS"
+      },
+      "notes_350_361": [
+        {
+          "index": 350,
+          "number": 351,
+          "start_s": 151.66499999929138,
+          "end_s": 151.94999999929138,
+          "text": "수",
+          "action": "WORD_START",
+          "source_word": 137
+        },
+        {
+          "index": 351,
+          "number": 352,
+          "start_s": 151.94999999929138,
+          "end_s": 152.29499999929138,
+          "text": "있",
+          "action": "WORD_START",
+          "source_word": 138
+        },
+        {
+          "index": 352,
+          "number": 353,
+          "start_s": 152.29499999929138,
+          "end_s": 153.16999999929138,
+          "text": "어",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 138
+        },
+        {
+          "index": 353,
+          "number": 354,
+          "start_s": 153.16999999929138,
+          "end_s": 153.3999999992914,
+          "text": "-",
+          "action": "CONTINUE",
+          "source_word": 138
+        },
+        {
+          "index": 354,
+          "number": 355,
+          "start_s": 153.7449999992914,
+          "end_s": 153.9299999992914,
+          "text": "la",
+          "action": "UNASSIGNED_ORIGINAL",
+          "source_word": null
+        },
+        {
+          "index": 355,
+          "number": 356,
+          "start_s": 153.9299999992914,
+          "end_s": 154.29999999929137,
+          "text": "나",
+          "action": "WORD_START",
+          "source_word": 139
+        },
+        {
+          "index": 356,
+          "number": 357,
+          "start_s": 154.29999999929137,
+          "end_s": 154.54999999929137,
+          "text": "를",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 139
+        },
+        {
+          "index": 357,
+          "number": 358,
+          "start_s": 154.54999999929137,
+          "end_s": 154.88499999929138,
+          "text": "지",
+          "action": "WORD_START",
+          "source_word": 140
+        },
+        {
+          "index": 358,
+          "number": 359,
+          "start_s": 154.88499999929138,
+          "end_s": 155.22499999929138,
+          "text": "켜",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 140
+        },
+        {
+          "index": 359,
+          "number": 360,
+          "start_s": 155.22499999929138,
+          "end_s": 156.6599999992914,
+          "text": "봐",
+          "action": "WORD_START",
+          "source_word": 141
+        },
+        {
+          "index": 360,
+          "number": 361,
+          "start_s": 189.50999999929138,
+          "end_s": 190.00999999929138,
+          "text": "외",
+          "action": "WORD_START",
+          "source_word": 142
+        },
+        {
+          "index": 361,
+          "number": 362,
+          "start_s": 190.00999999929138,
+          "end_s": 190.25999999929138,
+          "text": "로",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 142
+        }
+      ]
+    },
+    {
+      "coefficient": 2.5,
+      "elapsed_seconds": 0.20399999999790452,
+      "head_139": 355,
+      "span_139": [
+        355,
+        356
+      ],
+      "unplaced_words": 3,
+      "assigned_notes": 470,
+      "consistency": {
+        "policy": "observed-note-consistency-v1",
+        "status": "PASS",
+        "blocking_issues": [],
+        "diagnostics": {
+          "assessed_syllables": 416,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.1475,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 0,
+          "interior_rest_run_count": 0
+        }
+      },
+      "verification": {
+        "placed_words": 185,
+        "unplaced_words": 3,
+        "source_order": "PASS",
+        "pronunciation": "NOT_VERIFIED",
+        "placement_policy": "word_note_groups_v1",
+        "symbol_chains": "PASS",
+        "source_accounting": "PASS"
+      },
+      "notes_350_361": [
+        {
+          "index": 350,
+          "number": 351,
+          "start_s": 151.66499999929138,
+          "end_s": 151.94999999929138,
+          "text": "수",
+          "action": "WORD_START",
+          "source_word": 137
+        },
+        {
+          "index": 351,
+          "number": 352,
+          "start_s": 151.94999999929138,
+          "end_s": 152.29499999929138,
+          "text": "있",
+          "action": "WORD_START",
+          "source_word": 138
+        },
+        {
+          "index": 352,
+          "number": 353,
+          "start_s": 152.29499999929138,
+          "end_s": 153.16999999929138,
+          "text": "어",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 138
+        },
+        {
+          "index": 353,
+          "number": 354,
+          "start_s": 153.16999999929138,
+          "end_s": 153.3999999992914,
+          "text": "-",
+          "action": "CONTINUE",
+          "source_word": 138
+        },
+        {
+          "index": 354,
+          "number": 355,
+          "start_s": 153.7449999992914,
+          "end_s": 153.9299999992914,
+          "text": "la",
+          "action": "UNASSIGNED_ORIGINAL",
+          "source_word": null
+        },
+        {
+          "index": 355,
+          "number": 356,
+          "start_s": 153.9299999992914,
+          "end_s": 154.29999999929137,
+          "text": "나",
+          "action": "WORD_START",
+          "source_word": 139
+        },
+        {
+          "index": 356,
+          "number": 357,
+          "start_s": 154.29999999929137,
+          "end_s": 154.54999999929137,
+          "text": "를",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 139
+        },
+        {
+          "index": 357,
+          "number": 358,
+          "start_s": 154.54999999929137,
+          "end_s": 154.88499999929138,
+          "text": "지",
+          "action": "WORD_START",
+          "source_word": 140
+        },
+        {
+          "index": 358,
+          "number": 359,
+          "start_s": 154.88499999929138,
+          "end_s": 155.22499999929138,
+          "text": "켜",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 140
+        },
+        {
+          "index": 359,
+          "number": 360,
+          "start_s": 155.22499999929138,
+          "end_s": 156.6599999992914,
+          "text": "봐",
+          "action": "WORD_START",
+          "source_word": 141
+        },
+        {
+          "index": 360,
+          "number": 361,
+          "start_s": 189.50999999929138,
+          "end_s": 190.00999999929138,
+          "text": "외",
+          "action": "WORD_START",
+          "source_word": 142
+        },
+        {
+          "index": 361,
+          "number": 362,
+          "start_s": 190.00999999929138,
+          "end_s": 190.25999999929138,
+          "text": "로",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 142
+        }
+      ]
+    },
+    {
+      "coefficient": 2.75,
+      "elapsed_seconds": 0.20300000000133878,
+      "head_139": 355,
+      "span_139": [
+        355,
+        356
+      ],
+      "unplaced_words": 4,
+      "assigned_notes": 469,
+      "consistency": {
+        "policy": "observed-note-consistency-v1",
+        "status": "PASS",
+        "blocking_issues": [],
+        "diagnostics": {
+          "assessed_syllables": 415,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.1375,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 0,
+          "interior_rest_run_count": 0
+        }
+      },
+      "verification": {
+        "placed_words": 184,
+        "unplaced_words": 4,
+        "source_order": "PASS",
+        "pronunciation": "NOT_VERIFIED",
+        "placement_policy": "word_note_groups_v1",
+        "symbol_chains": "PASS",
+        "source_accounting": "PASS"
+      },
+      "notes_350_361": [
+        {
+          "index": 350,
+          "number": 351,
+          "start_s": 151.66499999929138,
+          "end_s": 151.94999999929138,
+          "text": "수",
+          "action": "WORD_START",
+          "source_word": 137
+        },
+        {
+          "index": 351,
+          "number": 352,
+          "start_s": 151.94999999929138,
+          "end_s": 152.29499999929138,
+          "text": "있",
+          "action": "WORD_START",
+          "source_word": 138
+        },
+        {
+          "index": 352,
+          "number": 353,
+          "start_s": 152.29499999929138,
+          "end_s": 153.16999999929138,
+          "text": "어",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 138
+        },
+        {
+          "index": 353,
+          "number": 354,
+          "start_s": 153.16999999929138,
+          "end_s": 153.3999999992914,
+          "text": "-",
+          "action": "CONTINUE",
+          "source_word": 138
+        },
+        {
+          "index": 354,
+          "number": 355,
+          "start_s": 153.7449999992914,
+          "end_s": 153.9299999992914,
+          "text": "la",
+          "action": "UNASSIGNED_ORIGINAL",
+          "source_word": null
+        },
+        {
+          "index": 355,
+          "number": 356,
+          "start_s": 153.9299999992914,
+          "end_s": 154.29999999929137,
+          "text": "나",
+          "action": "WORD_START",
+          "source_word": 139
+        },
+        {
+          "index": 356,
+          "number": 357,
+          "start_s": 154.29999999929137,
+          "end_s": 154.54999999929137,
+          "text": "를",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 139
+        },
+        {
+          "index": 357,
+          "number": 358,
+          "start_s": 154.54999999929137,
+          "end_s": 154.88499999929138,
+          "text": "지",
+          "action": "WORD_START",
+          "source_word": 140
+        },
+        {
+          "index": 358,
+          "number": 359,
+          "start_s": 154.88499999929138,
+          "end_s": 155.22499999929138,
+          "text": "켜",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 140
+        },
+        {
+          "index": 359,
+          "number": 360,
+          "start_s": 155.22499999929138,
+          "end_s": 156.6599999992914,
+          "text": "봐",
+          "action": "WORD_START",
+          "source_word": 141
+        },
+        {
+          "index": 360,
+          "number": 361,
+          "start_s": 189.50999999929138,
+          "end_s": 190.00999999929138,
+          "text": "외",
+          "action": "WORD_START",
+          "source_word": 142
+        },
+        {
+          "index": 361,
+          "number": 362,
+          "start_s": 190.00999999929138,
+          "end_s": 190.25999999929138,
+          "text": "로",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 142
+        }
+      ]
+    },
+    {
+      "coefficient": 3.0,
+      "elapsed_seconds": 0.21899999999732245,
+      "head_139": 355,
+      "span_139": [
+        355,
+        356
+      ],
+      "unplaced_words": 4,
+      "assigned_notes": 469,
+      "consistency": {
+        "policy": "observed-note-consistency-v1",
+        "status": "PASS",
+        "blocking_issues": [],
+        "diagnostics": {
+          "assessed_syllables": 415,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.1375,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 0,
+          "interior_rest_run_count": 0
+        }
+      },
+      "verification": {
+        "placed_words": 184,
+        "unplaced_words": 4,
+        "source_order": "PASS",
+        "pronunciation": "NOT_VERIFIED",
+        "placement_policy": "word_note_groups_v1",
+        "symbol_chains": "PASS",
+        "source_accounting": "PASS"
+      },
+      "notes_350_361": [
+        {
+          "index": 350,
+          "number": 351,
+          "start_s": 151.66499999929138,
+          "end_s": 151.94999999929138,
+          "text": "수",
+          "action": "WORD_START",
+          "source_word": 137
+        },
+        {
+          "index": 351,
+          "number": 352,
+          "start_s": 151.94999999929138,
+          "end_s": 152.29499999929138,
+          "text": "있",
+          "action": "WORD_START",
+          "source_word": 138
+        },
+        {
+          "index": 352,
+          "number": 353,
+          "start_s": 152.29499999929138,
+          "end_s": 153.16999999929138,
+          "text": "어",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 138
+        },
+        {
+          "index": 353,
+          "number": 354,
+          "start_s": 153.16999999929138,
+          "end_s": 153.3999999992914,
+          "text": "-",
+          "action": "CONTINUE",
+          "source_word": 138
+        },
+        {
+          "index": 354,
+          "number": 355,
+          "start_s": 153.7449999992914,
+          "end_s": 153.9299999992914,
+          "text": "la",
+          "action": "UNASSIGNED_ORIGINAL",
+          "source_word": null
+        },
+        {
+          "index": 355,
+          "number": 356,
+          "start_s": 153.9299999992914,
+          "end_s": 154.29999999929137,
+          "text": "나",
+          "action": "WORD_START",
+          "source_word": 139
+        },
+        {
+          "index": 356,
+          "number": 357,
+          "start_s": 154.29999999929137,
+          "end_s": 154.54999999929137,
+          "text": "를",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 139
+        },
+        {
+          "index": 357,
+          "number": 358,
+          "start_s": 154.54999999929137,
+          "end_s": 154.88499999929138,
+          "text": "지",
+          "action": "WORD_START",
+          "source_word": 140
+        },
+        {
+          "index": 358,
+          "number": 359,
+          "start_s": 154.88499999929138,
+          "end_s": 155.22499999929138,
+          "text": "켜",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 140
+        },
+        {
+          "index": 359,
+          "number": 360,
+          "start_s": 155.22499999929138,
+          "end_s": 156.6599999992914,
+          "text": "봐",
+          "action": "WORD_START",
+          "source_word": 141
+        },
+        {
+          "index": 360,
+          "number": 361,
+          "start_s": 189.50999999929138,
+          "end_s": 190.00999999929138,
+          "text": "외",
+          "action": "WORD_START",
+          "source_word": 142
+        },
+        {
+          "index": 361,
+          "number": 362,
+          "start_s": 190.00999999929138,
+          "end_s": 190.25999999929138,
+          "text": "로",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 142
+        }
+      ]
+    },
+    {
+      "coefficient": 3.5,
+      "elapsed_seconds": 0.2190000000045984,
+      "head_139": 355,
+      "span_139": [
+        355,
+        356
+      ],
+      "unplaced_words": 5,
+      "assigned_notes": 468,
+      "consistency": {
+        "policy": "observed-note-consistency-v1",
+        "status": "PASS",
+        "blocking_issues": [],
+        "diagnostics": {
+          "assessed_syllables": 413,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.1375,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 0,
+          "interior_rest_run_count": 0
+        }
+      },
+      "verification": {
+        "placed_words": 183,
+        "unplaced_words": 5,
+        "source_order": "PASS",
+        "pronunciation": "NOT_VERIFIED",
+        "placement_policy": "word_note_groups_v1",
+        "symbol_chains": "PASS",
+        "source_accounting": "PASS"
+      },
+      "notes_350_361": [
+        {
+          "index": 350,
+          "number": 351,
+          "start_s": 151.66499999929138,
+          "end_s": 151.94999999929138,
+          "text": "수",
+          "action": "WORD_START",
+          "source_word": 137
+        },
+        {
+          "index": 351,
+          "number": 352,
+          "start_s": 151.94999999929138,
+          "end_s": 152.29499999929138,
+          "text": "있",
+          "action": "WORD_START",
+          "source_word": 138
+        },
+        {
+          "index": 352,
+          "number": 353,
+          "start_s": 152.29499999929138,
+          "end_s": 153.16999999929138,
+          "text": "어",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 138
+        },
+        {
+          "index": 353,
+          "number": 354,
+          "start_s": 153.16999999929138,
+          "end_s": 153.3999999992914,
+          "text": "-",
+          "action": "CONTINUE",
+          "source_word": 138
+        },
+        {
+          "index": 354,
+          "number": 355,
+          "start_s": 153.7449999992914,
+          "end_s": 153.9299999992914,
+          "text": "la",
+          "action": "UNASSIGNED_ORIGINAL",
+          "source_word": null
+        },
+        {
+          "index": 355,
+          "number": 356,
+          "start_s": 153.9299999992914,
+          "end_s": 154.29999999929137,
+          "text": "나",
+          "action": "WORD_START",
+          "source_word": 139
+        },
+        {
+          "index": 356,
+          "number": 357,
+          "start_s": 154.29999999929137,
+          "end_s": 154.54999999929137,
+          "text": "를",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 139
+        },
+        {
+          "index": 357,
+          "number": 358,
+          "start_s": 154.54999999929137,
+          "end_s": 154.88499999929138,
+          "text": "지",
+          "action": "WORD_START",
+          "source_word": 140
+        },
+        {
+          "index": 358,
+          "number": 359,
+          "start_s": 154.88499999929138,
+          "end_s": 155.22499999929138,
+          "text": "켜",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 140
+        },
+        {
+          "index": 359,
+          "number": 360,
+          "start_s": 155.22499999929138,
+          "end_s": 156.6599999992914,
+          "text": "봐",
+          "action": "WORD_START",
+          "source_word": 141
+        },
+        {
+          "index": 360,
+          "number": 361,
+          "start_s": 189.50999999929138,
+          "end_s": 190.00999999929138,
+          "text": "외",
+          "action": "WORD_START",
+          "source_word": 142
+        },
+        {
+          "index": 361,
+          "number": 362,
+          "start_s": 190.00999999929138,
+          "end_s": 190.25999999929138,
+          "text": "로",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 142
+        }
+      ]
+    },
+    {
+      "coefficient": 4.0,
+      "elapsed_seconds": 0.20299999999406282,
+      "head_139": 354,
+      "span_139": [
+        354,
+        355,
+        356
+      ],
+      "unplaced_words": 6,
+      "assigned_notes": 468,
+      "consistency": {
+        "policy": "observed-note-consistency-v1",
+        "status": "PASS",
+        "blocking_issues": [],
+        "diagnostics": {
+          "assessed_syllables": 411,
+          "outside_note_count": 0,
+          "unconfirmed_outside_note_count": 0,
+          "confirmed_outside_note_count": 0,
+          "max_outside_note_gap_s": 0.1375,
+          "assessed_word_heads": 188,
+          "word_heads_inside_rests": 0,
+          "interior_rest_run_count": 0
+        }
+      },
+      "verification": {
+        "placed_words": 182,
+        "unplaced_words": 6,
+        "source_order": "PASS",
+        "pronunciation": "NOT_VERIFIED",
+        "placement_policy": "word_note_groups_v1",
+        "symbol_chains": "PASS",
+        "source_accounting": "PASS"
+      },
+      "notes_350_361": [
+        {
+          "index": 350,
+          "number": 351,
+          "start_s": 151.66499999929138,
+          "end_s": 151.94999999929138,
+          "text": "수",
+          "action": "WORD_START",
+          "source_word": 137
+        },
+        {
+          "index": 351,
+          "number": 352,
+          "start_s": 151.94999999929138,
+          "end_s": 152.29499999929138,
+          "text": "있",
+          "action": "WORD_START",
+          "source_word": 138
+        },
+        {
+          "index": 352,
+          "number": 353,
+          "start_s": 152.29499999929138,
+          "end_s": 153.16999999929138,
+          "text": "어",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 138
+        },
+        {
+          "index": 353,
+          "number": 354,
+          "start_s": 153.16999999929138,
+          "end_s": 153.3999999992914,
+          "text": "-",
+          "action": "CONTINUE",
+          "source_word": 138
+        },
+        {
+          "index": 354,
+          "number": 355,
+          "start_s": 153.7449999992914,
+          "end_s": 153.9299999992914,
+          "text": "나",
+          "action": "WORD_START",
+          "source_word": 139
+        },
+        {
+          "index": 355,
+          "number": 356,
+          "start_s": 153.9299999992914,
+          "end_s": 154.29999999929137,
+          "text": "-",
+          "action": "CONTINUE",
+          "source_word": 139
+        },
+        {
+          "index": 356,
+          "number": 357,
+          "start_s": 154.29999999929137,
+          "end_s": 154.54999999929137,
+          "text": "를",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 139
+        },
+        {
+          "index": 357,
+          "number": 358,
+          "start_s": 154.54999999929137,
+          "end_s": 154.88499999929138,
+          "text": "지",
+          "action": "WORD_START",
+          "source_word": 140
+        },
+        {
+          "index": 358,
+          "number": 359,
+          "start_s": 154.88499999929138,
+          "end_s": 155.22499999929138,
+          "text": "켜",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 140
+        },
+        {
+          "index": 359,
+          "number": 360,
+          "start_s": 155.22499999929138,
+          "end_s": 156.6599999992914,
+          "text": "봐",
+          "action": "WORD_START",
+          "source_word": 141
+        },
+        {
+          "index": 360,
+          "number": 361,
+          "start_s": 189.50999999929138,
+          "end_s": 190.00999999929138,
+          "text": "외",
+          "action": "WORD_START",
+          "source_word": 142
+        },
+        {
+          "index": 361,
+          "number": 362,
+          "start_s": 190.00999999929138,
+          "end_s": 190.25999999929138,
+          "text": "로",
+          "action": "TEXT_FRAGMENT",
+          "source_word": 142
+        }
+      ]
+    }
+  ],
+  "core_tests": [
+    {
+      "coefficient": 0.0,
+      "tests": 97,
+      "failures": [],
+      "errors": [],
+      "skipped": [],
+      "successful": true,
+      "log": "work\\buzz-code-fix-20261124\\head-interval-pilot\\matching-tests-coefficient-0.log"
+    },
+    {
+      "coefficient": 4.0,
+      "tests": 97,
+      "failures": [
+        {
+          "test": "test_similar_word_start_candidates_remain_review_required (tests.test_general_alignment.GeneralAlignmentTests)",
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_general_alignment.py\", line 228, in test_similar_word_start_candidates_remain_review_required\n    self.assertEqual('NEEDS_REVIEW', placed[0]['review_status'])\nAssertionError: 'NEEDS_REVIEW' != 'AUTO_CANDIDATE'\n- NEEDS_REVIEW\n+ AUTO_CANDIDATE\n\n"
+        },
+        {
+          "test": "test_boundary_choice_is_relative_and_never_changes_note_times (tests.test_joint_word_placement.JointWordPlacementTests) (offset=0.0)",
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_joint_word_placement.py\", line 66, in test_boundary_choice_is_relative_and_never_changes_note_times\n    self.assertEqual({0: '가', 1: '나', 2: '다', 3: '라'}, alignment['lyric_fields'])\nAssertionError: {0: '가', 1: '나', 2: '다', 3: '라'} != {0: '가', 1: '나다', 2: '라', 3: '-'}\n- {0: '가', 1: '나', 2: '다', 3: '라'}\n+ {0: '가', 1: '나다', 2: '라', 3: '-'}\n"
+        },
+        {
+          "test": "test_boundary_choice_is_relative_and_never_changes_note_times (tests.test_joint_word_placement.JointWordPlacementTests) (offset=17.35)",
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_joint_word_placement.py\", line 66, in test_boundary_choice_is_relative_and_never_changes_note_times\n    self.assertEqual({0: '가', 1: '나', 2: '다', 3: '라'}, alignment['lyric_fields'])\nAssertionError: {0: '가', 1: '나', 2: '다', 3: '라'} != {0: '가', 1: '나다', 2: '라', 3: '-'}\n- {0: '가', 1: '나', 2: '다', 3: '라'}\n+ {0: '가', 1: '나다', 2: '라', 3: '-'}\n"
+        },
+        {
+          "test": "test_saved_first_phrase_uses_three_available_attacks_before_next_token (tests.test_joint_word_placement.JointWordPlacementTests)",
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_joint_word_placement.py\", line 45, in test_saved_first_phrase_uses_three_available_attacks_before_next_token\n    self.assertEqual(dict(enumerate(case['expected_lyric_fields'])), alignment['lyric_fields'])\nAssertionError: {0: '첫', 1: '눈', 2: '에', 3: '널'} != {2: '널', 3: '-'}\n- {0: '첫', 1: '눈', 2: '에', 3: '널'}\n+ {2: '널', 3: '-'}\n"
+        },
+        {
+          "test": "test_sustain_layout_fee_does_not_drop_an_admissible_observed_word (tests.test_joint_word_placement.JointWordPlacementTests)",
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_joint_word_placement.py\", line 88, in test_sustain_layout_fee_does_not_drop_an_admissible_observed_word\n    self.assertEqual({0: [0, 1], 1: [2]}, alignment['word_spans'])\nAssertionError: {0: [0, 1], 1: [2]} != {1: [2]}\n- {0: [0, 1], 1: [2]}\n+ {1: [2]}\n"
+        }
+      ],
+      "errors": [],
+      "skipped": [],
+      "successful": false,
+      "log": "work\\buzz-code-fix-20261124\\head-interval-pilot\\matching-tests-coefficient-4.log"
+    }
+  ],
+  "extra_tests": [
+    {
+      "coefficient": 0.0,
+      "tests": 37,
+      "failures": [],
+      "errors": [],
+      "skipped": [],
+      "successful": true,
+      "log": "work\\buzz-code-fix-20261124\\head-interval-pilot\\extra-tests-coefficient-0.log"
+    },
+    {
+      "coefficient": 4.0,
+      "tests": 37,
+      "failures": [
+        {
+          "test": "test_fewer_notes_than_estimated_syllables_preserves_whole_source_token (tests.test_placement_regression.RunBoyRunPlacementRegressionTests) (case='first_tomorrow')",
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_placement_regression.py\", line 201, in test_fewer_notes_than_estimated_syllables_preserves_whole_source_token\n    self.assertNotIn(word_index, result['unplaced'])\nAssertionError: 0 unexpectedly found in {0: '여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다. 단어 시작 또는 관측된 내부 음절과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.'}\n"
+        }
+      ],
+      "errors": [],
+      "skipped": [],
+      "successful": false,
+      "log": "work\\buzz-code-fix-20261124\\head-interval-pilot\\extra-tests-coefficient-4.log"
+    }
+  ],
+  "actual_coefficient_threshold": {
+    "last_nonselecting": 3.6796875,
+    "first_selecting": 3.6875
+  },
+  "observed_inputs_unchanged": true,
+  "note_inputs_unchanged": true,
+  "source_files_unchanged": true,
+  "hashes_before": {
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\buzz-code-fix-20261124\\bounded-realignment-pilot\\result.json": "2a5502e210078ad70a8d2c8e8e77ad0f355a90415e63273afa67b163cd3d6fc5",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\880276e9-54dc-4457-86fe-bb1d04365905\\manifest.json": "4c98796203efa358f7742d40939a75079ddd014c1c5162e2f8d734b87a7a14fd",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\880276e9-54dc-4457-86fe-bb1d04365905\\audio\\result.json": "6db048d295acd95f95095a1fbed3a1b57ecc26a24b9e2599a3e6e5930d3f3b9b",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\880276e9-54dc-4457-86fe-bb1d04365905\\draft\\review-context.json": "0b7b7ab439341cccbc389cb44f02d0cb7abbb4e96ffd451a05f3582ac6860061",
+    "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버.svp": "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\buzz-hwalju-20261124\\활주_음원기준_전곡가사.txt": "27914cf1e44cd3f1e453742e557d86a02f52ee8c835c172b9288ac561d10012b",
+    "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\1_버즈(Buzz) - 활주 (Opening) 나루토_(Vocals).wav": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\svp_alignment\\alignment\\general_matching.py": "e5b6c7470659d899ea0b1ab440fcad5d393caf48ff67773846dd2740752b46d5",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_general_alignment.py": "cc2507e2abe7e72553d9ba07adf41c6b07b468429c18fb52e5e54a515d39bea1",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_joint_word_placement.py": "6cfc25eb6a49d2889527b6bfecdab9e99dcb4c307f0d369128b95fa3f21717fa",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_korean_lyrics.py": "205ba20f0eb10ada25eeb8724aaeeeeb784daefe5b287a6e5ffc8094322cfc2f",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_observed_syllable_placement.py": "2eaa83b141cf68c5980d70b2193983a5a43f29708ea363bc7716ef66ed5b803a",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_multitrack_alignment.py": "237ae5a877618145151bc1d1270a622d21a47cc19b1f489950c4b6c924edf23b",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_placement_regression.py": "b364cf8f2503d014d6737cfbe4102eb61e7e61f495e3dbb42a64d74e9eda818d",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_repeated_lyrics.py": "1669bca7eedb1592ffe74eec1037455ae881c7bf26cf7b2acc9a3195fe87db42",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_initialism_lyrics.py": "bef237ef4f366363eb8f59b90785ae48e5066a00843aef69924720ced686f26a",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_multitrack_repeat_compatibility.py": "b851c38a107933d1e0b19d14b9a9bacbcd9a926cc2afecb148c1f05aa3357cac",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_multitrack_dna_compatibility.py": "ee8cb90c2f087149c097cb48082957c109bb26d1223fae77e0f5207a3954cd9a"
+  },
+  "hashes_after": {
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\buzz-code-fix-20261124\\bounded-realignment-pilot\\result.json": "2a5502e210078ad70a8d2c8e8e77ad0f355a90415e63273afa67b163cd3d6fc5",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\880276e9-54dc-4457-86fe-bb1d04365905\\manifest.json": "4c98796203efa358f7742d40939a75079ddd014c1c5162e2f8d734b87a7a14fd",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\880276e9-54dc-4457-86fe-bb1d04365905\\audio\\result.json": "6db048d295acd95f95095a1fbed3a1b57ecc26a24b9e2599a3e6e5930d3f3b9b",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\880276e9-54dc-4457-86fe-bb1d04365905\\draft\\review-context.json": "0b7b7ab439341cccbc389cb44f02d0cb7abbb4e96ffd451a05f3582ac6860061",
+    "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버.svp": "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\buzz-hwalju-20261124\\활주_음원기준_전곡가사.txt": "27914cf1e44cd3f1e453742e557d86a02f52ee8c835c172b9288ac561d10012b",
+    "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\1_버즈(Buzz) - 활주 (Opening) 나루토_(Vocals).wav": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\svp_alignment\\alignment\\general_matching.py": "e5b6c7470659d899ea0b1ab440fcad5d393caf48ff67773846dd2740752b46d5",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_general_alignment.py": "cc2507e2abe7e72553d9ba07adf41c6b07b468429c18fb52e5e54a515d39bea1",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_joint_word_placement.py": "6cfc25eb6a49d2889527b6bfecdab9e99dcb4c307f0d369128b95fa3f21717fa",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_korean_lyrics.py": "205ba20f0eb10ada25eeb8724aaeeeeb784daefe5b287a6e5ffc8094322cfc2f",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_observed_syllable_placement.py": "2eaa83b141cf68c5980d70b2193983a5a43f29708ea363bc7716ef66ed5b803a",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_multitrack_alignment.py": "237ae5a877618145151bc1d1270a622d21a47cc19b1f489950c4b6c924edf23b",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_placement_regression.py": "b364cf8f2503d014d6737cfbe4102eb61e7e61f495e3dbb42a64d74e9eda818d",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_repeated_lyrics.py": "1669bca7eedb1592ffe74eec1037455ae881c7bf26cf7b2acc9a3195fe87db42",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_initialism_lyrics.py": "bef237ef4f366363eb8f59b90785ae48e5066a00843aef69924720ced686f26a",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_multitrack_repeat_compatibility.py": "b851c38a107933d1e0b19d14b9a9bacbcd9a926cc2afecb148c1f05aa3357cac",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_multitrack_dna_compatibility.py": "ee8cb90c2f087149c097cb48082957c109bb26d1223fae77e0f5207a3954cd9a"
+  }
+}

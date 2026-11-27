@@ -1,0 +1,55 @@
+{
+  "cwd": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing",
+  "command": [
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "started_utc": "2026-11-23T18:31:28.545877+00:00",
+  "finished_utc": "2026-11-23T18:33:20.047781+00:00",
+  "elapsed_seconds": 111.5,
+  "exit_code": 0,
+  "test_count": 467,
+  "unittest_seconds": 105.824,
+  "status": "PASS",
+  "log": "work\\buzz-code-fix-20261124\\gui-followup-final-unittest.log",
+  "failed_test_headers": [],
+  "sources": [
+    {
+      "path": "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버.svp",
+      "before": "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+      "after": "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+      "unchanged": true,
+      "matches_prior_expected": true
+    },
+    {
+      "path": "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 가사.txt",
+      "before": "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+      "after": "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+      "unchanged": true,
+      "matches_prior_expected": true
+    },
+    {
+      "path": "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\1_버즈(Buzz) - 활주 (Opening) 나루토_(Vocals).wav",
+      "before": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+      "after": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+      "unchanged": true,
+      "matches_prior_expected": true
+    }
+  ],
+  "existing_fixed": {
+    "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\buzz-hwalju-20261124\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_FIXED.svp",
+    "expected": "7be2d76a229511c2fd02cee9c30ff750e699de29667f8e95d24a8ce6a025e704",
+    "before": "7be2d76a229511c2fd02cee9c30ff750e699de29667f8e95d24a8ce6a025e704",
+    "after": "7be2d76a229511c2fd02cee9c30ff750e699de29667f8e95d24a8ce6a025e704",
+    "unchanged": true,
+    "matches_expected": true
+  },
+  "code_file_count": 133,
+  "code_files_changed_during_test": []
+}

@@ -1,0 +1,1971 @@
+{
+  "first": 239,
+  "stop": 280,
+  "text": "그렇게 살아가는 일인 걸\n투정은 할 수 없잖아\n뜨겁게 살아가는 자신을 믿어 예",
+  "source": "WAV verse 2, omitted from TXT",
+  "phrase_index": 6,
+  "crop_start": 112.48,
+  "crop_stop": 125.36,
+  "device": "cuda:0",
+  "raw_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\buzz-hwalju-20261124\\qwen-local-audit\\phrase-06-raw.json",
+  "aligned_words": [
+    {
+      "word_index": 0,
+      "line": 1,
+      "column": 1,
+      "source": "그렇게",
+      "normalized": "그렇게",
+      "status": "AUTO",
+      "reason": "",
+      "start": 112.64,
+      "end": 113.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "그",
+          "start": 112.64,
+          "end": 112.72
+        },
+        {
+          "text": "렇",
+          "start": 112.72,
+          "end": 112.88000000000001
+        },
+        {
+          "text": "게",
+          "start": 112.96000000000001,
+          "end": 113.04
+        }
+      ]
+    },
+    {
+      "word_index": 1,
+      "line": 1,
+      "column": 5,
+      "source": "살아가는",
+      "normalized": "살아가는",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 2,
+      "line": 1,
+      "column": 10,
+      "source": "일인",
+      "normalized": "일인",
+      "status": "AUTO",
+      "reason": "",
+      "start": 114.48,
+      "end": 115.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "일",
+          "start": 114.48,
+          "end": 115.04
+        },
+        {
+          "text": "인",
+          "start": 115.04,
+          "end": 115.2
+        }
+      ]
+    },
+    {
+      "word_index": 3,
+      "line": 1,
+      "column": 13,
+      "source": "걸",
+      "normalized": "걸",
+      "status": "AUTO",
+      "reason": "",
+      "start": 115.2,
+      "end": 115.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "걸",
+          "start": 115.2,
+          "end": 115.44
+        }
+      ]
+    },
+    {
+      "word_index": 4,
+      "line": 2,
+      "column": 1,
+      "source": "투정은",
+      "normalized": "투정은",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    },
+    {
+      "word_index": 5,
+      "line": 2,
+      "column": 5,
+      "source": "할",
+      "normalized": "할",
+      "status": "AUTO",
+      "reason": "",
+      "start": 116.64,
+      "end": 116.96000000000001,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "할",
+          "start": 116.64,
+          "end": 116.96000000000001
+        }
+      ]
+    },
+    {
+      "word_index": 6,
+      "line": 2,
+      "column": 7,
+      "source": "수",
+      "normalized": "수",
+      "status": "AUTO",
+      "reason": "",
+      "start": 116.96000000000001,
+      "end": 117.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "수",
+          "start": 116.96000000000001,
+          "end": 117.2
+        }
+      ]
+    },
+    {
+      "word_index": 7,
+      "line": 2,
+      "column": 9,
+      "source": "없잖아",
+      "normalized": "없잖아",
+      "status": "AUTO",
+      "reason": "",
+      "start": 117.68,
+      "end": 118.24000000000001,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "없",
+          "start": 117.68,
+          "end": 117.84
+        },
+        {
+          "text": "잖",
+          "start": 117.84,
+          "end": 118.16
+        },
+        {
+          "text": "아",
+          "start": 118.16,
+          "end": 118.24000000000001
+        }
+      ]
+    },
+    {
+      "word_index": 8,
+      "line": 3,
+      "column": 1,
+      "source": "뜨겁게",
+      "normalized": "뜨겁게",
+      "status": "AUTO",
+      "reason": "",
+      "start": 118.24000000000001,
+      "end": 118.88000000000001,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "뜨",
+          "start": 118.24000000000001,
+          "end": 118.56
+        },
+        {
+          "text": "겁",
+          "start": 118.64,
+          "end": 118.72
+        },
+        {
+          "text": "게",
+          "start": 118.80000000000001,
+          "end": 118.88000000000001
+        }
+      ]
+    },
+    {
+      "word_index": 9,
+      "line": 3,
+      "column": 5,
+      "source": "살아가는",
+      "normalized": "살아가는",
+      "status": "AUTO",
+      "reason": "",
+      "start": 118.88000000000001,
+      "end": 120.24000000000001,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "살",
+          "start": 118.88000000000001,
+          "end": 119.44
+        },
+        {
+          "text": "아",
+          "start": 119.44,
+          "end": 119.52000000000001
+        },
+        {
+          "text": "가",
+          "start": 119.60000000000001,
+          "end": 120.08
+        },
+        {
+          "text": "는",
+          "start": 120.08,
+          "end": 120.24000000000001
+        }
+      ]
+    },
+    {
+      "word_index": 10,
+      "line": 3,
+      "column": 10,
+      "source": "자신을",
+      "normalized": "자신을",
+      "status": "AUTO",
+      "reason": "",
+      "start": 120.24000000000001,
+      "end": 121.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "자",
+          "start": 120.24000000000001,
+          "end": 120.64
+        },
+        {
+          "text": "신",
+          "start": 120.72,
+          "end": 121.04
+        },
+        {
+          "text": "을",
+          "start": 121.12,
+          "end": 121.2
+        }
+      ]
+    },
+    {
+      "word_index": 11,
+      "line": 3,
+      "column": 14,
+      "source": "믿어",
+      "normalized": "믿어",
+      "status": "AUTO",
+      "reason": "",
+      "start": 121.52000000000001,
+      "end": 121.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [],
+      "observed_units": [
+        {
+          "text": "믿",
+          "start": 121.52000000000001,
+          "end": 121.76
+        },
+        {
+          "text": "어",
+          "start": 121.76,
+          "end": 121.84
+        }
+      ]
+    },
+    {
+      "word_index": 12,
+      "line": 3,
+      "column": 17,
+      "source": "예",
+      "normalized": "예",
+      "status": "UNKNOWN",
+      "reason": "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다.",
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "observation_issues": [
+        "Qwen 관측 시각이 WAV 범위를 벗어나거나 길이가 0 또는 음수입니다."
+      ],
+      "observed_units": []
+    }
+  ],
+  "raw_absolute_units": [
+    {
+      "text": "그",
+      "start_time": 112.64,
+      "end_time": 112.72
+    },
+    {
+      "text": "렇",
+      "start_time": 112.72,
+      "end_time": 112.88000000000001
+    },
+    {
+      "text": "게",
+      "start_time": 112.96000000000001,
+      "end_time": 113.04
+    },
+    {
+      "text": "살",
+      "start_time": 113.04,
+      "end_time": 113.60000000000001
+    },
+    {
+      "text": "아",
+      "start_time": 113.60000000000001,
+      "end_time": 113.76
+    },
+    {
+      "text": "가",
+      "start_time": 113.76,
+      "end_time": 113.76
+    },
+    {
+      "text": "는",
+      "start_time": 113.76,
+      "end_time": 114.48
+    },
+    {
+      "text": "일",
+      "start_time": 114.48,
+      "end_time": 115.04
+    },
+    {
+      "text": "인",
+      "start_time": 115.04,
+      "end_time": 115.2
+    },
+    {
+      "text": "걸",
+      "start_time": 115.2,
+      "end_time": 115.44
+    },
+    {
+      "text": "투",
+      "start_time": 115.84,
+      "end_time": 115.84
+    },
+    {
+      "text": "정",
+      "start_time": 115.84,
+      "end_time": 116.16000000000001
+    },
+    {
+      "text": "은",
+      "start_time": 116.48,
+      "end_time": 116.64
+    },
+    {
+      "text": "할",
+      "start_time": 116.64,
+      "end_time": 116.96000000000001
+    },
+    {
+      "text": "수",
+      "start_time": 116.96000000000001,
+      "end_time": 117.2
+    },
+    {
+      "text": "없",
+      "start_time": 117.68,
+      "end_time": 117.84
+    },
+    {
+      "text": "잖",
+      "start_time": 117.84,
+      "end_time": 118.16
+    },
+    {
+      "text": "아",
+      "start_time": 118.16,
+      "end_time": 118.24000000000001
+    },
+    {
+      "text": "뜨",
+      "start_time": 118.24000000000001,
+      "end_time": 118.56
+    },
+    {
+      "text": "겁",
+      "start_time": 118.64,
+      "end_time": 118.72
+    },
+    {
+      "text": "게",
+      "start_time": 118.80000000000001,
+      "end_time": 118.88000000000001
+    },
+    {
+      "text": "살",
+      "start_time": 118.88000000000001,
+      "end_time": 119.44
+    },
+    {
+      "text": "아",
+      "start_time": 119.44,
+      "end_time": 119.52000000000001
+    },
+    {
+      "text": "가",
+      "start_time": 119.60000000000001,
+      "end_time": 120.08
+    },
+    {
+      "text": "는",
+      "start_time": 120.08,
+      "end_time": 120.24000000000001
+    },
+    {
+      "text": "자",
+      "start_time": 120.24000000000001,
+      "end_time": 120.64
+    },
+    {
+      "text": "신",
+      "start_time": 120.72,
+      "end_time": 121.04
+    },
+    {
+      "text": "을",
+      "start_time": 121.12,
+      "end_time": 121.2
+    },
+    {
+      "text": "믿",
+      "start_time": 121.52000000000001,
+      "end_time": 121.76
+    },
+    {
+      "text": "어",
+      "start_time": 121.76,
+      "end_time": 121.84
+    },
+    {
+      "text": "예",
+      "start_time": 124.64,
+      "end_time": 124.64
+    }
+  ],
+  "comparisons": [
+    {
+      "text": "그",
+      "qwen_start": 112.64,
+      "qwen_end": 112.72,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 0,
+          "line": 1,
+          "column": 1,
+          "source": "그렇게",
+          "part": 0,
+          "spelling": "그",
+          "onset": 112.6325,
+          "end": 112.73249999999999,
+          "p": 0.265525,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "그",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 112.6325,
+          "word_end": 113.0525,
+          "note_index": 239,
+          "note_start": 112.68,
+          "note_end": 113.005,
+          "onset_error_s": 0.0475
+        }
+      ],
+      "mms_onset": 112.6325,
+      "mms_end": 112.73249999999999,
+      "onset_delta_s": 0.0075,
+      "end_delta_s": -0.0125,
+      "qwen_midpoint_original_note": 239
+    },
+    {
+      "text": "렇",
+      "qwen_start": 112.72,
+      "qwen_end": 112.88000000000001,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 0,
+          "line": 1,
+          "column": 1,
+          "source": "그렇게",
+          "part": 1,
+          "spelling": "렇",
+          "onset": 112.79249999999999,
+          "end": 112.93249999999999,
+          "p": 0.29748,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "렇",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 112.6325,
+          "word_end": 113.0525,
+          "note_index": 240,
+          "note_start": 113.005,
+          "note_end": 113.24,
+          "onset_error_s": 0.2125
+        }
+      ],
+      "mms_onset": 112.79249999999999,
+      "mms_end": 112.93249999999999,
+      "onset_delta_s": -0.0725,
+      "end_delta_s": -0.0525,
+      "qwen_midpoint_original_note": 239
+    },
+    {
+      "text": "게",
+      "qwen_start": 112.96000000000001,
+      "qwen_end": 113.04,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 0,
+          "line": 1,
+          "column": 1,
+          "source": "그렇게",
+          "part": 2,
+          "spelling": "게",
+          "onset": 112.99249999999999,
+          "end": 113.0525,
+          "p": 0.787558,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "게",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 112.6325,
+          "word_end": 113.0525,
+          "note_index": 241,
+          "note_start": 113.24,
+          "note_end": 113.58,
+          "onset_error_s": 0.2475
+        }
+      ],
+      "mms_onset": 112.99249999999999,
+      "mms_end": 113.0525,
+      "onset_delta_s": -0.0325,
+      "end_delta_s": -0.0125,
+      "qwen_midpoint_original_note": 239
+    },
+    {
+      "text": "살",
+      "qwen_start": 113.04,
+      "qwen_end": 113.60000000000001,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 1,
+          "line": 1,
+          "column": 5,
+          "source": "살아가는",
+          "part": 0,
+          "spelling": "살",
+          "onset": 113.1725,
+          "end": 113.59249999999999,
+          "p": 0.642036,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "살",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 113.1725,
+          "word_end": 114.51249999999999,
+          "note_index": 242,
+          "note_start": 113.58,
+          "note_end": 113.815,
+          "onset_error_s": 0.4075
+        }
+      ],
+      "mms_onset": 113.1725,
+      "mms_end": 113.59249999999999,
+      "onset_delta_s": -0.1325,
+      "end_delta_s": 0.0075,
+      "qwen_midpoint_original_note": 241
+    },
+    {
+      "text": "아",
+      "qwen_start": 113.60000000000001,
+      "qwen_end": 113.76,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 1,
+          "line": 1,
+          "column": 5,
+          "source": "살아가는",
+          "part": 1,
+          "spelling": "아",
+          "onset": 113.65249999999999,
+          "end": 113.6725,
+          "p": 0.944757,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "아",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 113.1725,
+          "word_end": 114.51249999999999,
+          "note_index": 243,
+          "note_start": 113.815,
+          "note_end": 114.105,
+          "onset_error_s": 0.1625
+        }
+      ],
+      "mms_onset": 113.65249999999999,
+      "mms_end": 113.6725,
+      "onset_delta_s": -0.0525,
+      "end_delta_s": 0.0875,
+      "qwen_midpoint_original_note": 242
+    },
+    {
+      "text": "가",
+      "qwen_start": 113.76,
+      "qwen_end": 113.76,
+      "unit_valid": false,
+      "mms_parts": [
+        {
+          "word": 1,
+          "line": 1,
+          "column": 5,
+          "source": "살아가는",
+          "part": 2,
+          "spelling": "가",
+          "onset": 113.79249999999999,
+          "end": 113.93249999999999,
+          "p": 0.915314,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "가",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 113.1725,
+          "word_end": 114.51249999999999,
+          "note_index": 244,
+          "note_start": 114.105,
+          "note_end": 114.295,
+          "onset_error_s": 0.3125
+        }
+      ],
+      "mms_onset": 113.79249999999999,
+      "mms_end": 113.93249999999999,
+      "onset_delta_s": -0.0325,
+      "end_delta_s": -0.1725,
+      "qwen_midpoint_original_note": 242
+    },
+    {
+      "text": "는",
+      "qwen_start": 113.76,
+      "qwen_end": 114.48,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 1,
+          "line": 1,
+          "column": 5,
+          "source": "살아가는",
+          "part": 3,
+          "spelling": "는",
+          "onset": 114.2725,
+          "end": 114.51249999999999,
+          "p": 0.50548,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 3,
+          "source_end": 4,
+          "source_text": "는",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 113.1725,
+          "word_end": 114.51249999999999,
+          "note_index": 245,
+          "note_start": 114.295,
+          "note_end": 114.5,
+          "onset_error_s": 0.0225
+        }
+      ],
+      "mms_onset": 114.2725,
+      "mms_end": 114.51249999999999,
+      "onset_delta_s": -0.5125,
+      "end_delta_s": -0.0325,
+      "qwen_midpoint_original_note": 244
+    },
+    {
+      "text": "일",
+      "qwen_start": 114.48,
+      "qwen_end": 115.04,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 2,
+          "line": 1,
+          "column": 10,
+          "source": "일인",
+          "part": 0,
+          "spelling": "일",
+          "onset": 114.57249999999999,
+          "end": 115.01249999999999,
+          "p": 0.35415,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "일",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 114.57249999999999,
+          "word_end": 115.15249999999999,
+          "note_index": 246,
+          "note_start": 114.5,
+          "note_end": 114.81,
+          "onset_error_s": -0.0725
+        }
+      ],
+      "mms_onset": 114.57249999999999,
+      "mms_end": 115.01249999999999,
+      "onset_delta_s": -0.0925,
+      "end_delta_s": 0.0275,
+      "qwen_midpoint_original_note": 246
+    },
+    {
+      "text": "인",
+      "qwen_start": 115.04,
+      "qwen_end": 115.2,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 2,
+          "line": 1,
+          "column": 10,
+          "source": "일인",
+          "part": 1,
+          "spelling": "인",
+          "onset": 115.0525,
+          "end": 115.15249999999999,
+          "p": 0.9407,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "인",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 114.57249999999999,
+          "word_end": 115.15249999999999,
+          "note_index": 248,
+          "note_start": 115.015,
+          "note_end": 115.21,
+          "onset_error_s": -0.0375
+        }
+      ],
+      "mms_onset": 115.0525,
+      "mms_end": 115.15249999999999,
+      "onset_delta_s": -0.0125,
+      "end_delta_s": 0.0475,
+      "qwen_midpoint_original_note": 248
+    },
+    {
+      "text": "걸",
+      "qwen_start": 115.2,
+      "qwen_end": 115.44,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 3,
+          "line": 1,
+          "column": 13,
+          "source": "걸",
+          "part": 0,
+          "spelling": "걸",
+          "onset": 115.21249999999999,
+          "end": 115.4125,
+          "p": 0.337622,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "걸",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 115.21249999999999,
+          "word_end": 115.4125,
+          "note_index": 249,
+          "note_start": 115.21,
+          "note_end": 115.46,
+          "onset_error_s": -0.0025
+        }
+      ],
+      "mms_onset": 115.21249999999999,
+      "mms_end": 115.4125,
+      "onset_delta_s": -0.0125,
+      "end_delta_s": 0.0275,
+      "qwen_midpoint_original_note": 249
+    },
+    {
+      "text": "투",
+      "qwen_start": 115.84,
+      "qwen_end": 115.84,
+      "unit_valid": false,
+      "mms_parts": [
+        {
+          "word": 4,
+          "line": 2,
+          "column": 1,
+          "source": "투정은",
+          "part": 0,
+          "spelling": "투",
+          "onset": 115.8325,
+          "end": 115.93249999999999,
+          "p": 0.350867,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "투",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 115.8325,
+          "word_end": 116.65249999999999,
+          "note_index": 250,
+          "note_start": 115.9,
+          "note_end": 116.095,
+          "onset_error_s": 0.0675
+        }
+      ],
+      "mms_onset": 115.8325,
+      "mms_end": 115.93249999999999,
+      "onset_delta_s": 0.0075,
+      "end_delta_s": -0.0925
+    },
+    {
+      "text": "정",
+      "qwen_start": 115.84,
+      "qwen_end": 116.16000000000001,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 4,
+          "line": 2,
+          "column": 1,
+          "source": "투정은",
+          "part": 1,
+          "spelling": "정",
+          "onset": 115.99249999999999,
+          "end": 116.4725,
+          "p": 0.219968,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "정",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 115.8325,
+          "word_end": 116.65249999999999,
+          "note_index": 251,
+          "note_start": 116.095,
+          "note_end": 116.46,
+          "onset_error_s": 0.1025
+        }
+      ],
+      "mms_onset": 115.99249999999999,
+      "mms_end": 116.4725,
+      "onset_delta_s": -0.1525,
+      "end_delta_s": -0.3125,
+      "qwen_midpoint_original_note": 250
+    },
+    {
+      "text": "은",
+      "qwen_start": 116.48,
+      "qwen_end": 116.64,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 4,
+          "line": 2,
+          "column": 1,
+          "source": "투정은",
+          "part": 2,
+          "spelling": "은",
+          "onset": 116.49249999999999,
+          "end": 116.65249999999999,
+          "p": 0.470691,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "은",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 115.8325,
+          "word_end": 116.65249999999999,
+          "note_index": 252,
+          "note_start": 116.46,
+          "note_end": 116.63,
+          "onset_error_s": -0.0325
+        }
+      ],
+      "mms_onset": 116.49249999999999,
+      "mms_end": 116.65249999999999,
+      "onset_delta_s": -0.0125,
+      "end_delta_s": -0.0125,
+      "qwen_midpoint_original_note": 252
+    },
+    {
+      "text": "할",
+      "qwen_start": 116.64,
+      "qwen_end": 116.96000000000001,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 5,
+          "line": 2,
+          "column": 5,
+          "source": "할",
+          "part": 0,
+          "spelling": "할",
+          "onset": 116.8325,
+          "end": 116.9725,
+          "p": 0.11839,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "할",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 116.8325,
+          "word_end": 116.9725,
+          "note_index": 254,
+          "note_start": 116.815,
+          "note_end": 117.21,
+          "onset_error_s": -0.0175
+        }
+      ],
+      "mms_onset": 116.8325,
+      "mms_end": 116.9725,
+      "onset_delta_s": -0.1925,
+      "end_delta_s": -0.0125,
+      "qwen_midpoint_original_note": 253
+    },
+    {
+      "text": "수",
+      "qwen_start": 116.96000000000001,
+      "qwen_end": 117.2,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 6,
+          "line": 2,
+          "column": 7,
+          "source": "수",
+          "part": 0,
+          "spelling": "수",
+          "onset": 117.1125,
+          "end": 117.2725,
+          "p": 0.73455,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "수",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 117.1125,
+          "word_end": 117.2725,
+          "note_index": 255,
+          "note_start": 117.21,
+          "note_end": 117.38,
+          "onset_error_s": 0.0975
+        }
+      ],
+      "mms_onset": 117.1125,
+      "mms_end": 117.2725,
+      "onset_delta_s": -0.1525,
+      "end_delta_s": -0.0725,
+      "qwen_midpoint_original_note": 254
+    },
+    {
+      "text": "없",
+      "qwen_start": 117.68,
+      "qwen_end": 117.84,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 7,
+          "line": 2,
+          "column": 9,
+          "source": "없잖아",
+          "part": 0,
+          "spelling": "없",
+          "onset": 117.3925,
+          "end": 117.8925,
+          "p": 0.199552,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "없",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 117.3925,
+          "word_end": 118.1925,
+          "note_index": 256,
+          "note_start": 117.38,
+          "note_end": 117.665,
+          "onset_error_s": -0.0125
+        }
+      ],
+      "mms_onset": 117.3925,
+      "mms_end": 117.8925,
+      "onset_delta_s": 0.2875,
+      "end_delta_s": -0.0525,
+      "qwen_midpoint_original_note": 257
+    },
+    {
+      "text": "잖",
+      "qwen_start": 117.84,
+      "qwen_end": 118.16,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 7,
+          "line": 2,
+          "column": 9,
+          "source": "없잖아",
+          "part": 1,
+          "spelling": "잖",
+          "onset": 117.8925,
+          "end": 118.1725,
+          "p": 0.406919,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "잖",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 117.3925,
+          "word_end": 118.1925,
+          "note_index": 258,
+          "note_start": 117.93499999929138,
+          "note_end": 118.12999999929139,
+          "onset_error_s": 0.0425
+        }
+      ],
+      "mms_onset": 117.8925,
+      "mms_end": 118.1725,
+      "onset_delta_s": -0.0525,
+      "end_delta_s": -0.0125,
+      "qwen_midpoint_original_note": 258
+    },
+    {
+      "text": "아",
+      "qwen_start": 118.16,
+      "qwen_end": 118.24000000000001,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 7,
+          "line": 2,
+          "column": 9,
+          "source": "없잖아",
+          "part": 2,
+          "spelling": "아",
+          "onset": 118.1725,
+          "end": 118.1925,
+          "p": 0.777646,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "아",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 117.3925,
+          "word_end": 118.1925,
+          "note_index": 259,
+          "note_start": 118.12999999929139,
+          "note_end": 118.27999999929138,
+          "onset_error_s": -0.0425
+        }
+      ],
+      "mms_onset": 118.1725,
+      "mms_end": 118.1925,
+      "onset_delta_s": -0.0125,
+      "end_delta_s": 0.0475,
+      "qwen_midpoint_original_note": 259
+    },
+    {
+      "text": "뜨",
+      "qwen_start": 118.24000000000001,
+      "qwen_end": 118.56,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 8,
+          "line": 3,
+          "column": 1,
+          "source": "뜨겁게",
+          "part": 0,
+          "spelling": "뜨",
+          "onset": 118.2525,
+          "end": 118.6325,
+          "p": 0.24172,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "뜨",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 118.2525,
+          "word_end": 118.8925,
+          "note_index": 260,
+          "note_start": 118.50499999929139,
+          "note_end": 118.63999999929138,
+          "onset_error_s": 0.2525
+        }
+      ],
+      "mms_onset": 118.2525,
+      "mms_end": 118.6325,
+      "onset_delta_s": -0.0125,
+      "end_delta_s": -0.0725
+    },
+    {
+      "text": "겁",
+      "qwen_start": 118.64,
+      "qwen_end": 118.72,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 8,
+          "line": 3,
+          "column": 1,
+          "source": "뜨겁게",
+          "part": 1,
+          "spelling": "겁",
+          "onset": 118.6325,
+          "end": 118.7525,
+          "p": 0.334691,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "겁",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 118.2525,
+          "word_end": 118.8925,
+          "note_index": 261,
+          "note_start": 118.63999999929138,
+          "note_end": 118.83499999929138,
+          "onset_error_s": 0.0075
+        }
+      ],
+      "mms_onset": 118.6325,
+      "mms_end": 118.7525,
+      "onset_delta_s": 0.0075,
+      "end_delta_s": -0.0325,
+      "qwen_midpoint_original_note": 261
+    },
+    {
+      "text": "게",
+      "qwen_start": 118.80000000000001,
+      "qwen_end": 118.88000000000001,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 8,
+          "line": 3,
+          "column": 1,
+          "source": "뜨겁게",
+          "part": 2,
+          "spelling": "게",
+          "onset": 118.8125,
+          "end": 118.8925,
+          "p": 0.049078,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "게",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 118.2525,
+          "word_end": 118.8925,
+          "note_index": 262,
+          "note_start": 118.83499999929138,
+          "note_end": 119.05999999929138,
+          "onset_error_s": 0.0225
+        }
+      ],
+      "mms_onset": 118.8125,
+      "mms_end": 118.8925,
+      "onset_delta_s": -0.0125,
+      "end_delta_s": -0.0125,
+      "qwen_midpoint_original_note": 262
+    },
+    {
+      "text": "살",
+      "qwen_start": 118.88000000000001,
+      "qwen_end": 119.44,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 9,
+          "line": 3,
+          "column": 5,
+          "source": "살아가는",
+          "part": 0,
+          "spelling": "살",
+          "onset": 118.99249999999999,
+          "end": 119.4125,
+          "p": 0.587949,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "살",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 118.99249999999999,
+          "word_end": 120.2525,
+          "note_index": 263,
+          "note_start": 119.05999999929138,
+          "note_end": 119.20999999929138,
+          "onset_error_s": 0.0675
+        }
+      ],
+      "mms_onset": 118.99249999999999,
+      "mms_end": 119.4125,
+      "onset_delta_s": -0.1125,
+      "end_delta_s": 0.0275,
+      "qwen_midpoint_original_note": 263
+    },
+    {
+      "text": "아",
+      "qwen_start": 119.44,
+      "qwen_end": 119.52000000000001,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 9,
+          "line": 3,
+          "column": 5,
+          "source": "살아가는",
+          "part": 1,
+          "spelling": "아",
+          "onset": 119.4725,
+          "end": 119.49249999999999,
+          "p": 0.862583,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "아",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 118.99249999999999,
+          "word_end": 120.2525,
+          "note_index": 265,
+          "note_start": 119.39999999929138,
+          "note_end": 119.64499999929139,
+          "onset_error_s": -0.0725
+        }
+      ],
+      "mms_onset": 119.4725,
+      "mms_end": 119.49249999999999,
+      "onset_delta_s": -0.0325,
+      "end_delta_s": 0.0275,
+      "qwen_midpoint_original_note": 265
+    },
+    {
+      "text": "가",
+      "qwen_start": 119.60000000000001,
+      "qwen_end": 120.08,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 9,
+          "line": 3,
+          "column": 5,
+          "source": "살아가는",
+          "part": 2,
+          "spelling": "가",
+          "onset": 119.6125,
+          "end": 119.73249999999999,
+          "p": 0.279815,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "가",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 118.99249999999999,
+          "word_end": 120.2525,
+          "note_index": 266,
+          "note_start": 119.64499999929139,
+          "note_end": 119.93499999929138,
+          "onset_error_s": 0.0325
+        }
+      ],
+      "mms_onset": 119.6125,
+      "mms_end": 119.73249999999999,
+      "onset_delta_s": -0.0125,
+      "end_delta_s": 0.3475,
+      "qwen_midpoint_original_note": 266
+    },
+    {
+      "text": "는",
+      "qwen_start": 120.08,
+      "qwen_end": 120.24000000000001,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 9,
+          "line": 3,
+          "column": 5,
+          "source": "살아가는",
+          "part": 3,
+          "spelling": "는",
+          "onset": 120.1125,
+          "end": 120.2525,
+          "p": 0.452909,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 3,
+          "source_end": 4,
+          "source_text": "는",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 118.99249999999999,
+          "word_end": 120.2525,
+          "note_index": 268,
+          "note_start": 120.12999999929139,
+          "note_end": 120.35499999929138,
+          "onset_error_s": 0.0175
+        }
+      ],
+      "mms_onset": 120.1125,
+      "mms_end": 120.2525,
+      "onset_delta_s": -0.0325,
+      "end_delta_s": -0.0125,
+      "qwen_midpoint_original_note": 268
+    },
+    {
+      "text": "자",
+      "qwen_start": 120.24000000000001,
+      "qwen_end": 120.64,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 10,
+          "line": 3,
+          "column": 10,
+          "source": "자신을",
+          "part": 0,
+          "spelling": "자",
+          "onset": 120.29249999999999,
+          "end": 120.45249999999999,
+          "p": 0.585164,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "자",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 120.29249999999999,
+          "word_end": 121.21249999999999,
+          "note_index": 269,
+          "note_start": 120.35499999929138,
+          "note_end": 120.53999999929138,
+          "onset_error_s": 0.0625
+        }
+      ],
+      "mms_onset": 120.29249999999999,
+      "mms_end": 120.45249999999999,
+      "onset_delta_s": -0.0525,
+      "end_delta_s": 0.1875,
+      "qwen_midpoint_original_note": 269
+    },
+    {
+      "text": "신",
+      "qwen_start": 120.72,
+      "qwen_end": 121.04,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 10,
+          "line": 3,
+          "column": 10,
+          "source": "자신을",
+          "part": 1,
+          "spelling": "신",
+          "onset": 120.79249999999999,
+          "end": 121.0525,
+          "p": 0.831765,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "신",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 120.29249999999999,
+          "word_end": 121.21249999999999,
+          "note_index": 271,
+          "note_start": 120.90499999929138,
+          "note_end": 121.05999999929138,
+          "onset_error_s": 0.1125
+        }
+      ],
+      "mms_onset": 120.79249999999999,
+      "mms_end": 121.0525,
+      "onset_delta_s": -0.0725,
+      "end_delta_s": -0.0125,
+      "qwen_midpoint_original_note": 270
+    },
+    {
+      "text": "을",
+      "qwen_start": 121.12,
+      "qwen_end": 121.2,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 10,
+          "line": 3,
+          "column": 10,
+          "source": "자신을",
+          "part": 2,
+          "spelling": "을",
+          "onset": 121.0525,
+          "end": 121.21249999999999,
+          "p": 0.120009,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "을",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 120.29249999999999,
+          "word_end": 121.21249999999999,
+          "note_index": 272,
+          "note_start": 121.05999999929138,
+          "note_end": 121.21999999929139,
+          "onset_error_s": 0.0075
+        }
+      ],
+      "mms_onset": 121.0525,
+      "mms_end": 121.21249999999999,
+      "onset_delta_s": 0.0675,
+      "end_delta_s": -0.0125,
+      "qwen_midpoint_original_note": 272
+    },
+    {
+      "text": "믿",
+      "qwen_start": 121.52000000000001,
+      "qwen_end": 121.76,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 11,
+          "line": 3,
+          "column": 14,
+          "source": "믿어",
+          "part": 0,
+          "spelling": "믿",
+          "onset": 121.5525,
+          "end": 121.79249999999999,
+          "p": 0.703491,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "믿",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 121.5525,
+          "word_end": 124.4125,
+          "note_index": 273,
+          "note_start": 121.56999999929138,
+          "note_end": 121.77999999929138,
+          "onset_error_s": 0.0175
+        }
+      ],
+      "mms_onset": 121.5525,
+      "mms_end": 121.79249999999999,
+      "onset_delta_s": -0.0325,
+      "end_delta_s": -0.0325,
+      "qwen_midpoint_original_note": 273
+    },
+    {
+      "text": "어",
+      "qwen_start": 121.76,
+      "qwen_end": 121.84,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 11,
+          "line": 3,
+          "column": 14,
+          "source": "믿어",
+          "part": 1,
+          "spelling": "어",
+          "onset": 121.87249999999999,
+          "end": 124.4125,
+          "p": 0.005328,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "어",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 121.5525,
+          "word_end": 124.4125,
+          "note_index": 274,
+          "note_start": 121.77999999929138,
+          "note_end": 124.05499999929138,
+          "onset_error_s": -0.0925
+        }
+      ],
+      "mms_onset": 121.87249999999999,
+      "mms_end": 124.4125,
+      "onset_delta_s": -0.1125,
+      "end_delta_s": -2.5725,
+      "qwen_midpoint_original_note": 274
+    },
+    {
+      "text": "예",
+      "qwen_start": 124.64,
+      "qwen_end": 124.64,
+      "unit_valid": false,
+      "mms_parts": [
+        {
+          "word": 12,
+          "line": 3,
+          "column": 17,
+          "source": "예",
+          "part": 0,
+          "spelling": "예",
+          "onset": 124.71249999999999,
+          "end": 124.99249999999999,
+          "p": 0.183503,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "예",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 124.71249999999999,
+          "word_end": 124.99249999999999,
+          "note_index": 278,
+          "note_start": 124.68999999929139,
+          "note_end": 124.93499999929138,
+          "onset_error_s": -0.0225
+        }
+      ],
+      "mms_onset": 124.71249999999999,
+      "mms_end": 124.99249999999999,
+      "onset_delta_s": -0.0725,
+      "end_delta_s": -0.3525,
+      "qwen_midpoint_original_note": 277
+    }
+  ],
+  "large_model_differences": [
+    {
+      "text": "는",
+      "qwen_start": 113.76,
+      "qwen_end": 114.48,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 1,
+          "line": 1,
+          "column": 5,
+          "source": "살아가는",
+          "part": 3,
+          "spelling": "는",
+          "onset": 114.2725,
+          "end": 114.51249999999999,
+          "p": 0.50548,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 3,
+          "source_end": 4,
+          "source_text": "는",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 113.1725,
+          "word_end": 114.51249999999999,
+          "note_index": 245,
+          "note_start": 114.295,
+          "note_end": 114.5,
+          "onset_error_s": 0.0225
+        }
+      ],
+      "mms_onset": 114.2725,
+      "mms_end": 114.51249999999999,
+      "onset_delta_s": -0.5125,
+      "end_delta_s": -0.0325,
+      "qwen_midpoint_original_note": 244
+    },
+    {
+      "text": "정",
+      "qwen_start": 115.84,
+      "qwen_end": 116.16000000000001,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 4,
+          "line": 2,
+          "column": 1,
+          "source": "투정은",
+          "part": 1,
+          "spelling": "정",
+          "onset": 115.99249999999999,
+          "end": 116.4725,
+          "p": 0.219968,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "정",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 115.8325,
+          "word_end": 116.65249999999999,
+          "note_index": 251,
+          "note_start": 116.095,
+          "note_end": 116.46,
+          "onset_error_s": 0.1025
+        }
+      ],
+      "mms_onset": 115.99249999999999,
+      "mms_end": 116.4725,
+      "onset_delta_s": -0.1525,
+      "end_delta_s": -0.3125,
+      "qwen_midpoint_original_note": 250
+    },
+    {
+      "text": "없",
+      "qwen_start": 117.68,
+      "qwen_end": 117.84,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 7,
+          "line": 2,
+          "column": 9,
+          "source": "없잖아",
+          "part": 0,
+          "spelling": "없",
+          "onset": 117.3925,
+          "end": 117.8925,
+          "p": 0.199552,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "없",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 117.3925,
+          "word_end": 118.1925,
+          "note_index": 256,
+          "note_start": 117.38,
+          "note_end": 117.665,
+          "onset_error_s": -0.0125
+        }
+      ],
+      "mms_onset": 117.3925,
+      "mms_end": 117.8925,
+      "onset_delta_s": 0.2875,
+      "end_delta_s": -0.0525,
+      "qwen_midpoint_original_note": 257
+    },
+    {
+      "text": "가",
+      "qwen_start": 119.60000000000001,
+      "qwen_end": 120.08,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 9,
+          "line": 3,
+          "column": 5,
+          "source": "살아가는",
+          "part": 2,
+          "spelling": "가",
+          "onset": 119.6125,
+          "end": 119.73249999999999,
+          "p": 0.279815,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 2,
+          "source_end": 3,
+          "source_text": "가",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 118.99249999999999,
+          "word_end": 120.2525,
+          "note_index": 266,
+          "note_start": 119.64499999929139,
+          "note_end": 119.93499999929138,
+          "onset_error_s": 0.0325
+        }
+      ],
+      "mms_onset": 119.6125,
+      "mms_end": 119.73249999999999,
+      "onset_delta_s": -0.0125,
+      "end_delta_s": 0.3475,
+      "qwen_midpoint_original_note": 266
+    },
+    {
+      "text": "어",
+      "qwen_start": 121.76,
+      "qwen_end": 121.84,
+      "unit_valid": true,
+      "mms_parts": [
+        {
+          "word": 11,
+          "line": 3,
+          "column": 14,
+          "source": "믿어",
+          "part": 1,
+          "spelling": "어",
+          "onset": 121.87249999999999,
+          "end": 124.4125,
+          "p": 0.005328,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 1,
+          "source_end": 2,
+          "source_text": "어",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 121.5525,
+          "word_end": 124.4125,
+          "note_index": 274,
+          "note_start": 121.77999999929138,
+          "note_end": 124.05499999929138,
+          "onset_error_s": -0.0925
+        }
+      ],
+      "mms_onset": 121.87249999999999,
+      "mms_end": 124.4125,
+      "onset_delta_s": -0.1125,
+      "end_delta_s": -2.5725,
+      "qwen_midpoint_original_note": 274
+    },
+    {
+      "text": "예",
+      "qwen_start": 124.64,
+      "qwen_end": 124.64,
+      "unit_valid": false,
+      "mms_parts": [
+        {
+          "word": 12,
+          "line": 3,
+          "column": 17,
+          "source": "예",
+          "part": 0,
+          "spelling": "예",
+          "onset": 124.71249999999999,
+          "end": 124.99249999999999,
+          "p": 0.183503,
+          "observation_method": "CTC",
+          "alignment_unit": "syllable",
+          "boundary_basis": "MODEL_SYLLABLE_OBSERVATION",
+          "source_start": 0,
+          "source_end": 1,
+          "source_text": "예",
+          "basis": "HANGUL_SYLLABLE_BLOCKS",
+          "reason": "실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다. 발음 정확도·실제 지속음 종료는 확인되지 않았습니다.",
+          "word_start": 124.71249999999999,
+          "word_end": 124.99249999999999,
+          "note_index": 278,
+          "note_start": 124.68999999929139,
+          "note_end": 124.93499999929138,
+          "onset_error_s": -0.0225
+        }
+      ],
+      "mms_onset": 124.71249999999999,
+      "mms_end": 124.99249999999999,
+      "onset_delta_s": -0.0725,
+      "end_delta_s": -0.3525,
+      "qwen_midpoint_original_note": 277
+    }
+  ],
+  "multiple_syllable_midpoints_in_original_note": [
+    {
+      "note_index": 239,
+      "start": 112.68,
+      "end": 113.005,
+      "units": [
+        {
+          "text": "그",
+          "start": 112.64,
+          "end": 112.72
+        },
+        {
+          "text": "렇",
+          "start": 112.72,
+          "end": 112.88000000000001
+        },
+        {
+          "text": "게",
+          "start": 112.96000000000001,
+          "end": 113.04
+        }
+      ]
+    },
+    {
+      "note_index": 242,
+      "start": 113.58,
+      "end": 113.815,
+      "units": [
+        {
+          "text": "아",
+          "start": 113.60000000000001,
+          "end": 113.76
+        },
+        {
+          "text": "가",
+          "start": 113.76,
+          "end": 113.76
+        }
+      ]
+    }
+  ]
+}

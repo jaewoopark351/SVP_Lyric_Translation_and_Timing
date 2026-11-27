@@ -1,0 +1,144 @@
+{
+  "cwd": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing",
+  "production_changes": [],
+  "model_inference": "NOT_RUN",
+  "source": "Original full MMS plus local line 35 observations",
+  "baseline": {
+    "head139": [
+      355,
+      356
+    ],
+    "unplaced_words": 1,
+    "assigned_notes": 475
+  },
+  "recovered": {
+    "head139": [
+      354,
+      355,
+      356
+    ],
+    "unplaced_words": 1,
+    "assigned_notes": 476,
+    "consistency": {
+      "policy": "observed-note-consistency-v1",
+      "status": "PASS",
+      "blocking_issues": [],
+      "diagnostics": {
+        "assessed_syllables": 422,
+        "outside_note_count": 0,
+        "unconfirmed_outside_note_count": 0,
+        "confirmed_outside_note_count": 0,
+        "max_outside_note_gap_s": 0.3725,
+        "assessed_word_heads": 188,
+        "word_heads_inside_rests": 0,
+        "interior_rest_run_count": 0
+      }
+    }
+  },
+  "recovery_events": [
+    {
+      "word_index": 139,
+      "source": "나를",
+      "line": 35,
+      "previous_head": 355,
+      "recovered_head": 354,
+      "observation_start": 153.8974375,
+      "recovered_interval": [
+        153.7449999992914,
+        153.9299999992914
+      ],
+      "old_group": [
+        355,
+        356
+      ],
+      "new_group": [
+        354,
+        355,
+        356
+      ],
+      "old_layout": [
+        [
+          309
+        ],
+        [
+          310
+        ]
+      ],
+      "new_layout": [
+        [
+          309
+        ],
+        [],
+        [
+          310
+        ]
+      ],
+      "old_layout_cost": 0.014236107174288767,
+      "new_layout_cost": 0.13423610717428877,
+      "unrelated_groups_unchanged": true
+    }
+  ],
+  "changed_lyrics": [
+    {
+      "note_index": 354,
+      "before": "la",
+      "after": "나"
+    },
+    {
+      "note_index": 355,
+      "before": "나",
+      "after": "-"
+    }
+  ],
+  "unrelated_word_groups_unchanged": true,
+  "verification": {
+    "placed_words": 187,
+    "unplaced_words": 1,
+    "source_order": "PASS",
+    "pronunciation": "NOT_VERIFIED",
+    "placement_policy": "word_note_groups_v1",
+    "symbol_chains": "PASS",
+    "source_accounting": "PASS"
+  },
+  "core_tests": {
+    "tests": 97,
+    "successful": true,
+    "failures": [],
+    "errors": [],
+    "skipped": [],
+    "extension_events": [],
+    "log": "work\\buzz-code-fix-20261124\\head-interval-pilot\\phrase-extension-core.log"
+  },
+  "extra_tests": {
+    "tests": 37,
+    "successful": true,
+    "failures": [],
+    "errors": [],
+    "skipped": [],
+    "extension_events": [],
+    "log": "work\\buzz-code-fix-20261124\\head-interval-pilot\\phrase-extension-extra.log"
+  },
+  "observed_inputs_unchanged": true,
+  "notes_unchanged": true,
+  "source_files_unchanged": true,
+  "input_hashes": {
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\buzz-code-fix-20261124\\bounded-realignment-pilot\\result.json": "2a5502e210078ad70a8d2c8e8e77ad0f355a90415e63273afa67b163cd3d6fc5",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\880276e9-54dc-4457-86fe-bb1d04365905\\manifest.json": "4c98796203efa358f7742d40939a75079ddd014c1c5162e2f8d734b87a7a14fd",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\880276e9-54dc-4457-86fe-bb1d04365905\\audio\\result.json": "6db048d295acd95f95095a1fbed3a1b57ecc26a24b9e2599a3e6e5930d3f3b9b",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio\\880276e9-54dc-4457-86fe-bb1d04365905\\draft\\review-context.json": "0b7b7ab439341cccbc389cb44f02d0cb7abbb4e96ffd451a05f3582ac6860061",
+    "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버.svp": "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\buzz-hwalju-20261124\\활주_음원기준_전곡가사.txt": "27914cf1e44cd3f1e453742e557d86a02f52ee8c835c172b9288ac561d10012b",
+    "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\1_버즈(Buzz) - 활주 (Opening) 나루토_(Vocals).wav": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\svp_alignment\\alignment\\general_matching.py": "e5b6c7470659d899ea0b1ab440fcad5d393caf48ff67773846dd2740752b46d5",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_general_alignment.py": "cc2507e2abe7e72553d9ba07adf41c6b07b468429c18fb52e5e54a515d39bea1",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_joint_word_placement.py": "6cfc25eb6a49d2889527b6bfecdab9e99dcb4c307f0d369128b95fa3f21717fa",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_korean_lyrics.py": "205ba20f0eb10ada25eeb8724aaeeeeb784daefe5b287a6e5ffc8094322cfc2f",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_observed_syllable_placement.py": "2eaa83b141cf68c5980d70b2193983a5a43f29708ea363bc7716ef66ed5b803a",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_multitrack_alignment.py": "237ae5a877618145151bc1d1270a622d21a47cc19b1f489950c4b6c924edf23b",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_placement_regression.py": "b364cf8f2503d014d6737cfbe4102eb61e7e61f495e3dbb42a64d74e9eda818d",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_repeated_lyrics.py": "1669bca7eedb1592ffe74eec1037455ae881c7bf26cf7b2acc9a3195fe87db42",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_initialism_lyrics.py": "bef237ef4f366363eb8f59b90785ae48e5066a00843aef69924720ced686f26a",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_multitrack_repeat_compatibility.py": "b851c38a107933d1e0b19d14b9a9bacbcd9a926cc2afecb148c1f05aa3357cac",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\tests\\test_multitrack_dna_compatibility.py": "ee8cb90c2f087149c097cb48082957c109bb26d1223fae77e0f5207a3954cd9a"
+  }
+}

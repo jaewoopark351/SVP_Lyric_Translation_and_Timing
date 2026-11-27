@@ -1,0 +1,50 @@
+{
+  "job_id": "23bfc8fc-e79a-4de8-b3ac-772494cedf72",
+  "status": "PASS",
+  "completed_recovery_callback": "PASS",
+  "normal_gradio_file_output": "PASS",
+  "live_http_downloads": [
+    {
+      "filename": "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp",
+      "url": "http://127.0.0.1:28670/gradio_api/file=C:%5CVtuber_Souorce_Code%5CSVP_Lyric_Translation_and_Timing%5Cwork%5Cgradio_cache%5Cbc6a7ef21de2e9d8039c7b3d14b721986ab1c05a4172ba1a7e8f1f5ab522d5f1%5C%EB%B2%84%EC%A6%88%28Buzz%29%20-%20%ED%99%9C%EC%A3%BC%20%28Opening%29%20%EB%82%98%EB%A3%A8%ED%86%A0%20%EC%97%AC%EC%9E%90%20%EC%BB%A4%EB%B2%84_LYRICS_FILLED.svp",
+      "cache_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio_cache\\bc6a7ef21de2e9d8039c7b3d14b721986ab1c05a4172ba1a7e8f1f5ab522d5f1\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp",
+      "status": 200,
+      "bytes": 356986,
+      "sha256": "05c5280ccd337e77656ca2b116ad2adfc1bc2bdbc92d7288e833948756fb405d",
+      "content_disposition": "attachment; filename*=utf-8''%EB%B2%84%EC%A6%88%28Buzz%29%20-%20%ED%99%9C%EC%A3%BC%20%28Opening%29%20%EB%82%98%EB%A3%A8%ED%86%A0%20%EC%97%AC%EC%9E%90%20%EC%BB%A4%EB%B2%84_LYRICS_FILLED.svp"
+    },
+    {
+      "filename": "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv",
+      "url": "http://127.0.0.1:28670/gradio_api/file=C:%5CVtuber_Souorce_Code%5CSVP_Lyric_Translation_and_Timing%5Cwork%5Cgradio_cache%5Ceed172dcf9a02aaf7a7c45ff9888d5d3f7c0423a34013b86ddedd8dd1d25f7b2%5C%EB%B2%84%EC%A6%88%28Buzz%29%20-%20%ED%99%9C%EC%A3%BC%20%28Opening%29%20%EB%82%98%EB%A3%A8%ED%86%A0%20%EC%97%AC%EC%9E%90%20%EC%BB%A4%EB%B2%84%20-%20Note%20comparison.csv",
+      "cache_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio_cache\\eed172dcf9a02aaf7a7c45ff9888d5d3f7c0423a34013b86ddedd8dd1d25f7b2\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv",
+      "status": 200,
+      "bytes": 298125,
+      "sha256": "9a3f8429e5dabc9e000164beb343aebc78e8e9dd8e41f77b047ff7f800645ae6",
+      "content_disposition": "attachment; filename*=utf-8''%EB%B2%84%EC%A6%88%28Buzz%29%20-%20%ED%99%9C%EC%A3%BC%20%28Opening%29%20%EB%82%98%EB%A3%A8%ED%86%A0%20%EC%97%AC%EC%9E%90%20%EC%BB%A4%EB%B2%84%20-%20Note%20comparison.csv"
+    },
+    {
+      "filename": "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv",
+      "url": "http://127.0.0.1:28670/gradio_api/file=C:%5CVtuber_Souorce_Code%5CSVP_Lyric_Translation_and_Timing%5Cwork%5Cgradio_cache%5Cf04f3f7f087a991f9df87fd2846730fd8b1f6835e3d0331f20216e408e613064%5C%EB%B2%84%EC%A6%88%28Buzz%29%20-%20%ED%99%9C%EC%A3%BC%20%28Opening%29%20%EB%82%98%EB%A3%A8%ED%86%A0%20%EC%97%AC%EC%9E%90%20%EC%BB%A4%EB%B2%84%20-%20Lyric%20verification.csv",
+      "cache_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio_cache\\f04f3f7f087a991f9df87fd2846730fd8b1f6835e3d0331f20216e408e613064\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv",
+      "status": 200,
+      "bytes": 158179,
+      "sha256": "1e823b11c1d1858c0384df9582725ccb5227386cd34c6b85ed253cfce0b02366",
+      "content_disposition": "attachment; filename*=utf-8''%EB%B2%84%EC%A6%88%28Buzz%29%20-%20%ED%99%9C%EC%A3%BC%20%28Opening%29%20%EB%82%98%EB%A3%A8%ED%86%A0%20%EC%97%AC%EC%9E%90%20%EC%BB%A4%EB%B2%84%20-%20Lyric%20verification.csv"
+    },
+    {
+      "filename": "버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Verification.md",
+      "url": "http://127.0.0.1:28670/gradio_api/file=C:%5CVtuber_Souorce_Code%5CSVP_Lyric_Translation_and_Timing%5Cwork%5Cgradio_cache%5C1ab98f4f5734b0757a8fcd9fbe64b55dd73f93125c303045d25a663baccf16c3%5C%EB%B2%84%EC%A6%88%28Buzz%29%20-%20%ED%99%9C%EC%A3%BC%20%28Opening%29%20%EB%82%98%EB%A3%A8%ED%86%A0%20%EC%97%AC%EC%9E%90%20%EC%BB%A4%EB%B2%84%20-%20Verification.md",
+      "cache_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\gradio_cache\\1ab98f4f5734b0757a8fcd9fbe64b55dd73f93125c303045d25a663baccf16c3\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Verification.md",
+      "status": 200,
+      "bytes": 161143,
+      "sha256": "d479005e1c1ba32333917032c02205d2430266b0e8749db8c9ecdc0db739a35d",
+      "content_disposition": "attachment; filename*=utf-8''%EB%B2%84%EC%A6%88%28Buzz%29%20-%20%ED%99%9C%EC%A3%BC%20%28Opening%29%20%EB%82%98%EB%A3%A8%ED%86%A0%20%EC%97%AC%EC%9E%90%20%EC%BB%A4%EB%B2%84%20-%20Verification.md"
+    }
+  ],
+  "project_preservation": "PASS: only original selected note lyrics changed",
+  "note_count": 477,
+  "browser_ui": "NOT_VERIFIED: concurrent user input prevented switching the current Chrome tab",
+  "synthesizer_v_open": "NOT_RUN",
+  "synthesis_and_listening": "NOT_RUN",
+  "overall": "NOT_VERIFIED"
+}

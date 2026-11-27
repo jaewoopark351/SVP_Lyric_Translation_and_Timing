@@ -1,0 +1,28 @@
+GUI save/download follow-up — 2026-11-24 Asia/Seoul
+
+Observed cause and completed action
+- The user's latest held job fc8cf796-94f9-4541-8f70-cfb66a3665d5 used the original incomplete 109-word TXT. It remains REVIEW_READY, export_blocked=true, nine unplaced words, and has no published download files. This is the correspondence hold, not a failed browser transfer.
+- The complete performance TXT contains 188 words/424 syllables. The fresh production job 23bfc8fc-e79a-4de8-b3ac-772494cedf72 used that TXT and original SVP/WAV. Two bounded local acoustic reanalyses recovered problematic observations without changing unrelated observations or original note timing/pitch.
+- That new job had previously been left at REVIEW_READY. This follow-up explicitly exported it through JobManager, confirmed COMPLETED and four published artifacts, then recovered it using a new manager. The prior work had not completed this publication/download step.
+- Published SVP: outputs/23bfc8fc-e79a-4de8-b3ac-772494cedf72/버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp
+- Published SVP SHA256: 05c5280ccd337e77656ca2b116ad2adfc1bc2bdbc92d7288e833948756fb405d
+
+Download validation
+- Ran the production completed-job recovery callback and verified its four File outputs.
+- Used standard gr.File.postprocess followed by gradio.processing_utils.move_files_to_cache with the same existing project cache configuration as app.py. Only published result files were prepared for download. No allowed_paths expansion, server route change, private API call, dependency change, or original input exposure was used.
+- Downloaded all four returned URLs from the running server at 127.0.0.1:28670. Each response was HTTP 200, Content-Disposition attachment, exact byte count and exact published SHA256.
+- Direct download URLs and response evidence: download-verification.json. Publication and fresh recovery evidence: download-publication.json.
+- Current Chrome UI was not changed: repeated user-input collision guards prevented selecting the app tab. An asynchronous request to pause Chrome input received no answer during this work. Browser UI display is NOT_VERIFIED; the live HTTP file delivery is PASS. The direct SVP URL works independently of which job is currently displayed.
+
+Code and responsibility review
+- See score-recovery-responsibilities.txt for the six-column responsibility review of planning policy, bounded audio orchestration, phrase-head matching and pipeline delegation. Structure: COMPLETE / NO_SPLIT_REQUIRED as recorded by owner.
+- See export-hold-guidance-review.txt for the callback/button/reset and screen-copy contracts. Structure: NO_SPLIT_REQUIRED.
+- One pre-existing score-window unit test stub returned an invalid empty multitrack bundle. It now returns {'lanes': []}; actual production match_tracks always returns lanes. Existing single-lane integration tests exercise the real valid bundle, matcher, recovery and finish_tracks behavior. No production validation was relaxed for the mock.
+- Final unittest discovery: 467 tests, 105.824 seconds, OK, exit 0. Details: gui-followup-final-unittest.log and gui-followup-final-unittest.json.
+- git diff --check passed; an existing general_lyrics.py line-ending warning was informational. Existing dirty changes, original source paths and existing edited FIXED.svp were preserved. No commit, push, deletion or dependency change.
+
+SVP validation and limits
+- Re-read the actual published SVP and original SVP. Both have 477 target notes. verify_lyrics_only PASS confirms every field outside the selected original note lyrics is preserved, including timing, pitch, detune, tracks, audio links, groups and tempo/meter.
+- All 188 source words/424 syllables placed, zero unplaced words, zero unresolved notes, observation consistency PASS, parse PASS, preservation PASS.
+- Original SVP/TXT/WAV SHA256 values and the user's existing edited FIXED.svp SHA256 7be2d76a229511c2fd02cee9c30ff750e699de29667f8e95d24a8ce6a025e704 remain unchanged.
+- New published file in Synthesizer V actual opening: NOT_RUN. Synthesis and whole-song listening: NOT_RUN. Automatic placement is not a confirmed singing result; overall pronunciation verification remains NOT_VERIFIED.

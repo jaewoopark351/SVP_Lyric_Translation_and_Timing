@@ -1,0 +1,65 @@
+{
+  "source": "Original full MMS plus local line 35 observations only",
+  "new_inference": "NOT_RUN",
+  "before": {
+    "word139_group": [
+      355,
+      356
+    ],
+    "assigned_notes": 475,
+    "unplaced_words": 1
+  },
+  "after": {
+    "word139_group": [
+      354,
+      355,
+      356
+    ],
+    "assigned_notes": 476,
+    "unplaced_words": 1
+  },
+  "changes": [
+    {
+      "note_index": 354,
+      "note_number": 355,
+      "old": "la",
+      "new": "나"
+    },
+    {
+      "note_index": 355,
+      "note_number": 356,
+      "old": "나",
+      "new": "-"
+    }
+  ],
+  "unrelated_groups_unchanged": true,
+  "observation_metadata_unchanged": true,
+  "in_memory_inputs_unchanged": true,
+  "source_file_hashes_unchanged": true,
+  "head_cost_unchanged": true,
+  "placement_policy_unchanged": true,
+  "verification": {
+    "placed_words": 187,
+    "unplaced_words": 1,
+    "source_order": "PASS",
+    "pronunciation": "NOT_VERIFIED",
+    "placement_policy": "word_note_groups_v1",
+    "symbol_chains": "PASS",
+    "source_accounting": "PASS"
+  },
+  "consistency": {
+    "policy": "observed-note-consistency-v1",
+    "status": "PASS",
+    "blocking_issues": [],
+    "diagnostics": {
+      "assessed_syllables": 422,
+      "outside_note_count": 0,
+      "unconfirmed_outside_note_count": 0,
+      "confirmed_outside_note_count": 0,
+      "max_outside_note_gap_s": 0.3725,
+      "assessed_word_heads": 188,
+      "word_heads_inside_rests": 0,
+      "interior_rest_run_count": 0
+    }
+  }
+}

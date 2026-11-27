@@ -1,0 +1,643 @@
+{
+  "utc": "2026-11-23T19:21:30.555364+00:00",
+  "scope": "Code imports and structural snapshot; no model inference or server/UI operation",
+  "imports": [
+    {
+      "module": "app",
+      "attributes": [
+        "main"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "module": "svp_alignment.jobs.manager",
+      "attributes": [
+        "JobManager"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "module": "svp_alignment.jobs.artifacts",
+      "attributes": [
+        "ArtifactStore"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "module": "svp_alignment.jobs.processing",
+      "attributes": [
+        "inspect_job_inputs",
+        "prepare_job"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "module": "svp_alignment.general_pipeline",
+      "attributes": [
+        "prepare_song",
+        "restore_song"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "module": "svp_alignment.multitrack_pipeline",
+      "attributes": [
+        "finish_tracks",
+        "restore_selected_song"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "module": "svp_alignment.ui.gradio_app",
+      "attributes": [
+        "build_app"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "module": "svp_alignment.verification.job_result",
+      "attributes": [
+        "validate_job_result",
+        "result_observation_assessment"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "module": "svp_alignment.verification.placement_quality",
+      "attributes": [
+        "summarize_quality"
+      ],
+      "status": "PASS",
+      "missing": []
+    }
+  ],
+  "production_file_count": 94,
+  "public_class_violations": [],
+  "syntax_errors": [],
+  "classes": [
+    {
+      "path": "svp_alignment\\__init__.py",
+      "public_classes": [],
+      "sha256": "2a0a14f9b381764eb41e28bc2661096d063c07ae2e43e8ea59473772040b3173"
+    },
+    {
+      "path": "svp_alignment\\alignment\\__init__.py",
+      "public_classes": [],
+      "sha256": "f4264391eb0f1da5627debabf9a1e421ea2516babef60645163d6d90e69466db"
+    },
+    {
+      "path": "svp_alignment\\alignment\\evidence.py",
+      "public_classes": [],
+      "sha256": "d3b7867e01f828f1dde48c1095d5b6cca9cb3727a7f72ca3a8b207c66b4d334e"
+    },
+    {
+      "path": "svp_alignment\\alignment\\general_lyrics.py",
+      "public_classes": [],
+      "sha256": "fb5147017523ce0d7a5d967cee92feefb1604e7799373cce8cbe3e8eedafebdf"
+    },
+    {
+      "path": "svp_alignment\\alignment\\general_matching.py",
+      "public_classes": [],
+      "sha256": "85c148e3b84ccfc9b1523c40b6b0701defd98fca1ea83eed45124fd7b83e6220"
+    },
+    {
+      "path": "svp_alignment\\alignment\\general_timing.py",
+      "public_classes": [],
+      "sha256": "89805b3cd5e5412ffa1e692bbeaf9ced4d41b0dbe419e61cd2c87ee94a5df05b"
+    },
+    {
+      "path": "svp_alignment\\alignment\\lyric_symbols.py",
+      "public_classes": [],
+      "sha256": "ed2c5f763137220d38a6815b62e06d3e9927e7a66df1f3366961b10d5fd7eced"
+    },
+    {
+      "path": "svp_alignment\\alignment\\lyrics.py",
+      "public_classes": [],
+      "sha256": "6758653bacb6dfe1fbb98837244647b04e884f770434703b95f8e7bcbaec248f"
+    },
+    {
+      "path": "svp_alignment\\alignment\\lyrics_reconciliation.py",
+      "public_classes": [],
+      "sha256": "f950129e9da3483ed4d6f886d66e92aa0c5dff721eb5e3f6c1b1820b4a689470"
+    },
+    {
+      "path": "svp_alignment\\alignment\\matching.py",
+      "public_classes": [],
+      "sha256": "d29e35eb75112ba4ca5f2c0396ca8b85f9411618d5d7f39ec010fc4b7babb227"
+    },
+    {
+      "path": "svp_alignment\\alignment\\multitrack.py",
+      "public_classes": [],
+      "sha256": "7d2d4f476a6e4df822e9c499d05742c6eb4a3374f9a35276bbb81a5306d81aac"
+    },
+    {
+      "path": "svp_alignment\\alignment\\pronunciation.py",
+      "public_classes": [],
+      "sha256": "bf0288a7eed026df3fa13dc7bb4da7b0ed5cc069088c92654bef467a3e45e43d"
+    },
+    {
+      "path": "svp_alignment\\alignment\\review_edits.py",
+      "public_classes": [],
+      "sha256": "7b3801b524c0d016c4c859bf771c68013e584b9937bb624f00dd0c09af6db1eb"
+    },
+    {
+      "path": "svp_alignment\\alignment\\score_recovery_plan.py",
+      "public_classes": [],
+      "sha256": "7f253cdeecb61891f6cd115bbc6465a2e198c412bfb0e6a0f34815eae456e65b"
+    },
+    {
+      "path": "svp_alignment\\alignment\\score_window.py",
+      "public_classes": [],
+      "sha256": "bb1a9d292e425a99d3eadf4bc7561dc228446a7de43844c3bb465ec8193c0c41"
+    },
+    {
+      "path": "svp_alignment\\alignment\\source_lyrics.py",
+      "public_classes": [],
+      "sha256": "2de33186def83f0c3b4ffef244885534692ee06814ca0bce4e495731ce9b4c45"
+    },
+    {
+      "path": "svp_alignment\\alignment\\timing.py",
+      "public_classes": [],
+      "sha256": "019bdfca589e07a28e6fc0aebf7788dae1ede82367babf0a69e150adcffc8ddb"
+    },
+    {
+      "path": "svp_alignment\\alignment\\track_review.py",
+      "public_classes": [],
+      "sha256": "179637f4da3274e7ebc99d4a1c8db518cd2d8c4d98aa4513d1a9e3cef7cd943e"
+    },
+    {
+      "path": "svp_alignment\\alignment\\track_selection.py",
+      "public_classes": [],
+      "sha256": "c0de9abceb7f8414347539e2be3598190a18b08d7ecc8daf04b2bd431d4ddda6"
+    },
+    {
+      "path": "svp_alignment\\audio\\__init__.py",
+      "public_classes": [],
+      "sha256": "aa64f343536a05a997980f78b054e127352b774d47d2a1b16be442e81d796a33"
+    },
+    {
+      "path": "svp_alignment\\audio\\alignment.py",
+      "public_classes": [],
+      "sha256": "1eb613c9f4324cf8903ef7ca2af423706b4a7e09f8ba5a32748c9d2be68f9976"
+    },
+    {
+      "path": "svp_alignment\\audio\\asr_cache.py",
+      "public_classes": [],
+      "sha256": "dc3a2d65797d786b61706a460d8c37fccc854e6c1ba2fbc3b90e79ce33094131"
+    },
+    {
+      "path": "svp_alignment\\audio\\asr_inference.py",
+      "public_classes": [],
+      "sha256": "e053d48ead79b1583ae9220ae0ee216b4a1a53ecd76ec309c55d62afd7cb6d17"
+    },
+    {
+      "path": "svp_alignment\\audio\\asr_observations.py",
+      "public_classes": [],
+      "sha256": "3a7c768c92aeefed09eab819b8a8522c026a0fcf1970e0d050324bfe1db19c44"
+    },
+    {
+      "path": "svp_alignment\\audio\\asr_reference.py",
+      "public_classes": [],
+      "sha256": "e765cdeb1fb40a4b4f8a1ab98309bb9dbe4b01a54d516aa5610ed84428c1b630"
+    },
+    {
+      "path": "svp_alignment\\audio\\ctc_decoding.py",
+      "public_classes": [],
+      "sha256": "2c570ca117e92f0b53704223084c33c1768821ca1bcc8ad894eab48b79da2073"
+    },
+    {
+      "path": "svp_alignment\\audio\\heavy_bundle.py",
+      "public_classes": [],
+      "sha256": "40c9ad08934ac8a8e57ec806666c445c4e0559aaeac71e7b81a4f6eef9a11f6a"
+    },
+    {
+      "path": "svp_alignment\\audio\\inference.py",
+      "public_classes": [],
+      "sha256": "f536408e3cd001f6a4ccb6f075b24d085de3a4094bf19777a31d875172a3a6d8"
+    },
+    {
+      "path": "svp_alignment\\audio\\korean_aligner.py",
+      "public_classes": [
+        "KoreanSyllableAligner"
+      ],
+      "sha256": "15028e3fd741ae1373d22d1393af334ce9945565316f90a20ae220a0a14501cd"
+    },
+    {
+      "path": "svp_alignment\\audio\\lyrics_recognition.py",
+      "public_classes": [],
+      "sha256": "e831087998a6c9fb58109f34e4bc0879d313495edf262f19c6c839786b276515"
+    },
+    {
+      "path": "svp_alignment\\audio\\mms_normalization.py",
+      "public_classes": [],
+      "sha256": "90c4e0a6ded040dcb1aa88781d1d34d7ac3bd50899b0056767e21115cb016df3"
+    },
+    {
+      "path": "svp_alignment\\audio\\model_catalog.py",
+      "public_classes": [],
+      "sha256": "403d63162e0e1b676a052117f00ce271c58b74aab3bf8d3db375e1aa614bd30c"
+    },
+    {
+      "path": "svp_alignment\\audio\\model_fingerprint.py",
+      "public_classes": [],
+      "sha256": "4654feb1bce6026e79d1a61376ef4a8ce0a2b0069dd9a18abc6078d6bc0624f7"
+    },
+    {
+      "path": "svp_alignment\\audio\\models.py",
+      "public_classes": [],
+      "sha256": "441bdb924706ad946999a8c12a2b2982769f6ce53809331e39621d4b8dbaa2fb"
+    },
+    {
+      "path": "svp_alignment\\audio\\observation_window.py",
+      "public_classes": [],
+      "sha256": "a8fd2ed76e60e037a61241675df622d84d1e383e5f38f1ecd184b5ed13aea95d"
+    },
+    {
+      "path": "svp_alignment\\audio\\qwen_cache.py",
+      "public_classes": [],
+      "sha256": "c103491de046afd736ea67f16475ff7719155905f956520fe3fffa5e021870a1"
+    },
+    {
+      "path": "svp_alignment\\audio\\qwen_inference.py",
+      "public_classes": [],
+      "sha256": "246ccee4dd113149b37896dd82435520604b752bf46d7e8e07264ad1ff801bb9"
+    },
+    {
+      "path": "svp_alignment\\audio\\qwen_observations.py",
+      "public_classes": [],
+      "sha256": "9d378708f2a82960d888936f3e91ab3378c9ac15a83b61e78cb633bd074f12bb"
+    },
+    {
+      "path": "svp_alignment\\audio\\qwen_reference.py",
+      "public_classes": [],
+      "sha256": "731004d951cc52f26cc9abdff833de1a12e8c21be39f9ee581fecaa3e4adf700"
+    },
+    {
+      "path": "svp_alignment\\audio\\score_recovery.py",
+      "public_classes": [],
+      "sha256": "ec14b97f0805d83accdf2a4eb7d01bd2c310717cfab4942e74671b40e8e7e542"
+    },
+    {
+      "path": "svp_alignment\\audio\\transcript.py",
+      "public_classes": [],
+      "sha256": "abfc8cae2ac2b0a1d8c27a5808b158a3a1c5c8ad4977210dbdcee3854cb8babb"
+    },
+    {
+      "path": "svp_alignment\\audio\\waveform.py",
+      "public_classes": [],
+      "sha256": "18c44597422941be908f8ab046d96e8b2eebe5ed1a40f3bbbb77038dcfb9c636"
+    },
+    {
+      "path": "svp_alignment\\audio\\worker.py",
+      "public_classes": [],
+      "sha256": "adbb7affb4658c7493ab2435bf150292ba2fa34134ee566edc578b78adeff44b"
+    },
+    {
+      "path": "svp_alignment\\cached_lyrics.py",
+      "public_classes": [],
+      "sha256": "b35be4d15eb68b3c62c75826b80e0c37aa97bd211aed5d02a813ad9cd6318f7d"
+    },
+    {
+      "path": "svp_alignment\\cli.py",
+      "public_classes": [],
+      "sha256": "e6bac1148d995656c351f81486210157b728833b5947ca6106c36a5c9e92f89b"
+    },
+    {
+      "path": "svp_alignment\\general_pipeline.py",
+      "public_classes": [],
+      "sha256": "f1a8b97e6f60108e86af92d155301bde85b8e0de368d5653b6fc59ea6941e065"
+    },
+    {
+      "path": "svp_alignment\\general_prepared.py",
+      "public_classes": [
+        "GeneralPrepared"
+      ],
+      "sha256": "f3064e42b2a1720dc125090dbb601d627d0ac726f0004ce27f44ce8c2ecd6001"
+    },
+    {
+      "path": "svp_alignment\\jobs\\__init__.py",
+      "public_classes": [],
+      "sha256": "9d2196022af9276f4a423385684403acc871c05c9bcc06e224c04c30aa980ede"
+    },
+    {
+      "path": "svp_alignment\\jobs\\artifacts.py",
+      "public_classes": [
+        "ArtifactStore"
+      ],
+      "sha256": "2b57b0726b74e266746800b7a9182eb37af346630f821a32815223a19099c4a2"
+    },
+    {
+      "path": "svp_alignment\\jobs\\input_selection.py",
+      "public_classes": [
+        "InputSelectionRegistry"
+      ],
+      "sha256": "4032755ad0cb123047cbed30d6f02364d0ccd94b7109c93442debafae6d91eee"
+    },
+    {
+      "path": "svp_alignment\\jobs\\legacy_bundle.py",
+      "public_classes": [],
+      "sha256": "40b5a8180d688af1a11be69aab96c79058a99844b20e43ba12668e2dfaef215c"
+    },
+    {
+      "path": "svp_alignment\\jobs\\lyrics_preparation.py",
+      "public_classes": [
+        "LyricsPreparationStore"
+      ],
+      "sha256": "6cd5bfdde64e9f71e49598d9eb7bf706df382b7f3dfdd4cf954960f90f5b3948"
+    },
+    {
+      "path": "svp_alignment\\jobs\\lyrics_preparation_artifacts.py",
+      "public_classes": [
+        "LyricsPreparationArtifacts"
+      ],
+      "sha256": "8b0ad6fc074e90944e8755d03ab2cd2faad13ed650725dc573e517d83c156553"
+    },
+    {
+      "path": "svp_alignment\\jobs\\manager.py",
+      "public_classes": [
+        "JobManager"
+      ],
+      "sha256": "154b6b5154ef7ba652e877c70321d6c148e78fd8c13c8a2ab5a1a7edc9c855df"
+    },
+    {
+      "path": "svp_alignment\\jobs\\preview.py",
+      "public_classes": [],
+      "sha256": "3916e62c477091a2f274f9ef1eb00f02940511aaf87b5e18e78072f9506b26b2"
+    },
+    {
+      "path": "svp_alignment\\jobs\\processing.py",
+      "public_classes": [],
+      "sha256": "9c1f22a6dda463c70b27b4054b51e3beeabf192785d1b28f80631ed82b68bcd7"
+    },
+    {
+      "path": "svp_alignment\\jobs\\review_summary.py",
+      "public_classes": [],
+      "sha256": "6bb0d7dca8b9a3764c8db73bf019d838eb0a1d6267d549f207a6a63cf2e0a53f"
+    },
+    {
+      "path": "svp_alignment\\jobs\\sessions.py",
+      "public_classes": [
+        "SessionRegistry"
+      ],
+      "sha256": "44e3c8afd2e54b67bcc9eb0e640caa17d0155a621c6f35cd2afee22eac1c30bd"
+    },
+    {
+      "path": "svp_alignment\\jobs\\song_inputs.py",
+      "public_classes": [],
+      "sha256": "392d7aee6e0f04020de048f622f2f682169afe3902980a0e31a097dd2d761f41"
+    },
+    {
+      "path": "svp_alignment\\jobs\\state.py",
+      "public_classes": [
+        "JobState"
+      ],
+      "sha256": "a3984f8418230119c8863fbd6cff86492c2fda5d972eb4813c80f1c1a422bed9"
+    },
+    {
+      "path": "svp_alignment\\jobs\\uploads.py",
+      "public_classes": [
+        "UploadStore"
+      ],
+      "sha256": "aad893f18649b994700db3b307f84205a9d4c0d607e7afdfec2e67522188a856"
+    },
+    {
+      "path": "svp_alignment\\legacy.py",
+      "public_classes": [],
+      "sha256": "f4edb386391b7f8ef0c314b51a0a38e84c0484924186d56c8f0fe53cb889465c"
+    },
+    {
+      "path": "svp_alignment\\multitrack_pipeline.py",
+      "public_classes": [],
+      "sha256": "77b29160dde65f5103d05b66bf898b56c55d24bcbc05eaa834f6e3eb10917b31"
+    },
+    {
+      "path": "svp_alignment\\pipeline.py",
+      "public_classes": [],
+      "sha256": "031f0328ad9046443b83589f3aad06e15474de5b594bdfbd3841868fe8f1a784"
+    },
+    {
+      "path": "svp_alignment\\prepared_alignment.py",
+      "public_classes": [
+        "PreparedAlignment"
+      ],
+      "sha256": "2bbd7d3832b65c06ea73b79df269e9631ca5fb25c64635ab66d8556c70773633"
+    },
+    {
+      "path": "svp_alignment\\profiles\\__init__.py",
+      "public_classes": [],
+      "sha256": "f58ab5f472868f0dfe9775d8c29f47e8d65993a8b732681ba21714f84b3f5970"
+    },
+    {
+      "path": "svp_alignment\\profiles\\counting_stars.py",
+      "public_classes": [],
+      "sha256": "36c7f2b39a36abb6b7db81721e657dd36136608a909ac28f0618e5366bc322e1"
+    },
+    {
+      "path": "svp_alignment\\project\\__init__.py",
+      "public_classes": [],
+      "sha256": "a7622decb00d0f4a04758a89e79411a627c5215fe854b5f89001054ec289a242"
+    },
+    {
+      "path": "svp_alignment\\project\\document.py",
+      "public_classes": [
+        "SvpDocument"
+      ],
+      "sha256": "571235a740e7564e31607285364b05a8261c78fdd07b027be47c8ebce988d0e9"
+    },
+    {
+      "path": "svp_alignment\\project\\tempo_map.py",
+      "public_classes": [
+        "TempoMap"
+      ],
+      "sha256": "a6480d952673081c472fcb0fea5f97bbe62cb563625af66f752b5982434ca736"
+    },
+    {
+      "path": "svp_alignment\\svp.py",
+      "public_classes": [],
+      "sha256": "c886ba1437372c8e555e77f640d6a4dae48c1c12c7233cb26022ec6ac1241bef"
+    },
+    {
+      "path": "svp_alignment\\ui\\__init__.py",
+      "public_classes": [],
+      "sha256": "50ed9fb46d6986b946a7a385f789bf3dfd637b49e7692fc9fed3e38c161dafa0"
+    },
+    {
+      "path": "svp_alignment\\ui\\callbacks.py",
+      "public_classes": [],
+      "sha256": "c8aa5a5c6440a472cc9889e0b56e6a02f4643254447f1a33b4e7e8790cfd0130"
+    },
+    {
+      "path": "svp_alignment\\ui\\gradio_app.py",
+      "public_classes": [],
+      "sha256": "129906b8db4cef4ace127f5b99683d94a7e7427d195a4c41ae8f2df706327a1e"
+    },
+    {
+      "path": "svp_alignment\\ui\\lyrics_preparation_callbacks.py",
+      "public_classes": [],
+      "sha256": "4c7af4f5ab5e25e5d99f3ad47c1ed6ff4ee8bcbe24be0c77ed8b54b40c3f4c4f"
+    },
+    {
+      "path": "svp_alignment\\ui\\presentation.py",
+      "public_classes": [],
+      "sha256": "3501f46c690e49c54701bf901d1569b0ba4e460590b1801f52a2407eb3989de1"
+    },
+    {
+      "path": "svp_alignment\\ui\\track_callbacks.py",
+      "public_classes": [],
+      "sha256": "1155f9415babd8eb0ce698c5e34aef351acb4e8f6eaa9e627845818fe808d8f6"
+    },
+    {
+      "path": "svp_alignment\\ui\\track_selection.py",
+      "public_classes": [],
+      "sha256": "bfea687b6a3ffb44fd321932120373e2e9847158273486c7ad1ced798aa94278"
+    },
+    {
+      "path": "svp_alignment\\ui\\upload_callbacks.py",
+      "public_classes": [],
+      "sha256": "53c838d8252600943a00cee854cbc4935613d6ee172aaa7b48e3e468295795ce"
+    },
+    {
+      "path": "svp_alignment\\verification\\__init__.py",
+      "public_classes": [],
+      "sha256": "d9036a0329fbbe863d122a3e62941506508f7481e7f8f173afa4e5c0e009b03c"
+    },
+    {
+      "path": "svp_alignment\\verification\\general_lyrics.py",
+      "public_classes": [],
+      "sha256": "2e7155cc88e7d4fb9b29ff51e580480b9ddb0a5253a7622c5ed7ec6061188fc5"
+    },
+    {
+      "path": "svp_alignment\\verification\\general_reporting.py",
+      "public_classes": [],
+      "sha256": "359bb6aac9baafdf74c7edb8255386198505d2237cf84b2c514f524aa8f02390"
+    },
+    {
+      "path": "svp_alignment\\verification\\job_result.py",
+      "public_classes": [],
+      "sha256": "a5c3565f104efcfdd811948b1c18a9f5d50616d1958be53a5e5aaf5ee3c1e462"
+    },
+    {
+      "path": "svp_alignment\\verification\\lyrics.py",
+      "public_classes": [],
+      "sha256": "d447476b0f5e0b310d2b6f1e0907ebba459255937114458f5bcca34b29c7fa54"
+    },
+    {
+      "path": "svp_alignment\\verification\\lyrics_only.py",
+      "public_classes": [],
+      "sha256": "f7a9654f66b81aee7dbada6a0ac33647e8376dda7722669d34f103150533b827"
+    },
+    {
+      "path": "svp_alignment\\verification\\lyrics_review.py",
+      "public_classes": [],
+      "sha256": "8b92e3153cb52a72382aefb2addcafc6f1c900bd57be566e9218b9e910ec6c5e"
+    },
+    {
+      "path": "svp_alignment\\verification\\multitrack.py",
+      "public_classes": [],
+      "sha256": "b955a5b08ae448303e2137ec0843986cc5a4eab940fc7665f368e178856346ac"
+    },
+    {
+      "path": "svp_alignment\\verification\\multitrack_reporting.py",
+      "public_classes": [],
+      "sha256": "8031a5c7b1169e764f299765a40a1a2067f544125aec30842dcbc67e1608cbb6"
+    },
+    {
+      "path": "svp_alignment\\verification\\observation_consistency.py",
+      "public_classes": [],
+      "sha256": "cbce626a6984a804ef4bc90acdeb3049a841d8b8b2a924f8cc4fb015378ca35d"
+    },
+    {
+      "path": "svp_alignment\\verification\\observation_reporting.py",
+      "public_classes": [],
+      "sha256": "d88a7794e962b36326f3523b80bf4a1d02f0e3b6ef6c16167b68f21db8d258c4"
+    },
+    {
+      "path": "svp_alignment\\verification\\placement_quality.py",
+      "public_classes": [],
+      "sha256": "7ea6f5d3c40b013f62cb2c3ea7c187271ca909af5e33acbdd0f10be29d098731"
+    },
+    {
+      "path": "svp_alignment\\verification\\preservation.py",
+      "public_classes": [],
+      "sha256": "9eade0546005556aa4939fda5cb3b107d78276cb305595b6b14fc66e00dc67f6"
+    },
+    {
+      "path": "svp_alignment\\verification\\reporting.py",
+      "public_classes": [],
+      "sha256": "caac0bdbadf89702227b23d6b12e9458c58b2324539161e3eb1873c98ed1584c"
+    },
+    {
+      "path": "app.py",
+      "public_classes": [],
+      "sha256": "4443c70f0dc095b00333adde9bda7cb5c20ad974ec41356ca3826d10a184a13d"
+    }
+  ],
+  "responsibility_columns": [
+    "Before owner/source",
+    "Responsibility/placement",
+    "After owner/path",
+    "State/write/lifetime",
+    "Callers/compatibility/validation",
+    "Verdict"
+  ],
+  "responsibility_review": [
+    [
+      "placement_quality.summarize_quality",
+      "Pure combined correspondence-quality decision",
+      "svp_alignment/verification/placement_quality.py",
+      "No state or writes",
+      "Optional observation_result retains two-argument API; focused tests pass",
+      "NO_SPLIT_REQUIRED"
+    ],
+    [
+      "JobManager export/correction",
+      "Job lifecycle and revision coordination delegates filesystem ownership",
+      "svp_alignment/jobs/manager.py",
+      "Same job locks/current-revision/cancel state; new immutable candidate adopted after manifest commit",
+      "Shared _commit_review_revision; 54 focused tests",
+      "NO_SPLIT_REQUIRED"
+    ],
+    [
+      "ArtifactStore",
+      "Draft/result filesystem lifetime and integrity delegation",
+      "svp_alignment/jobs/artifacts.py",
+      "Keeps all creation/hash/rename ownership",
+      "Manager uses existing store APIs; no storage code change by this agent",
+      "NO_SPLIT_REQUIRED"
+    ],
+    [
+      "validate_job_result",
+      "Result/source integrity and fresh diagnostic consistency",
+      "svp_alignment/verification/job_result.py",
+      "Reads evidence without changing source or raw observations",
+      "Direct publication requires coherent latest report; hard integrity checks retained",
+      "NO_SPLIT_REQUIRED"
+    ],
+    [
+      "summarize_review and Markdown renderers",
+      "Review projections delegate quality policy",
+      "svp_alignment/jobs/review_summary.py; verification/general_reporting.py; verification/observation_reporting.py",
+      "No independent mutable state or artifact writes",
+      "Summary/MD warn consistently; NOT_VERIFIED preserved",
+      "NO_SPLIT_REQUIRED"
+    ],
+    [
+      "Lyrics preparation service",
+      "Concurrent persistence/service separation by baseline_validation",
+      "svp_alignment/jobs/lyrics_preparation.py",
+      "Owned by another agent; may change after this snapshot",
+      "Final fresh-process tests delegated to baseline_validation",
+      "OUT_OF_SCOPE"
+    ]
+  ],
+  "concurrent_change_note": "Lyrics preparation service/artifact separation and UI changes may complete after this snapshot. Whole-suite result must not be attributed to later edits.",
+  "status": "PASS_IN_SCOPE"
+}
