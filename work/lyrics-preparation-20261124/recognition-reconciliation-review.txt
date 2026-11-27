@@ -1,0 +1,50 @@
+Source-lyrics preparation: recognition and reference reconciliation — 2026-11-24
+
+Root: C:\Vtuber_Souorce_Code\SVP_Lyric_Translation_and_Timing.
+Baseline capture completed before these additions. Existing dirty source and
+all original inputs, prior outputs and job state remain unchanged.
+
+| 변경 전 담당자와 소스 근거 | 책임과 배치 | 변경 후 담당자와 실제 경로 | 상태·쓰기·수명 이전 | 호출자·호환성·검증 | 남은 책임과 판정 |
+| --- | --- | --- | --- | --- | --- |
+| audio/alignment.py::align_words owns isolated worker lifetime/cache/cancellation; asr_inference.py produces full recognized_text and asr_observations.py writes raw items before TXT reference mapping. Existing mapped words deliberately omit unmatched source observations. | Read the actual full recognition evidence as an editable source-preparation candidate, while retaining invalid timing evidence and provenance. | New svp_alignment/audio/lyrics_recognition.py::recognize_lyrics | Reuses align_words with HEAVY_MODEL in the supplied safe work workspace. No new GPU/model owner or direct worker lifecycle. Raw observation file and returned full text/items stay unchanged; original WAV digest and raw evidence digest are checked. | Existing align_words, model choice, cancellation and 300-second full-WAV contract remain intact. language=auto retains existing ASCII/Hangul reference-language inference; empty reference words are rejected because the existing worker requires nonempty normalized source. Model timestamps are already rebased by the SDK, including 180-second chunk processing; no offset is added here. | New owner has one acoustic-evidence preparation responsibility. COMPLETE once focused tests and caller contract checks pass; final integration/accepted TXT persistence belongs to root-owned jobs/lyrics_preparation.py. |
+| audio/asr_reference.py maps exact uniquely timed source tokens, but it intentionally cannot propose missing lyrics. Manual Hwalju source review used full recognized text plus original TXT spelling and a separate confirmed full source. | Pure editable lyric-candidate reconciliation, using recognized performance order as backbone and repeatable original TXT lines as spelling references. | New svp_alignment/alignment/lyrics_reconciliation.py::reconcile_lyrics | No filesystem/model/session state. Computes bounded substring edit matches and nonoverlapping reference-line proposals, keeps unmatched ASR text, and records original/reference/raw-text ranges and changes. No source text is accepted or silently replaced in a job. | Original TXT, repeated source occurrences, ASR text and raw unit timestamps remain available. Missing verse spelling absent from original TXT remains unverified ASR or user edit, rather than being copied from a complete-song fixture. Candidate is always REVIEW_REQUIRED/NOT_VERIFIED. | New owner has one source-reconciliation policy responsibility. COMPLETE once regression and generic repeat/corruption cases pass. UI editing, signatures, immutable accepted TXT and session binding remain outside this owner. |
+
+Planned meaningful checks: recognition worker/provenance/path/hash/cancellation
+contract; invalid/zero unit timestamps retained and marked; no 180-second
+offset repetition; multilingual normalization, repeated source-line reuse,
+unmatched ASR retention, explicit source-only differences, empty recognition,
+bounded input and no mutation. Full Hwalju raw recognition is a regression
+fixture only; the reviewed 188-word transcription is never a production input.
+
+Actual singing, Studio opening and synthesis are not established by source
+preparation. Every candidate remains NOT_VERIFIED and requires explicit review.
+
+Implementation and verification:
+- COMPLETE: new audio/lyrics_recognition.py reuses the existing HEAVY worker,
+  checks original-WAV/raw-evidence hashes and source text metadata, returns all
+  raw items without changing timestamps, and exposes invalid timing separately.
+- COMPLETE: new alignment/lyrics_reconciliation.py uses bounded semiglobal
+  reference-line edit paths and weighted nonoverlapping selection at recognized
+  word boundaries. Reference lines may recur more or fewer times than in TXT;
+  source-only lines are not silently appended. Unmatched ASR passages remain
+  editable ASR text. Ambiguous original spacing has explicit alternatives.
+- Existing production files, general_pipeline/general_matching, worker/model
+  lifetimes, settings and public APIs are unchanged by this agent's additions.
+- New tests: 21 PASS (0.120s); linked ASR-reference/heavy-backend regressions:
+  42 total PASS (0.887s). AST parsing and module imports PASS.
+- Actual saved Hwalju ASR evidence replay, with align_words mocked to return
+  the existing cache (NO fresh model inference): 418 units retained, 64 invalid
+  zero-length units reported, 354 valid units, normalized text/unit path equal.
+  Raw SHA256: 6592200e95b0250c927422f79df2a2261042ff56da30a2278d16f474676e6407.
+- Focused fixture tests/fixtures/lyrics_reconciliation_buzz.json contains the
+  original TXT and raw recognition; reviewed 188-word text is comparison-only.
+  Candidate presently has 179 tokens/35 lines and still contains ASR errors
+  absent from the original, e.g. 허태니라고/길사우네. It is not the correct full
+  transcription and is always REVIEW_REQUIRED/NOT_VERIFIED.
+- Empty recognition stays empty with an issue. Empty recognition reference is
+  rejected before launching a worker, as required by current align_words.
+  language=auto is the existing reference-based English/Korean inference,
+  rather than a new language detector; other supported languages need a choice.
+- No GPU/model execution, real synthesis, Studio opening or listening occurred.
+  Root-owned UI/jobs still must integrate editing, explicit acceptance, immutable
+  accepted TXT, hashes/session binding and the subsequent alignment workflow.

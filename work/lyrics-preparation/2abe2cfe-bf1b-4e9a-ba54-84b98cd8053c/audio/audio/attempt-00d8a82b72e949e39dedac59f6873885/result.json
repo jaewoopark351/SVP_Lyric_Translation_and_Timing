@@ -1,0 +1,2899 @@
+{
+  "signature": "84a62c7966fc733328e8ab8808e589cbc04872313a4d8b06eca30b636ff536e7",
+  "words": [
+    {
+      "column": 1,
+      "line": 1,
+      "normalized": "내게",
+      "reason": "",
+      "source": "내게",
+      "status": "AUTO",
+      "word_index": 0,
+      "start": 2.16,
+      "end": 2.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        0,
+        1
+      ],
+      "observed_units": [
+        {
+          "text": "내",
+          "start": 2.16,
+          "end": 2.4
+        },
+        {
+          "text": "게",
+          "start": 2.4,
+          "end": 2.56
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 1,
+      "normalized": "허락된",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "허락된",
+      "status": "UNKNOWN",
+      "word_index": 1,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 1,
+      "normalized": "건",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "건",
+      "status": "UNKNOWN",
+      "word_index": 2,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 1,
+      "normalized": "힘겹기만",
+      "reason": "",
+      "source": "힘겹기만",
+      "status": "AUTO",
+      "word_index": 3,
+      "start": 4.0,
+      "end": 4.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "observed_units": [
+        {
+          "text": "힘",
+          "start": 4.0,
+          "end": 4.24
+        },
+        {
+          "text": "겹",
+          "start": 4.24,
+          "end": 4.4
+        },
+        {
+          "text": "기",
+          "start": 4.4,
+          "end": 4.64
+        },
+        {
+          "text": "만",
+          "start": 4.64,
+          "end": 4.72
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 1,
+      "normalized": "한",
+      "reason": "",
+      "source": "한",
+      "status": "AUTO",
+      "word_index": 4,
+      "start": 5.04,
+      "end": 5.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        10
+      ],
+      "observed_units": [
+        {
+          "text": "한",
+          "start": 5.04,
+          "end": 5.28
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 2,
+      "normalized": "거친",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "거친",
+      "status": "UNKNOWN",
+      "word_index": 5,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 2,
+      "normalized": "미래라",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "미래라",
+      "status": "UNKNOWN",
+      "word_index": 6,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 2,
+      "normalized": "해도",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "해도",
+      "status": "UNKNOWN",
+      "word_index": 7,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 3,
+      "normalized": "나를",
+      "reason": "",
+      "source": "나를",
+      "status": "AUTO",
+      "word_index": 8,
+      "start": 8.0,
+      "end": 8.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        18,
+        19
+      ],
+      "observed_units": [
+        {
+          "text": "나",
+          "start": 8.0,
+          "end": 8.24
+        },
+        {
+          "text": "를",
+          "start": 8.24,
+          "end": 8.32
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 3,
+      "normalized": "깨운",
+      "reason": "",
+      "source": "깨운",
+      "status": "AUTO",
+      "word_index": 9,
+      "start": 8.4,
+      "end": 8.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        20,
+        21
+      ],
+      "observed_units": [
+        {
+          "text": "깨",
+          "start": 8.4,
+          "end": 8.48
+        },
+        {
+          "text": "운",
+          "start": 8.8,
+          "end": 8.96
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 3,
+      "normalized": "꿈에",
+      "reason": "",
+      "source": "꿈에",
+      "status": "AUTO",
+      "word_index": 10,
+      "start": 8.96,
+      "end": 9.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        22,
+        23
+      ],
+      "observed_units": [
+        {
+          "text": "꿈",
+          "start": 8.96,
+          "end": 9.04
+        },
+        {
+          "text": "에",
+          "start": 9.36,
+          "end": 9.76
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 3,
+      "normalized": "모든",
+      "reason": "",
+      "source": "모든",
+      "status": "AUTO",
+      "word_index": 11,
+      "start": 9.76,
+      "end": 10.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        24,
+        25
+      ],
+      "observed_units": [
+        {
+          "text": "모",
+          "start": 9.76,
+          "end": 10.08
+        },
+        {
+          "text": "든",
+          "start": 10.08,
+          "end": 10.24
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 3,
+      "normalized": "걸",
+      "reason": "",
+      "source": "걸",
+      "status": "AUTO",
+      "word_index": 12,
+      "start": 10.24,
+      "end": 10.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        26
+      ],
+      "observed_units": [
+        {
+          "text": "걸",
+          "start": 10.24,
+          "end": 10.4
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 3,
+      "normalized": "걸고",
+      "reason": "",
+      "source": "걸고",
+      "status": "AUTO",
+      "word_index": 13,
+      "start": 10.4,
+      "end": 11.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        27,
+        28
+      ],
+      "observed_units": [
+        {
+          "text": "걸",
+          "start": 10.4,
+          "end": 10.8
+        },
+        {
+          "text": "고",
+          "start": 10.8,
+          "end": 11.04
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 4,
+      "normalized": "달려갈",
+      "reason": "",
+      "source": "달려갈",
+      "status": "AUTO",
+      "word_index": 14,
+      "start": 11.28,
+      "end": 12.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        29,
+        30,
+        31
+      ],
+      "observed_units": [
+        {
+          "text": "달",
+          "start": 11.28,
+          "end": 11.68
+        },
+        {
+          "text": "려",
+          "start": 11.68,
+          "end": 11.84
+        },
+        {
+          "text": "갈",
+          "start": 11.84,
+          "end": 12.24
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 4,
+      "normalized": "거야",
+      "reason": "",
+      "source": "거야",
+      "status": "AUTO",
+      "word_index": 15,
+      "start": 12.24,
+      "end": 12.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        32,
+        33
+      ],
+      "observed_units": [
+        {
+          "text": "거",
+          "start": 12.24,
+          "end": 12.56
+        },
+        {
+          "text": "야",
+          "start": 12.64,
+          "end": 12.72
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 6,
+      "normalized": "나뭇잎",
+      "reason": "",
+      "source": "나뭇잎",
+      "status": "AUTO",
+      "word_index": 16,
+      "start": 20.8,
+      "end": 21.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        34,
+        35,
+        36
+      ],
+      "observed_units": [
+        {
+          "text": "나",
+          "start": 20.8,
+          "end": 21.12
+        },
+        {
+          "text": "뭇",
+          "start": 21.12,
+          "end": 21.28
+        },
+        {
+          "text": "잎",
+          "start": 21.44,
+          "end": 21.92
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 6,
+      "normalized": "끝에",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "끝에",
+      "status": "UNKNOWN",
+      "word_index": 17,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 6,
+      "normalized": "흩어지는",
+      "reason": "",
+      "source": "흩어지는",
+      "status": "AUTO",
+      "word_index": 18,
+      "start": 22.8,
+      "end": 24.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "observed_units": [
+        {
+          "text": "흩",
+          "start": 22.8,
+          "end": 23.36
+        },
+        {
+          "text": "어",
+          "start": 23.36,
+          "end": 23.6
+        },
+        {
+          "text": "지",
+          "start": 23.6,
+          "end": 24.08
+        },
+        {
+          "text": "는",
+          "start": 24.08,
+          "end": 24.32
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 6,
+      "normalized": "바람에",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "바람에",
+      "status": "UNKNOWN",
+      "word_index": 19,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 7,
+      "normalized": "나의",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "나의",
+      "status": "UNKNOWN",
+      "word_index": 20,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 7,
+      "normalized": "꿈이",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "꿈이",
+      "status": "UNKNOWN",
+      "word_index": 21,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 7,
+      "normalized": "흔들려",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "흔들려",
+      "status": "UNKNOWN",
+      "word_index": 22,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 8,
+      "normalized": "하지만",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "하지만",
+      "status": "UNKNOWN",
+      "word_index": 23,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 8,
+      "normalized": "아직",
+      "reason": "",
+      "source": "아직",
+      "status": "AUTO",
+      "word_index": 24,
+      "start": 33.76,
+      "end": 34.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        56,
+        57
+      ],
+      "observed_units": [
+        {
+          "text": "아",
+          "start": 33.76,
+          "end": 34.16
+        },
+        {
+          "text": "직",
+          "start": 34.16,
+          "end": 34.4
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 8,
+      "normalized": "내게",
+      "reason": "",
+      "source": "내게",
+      "status": "AUTO",
+      "word_index": 25,
+      "start": 34.48,
+      "end": 35.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        58,
+        59
+      ],
+      "observed_units": [
+        {
+          "text": "내",
+          "start": 34.48,
+          "end": 34.96
+        },
+        {
+          "text": "게",
+          "start": 34.96,
+          "end": 35.2
+        }
+      ]
+    },
+    {
+      "column": 11,
+      "line": 8,
+      "normalized": "깃든",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "깃든",
+      "status": "UNKNOWN",
+      "word_index": 26,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 8,
+      "normalized": "운명을",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "운명을",
+      "status": "UNKNOWN",
+      "word_index": 27,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 9,
+      "normalized": "탓할",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "탓할",
+      "status": "UNKNOWN",
+      "word_index": 28,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 9,
+      "normalized": "필요는",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "필요는",
+      "status": "UNKNOWN",
+      "word_index": 29,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 9,
+      "normalized": "없지",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "없지",
+      "status": "UNKNOWN",
+      "word_index": 30,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 11,
+      "normalized": "모두가",
+      "reason": "",
+      "source": "모두가",
+      "status": "AUTO",
+      "word_index": 31,
+      "start": 42.72,
+      "end": 43.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        72,
+        73,
+        74
+      ],
+      "observed_units": [
+        {
+          "text": "모",
+          "start": 42.72,
+          "end": 42.96
+        },
+        {
+          "text": "두",
+          "start": 42.96,
+          "end": 43.12
+        },
+        {
+          "text": "가",
+          "start": 43.12,
+          "end": 43.36
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 11,
+      "normalized": "날",
+      "reason": "",
+      "source": "날",
+      "status": "AUTO",
+      "word_index": 32,
+      "start": 43.36,
+      "end": 43.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        75
+      ],
+      "observed_units": [
+        {
+          "text": "날",
+          "start": 43.36,
+          "end": 43.76
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 11,
+      "normalized": "알아줄",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "알아줄",
+      "status": "UNKNOWN",
+      "word_index": 33,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 11,
+      "normalized": "그",
+      "reason": "",
+      "source": "그",
+      "status": "AUTO",
+      "word_index": 34,
+      "start": 44.64,
+      "end": 45.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        79
+      ],
+      "observed_units": [
+        {
+          "text": "그",
+          "start": 44.64,
+          "end": 45.12
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 11,
+      "normalized": "날이",
+      "reason": "",
+      "source": "날이",
+      "status": "AUTO",
+      "word_index": 35,
+      "start": 45.12,
+      "end": 45.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        80,
+        81
+      ],
+      "observed_units": [
+        {
+          "text": "날",
+          "start": 45.12,
+          "end": 45.44
+        },
+        {
+          "text": "이",
+          "start": 45.44,
+          "end": 45.68
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 12,
+      "normalized": "언젠가",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "언젠가",
+      "status": "UNKNOWN",
+      "word_index": 36,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 12,
+      "normalized": "찾아올",
+      "reason": "",
+      "source": "찾아올",
+      "status": "AUTO",
+      "word_index": 37,
+      "start": 46.72,
+      "end": 48.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        86,
+        87,
+        88
+      ],
+      "observed_units": [
+        {
+          "text": "찾",
+          "start": 46.72,
+          "end": 47.04
+        },
+        {
+          "text": "아",
+          "start": 47.04,
+          "end": 47.28
+        },
+        {
+          "text": "올",
+          "start": 47.92,
+          "end": 48.0
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 12,
+      "normalized": "테니",
+      "reason": "",
+      "source": "테니",
+      "status": "AUTO",
+      "word_index": 38,
+      "start": 48.0,
+      "end": 48.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        89,
+        90
+      ],
+      "observed_units": [
+        {
+          "text": "테",
+          "start": 48.0,
+          "end": 48.32
+        },
+        {
+          "text": "니",
+          "start": 48.32,
+          "end": 48.4
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 13,
+      "normalized": "누군가",
+      "reason": "",
+      "source": "누군가",
+      "status": "AUTO",
+      "word_index": 39,
+      "start": 48.64,
+      "end": 49.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        91,
+        92,
+        93
+      ],
+      "observed_units": [
+        {
+          "text": "누",
+          "start": 48.64,
+          "end": 48.8
+        },
+        {
+          "text": "군",
+          "start": 48.8,
+          "end": 48.96
+        },
+        {
+          "text": "가",
+          "start": 48.96,
+          "end": 49.12
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 13,
+      "normalized": "앞서",
+      "reason": "",
+      "source": "앞서",
+      "status": "AUTO",
+      "word_index": 40,
+      "start": 49.12,
+      "end": 49.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        94,
+        95
+      ],
+      "observed_units": [
+        {
+          "text": "앞",
+          "start": 49.12,
+          "end": 49.44
+        },
+        {
+          "text": "서",
+          "start": 49.44,
+          "end": 49.76
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 13,
+      "normalized": "달린",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "달린",
+      "status": "UNKNOWN",
+      "word_index": 41,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 13,
+      "normalized": "이",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "이",
+      "status": "UNKNOWN",
+      "word_index": 42,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 13,
+      "normalized": "길을",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "길을",
+      "status": "UNKNOWN",
+      "word_index": 43,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 16,
+      "line": 13,
+      "normalized": "가네",
+      "reason": "",
+      "source": "가네",
+      "status": "AUTO",
+      "word_index": 44,
+      "start": 51.68,
+      "end": 52.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        100,
+        101
+      ],
+      "observed_units": [
+        {
+          "text": "가",
+          "start": 51.68,
+          "end": 51.92
+        },
+        {
+          "text": "네",
+          "start": 51.92,
+          "end": 52.08
+        }
+      ]
+    },
+    {
+      "column": 19,
+      "line": 13,
+      "normalized": "예",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "예",
+      "status": "UNKNOWN",
+      "word_index": 45,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 17,
+      "normalized": "내게",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "내게",
+      "status": "UNKNOWN",
+      "word_index": 46,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 17,
+      "normalized": "허락된",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "허락된",
+      "status": "UNKNOWN",
+      "word_index": 47,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 17,
+      "normalized": "건",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "건",
+      "status": "UNKNOWN",
+      "word_index": 48,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 17,
+      "normalized": "힘겹기만",
+      "reason": "",
+      "source": "힘겹기만",
+      "status": "AUTO",
+      "word_index": 49,
+      "start": 58.88,
+      "end": 60.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        108,
+        109,
+        110,
+        111
+      ],
+      "observed_units": [
+        {
+          "text": "힘",
+          "start": 58.88,
+          "end": 59.52
+        },
+        {
+          "text": "겹",
+          "start": 59.52,
+          "end": 59.68
+        },
+        {
+          "text": "기",
+          "start": 59.68,
+          "end": 59.92
+        },
+        {
+          "text": "만",
+          "start": 59.92,
+          "end": 60.0
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 17,
+      "normalized": "한",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "한",
+      "status": "UNKNOWN",
+      "word_index": 50,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 18,
+      "normalized": "거친",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "거친",
+      "status": "UNKNOWN",
+      "word_index": 51,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 18,
+      "normalized": "미래라",
+      "reason": "",
+      "source": "미래라",
+      "status": "AUTO",
+      "word_index": 52,
+      "start": 61.36,
+      "end": 62.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        115,
+        116,
+        117
+      ],
+      "observed_units": [
+        {
+          "text": "미",
+          "start": 61.36,
+          "end": 61.68
+        },
+        {
+          "text": "래",
+          "start": 61.68,
+          "end": 61.76
+        },
+        {
+          "text": "라",
+          "start": 62.0,
+          "end": 62.4
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 18,
+      "normalized": "해도",
+      "reason": "",
+      "source": "해도",
+      "status": "AUTO",
+      "word_index": 53,
+      "start": 62.4,
+      "end": 62.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        118,
+        119
+      ],
+      "observed_units": [
+        {
+          "text": "해",
+          "start": 62.4,
+          "end": 62.56
+        },
+        {
+          "text": "도",
+          "start": 62.64,
+          "end": 62.72
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 19,
+      "normalized": "나를",
+      "reason": "",
+      "source": "나를",
+      "status": "AUTO",
+      "word_index": 54,
+      "start": 63.28,
+      "end": 63.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        120,
+        121
+      ],
+      "observed_units": [
+        {
+          "text": "나",
+          "start": 63.28,
+          "end": 63.52
+        },
+        {
+          "text": "를",
+          "start": 63.52,
+          "end": 63.68
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 19,
+      "normalized": "깨운",
+      "reason": "",
+      "source": "깨운",
+      "status": "AUTO",
+      "word_index": 55,
+      "start": 63.68,
+      "end": 64.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        122,
+        123
+      ],
+      "observed_units": [
+        {
+          "text": "깨",
+          "start": 63.68,
+          "end": 63.84
+        },
+        {
+          "text": "운",
+          "start": 64.16,
+          "end": 64.24
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 19,
+      "normalized": "꿈에",
+      "reason": "",
+      "source": "꿈에",
+      "status": "AUTO",
+      "word_index": 56,
+      "start": 64.24,
+      "end": 64.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        124,
+        125
+      ],
+      "observed_units": [
+        {
+          "text": "꿈",
+          "start": 64.24,
+          "end": 64.64
+        },
+        {
+          "text": "에",
+          "start": 64.64,
+          "end": 64.72
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 19,
+      "normalized": "모든",
+      "reason": "",
+      "source": "모든",
+      "status": "AUTO",
+      "word_index": 57,
+      "start": 65.12,
+      "end": 65.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        126,
+        127
+      ],
+      "observed_units": [
+        {
+          "text": "모",
+          "start": 65.12,
+          "end": 65.36
+        },
+        {
+          "text": "든",
+          "start": 65.36,
+          "end": 65.52
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 19,
+      "normalized": "걸",
+      "reason": "",
+      "source": "걸",
+      "status": "AUTO",
+      "word_index": 58,
+      "start": 65.52,
+      "end": 65.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        128
+      ],
+      "observed_units": [
+        {
+          "text": "걸",
+          "start": 65.52,
+          "end": 65.68
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 19,
+      "normalized": "걸고",
+      "reason": "",
+      "source": "걸고",
+      "status": "AUTO",
+      "word_index": 59,
+      "start": 65.76,
+      "end": 66.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        129,
+        130
+      ],
+      "observed_units": [
+        {
+          "text": "걸",
+          "start": 65.76,
+          "end": 66.08
+        },
+        {
+          "text": "고",
+          "start": 66.08,
+          "end": 66.32
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 20,
+      "normalized": "달려갈",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "달려갈",
+      "status": "UNKNOWN",
+      "word_index": 60,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 20,
+      "normalized": "거야",
+      "reason": "",
+      "source": "거야",
+      "status": "AUTO",
+      "word_index": 61,
+      "start": 67.52,
+      "end": 68.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        134,
+        135
+      ],
+      "observed_units": [
+        {
+          "text": "거",
+          "start": 67.52,
+          "end": 67.84
+        },
+        {
+          "text": "야",
+          "start": 67.92,
+          "end": 68.0
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 22,
+      "normalized": "나뭇잎",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "나뭇잎",
+      "status": "UNKNOWN",
+      "word_index": 62,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 22,
+      "normalized": "끝에",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "끝에",
+      "status": "UNKNOWN",
+      "word_index": 63,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 22,
+      "normalized": "흩어지는",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "흩어지는",
+      "status": "UNKNOWN",
+      "word_index": 64,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 22,
+      "normalized": "바람에",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "바람에",
+      "status": "UNKNOWN",
+      "word_index": 65,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 23,
+      "normalized": "나의",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "나의",
+      "status": "UNKNOWN",
+      "word_index": 66,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 23,
+      "normalized": "꿈이",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "꿈이",
+      "status": "UNKNOWN",
+      "word_index": 67,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 23,
+      "normalized": "흔들려",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "흔들려",
+      "status": "UNKNOWN",
+      "word_index": 68,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 24,
+      "normalized": "하지만",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "하지만",
+      "status": "UNKNOWN",
+      "word_index": 69,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 24,
+      "normalized": "아직",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "아직",
+      "status": "UNKNOWN",
+      "word_index": 70,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 24,
+      "normalized": "내게",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "내게",
+      "status": "UNKNOWN",
+      "word_index": 71,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 24,
+      "normalized": "깃든",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "깃든",
+      "status": "UNKNOWN",
+      "word_index": 72,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 24,
+      "normalized": "운명을",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "운명을",
+      "status": "UNKNOWN",
+      "word_index": 73,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 25,
+      "normalized": "탓할",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "탓할",
+      "status": "UNKNOWN",
+      "word_index": 74,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 25,
+      "normalized": "필요는",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "필요는",
+      "status": "UNKNOWN",
+      "word_index": 75,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 25,
+      "normalized": "없지",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "없지",
+      "status": "UNKNOWN",
+      "word_index": 76,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 27,
+      "normalized": "모두가",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "모두가",
+      "status": "UNKNOWN",
+      "word_index": 77,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 27,
+      "normalized": "날",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "날",
+      "status": "UNKNOWN",
+      "word_index": 78,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 27,
+      "normalized": "알아줄",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "알아줄",
+      "status": "UNKNOWN",
+      "word_index": 79,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 27,
+      "normalized": "그",
+      "reason": "",
+      "source": "그",
+      "status": "AUTO",
+      "word_index": 80,
+      "start": 94.08,
+      "end": 94.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        178
+      ],
+      "observed_units": [
+        {
+          "text": "그",
+          "start": 94.08,
+          "end": 94.32
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 27,
+      "normalized": "날이",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "날이",
+      "status": "UNKNOWN",
+      "word_index": 81,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 28,
+      "normalized": "언젠가",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "언젠가",
+      "status": "UNKNOWN",
+      "word_index": 82,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 28,
+      "normalized": "찾아올",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "찾아올",
+      "status": "UNKNOWN",
+      "word_index": 83,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 28,
+      "normalized": "테니",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "테니",
+      "status": "UNKNOWN",
+      "word_index": 84,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 29,
+      "normalized": "누군가",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "누군가",
+      "status": "UNKNOWN",
+      "word_index": 85,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 29,
+      "normalized": "앞서",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "앞서",
+      "status": "UNKNOWN",
+      "word_index": 86,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 29,
+      "normalized": "달린",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "달린",
+      "status": "UNKNOWN",
+      "word_index": 87,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 29,
+      "normalized": "이",
+      "reason": "",
+      "source": "이",
+      "status": "AUTO",
+      "word_index": 88,
+      "start": 114.48,
+      "end": 114.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        214
+      ],
+      "observed_units": [
+        {
+          "text": "이",
+          "start": 114.48,
+          "end": 114.96
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 29,
+      "normalized": "길을",
+      "reason": "",
+      "source": "길을",
+      "status": "AUTO",
+      "word_index": 89,
+      "start": 190.936,
+      "end": 192.536,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        312,
+        313
+      ],
+      "observed_units": [
+        {
+          "text": "길",
+          "start": 190.936,
+          "end": 192.456
+        },
+        {
+          "text": "을",
+          "start": 192.456,
+          "end": 192.536
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 29,
+      "normalized": "가네",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "가네",
+      "status": "UNKNOWN",
+      "word_index": 90,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 19,
+      "line": 29,
+      "normalized": "예",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "예",
+      "status": "UNKNOWN",
+      "word_index": 91,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 31,
+      "normalized": "끝이",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "끝이",
+      "status": "UNKNOWN",
+      "word_index": 92,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 31,
+      "normalized": "없는",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "없는",
+      "status": "UNKNOWN",
+      "word_index": 93,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 31,
+      "normalized": "도전을",
+      "reason": "",
+      "source": "도전을",
+      "status": "AUTO",
+      "word_index": 94,
+      "start": 230.776,
+      "end": 231.736,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        381,
+        382,
+        383
+      ],
+      "observed_units": [
+        {
+          "text": "도",
+          "start": 230.776,
+          "end": 230.936
+        },
+        {
+          "text": "전",
+          "start": 231.176,
+          "end": 231.336
+        },
+        {
+          "text": "을",
+          "start": 231.656,
+          "end": 231.736
+        }
+      ]
+    },
+    {
+      "column": 11,
+      "line": 31,
+      "normalized": "이겨내고서",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "이겨내고서",
+      "status": "UNKNOWN",
+      "word_index": 95,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 32,
+      "normalized": "날아올라",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "날아올라",
+      "status": "UNKNOWN",
+      "word_index": 96,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 32,
+      "normalized": "보겠어",
+      "reason": "",
+      "source": "보겠어",
+      "status": "AUTO",
+      "word_index": 97,
+      "start": 234.376,
+      "end": 235.416,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        393,
+        394,
+        395
+      ],
+      "observed_units": [
+        {
+          "text": "보",
+          "start": 234.376,
+          "end": 234.696
+        },
+        {
+          "text": "겠",
+          "start": 234.776,
+          "end": 234.856
+        },
+        {
+          "text": "어",
+          "start": 235.016,
+          "end": 235.416
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 33,
+      "normalized": "그때까지",
+      "reason": "",
+      "source": "그때까지",
+      "status": "AUTO",
+      "word_index": 98,
+      "start": 235.416,
+      "end": 236.536,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        396,
+        397,
+        398,
+        399
+      ],
+      "observed_units": [
+        {
+          "text": "그",
+          "start": 235.416,
+          "end": 235.896
+        },
+        {
+          "text": "때",
+          "start": 235.896,
+          "end": 235.976
+        },
+        {
+          "text": "까",
+          "start": 236.056,
+          "end": 236.376
+        },
+        {
+          "text": "지",
+          "start": 236.376,
+          "end": 236.536
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 33,
+      "normalized": "모두",
+      "reason": "",
+      "source": "모두",
+      "status": "AUTO",
+      "word_index": 99,
+      "start": 236.536,
+      "end": 237.096,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        400,
+        401
+      ],
+      "observed_units": [
+        {
+          "text": "모",
+          "start": 236.536,
+          "end": 237.016
+        },
+        {
+          "text": "두",
+          "start": 237.016,
+          "end": 237.096
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 33,
+      "normalized": "나를",
+      "reason": "",
+      "source": "나를",
+      "status": "AUTO",
+      "word_index": 100,
+      "start": 237.496,
+      "end": 237.816,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        402,
+        403
+      ],
+      "observed_units": [
+        {
+          "text": "나",
+          "start": 237.496,
+          "end": 237.736
+        },
+        {
+          "text": "를",
+          "start": 237.736,
+          "end": 237.816
+        }
+      ]
+    },
+    {
+      "column": 12,
+      "line": 33,
+      "normalized": "믿어줘",
+      "reason": "",
+      "source": "믿어줘",
+      "status": "AUTO",
+      "word_index": 101,
+      "start": 237.896,
+      "end": 238.536,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        404,
+        405,
+        406
+      ],
+      "observed_units": [
+        {
+          "text": "믿",
+          "start": 237.896,
+          "end": 238.056
+        },
+        {
+          "text": "어",
+          "start": 238.056,
+          "end": 238.376
+        },
+        {
+          "text": "줘",
+          "start": 238.376,
+          "end": 238.536
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 34,
+      "normalized": "난",
+      "reason": "",
+      "source": "난",
+      "status": "AUTO",
+      "word_index": 102,
+      "start": 238.776,
+      "end": 238.936,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        407
+      ],
+      "observed_units": [
+        {
+          "text": "난",
+          "start": 238.776,
+          "end": 238.936
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "line": 34,
+      "normalized": "해낼",
+      "reason": "",
+      "source": "해낼",
+      "status": "AUTO",
+      "word_index": 103,
+      "start": 238.936,
+      "end": 239.496,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        408,
+        409
+      ],
+      "observed_units": [
+        {
+          "text": "해",
+          "start": 238.936,
+          "end": 239.016
+        },
+        {
+          "text": "낼",
+          "start": 239.016,
+          "end": 239.496
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 34,
+      "normalized": "수",
+      "reason": "",
+      "source": "수",
+      "status": "AUTO",
+      "word_index": 104,
+      "start": 239.496,
+      "end": 239.656,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        410
+      ],
+      "observed_units": [
+        {
+          "text": "수",
+          "start": 239.496,
+          "end": 239.656
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 34,
+      "normalized": "있어",
+      "reason": "",
+      "source": "있어",
+      "status": "AUTO",
+      "word_index": 105,
+      "start": 239.976,
+      "end": 241.416,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        411,
+        412
+      ],
+      "observed_units": [
+        {
+          "text": "있",
+          "start": 239.976,
+          "end": 240.216
+        },
+        {
+          "text": "어",
+          "start": 240.296,
+          "end": 241.416
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 35,
+      "normalized": "나를",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "나를",
+      "status": "UNKNOWN",
+      "word_index": 106,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 35,
+      "normalized": "지켜",
+      "reason": "",
+      "source": "지켜",
+      "status": "AUTO",
+      "word_index": 107,
+      "start": 242.376,
+      "end": 242.936,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        415,
+        416
+      ],
+      "observed_units": [
+        {
+          "text": "지",
+          "start": 242.376,
+          "end": 242.616
+        },
+        {
+          "text": "켜",
+          "start": 242.776,
+          "end": 242.936
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 35,
+      "normalized": "봐",
+      "reason": "",
+      "source": "봐",
+      "status": "AUTO",
+      "word_index": 108,
+      "start": 243.176,
+      "end": 243.256,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        417
+      ],
+      "observed_units": [
+        {
+          "text": "봐",
+          "start": 243.176,
+          "end": 243.256
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "method": "QWEN_ASR_REFERENCE_ALIGNMENT",
+    "model_id": "Qwen/Qwen3-ASR-1.7B+ForcedAligner-0.6B",
+    "model_choice": "Qwen/Qwen3-ASR-1.7B+ForcedAligner-0.6B",
+    "model_sha256": "4c34f3f5d6ea04d186afdbc4b4a7d0d7e0129aec6aefef5255543892996de29a",
+    "wav_sha256": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+    "text_sha256": "29db285dfed6c733e708d07b73615d725d95318610c2ce52e9799bda4c3f09b7",
+    "request_signature": "84a62c7966fc733328e8ab8808e589cbc04872313a4d8b06eca30b636ff536e7",
+    "language": "auto",
+    "versions": {
+      "accelerate": "1.12.0",
+      "nagisa": "0.2.11",
+      "qwen-asr": "0.0.6",
+      "soynlp": "0.0.493",
+      "torch": "2.8.0+cu128",
+      "torchaudio": "2.8.0+cu128",
+      "transformers": "4.57.6"
+    },
+    "settings": {
+      "algorithm_version": 2,
+      "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "chunk_frames": 650,
+      "context_frames": 150,
+      "frame_center": 200,
+      "frame_samples": 320,
+      "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+      "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+      "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+      "receptive_samples": 400,
+      "recognition_decoding": {
+        "max_inference_batch_size": 1,
+        "max_new_tokens": 4096,
+        "timestamps": true
+      },
+      "recognition_mapping": "global_exact_unique_min_edit_v1",
+      "sample_rate": 16000
+    },
+    "audio": {
+      "duration": 248.91,
+      "sample_rate": 44100,
+      "channels": 2,
+      "frames": 10976931,
+      "subtype": "PCM_16",
+      "model_sample_rate": 16000
+    },
+    "device": "cuda:0",
+    "cache_reused": false,
+    "listening": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "word_count": 109,
+    "unsupported_words": 60,
+    "model_components": {
+      "asr": {
+        "model_id": "Qwen/Qwen3-ASR-1.7B",
+        "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+        "weights_sha256": {
+          "model-00001-of-00002.safetensors": "a4cd1f1a04d90b757dc7f7dd26254e69a013b19e80efe590a83c6a3bde8608d6",
+          "model-00002-of-00002.safetensors": "6e0b9d9e09e2e0238e7ef3cc8a484ab387e91b90f1900bedf88bc92d7929ccfc"
+        }
+      },
+      "aligner": {
+        "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+        "revision": "1c85775dfe71a2a90e6aeea682c6eb9df3d8848b",
+        "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7"
+      }
+    },
+    "alignment_unit": "word",
+    "score_unavailable": true,
+    "recognition": {
+      "asr_model_id": "Qwen/Qwen3-ASR-1.7B",
+      "aligner_model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+      "recognized_text": "내게 허락된 거 힘겹기만한 걱심 미래라 해도 나를 깨운 꿈에 모든 걸 걸고 달려갈 거야. 나뭇잎 그대 흩어지는 파라메 나의 구미를 들려. 하지만 아직 내게 기둥은 면은 닿을 필요는 없지. 모두가 날아라 줄 그날이 언제인가 찾아 올 테니 누군가 앞서 달리기를 가네. 내게 허락된 거 힘겹기만한 걱심 미래라 해도 나를 깨운 꿈에 모든 걸 걸고 달려갈 거야. 허태니라고 말하지는 마 나는 남들 과 달라 모든 힘을 다해 일어낼 거야 나를 지켜봐. 고독과 시련 길사우네 그대 속 나는 볼 수 있었어. 누군가 호루조만 타협처럼 주머지고 가는 것 그런게 살아가는 일이고 두려운 날 수 없잖아 뜨겁게 살아가는 자신을 믿어. 내게 허락된 거 힘겹기만한 걱심 미래라 해도 나를 깨운 꿈에 모든 걸 걸고 달려갈 거야. 허태니라고 말하지는 마 나는 남들 과 달라 모든 힘을 다해 일어낼 거야 나 내낼 수 있어 나를 지켜봐.외로운 길을 함께 걸어가는 소중한 사람들, 그런 날이자늘 살아있음 결실하게 느껴 내게 허락된 것 빈격기만한 걱심 미래라 해도 나를 깨운 꿈에 모든 걸 걸고 달려다일 거야 끝이 없는 도전을 이어내고서 날아올라 보겠어 그때까지 모두 나를 믿어줘 난 해낼 수 있어 나를 지켜봐.",
+      "recognized_language": "Korean",
+      "recognized_word_count": 418,
+      "recognized_unit_count": 418,
+      "source_word_count": 109,
+      "max_new_tokens": 4096,
+      "max_inference_batch_size": 1,
+      "backend": "transformers",
+      "qwen_asr_version": "0.0.6",
+      "korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "timestamp_chunk_seconds": 180,
+      "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\lyrics-preparation\\2abe2cfe-bf1b-4e9a-ba54-84b98cd8053c\\audio\\audio\\attempt-00d8a82b72e949e39dedac59f6873885\\asr-observations.json",
+      "raw_observations_sha256": "6592200e95b0250c927422f79df2a2261042ff56da30a2278d16f474676e6407",
+      "matched_word_count": 49,
+      "unmatched_word_count": 44,
+      "ambiguous_word_count": 0,
+      "invalid_observation_word_count": 16
+    },
+    "korean_units": "hangul-syllable-spaces-latin-runs-v1",
+    "timestamp_postprocessing": "official-qwen-monotonic-fix; exact-recognition-reference-unknown-only",
+    "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\lyrics-preparation\\2abe2cfe-bf1b-4e9a-ba54-84b98cd8053c\\audio\\audio\\attempt-00d8a82b72e949e39dedac59f6873885\\asr-observations.json",
+    "raw_observations_sha256": "6592200e95b0250c927422f79df2a2261042ff56da30a2278d16f474676e6407"
+  }
+}

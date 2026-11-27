@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETED",
+  "note_count": 550,
+  "tail_count": 7,
+  "latest_code_recovery": "PASS",
+  "parse": "PASS",
+  "lyrics_only_preservation": "PASS",
+  "studio": "NOT_RUN",
+  "browser": "NOT_RUN",
+  "reason": "Computer Use could not establish the current Chrome URL on Windows."
+}

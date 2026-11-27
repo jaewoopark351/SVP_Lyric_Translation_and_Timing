@@ -1,0 +1,1362 @@
+{
+    "ProjectRoot":  "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing",
+    "BaselineRoot":  "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\save-review-draft-20261124\\baseline",
+    "CapturedUtc":  "2026-11-23T18:51:40.2784824Z",
+    "CodeFiles":  [
+                      {
+                          "Path":  "app.py",
+                          "Bytes":  1370,
+                          "Sha256":  "4443c70f0dc095b00333adde9bda7cb5c20ad974ec41356ca3826d10a184a13d"
+                      },
+                      {
+                          "Path":  "README.md",
+                          "Bytes":  21560,
+                          "Sha256":  "4dac06a899d59998c9af5ff55a90292511b5acdfe69ce983574c44b4f5f7870b"
+                      },
+                      {
+                          "Path":  "Start_GUI.bat",
+                          "Bytes":  1035,
+                          "Sha256":  "a756c204f682bebf154d9d125823ded094e5986f594849576fac4a3f2d8ed936"
+                      },
+                      {
+                          "Path":  "svp_alignment\\__init__.py",
+                          "Bytes":  68,
+                          "Sha256":  "2a0a14f9b381764eb41e28bc2661096d063c07ae2e43e8ea59473772040b3173"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\__init__.py",
+                          "Bytes":  46,
+                          "Sha256":  "f4264391eb0f1da5627debabf9a1e421ea2516babef60645163d6d90e69466db"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\evidence.py",
+                          "Bytes":  1714,
+                          "Sha256":  "d3b7867e01f828f1dde48c1095d5b6cca9cb3727a7f72ca3a8b207c66b4d334e"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\general_lyrics.py",
+                          "Bytes":  11424,
+                          "Sha256":  "fb5147017523ce0d7a5d967cee92feefb1604e7799373cce8cbe3e8eedafebdf"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\general_matching.py",
+                          "Bytes":  20890,
+                          "Sha256":  "85c148e3b84ccfc9b1523c40b6b0701defd98fca1ea83eed45124fd7b83e6220"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\general_timing.py",
+                          "Bytes":  3526,
+                          "Sha256":  "89805b3cd5e5412ffa1e692bbeaf9ced4d41b0dbe419e61cd2c87ee94a5df05b"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\lyric_symbols.py",
+                          "Bytes":  4250,
+                          "Sha256":  "ed2c5f763137220d38a6815b62e06d3e9927e7a66df1f3366961b10d5fd7eced"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\lyrics.py",
+                          "Bytes":  3943,
+                          "Sha256":  "6758653bacb6dfe1fbb98837244647b04e884f770434703b95f8e7bcbaec248f"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\matching.py",
+                          "Bytes":  5242,
+                          "Sha256":  "d29e35eb75112ba4ca5f2c0396ca8b85f9411618d5d7f39ec010fc4b7babb227"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\multitrack.py",
+                          "Bytes":  8256,
+                          "Sha256":  "7d2d4f476a6e4df822e9c499d05742c6eb4a3374f9a35276bbb81a5306d81aac"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\pronunciation.py",
+                          "Bytes":  6398,
+                          "Sha256":  "bf0288a7eed026df3fa13dc7bb4da7b0ed5cc069088c92654bef467a3e45e43d"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\review_edits.py",
+                          "Bytes":  8787,
+                          "Sha256":  "7b3801b524c0d016c4c859bf771c68013e584b9937bb624f00dd0c09af6db1eb"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\score_recovery_plan.py",
+                          "Bytes":  9772,
+                          "Sha256":  "7f253cdeecb61891f6cd115bbc6465a2e198c412bfb0e6a0f34815eae456e65b"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\score_window.py",
+                          "Bytes":  1504,
+                          "Sha256":  "bb1a9d292e425a99d3eadf4bc7561dc228446a7de43844c3bb465ec8193c0c41"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\source_lyrics.py",
+                          "Bytes":  1566,
+                          "Sha256":  "b215f41bb42577ac1bf884a94abe681795300702631ee3c2b42b478dd36d0b41"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\timing.py",
+                          "Bytes":  4871,
+                          "Sha256":  "019bdfca589e07a28e6fc0aebf7788dae1ede82367babf0a69e150adcffc8ddb"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\track_review.py",
+                          "Bytes":  5046,
+                          "Sha256":  "179637f4da3274e7ebc99d4a1c8db518cd2d8c4d98aa4513d1a9e3cef7cd943e"
+                      },
+                      {
+                          "Path":  "svp_alignment\\alignment\\track_selection.py",
+                          "Bytes":  7276,
+                          "Sha256":  "c0de9abceb7f8414347539e2be3598190a18b08d7ecc8daf04b2bd431d4ddda6"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\__init__.py",
+                          "Bytes":  199,
+                          "Sha256":  "aa64f343536a05a997980f78b054e127352b774d47d2a1b16be442e81d796a33"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\alignment.py",
+                          "Bytes":  17300,
+                          "Sha256":  "1eb613c9f4324cf8903ef7ca2af423706b4a7e09f8ba5a32748c9d2be68f9976"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\asr_cache.py",
+                          "Bytes":  6420,
+                          "Sha256":  "dc3a2d65797d786b61706a460d8c37fccc854e6c1ba2fbc3b90e79ce33094131"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\asr_inference.py",
+                          "Bytes":  6049,
+                          "Sha256":  "e053d48ead79b1583ae9220ae0ee216b4a1a53ecd76ec309c55d62afd7cb6d17"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\asr_observations.py",
+                          "Bytes":  1862,
+                          "Sha256":  "3a7c768c92aeefed09eab819b8a8522c026a0fcf1970e0d050324bfe1db19c44"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\asr_reference.py",
+                          "Bytes":  7562,
+                          "Sha256":  "e765cdeb1fb40a4b4f8a1ab98309bb9dbe4b01a54d516aa5610ed84428c1b630"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\ctc_decoding.py",
+                          "Bytes":  2832,
+                          "Sha256":  "2c570ca117e92f0b53704223084c33c1768821ca1bcc8ad894eab48b79da2073"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\heavy_bundle.py",
+                          "Bytes":  2716,
+                          "Sha256":  "40c9ad08934ac8a8e57ec806666c445c4e0559aaeac71e7b81a4f6eef9a11f6a"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\inference.py",
+                          "Bytes":  2737,
+                          "Sha256":  "f536408e3cd001f6a4ccb6f075b24d085de3a4094bf19777a31d875172a3a6d8"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\korean_aligner.py",
+                          "Bytes":  1289,
+                          "Sha256":  "15028e3fd741ae1373d22d1393af334ce9945565316f90a20ae220a0a14501cd"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\mms_normalization.py",
+                          "Bytes":  3972,
+                          "Sha256":  "90c4e0a6ded040dcb1aa88781d1d34d7ac3bd50899b0056767e21115cb016df3"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\model_catalog.py",
+                          "Bytes":  5033,
+                          "Sha256":  "403d63162e0e1b676a052117f00ce271c58b74aab3bf8d3db375e1aa614bd30c"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\model_fingerprint.py",
+                          "Bytes":  343,
+                          "Sha256":  "4654feb1bce6026e79d1a61376ef4a8ce0a2b0069dd9a18abc6078d6bc0624f7"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\models.py",
+                          "Bytes":  5851,
+                          "Sha256":  "441bdb924706ad946999a8c12a2b2982769f6ce53809331e39621d4b8dbaa2fb"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\observation_window.py",
+                          "Bytes":  5082,
+                          "Sha256":  "a8fd2ed76e60e037a61241675df622d84d1e383e5f38f1ecd184b5ed13aea95d"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\qwen_cache.py",
+                          "Bytes":  5607,
+                          "Sha256":  "c103491de046afd736ea67f16475ff7719155905f956520fe3fffa5e021870a1"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\qwen_inference.py",
+                          "Bytes":  2743,
+                          "Sha256":  "246ccee4dd113149b37896dd82435520604b752bf46d7e8e07264ad1ff801bb9"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\qwen_observations.py",
+                          "Bytes":  1216,
+                          "Sha256":  "9d378708f2a82960d888936f3e91ab3378c9ac15a83b61e78cb633bd074f12bb"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\qwen_reference.py",
+                          "Bytes":  3828,
+                          "Sha256":  "731004d951cc52f26cc9abdff833de1a12e8c21be39f9ee581fecaa3e4adf700"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\score_recovery.py",
+                          "Bytes":  9222,
+                          "Sha256":  "ec14b97f0805d83accdf2a4eb7d01bd2c310717cfab4942e74671b40e8e7e542"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\transcript.py",
+                          "Bytes":  4206,
+                          "Sha256":  "abfc8cae2ac2b0a1d8c27a5808b158a3a1c5c8ad4977210dbdcee3854cb8babb"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\waveform.py",
+                          "Bytes":  1292,
+                          "Sha256":  "18c44597422941be908f8ab046d96e8b2eebe5ed1a40f3bbbb77038dcfb9c636"
+                      },
+                      {
+                          "Path":  "svp_alignment\\audio\\worker.py",
+                          "Bytes":  7522,
+                          "Sha256":  "adbb7affb4658c7493ab2435bf150292ba2fa34134ee566edc578b78adeff44b"
+                      },
+                      {
+                          "Path":  "svp_alignment\\cached_lyrics.py",
+                          "Bytes":  4372,
+                          "Sha256":  "b35be4d15eb68b3c62c75826b80e0c37aa97bd211aed5d02a813ad9cd6318f7d"
+                      },
+                      {
+                          "Path":  "svp_alignment\\cli.py",
+                          "Bytes":  721,
+                          "Sha256":  "e6bac1148d995656c351f81486210157b728833b5947ca6106c36a5c9e92f89b"
+                      },
+                      {
+                          "Path":  "svp_alignment\\general_pipeline.py",
+                          "Bytes":  8815,
+                          "Sha256":  "f1a8b97e6f60108e86af92d155301bde85b8e0de368d5653b6fc59ea6941e065"
+                      },
+                      {
+                          "Path":  "svp_alignment\\general_prepared.py",
+                          "Bytes":  543,
+                          "Sha256":  "f3064e42b2a1720dc125090dbb601d627d0ac726f0004ce27f44ce8c2ecd6001"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\__init__.py",
+                          "Bytes":  48,
+                          "Sha256":  "9d2196022af9276f4a423385684403acc871c05c9bcc06e224c04c30aa980ede"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\artifacts.py",
+                          "Bytes":  12487,
+                          "Sha256":  "2b57b0726b74e266746800b7a9182eb37af346630f821a32815223a19099c4a2"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\input_selection.py",
+                          "Bytes":  5620,
+                          "Sha256":  "4032755ad0cb123047cbed30d6f02364d0ccd94b7109c93442debafae6d91eee"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\legacy_bundle.py",
+                          "Bytes":  1870,
+                          "Sha256":  "40b5a8180d688af1a11be69aab96c79058a99844b20e43ba12668e2dfaef215c"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\manager.py",
+                          "Bytes":  23315,
+                          "Sha256":  "2551cde5d6917e10656dae9cb9ba65dcac16c135fe0a3b7cb28ccf4299c58734"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\preview.py",
+                          "Bytes":  2824,
+                          "Sha256":  "3916e62c477091a2f274f9ef1eb00f02940511aaf87b5e18e78072f9506b26b2"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\processing.py",
+                          "Bytes":  3028,
+                          "Sha256":  "db297ced57c2d237bb921df2016e63956da6c863e9e6c0cff21503127a8ab431"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\review_summary.py",
+                          "Bytes":  1900,
+                          "Sha256":  "30ea44f6454f3f86948d1f57336191b0e305b7582b8d149f19ac2fec556148e5"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\sessions.py",
+                          "Bytes":  1227,
+                          "Sha256":  "44e3c8afd2e54b67bcc9eb0e640caa17d0155a621c6f35cd2afee22eac1c30bd"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\song_inputs.py",
+                          "Bytes":  5530,
+                          "Sha256":  "392d7aee6e0f04020de048f622f2f682169afe3902980a0e31a097dd2d761f41"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\state.py",
+                          "Bytes":  2834,
+                          "Sha256":  "a3984f8418230119c8863fbd6cff86492c2fda5d972eb4813c80f1c1a422bed9"
+                      },
+                      {
+                          "Path":  "svp_alignment\\jobs\\uploads.py",
+                          "Bytes":  6720,
+                          "Sha256":  "aad893f18649b994700db3b307f84205a9d4c0d607e7afdfec2e67522188a856"
+                      },
+                      {
+                          "Path":  "svp_alignment\\legacy.py",
+                          "Bytes":  3016,
+                          "Sha256":  "f4edb386391b7f8ef0c314b51a0a38e84c0484924186d56c8f0fe53cb889465c"
+                      },
+                      {
+                          "Path":  "svp_alignment\\multitrack_pipeline.py",
+                          "Bytes":  4906,
+                          "Sha256":  "77b29160dde65f5103d05b66bf898b56c55d24bcbc05eaa834f6e3eb10917b31"
+                      },
+                      {
+                          "Path":  "svp_alignment\\pipeline.py",
+                          "Bytes":  6034,
+                          "Sha256":  "031f0328ad9046443b83589f3aad06e15474de5b594bdfbd3841868fe8f1a784"
+                      },
+                      {
+                          "Path":  "svp_alignment\\prepared_alignment.py",
+                          "Bytes":  666,
+                          "Sha256":  "2bbd7d3832b65c06ea73b79df269e9631ca5fb25c64635ab66d8556c70773633"
+                      },
+                      {
+                          "Path":  "svp_alignment\\profiles\\__init__.py",
+                          "Bytes":  42,
+                          "Sha256":  "f58ab5f472868f0dfe9775d8c29f47e8d65993a8b732681ba21714f84b3f5970"
+                      },
+                      {
+                          "Path":  "svp_alignment\\profiles\\counting_stars.py",
+                          "Bytes":  10554,
+                          "Sha256":  "36c7f2b39a36abb6b7db81721e657dd36136608a909ac28f0618e5366bc322e1"
+                      },
+                      {
+                          "Path":  "svp_alignment\\project\\__init__.py",
+                          "Bytes":  249,
+                          "Sha256":  "a7622decb00d0f4a04758a89e79411a627c5215fe854b5f89001054ec289a242"
+                      },
+                      {
+                          "Path":  "svp_alignment\\project\\document.py",
+                          "Bytes":  22106,
+                          "Sha256":  "571235a740e7564e31607285364b05a8261c78fdd07b027be47c8ebce988d0e9"
+                      },
+                      {
+                          "Path":  "svp_alignment\\project\\tempo_map.py",
+                          "Bytes":  2820,
+                          "Sha256":  "a6480d952673081c472fcb0fea5f97bbe62cb563625af66f752b5982434ca736"
+                      },
+                      {
+                          "Path":  "svp_alignment\\svp.py",
+                          "Bytes":  3195,
+                          "Sha256":  "c886ba1437372c8e555e77f640d6a4dae48c1c12c7233cb26022ec6ac1241bef"
+                      },
+                      {
+                          "Path":  "svp_alignment\\ui\\__init__.py",
+                          "Bytes":  52,
+                          "Sha256":  "50ed9fb46d6986b946a7a385f789bf3dfd637b49e7692fc9fed3e38c161dafa0"
+                      },
+                      {
+                          "Path":  "svp_alignment\\ui\\callbacks.py",
+                          "Bytes":  20518,
+                          "Sha256":  "1de213cbbe6e5cfbba8065f251706c6f1e6813046c4227cb31cd475c757d0603"
+                      },
+                      {
+                          "Path":  "svp_alignment\\ui\\gradio_app.py",
+                          "Bytes":  19628,
+                          "Sha256":  "3245a87d024b19093d044a76a9d5a585dd239afa55683c2e4720785578d11199"
+                      },
+                      {
+                          "Path":  "svp_alignment\\ui\\presentation.py",
+                          "Bytes":  20116,
+                          "Sha256":  "8f8b82cd09285b142387eb26617335c211a8f5972b095dd2e883bd798a887dc0"
+                      },
+                      {
+                          "Path":  "svp_alignment\\ui\\track_callbacks.py",
+                          "Bytes":  4567,
+                          "Sha256":  "1155f9415babd8eb0ce698c5e34aef351acb4e8f6eaa9e627845818fe808d8f6"
+                      },
+                      {
+                          "Path":  "svp_alignment\\ui\\track_selection.py",
+                          "Bytes":  6539,
+                          "Sha256":  "bfea687b6a3ffb44fd321932120373e2e9847158273486c7ad1ced798aa94278"
+                      },
+                      {
+                          "Path":  "svp_alignment\\ui\\upload_callbacks.py",
+                          "Bytes":  3792,
+                          "Sha256":  "24353ae8ee43b056cfdaada03f896021365a0c206a9c9a1abea517432a93c2ee"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\__init__.py",
+                          "Bytes":  54,
+                          "Sha256":  "d9036a0329fbbe863d122a3e62941506508f7481e7f8f173afa4e5c0e009b03c"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\general_lyrics.py",
+                          "Bytes":  10271,
+                          "Sha256":  "2e7155cc88e7d4fb9b29ff51e580480b9ddb0a5253a7622c5ed7ec6061188fc5"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\general_reporting.py",
+                          "Bytes":  22142,
+                          "Sha256":  "3600bcc942600433f41b144cee66cda226ae56a1d1d218f63fc7b6edab4f8169"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\job_result.py",
+                          "Bytes":  6986,
+                          "Sha256":  "5e664da800b036d7392b1f8f5cf36cb1b7cdc29d2b442c3448334cc4f4cd0812"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\lyrics.py",
+                          "Bytes":  965,
+                          "Sha256":  "d447476b0f5e0b310d2b6f1e0907ebba459255937114458f5bcca34b29c7fa54"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\lyrics_only.py",
+                          "Bytes":  1298,
+                          "Sha256":  "f7a9654f66b81aee7dbada6a0ac33647e8376dda7722669d34f103150533b827"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\multitrack.py",
+                          "Bytes":  8420,
+                          "Sha256":  "b955a5b08ae448303e2137ec0843986cc5a4eab940fc7665f368e178856346ac"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\multitrack_reporting.py",
+                          "Bytes":  3659,
+                          "Sha256":  "8031a5c7b1169e764f299765a40a1a2067f544125aec30842dcbc67e1608cbb6"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\observation_consistency.py",
+                          "Bytes":  9124,
+                          "Sha256":  "cbce626a6984a804ef4bc90acdeb3049a841d8b8b2a924f8cc4fb015378ca35d"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\observation_reporting.py",
+                          "Bytes":  3858,
+                          "Sha256":  "8a0a29ae08e97a68b4558899dde3758bebfbde49d6f066f0634586bab4dbfd0c"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\placement_quality.py",
+                          "Bytes":  1721,
+                          "Sha256":  "ad244f915eb4b2710c81f96989b03e29080871fbc150aff061bf2d9ca250c911"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\preservation.py",
+                          "Bytes":  2249,
+                          "Sha256":  "9eade0546005556aa4939fda5cb3b107d78276cb305595b6b14fc66e00dc67f6"
+                      },
+                      {
+                          "Path":  "svp_alignment\\verification\\reporting.py",
+                          "Bytes":  16746,
+                          "Sha256":  "caac0bdbadf89702227b23d6b12e9458c58b2324539161e3eb1873c98ed1584c"
+                      },
+                      {
+                          "Path":  "tests\\test_asr_reference.py",
+                          "Bytes":  5866,
+                          "Sha256":  "1eecfa87da6ff0086f8b7dd0b6b75b908cf97c3dbb54c25fa89db3978662dd4c"
+                      },
+                      {
+                          "Path":  "tests\\test_asr_runtime.py",
+                          "Bytes":  11965,
+                          "Sha256":  "17132680257cc6169ecd0abcbfcfacdc1e58d28b3a9a1c2dfecc5b5c616867ec"
+                      },
+                      {
+                          "Path":  "tests\\test_audio_alignment.py",
+                          "Bytes":  23189,
+                          "Sha256":  "d02f6550ec619cd381c1834d3ef93961312500805ca2b38290ab34f719651650"
+                      },
+                      {
+                          "Path":  "tests\\test_audio_preview.py",
+                          "Bytes":  4453,
+                          "Sha256":  "6fb531b809a1d62eecd8c9a53151a0e3c83a9a6681ce4ecaf69853153dc74fed"
+                      },
+                      {
+                          "Path":  "tests\\test_export_hold_guidance.py",
+                          "Bytes":  4278,
+                          "Sha256":  "854c333513521af4fbfd8e3b801f5c7a60b0ddb85f9d3f96e2a68b60e7421134"
+                      },
+                      {
+                          "Path":  "tests\\test_general_alignment.py",
+                          "Bytes":  22781,
+                          "Sha256":  "cc2507e2abe7e72553d9ba07adf41c6b07b468429c18fb52e5e54a515d39bea1"
+                      },
+                      {
+                          "Path":  "tests\\test_general_jobs.py",
+                          "Bytes":  23111,
+                          "Sha256":  "e95ff4e27cd0d6f95d007a4a96926978ca7ceb9fc19e4f1ce96abd0df7511027"
+                      },
+                      {
+                          "Path":  "tests\\test_general_svp.py",
+                          "Bytes":  12515,
+                          "Sha256":  "0d2d34978ff20b40f1a368115a8466ba0669bb6263c0fcf3f05dbe279a966e61"
+                      },
+                      {
+                          "Path":  "tests\\test_gui_jobs.py",
+                          "Bytes":  12955,
+                          "Sha256":  "b9ba4719d3b63b7981ea095a810cd0f22a6981a808ade3ba7a818e462cc6fabc"
+                      },
+                      {
+                          "Path":  "tests\\test_gui_review.py",
+                          "Bytes":  10810,
+                          "Sha256":  "5a07f29ee899d7ecf91d563e73837bdb3c69942fb8451f0aceb1a75aaffb4d2d"
+                      },
+                      {
+                          "Path":  "tests\\test_gui_ui.py",
+                          "Bytes":  31639,
+                          "Sha256":  "f3717b6fec8e6fe3e9f9c71321358ce42b742a7666c1ac352e8f4a04b41b56ae"
+                      },
+                      {
+                          "Path":  "tests\\test_gui_upload_transport.py",
+                          "Bytes":  14513,
+                          "Sha256":  "71fbfec7bead0f1483a6e8957868ed86971a9efe49aa75c6ccf2c843a9e38928"
+                      },
+                      {
+                          "Path":  "tests\\test_gui_uploads.py",
+                          "Bytes":  9063,
+                          "Sha256":  "29b9e8a91c346fcfc69c1f1b9fb1336cb88b44399d4976e940134b211d192421"
+                      },
+                      {
+                          "Path":  "tests\\test_heavy_model.py",
+                          "Bytes":  11939,
+                          "Sha256":  "2626de04417ae9473e487491f4fdc4466ab23b6724eba2682694b9f4f467f776"
+                      },
+                      {
+                          "Path":  "tests\\test_heavy_reporting.py",
+                          "Bytes":  4850,
+                          "Sha256":  "e54aa62d2e7b022225ad23df06bae1d8996cc446c465f7875edba73a38b70c72"
+                      },
+                      {
+                          "Path":  "tests\\test_initialism_lyrics.py",
+                          "Bytes":  6831,
+                          "Sha256":  "bef237ef4f366363eb8f59b90785ae48e5066a00843aef69924720ced686f26a"
+                      },
+                      {
+                          "Path":  "tests\\test_input_selection.py",
+                          "Bytes":  8683,
+                          "Sha256":  "92f4cba089cc460d8b0b6cb973566336b95c71dda8ae05d59c8d91a5b599a4bc"
+                      },
+                      {
+                          "Path":  "tests\\test_joint_word_placement.py",
+                          "Bytes":  8661,
+                          "Sha256":  "6cfc25eb6a49d2889527b6bfecdab9e99dcb4c307f0d369128b95fa3f21717fa"
+                      },
+                      {
+                          "Path":  "tests\\test_korean_aligner.py",
+                          "Bytes":  6447,
+                          "Sha256":  "7e33e6ff4bde57efe60ac7ff4b167ca8ec091a81fded7b5c4277b460555399d4"
+                      },
+                      {
+                          "Path":  "tests\\test_korean_lyrics.py",
+                          "Bytes":  10574,
+                          "Sha256":  "205ba20f0eb10ada25eeb8724aaeeeeb784daefe5b287a6e5ffc8094322cfc2f"
+                      },
+                      {
+                          "Path":  "tests\\test_korean_models.py",
+                          "Bytes":  4303,
+                          "Sha256":  "f5a5ff2ceae39de615ebc7e5f53aeaca8ae8f2a9c2e7522d61a09fbb5ba940c7"
+                      },
+                      {
+                          "Path":  "tests\\test_korean_observations.py",
+                          "Bytes":  4614,
+                          "Sha256":  "4e22d09fd3bcdbdf56eaf48284b594f2648090b2e3866ec7c130e7b95da277d5"
+                      },
+                      {
+                          "Path":  "tests\\test_korean_reporting.py",
+                          "Bytes":  8380,
+                          "Sha256":  "5c00d11e0376fa9616b65e2410f4cdd4535221dd619c0db0aa9351cf8716d9b2"
+                      },
+                      {
+                          "Path":  "tests\\test_legacy_cli.py",
+                          "Bytes":  3297,
+                          "Sha256":  "f605621bf39a46b8253a958af19fb313c376c5014264689c271f7fac9e4aa8bd"
+                      },
+                      {
+                          "Path":  "tests\\test_mms_korean.py",
+                          "Bytes":  6880,
+                          "Sha256":  "625b1b30420cb9b6a04db9f5b58612dc1080c8572951f680f54e067a3df208e1"
+                      },
+                      {
+                          "Path":  "tests\\test_multitrack_alignment.py",
+                          "Bytes":  20912,
+                          "Sha256":  "237ae5a877618145151bc1d1270a622d21a47cc19b1f489950c4b6c924edf23b"
+                      },
+                      {
+                          "Path":  "tests\\test_multitrack_dna_compatibility.py",
+                          "Bytes":  5593,
+                          "Sha256":  "ee8cb90c2f087149c097cb48082957c109bb26d1223fae77e0f5207a3954cd9a"
+                      },
+                      {
+                          "Path":  "tests\\test_multitrack_jobs.py",
+                          "Bytes":  10735,
+                          "Sha256":  "fe261827966a4d54d0730e80a4417604611195a0f739124e767457e7d99697ed"
+                      },
+                      {
+                          "Path":  "tests\\test_multitrack_project.py",
+                          "Bytes":  10354,
+                          "Sha256":  "8a4d08b79ac562c09e38491e34f82d242c1fd7327c1ad4fa226a03bd0d1e2470"
+                      },
+                      {
+                          "Path":  "tests\\test_multitrack_repeat_compatibility.py",
+                          "Bytes":  4773,
+                          "Sha256":  "b851c38a107933d1e0b19d14b9a9bacbcd9a926cc2afecb148c1f05aa3357cac"
+                      },
+                      {
+                          "Path":  "tests\\test_multitrack_ui.py",
+                          "Bytes":  16527,
+                          "Sha256":  "a9b14faa3606a18adea6202e370bb1188b6a31eef7841defdb60792c2aa1b99d"
+                      },
+                      {
+                          "Path":  "tests\\test_observation_consistency.py",
+                          "Bytes":  14495,
+                          "Sha256":  "7c5c4e8d555cb6ad2948b372830b67c5aae0fc5ac20e485f37755ff09b20178d"
+                      },
+                      {
+                          "Path":  "tests\\test_observation_export.py",
+                          "Bytes":  14214,
+                          "Sha256":  "81c50e28fb484de93808ad10b4fef5bf041e7426d8f77e610335bd43349171e1"
+                      },
+                      {
+                          "Path":  "tests\\test_observation_ui.py",
+                          "Bytes":  4723,
+                          "Sha256":  "bb10dbd8294e524afb8a56fa2e52db348e50e4128a06fe97b277fea0cd5e6335"
+                      },
+                      {
+                          "Path":  "tests\\test_observation_window.py",
+                          "Bytes":  11572,
+                          "Sha256":  "4cbed1ed706bbb1bec58619f9b43b1db3d39ff62c463aa6a69cf8a1ce97bb74b"
+                      },
+                      {
+                          "Path":  "tests\\test_observed_syllable_placement.py",
+                          "Bytes":  6862,
+                          "Sha256":  "2eaa83b141cf68c5980d70b2193983a5a43f29708ea363bc7716ef66ed5b803a"
+                      },
+                      {
+                          "Path":  "tests\\test_phrase_head_extension.py",
+                          "Bytes":  7385,
+                          "Sha256":  "384b25cb0ac037fdf0f928695373105bf85308ffbe45015bcc9045758204d23d"
+                      },
+                      {
+                          "Path":  "tests\\test_placement_regression.py",
+                          "Bytes":  13897,
+                          "Sha256":  "b364cf8f2503d014d6737cfbe4102eb61e7e61f495e3dbb42a64d74e9eda818d"
+                      },
+                      {
+                          "Path":  "tests\\test_repeated_lyrics.py",
+                          "Bytes":  5782,
+                          "Sha256":  "1669bca7eedb1592ffe74eec1037455ae881c7bf26cf7b2acc9a3195fe87db42"
+                      },
+                      {
+                          "Path":  "tests\\test_review_jobs.py",
+                          "Bytes":  10503,
+                          "Sha256":  "95ddcae97690d058fa38930b92e46d48f33ab858b5abf6a1b09025f886657dc4"
+                      },
+                      {
+                          "Path":  "tests\\test_review_summary.py",
+                          "Bytes":  1590,
+                          "Sha256":  "bfbf42c48d1efd7d57add3514b8b1525c3b5976e0614ff39f6fd586468ec2b3d"
+                      },
+                      {
+                          "Path":  "tests\\test_score_recovery.py",
+                          "Bytes":  11411,
+                          "Sha256":  "717c3bc76200ef6ea5de2acf359f03e592c691c774548841040d8117c570c336"
+                      },
+                      {
+                          "Path":  "tests\\test_score_recovery_plan.py",
+                          "Bytes":  9734,
+                          "Sha256":  "042a91465c7fa76e088eb18eda192c977232d5a9f7f1e073e7d416ca7e351cb7"
+                      },
+                      {
+                          "Path":  "tests\\test_score_window.py",
+                          "Bytes":  6340,
+                          "Sha256":  "f748fb6da215222d982beea17406199d8cac93866fc6b3e456dd0d10835d755e"
+                      },
+                      {
+                          "Path":  "tests\\test_single_lane_score_recovery.py",
+                          "Bytes":  7705,
+                          "Sha256":  "7455b283ec38f5e1fcbe7ac69ad8a1f16a592aa5a3b87b5370b54621a4452d37"
+                      },
+                      {
+                          "Path":  "tests/fixtures\\lyrics_placement_run_boy_run.json",
+                          "Bytes":  122167,
+                          "Sha256":  "5567b6772733fb08b4319b04d850626fbf75db39cf8be25005ecc9b10ede3abd"
+                      },
+                      {
+                          "Path":  "tests/fixtures\\korean_word_boundary_dna.json",
+                          "Bytes":  20739,
+                          "Sha256":  "7957563ede55f52aa0a44cfec84fa7c7259db068b77cdbe361314e0dbd00dd2f"
+                      },
+                      {
+                          "Path":  "tests/fixtures\\buzz_syllable_placement.json",
+                          "Bytes":  52796,
+                          "Sha256":  "e04304c0288e82cbb1b1a0391428e631cc31dc5fcf38eb6057c3feea2e11931e"
+                      },
+                      {
+                          "Path":  "tests/fixtures\\buzz_observation_consistency.json",
+                          "Bytes":  12168,
+                          "Sha256":  "179aa1d5a1ded83afcc5a3840648c23776522920210ee81bd7d1ac0f5d1b6df7"
+                      }
+                  ],
+    "OriginalInputs":  [
+                           {
+                               "Path":  "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버.svp",
+                               "Bytes":  190086,
+                               "Sha256":  "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+                               "PriorSha256":  "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694",
+                               "MatchesPrior":  true
+                           },
+                           {
+                               "Path":  "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\버즈(Buzz) - 활주 (Opening) 나루토 가사.txt",
+                               "Bytes":  893,
+                               "Sha256":  "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+                               "PriorSha256":  "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811",
+                               "MatchesPrior":  true
+                           },
+                           {
+                               "Path":  "E:\\동영상_편집\\AI_커버\\버즈(Buzz) - 활주 (Opening) 나루토 힝구\\1_버즈(Buzz) - 활주 (Opening) 나루토_(Vocals).wav",
+                               "Bytes":  43907768,
+                               "Sha256":  "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+                               "PriorSha256":  "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f",
+                               "MatchesPrior":  true
+                           }
+                       ],
+    "ExistingOutputs":  [
+                            {
+                                "Path":  "outputs\\OneRepublic - Counting Stars 여자 커버_TIMING_FIXED.svp",
+                                "Bytes":  267501,
+                                "Sha256":  "7f9ca397a987d866be14b56bf74e5f44c835ba9ab1dfd2b60174b3bbdd89d0a6"
+                            },
+                            {
+                                "Path":  "outputs\\28f80b01-aaa9-4a6b-af11-92c65bf84bd0\\Shooting Stars 여자 커버_TIMING_FIXED.svp",
+                                "Bytes":  209635,
+                                "Sha256":  "643f2233cd68fa78e5c7847b012367ef368522812fbebb3dc8dd70d1b7e02b65"
+                            },
+                            {
+                                "Path":  "outputs\\28f80b01-aaa9-4a6b-af11-92c65bf84bd0\\Shooting Stars 여자 커버 - Verification.md",
+                                "Bytes":  56515,
+                                "Sha256":  "d6efcf2efcf0525d0ec78698bdff11c2e31739059d715c90f1963d7f7b1f3f47"
+                            },
+                            {
+                                "Path":  "outputs\\28f80b01-aaa9-4a6b-af11-92c65bf84bd0\\Shooting Stars 여자 커버 - Note comparison.csv",
+                                "Bytes":  109804,
+                                "Sha256":  "5d95bb60be50d08491e6eb0e66e2912ffac942208811a60e23d0dfb224d927ba"
+                            },
+                            {
+                                "Path":  "outputs\\28f80b01-aaa9-4a6b-af11-92c65bf84bd0\\Shooting Stars 여자 커버 - Lyric verification.csv",
+                                "Bytes":  41874,
+                                "Sha256":  "e14d880e6e478c14e4cfa5ce810c09048bed5f4802f11c2e911ade7657bc3ca6"
+                            },
+                            {
+                                "Path":  "outputs\\a7735896-eddf-4760-a949-c90ff3d1e29a\\Woodkid - Run Boy Run 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  192522,
+                                "Sha256":  "baabb777999b8b741fcfd3c68c3e68b9bca1fba0f50accb20664cea15aef304f"
+                            },
+                            {
+                                "Path":  "outputs\\a7735896-eddf-4760-a949-c90ff3d1e29a\\Woodkid - Run Boy Run 여자 커버 - Verification.md",
+                                "Bytes":  53445,
+                                "Sha256":  "a5a03650ecdecc8e9bb480a8501654a7204f469e8d50ec98a9048f48ba7bd9dc"
+                            },
+                            {
+                                "Path":  "outputs\\a7735896-eddf-4760-a949-c90ff3d1e29a\\Woodkid - Run Boy Run 여자 커버 - Note comparison.csv",
+                                "Bytes":  129091,
+                                "Sha256":  "5489e8ccedc25409487902048689669e4d48fbced8431ef7acc228b1e9464668"
+                            },
+                            {
+                                "Path":  "outputs\\a7735896-eddf-4760-a949-c90ff3d1e29a\\Woodkid - Run Boy Run 여자 커버 - Lyric verification.csv",
+                                "Bytes":  61647,
+                                "Sha256":  "0072f4b60dd07af3e68c87a0b79c383483effa58b80e89c5ca84420fb7546c1c"
+                            },
+                            {
+                                "Path":  "outputs\\1790a62b-7fcf-40e6-9a27-9ad49c9e5d9c\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  356676,
+                                "Sha256":  "14edfe894611442b8f1a8950da6d581fa29588390dad6aa308b9f54937954298"
+                            },
+                            {
+                                "Path":  "outputs\\1790a62b-7fcf-40e6-9a27-9ad49c9e5d9c\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Verification.md",
+                                "Bytes":  140828,
+                                "Sha256":  "762dd9612e69d1654d9b23016554bec36308f15290a6258611acaf004d933220"
+                            },
+                            {
+                                "Path":  "outputs\\1790a62b-7fcf-40e6-9a27-9ad49c9e5d9c\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv",
+                                "Bytes":  307962,
+                                "Sha256":  "2fd1953fb661c33ad5a6b25acdc55aa79e7701dbaff3fe273607c05d39a10af5"
+                            },
+                            {
+                                "Path":  "outputs\\1790a62b-7fcf-40e6-9a27-9ad49c9e5d9c\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv",
+                                "Bytes":  132125,
+                                "Sha256":  "3704dca7477939c8880b0a97a4a4a8ddc387f8439c9b3e7f2591170ce4af0936"
+                            },
+                            {
+                                "Path":  "outputs\\f7e1c1aa-07d7-405e-a11e-560899ea08da\\Shooting Stars 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  209636,
+                                "Sha256":  "9c3d39bb7daf3a50d960175a74693ee4b847417e7d8d8ad1e8025b2f37e0362a"
+                            },
+                            {
+                                "Path":  "outputs\\f7e1c1aa-07d7-405e-a11e-560899ea08da\\Shooting Stars 여자 커버 - Verification.md",
+                                "Bytes":  49340,
+                                "Sha256":  "4038f40fe19f2639f4600c1d83c932a4061d709d2ce744f58a8ea70e3db4df06"
+                            },
+                            {
+                                "Path":  "outputs\\f7e1c1aa-07d7-405e-a11e-560899ea08da\\Shooting Stars 여자 커버 - Note comparison.csv",
+                                "Bytes":  106877,
+                                "Sha256":  "646eb0ebdfad393dc32dcd0e761dd7012c828a6a9811c78d9f2c5dddfaa31c56"
+                            },
+                            {
+                                "Path":  "outputs\\f7e1c1aa-07d7-405e-a11e-560899ea08da\\Shooting Stars 여자 커버 - Lyric verification.csv",
+                                "Bytes":  52241,
+                                "Sha256":  "6900f5ea5568436395ca2a16c18d7b59288462c583907de26693a4b04cbe81ad"
+                            },
+                            {
+                                "Path":  "outputs\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT_LYRICS_FILLED.svp",
+                                "Bytes":  444320,
+                                "Sha256":  "903b63624461f8fb4c72678be14a14bd9eacae3e9ed76d7755ece294387d9b8c"
+                            },
+                            {
+                                "Path":  "outputs\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT - Verification.md",
+                                "Bytes":  182806,
+                                "Sha256":  "2b8eb465fcd07f3c9f6f24ed1e1bebc0f283ec80f43f00d77e4df5e619ac1c68"
+                            },
+                            {
+                                "Path":  "outputs\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT - Note comparison.csv",
+                                "Bytes":  453531,
+                                "Sha256":  "91fc3b2508f9c23fc9535ffd1c124e70290cd803cc4d849569b00235007dff63"
+                            },
+                            {
+                                "Path":  "outputs\\0aaebdf3-4c20-4906-b2e2-85df98c826e6\\BTS (방탄소년단) DNA 여자 커버_TAIL_REVIEW_DRAFT - Lyric verification.csv",
+                                "Bytes":  220172,
+                                "Sha256":  "94bb4ca4bfdeb6b1cf67cb20cad804bcbc9006fbcf466e7cf7dda952138cb6eb"
+                            },
+                            {
+                                "Path":  "outputs\\9f403ce7-6f86-4b5f-b3c8-28eadff558d8\\BTS (방탄소년단) DNA 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  444385,
+                                "Sha256":  "13455888a603a00c7f5c747a249e5051c2777ed530c0c59e4c1e427e82402842"
+                            },
+                            {
+                                "Path":  "outputs\\9f403ce7-6f86-4b5f-b3c8-28eadff558d8\\BTS (방탄소년단) DNA 여자 커버 - Verification.md",
+                                "Bytes":  170153,
+                                "Sha256":  "1ede2eba18d947a2162c0202b7061d66836c0e27d132fda79bd9ab50321bf8d4"
+                            },
+                            {
+                                "Path":  "outputs\\9f403ce7-6f86-4b5f-b3c8-28eadff558d8\\BTS (방탄소년단) DNA 여자 커버 - Note comparison.csv",
+                                "Bytes":  412890,
+                                "Sha256":  "431903d043e54f70e8af21cdebb252f427dc53bd988def9d648d3aa146239579"
+                            },
+                            {
+                                "Path":  "outputs\\9f403ce7-6f86-4b5f-b3c8-28eadff558d8\\BTS (방탄소년단) DNA 여자 커버 - Lyric verification.csv",
+                                "Bytes":  211782,
+                                "Sha256":  "1f6fb4e8e80bf228a99b4939ee8216a981c012ffdaf2f9710d9bb91507aac937"
+                            },
+                            {
+                                "Path":  "outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT_LYRICS_FILLED.svp",
+                                "Bytes":  444320,
+                                "Sha256":  "903b63624461f8fb4c72678be14a14bd9eacae3e9ed76d7755ece294387d9b8c"
+                            },
+                            {
+                                "Path":  "outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Verification.md",
+                                "Bytes":  184394,
+                                "Sha256":  "5980452c2b26a42e613e71cf6791dcb6edcdefde675faa727a04b40f5a243f07"
+                            },
+                            {
+                                "Path":  "outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Note comparison.csv",
+                                "Bytes":  453669,
+                                "Sha256":  "836d9f70587ffd4d6f15c81c7aed417a4a9b0fe0ee6f3e9bee8457b0625abe3a"
+                            },
+                            {
+                                "Path":  "outputs\\0b25462f-2205-4913-8bf5-a7da7aa51b92\\BTS (방탄소년단) DNA 여자 커버_TAIL_NATIVE_REVIEW_DRAFT - Lyric verification.csv",
+                                "Bytes":  220218,
+                                "Sha256":  "9e9284a9f1c1f16f4ecebd0bfdda6d5297b96e9a55b0b6aff2546e19278dc912"
+                            },
+                            {
+                                "Path":  "outputs\\1df36574-9070-4f0f-a43c-ed6ffbb0c1f3\\OneRepublic - Counting Stars 여자 커버_TIMING_FIXED.svp",
+                                "Bytes":  506222,
+                                "Sha256":  "2c242e767cabb70be64a95e31e7db28ac99ac53e4c548d2cf4bb83da78f80a8c"
+                            },
+                            {
+                                "Path":  "outputs\\1df36574-9070-4f0f-a43c-ed6ffbb0c1f3\\Counting Stars - Verification.md",
+                                "Bytes":  5353,
+                                "Sha256":  "70703bcbf2c50b55a6576d4c672e6177557dcd771657440eea33a9b3511a0466"
+                            },
+                            {
+                                "Path":  "outputs\\1df36574-9070-4f0f-a43c-ed6ffbb0c1f3\\Counting Stars - Note comparison.csv",
+                                "Bytes":  136872,
+                                "Sha256":  "27d4cb60ffb6685a81a8d6608db84d281580b6e8d49b78486b1499db6a0dbb7c"
+                            },
+                            {
+                                "Path":  "outputs\\1df36574-9070-4f0f-a43c-ed6ffbb0c1f3\\Counting Stars - Lyric verification.csv",
+                                "Bytes":  58201,
+                                "Sha256":  "ada2120a82b43dc6f6931721a19da1ed9e71a9e04c8a1089af3b181c4bd50339"
+                            },
+                            {
+                                "Path":  "outputs\\18b9f584-4eeb-413d-b4d2-bfce42a89195\\Stay With Me 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  305724,
+                                "Sha256":  "fb716f7adef2b330a2255a6803c9fb6312146a7c1227feed5ddf9aa94d2052cb"
+                            },
+                            {
+                                "Path":  "outputs\\18b9f584-4eeb-413d-b4d2-bfce42a89195\\Stay With Me 여자 커버 - Verification.md",
+                                "Bytes":  111431,
+                                "Sha256":  "ccfe7f1cc549da2408dbaab55a656dedd0a5da2156f0a340825df268b3d09bce"
+                            },
+                            {
+                                "Path":  "outputs\\18b9f584-4eeb-413d-b4d2-bfce42a89195\\Stay With Me 여자 커버 - Note comparison.csv",
+                                "Bytes":  268249,
+                                "Sha256":  "eabc86e23ed6c4c200b0a64229deccc24672b09304af93e838721ccb4fbc1202"
+                            },
+                            {
+                                "Path":  "outputs\\18b9f584-4eeb-413d-b4d2-bfce42a89195\\Stay With Me 여자 커버 - Lyric verification.csv",
+                                "Bytes":  132392,
+                                "Sha256":  "7ced982f98b567c0e82efc0ad0aaa803c934ec4ce9ad5135ef37d9febf9a61ee"
+                            },
+                            {
+                                "Path":  "outputs\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  356986,
+                                "Sha256":  "05c5280ccd337e77656ca2b116ad2adfc1bc2bdbc92d7288e833948756fb405d"
+                            },
+                            {
+                                "Path":  "outputs\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Verification.md",
+                                "Bytes":  161143,
+                                "Sha256":  "d479005e1c1ba32333917032c02205d2430266b0e8749db8c9ecdc0db739a35d"
+                            },
+                            {
+                                "Path":  "outputs\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Note comparison.csv",
+                                "Bytes":  298125,
+                                "Sha256":  "9a3f8429e5dabc9e000164beb343aebc78e8e9dd8e41f77b047ff7f800645ae6"
+                            },
+                            {
+                                "Path":  "outputs\\23bfc8fc-e79a-4de8-b3ac-772494cedf72\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버 - Lyric verification.csv",
+                                "Bytes":  158179,
+                                "Sha256":  "1e823b11c1d1858c0384df9582725ccb5227386cd34c6b85ed253cfce0b02366"
+                            },
+                            {
+                                "Path":  "outputs\\f25410cf-953a-439d-bd66-694bb0aad93b\\The Script - Hall of Fame 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  400201,
+                                "Sha256":  "adb58660ef4021bf5685d2cc21be637b77ce5292a8012444070453ce396dd82e"
+                            },
+                            {
+                                "Path":  "outputs\\f25410cf-953a-439d-bd66-694bb0aad93b\\The Script - Hall of Fame 여자 커버 - Verification.md",
+                                "Bytes":  125087,
+                                "Sha256":  "f5e884ffcc806146523928f376ed8476f9b9f5a7d1dfabd342e3da292eaa5eab"
+                            },
+                            {
+                                "Path":  "outputs\\f25410cf-953a-439d-bd66-694bb0aad93b\\The Script - Hall of Fame 여자 커버 - Note comparison.csv",
+                                "Bytes":  310974,
+                                "Sha256":  "db7b101f5d771ef763f035aa6fdc5f42906fa237e2afac8bfbd9b7a4885b461b"
+                            },
+                            {
+                                "Path":  "outputs\\f25410cf-953a-439d-bd66-694bb0aad93b\\The Script - Hall of Fame 여자 커버 - Lyric verification.csv",
+                                "Bytes":  168411,
+                                "Sha256":  "3b548cf8688fb2d1b84ae0f6ec8b638e6596afe487a54d25b57a190d33fa7245"
+                            },
+                            {
+                                "Path":  "outputs\\f25410cf-953a-439d-bd66-694bb0aad93b\\Actual source test.md",
+                                "Bytes":  5050,
+                                "Sha256":  "dc44a0de8752040e890193da5149066ad76e82f4dbab40ff84e4894500243305"
+                            },
+                            {
+                                "Path":  "outputs\\2bafeabc-0b9a-4654-b55b-9401faa8d15b\\The Script - Hall of Fame 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  400208,
+                                "Sha256":  "58c160538f0ebec634fba2edbd9fa82a6f5a266e69a32778292f79816ea61c16"
+                            },
+                            {
+                                "Path":  "outputs\\2bafeabc-0b9a-4654-b55b-9401faa8d15b\\The Script - Hall of Fame 여자 커버 - Verification.md",
+                                "Bytes":  120874,
+                                "Sha256":  "301fc043a5fe551bfab51dd832d1c7c504e89a88a16409eb8acb700e01b950ca"
+                            },
+                            {
+                                "Path":  "outputs\\2bafeabc-0b9a-4654-b55b-9401faa8d15b\\The Script - Hall of Fame 여자 커버 - Note comparison.csv",
+                                "Bytes":  308857,
+                                "Sha256":  "5dfc20f47090f8dc96877d8a988466dd992913bfa3e48f26322bd7be06ec3667"
+                            },
+                            {
+                                "Path":  "outputs\\2bafeabc-0b9a-4654-b55b-9401faa8d15b\\The Script - Hall of Fame 여자 커버 - Lyric verification.csv",
+                                "Bytes":  163854,
+                                "Sha256":  "2033280371218442a5197abd4d43fbe2ffb2f1e2666825c6ca41ed81a713a83f"
+                            },
+                            {
+                                "Path":  "outputs\\65c852f5-9b1d-4455-9cfb-c03c38a1f82a\\Boys Like Girls - The Great Escape 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  244392,
+                                "Sha256":  "9348f3f3f51dc41ae7a27e3dc934f9a3147814d85b19977292bca37116217890"
+                            },
+                            {
+                                "Path":  "outputs\\65c852f5-9b1d-4455-9cfb-c03c38a1f82a\\Boys Like Girls - The Great Escape 여자 커버 - Verification.md",
+                                "Bytes":  73663,
+                                "Sha256":  "d87c1ebf53cec750915e8d3026cd925256d9f9be715b41f727c8e93ab1cef5ff"
+                            },
+                            {
+                                "Path":  "outputs\\65c852f5-9b1d-4455-9cfb-c03c38a1f82a\\Boys Like Girls - The Great Escape 여자 커버 - Note comparison.csv",
+                                "Bytes":  168006,
+                                "Sha256":  "5607355b1e3eb35c2156ffe49b491cc9294bd45cc0981cdc2744ba7e4116b4c3"
+                            },
+                            {
+                                "Path":  "outputs\\65c852f5-9b1d-4455-9cfb-c03c38a1f82a\\Boys Like Girls - The Great Escape 여자 커버 - Lyric verification.csv",
+                                "Bytes":  91187,
+                                "Sha256":  "effbde0242315c3cc1b32c76f6e3c81ecfebad49fdf0565cf0f33908cd88b08e"
+                            },
+                            {
+                                "Path":  "outputs\\2f8b4efb-1aaf-4def-b056-8ae2b6c4659e\\Flo Rida - Whistle 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  494664,
+                                "Sha256":  "8ae688ec9a8eeb03cf8f3e172592d81ab48427db6fb938dd3e89339ff4b0ca9c"
+                            },
+                            {
+                                "Path":  "outputs\\2f8b4efb-1aaf-4def-b056-8ae2b6c4659e\\Flo Rida - Whistle 여자 커버 - Verification.md",
+                                "Bytes":  134024,
+                                "Sha256":  "e426edf2828b505b50cadca03e2c78a5b98ed2e95749c527e2fb9848b202390b"
+                            },
+                            {
+                                "Path":  "outputs\\2f8b4efb-1aaf-4def-b056-8ae2b6c4659e\\Flo Rida - Whistle 여자 커버 - Note comparison.csv",
+                                "Bytes":  379343,
+                                "Sha256":  "3b710efd47a8273c1701ede894e55ab2e622ecb0787ba25eaed9553234d02193"
+                            },
+                            {
+                                "Path":  "outputs\\2f8b4efb-1aaf-4def-b056-8ae2b6c4659e\\Flo Rida - Whistle 여자 커버 - Lyric verification.csv",
+                                "Bytes":  210705,
+                                "Sha256":  "7a9192068a581ae07bd75398d9047a3e1123d30295222ba61d1434982fbabbc5"
+                            },
+                            {
+                                "Path":  "outputs\\954ab50c-49ac-4000-af47-14b4c61537ca\\BTS (방탄소년단) DNA 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  444368,
+                                "Sha256":  "d877941bae3702f9a80d2fbd6fa85720bc5802f71a9483caa3ac9a0545aaa7b4"
+                            },
+                            {
+                                "Path":  "outputs\\954ab50c-49ac-4000-af47-14b4c61537ca\\BTS (방탄소년단) DNA 여자 커버 - Verification.md",
+                                "Bytes":  168276,
+                                "Sha256":  "aa1992d81336f027eb7cf1d6dbe1dc989ca254558518fb749b25e89ab298583c"
+                            },
+                            {
+                                "Path":  "outputs\\954ab50c-49ac-4000-af47-14b4c61537ca\\BTS (방탄소년단) DNA 여자 커버 - Note comparison.csv",
+                                "Bytes":  418736,
+                                "Sha256":  "dd9b3ebf8ed9c8d1f5f257d8c6d139534ae08d922b4f5582e39a19b0d5a7f72f"
+                            },
+                            {
+                                "Path":  "outputs\\954ab50c-49ac-4000-af47-14b4c61537ca\\BTS (방탄소년단) DNA 여자 커버 - Lyric verification.csv",
+                                "Bytes":  210221,
+                                "Sha256":  "d096bd8d2e5ac69f050ef5d8055631a012236d5d8a1c84f542a64329cc78fe93"
+                            },
+                            {
+                                "Path":  "outputs\\3153ebdf-66f7-4401-bf27-f93b6ff98896\\BTS (방탄소년단) DNA 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  444325,
+                                "Sha256":  "d061e8766734915cc19e9c9ffe07e778b6759d48790b54f1fb2adb67f67a1496"
+                            },
+                            {
+                                "Path":  "outputs\\3153ebdf-66f7-4401-bf27-f93b6ff98896\\BTS (방탄소년단) DNA 여자 커버 - Verification.md",
+                                "Bytes":  164485,
+                                "Sha256":  "005bca945500dd183cdd64ec9b5ce045ebdc76b6c1f3fc2f6aa1f078e637e008"
+                            },
+                            {
+                                "Path":  "outputs\\3153ebdf-66f7-4401-bf27-f93b6ff98896\\BTS (방탄소년단) DNA 여자 커버 - Note comparison.csv",
+                                "Bytes":  414843,
+                                "Sha256":  "565f972e50c3611e73712d3f352368d3abf26bc5d4371cd6b362c23d2a4dea04"
+                            },
+                            {
+                                "Path":  "outputs\\3153ebdf-66f7-4401-bf27-f93b6ff98896\\BTS (방탄소년단) DNA 여자 커버 - Lyric verification.csv",
+                                "Bytes":  204823,
+                                "Sha256":  "9636959976d679e2163df8feaf6ba52522740c190d3f1233909031c600f9e7fe"
+                            },
+                            {
+                                "Path":  "outputs\\ed6dcea7-99f3-45c0-bff1-511339e43c99\\Woodkid - Run Boy Run 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  192427,
+                                "Sha256":  "98a14ed77f45d119cece1e8f0c0a83e4c1ad1b03aea9ac1e5cac60b39b475f0f"
+                            },
+                            {
+                                "Path":  "outputs\\ed6dcea7-99f3-45c0-bff1-511339e43c99\\Woodkid - Run Boy Run 여자 커버 - Verification.md",
+                                "Bytes":  78257,
+                                "Sha256":  "dc1d1751a6a802e5c3ef59a8ac06829fac6cf0c762b66d664962a90cba15b89b"
+                            },
+                            {
+                                "Path":  "outputs\\ed6dcea7-99f3-45c0-bff1-511339e43c99\\Woodkid - Run Boy Run 여자 커버 - Note comparison.csv",
+                                "Bytes":  138135,
+                                "Sha256":  "1e34b9892fea5cf06cb69beea7f9a67e3c2785d59ae3407e2d33352e4994edfc"
+                            },
+                            {
+                                "Path":  "outputs\\ed6dcea7-99f3-45c0-bff1-511339e43c99\\Woodkid - Run Boy Run 여자 커버 - Lyric verification.csv",
+                                "Bytes":  75817,
+                                "Sha256":  "87b244e64f478798006f07ab2d464601b7e6fb09eb7f451af0d4755cba3f8fad"
+                            },
+                            {
+                                "Path":  "outputs\\74318396-1377-4131-9092-431ac14d7e0e\\Woodkid - Run Boy Run 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  192522,
+                                "Sha256":  "baabb777999b8b741fcfd3c68c3e68b9bca1fba0f50accb20664cea15aef304f"
+                            },
+                            {
+                                "Path":  "outputs\\74318396-1377-4131-9092-431ac14d7e0e\\Woodkid - Run Boy Run 여자 커버 - Verification.md",
+                                "Bytes":  53444,
+                                "Sha256":  "0ca0b042ed4c7721b90213755cdbfad9052f661c8af833de5e6e2a1292540d12"
+                            },
+                            {
+                                "Path":  "outputs\\74318396-1377-4131-9092-431ac14d7e0e\\Woodkid - Run Boy Run 여자 커버 - Note comparison.csv",
+                                "Bytes":  129091,
+                                "Sha256":  "5489e8ccedc25409487902048689669e4d48fbced8431ef7acc228b1e9464668"
+                            },
+                            {
+                                "Path":  "outputs\\74318396-1377-4131-9092-431ac14d7e0e\\Woodkid - Run Boy Run 여자 커버 - Lyric verification.csv",
+                                "Bytes":  61647,
+                                "Sha256":  "0072f4b60dd07af3e68c87a0b79c383483effa58b80e89c5ca84420fb7546c1c"
+                            },
+                            {
+                                "Path":  "outputs\\0a3e3f69-d9a4-4e5c-8bdd-cda2296a7783\\Maroon 5, Wiz Khalifa – Payphone 여자커버_LYRICS_FILLED.svp",
+                                "Bytes":  504313,
+                                "Sha256":  "29485e82b4f5cde9a5372ff86935f80c2211adf851ee64ccc3c1b190a94e8a48"
+                            },
+                            {
+                                "Path":  "outputs\\0a3e3f69-d9a4-4e5c-8bdd-cda2296a7783\\Maroon 5, Wiz Khalifa – Payphone 여자커버 - Verification.md",
+                                "Bytes":  120077,
+                                "Sha256":  "15765189e35ae6712727e2bc5a3323a9c8155d4559966b01f9f5c3bf55153666"
+                            },
+                            {
+                                "Path":  "outputs\\0a3e3f69-d9a4-4e5c-8bdd-cda2296a7783\\Maroon 5, Wiz Khalifa – Payphone 여자커버 - Note comparison.csv",
+                                "Bytes":  335096,
+                                "Sha256":  "39814711ae2e59aab48125662fc3019fb68fabbf2679b8a13ebdc6684d91b40c"
+                            },
+                            {
+                                "Path":  "outputs\\0a3e3f69-d9a4-4e5c-8bdd-cda2296a7783\\Maroon 5, Wiz Khalifa – Payphone 여자커버 - Lyric verification.csv",
+                                "Bytes":  192529,
+                                "Sha256":  "f848e2e52a739e61da65f8c89452bc66d5b188e57663625a6c9b802fa8115930"
+                            },
+                            {
+                                "Path":  "outputs\\35644e3d-e79e-4084-a129-9755ea523a8f\\Woodkid - Run Boy Run 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  192522,
+                                "Sha256":  "baabb777999b8b741fcfd3c68c3e68b9bca1fba0f50accb20664cea15aef304f"
+                            },
+                            {
+                                "Path":  "outputs\\35644e3d-e79e-4084-a129-9755ea523a8f\\Woodkid - Run Boy Run 여자 커버 - Verification.md",
+                                "Bytes":  53468,
+                                "Sha256":  "8c90358c277aa9dd01ed2cb4737f0d386c595f540d95e69b4ed130b08c80dbd4"
+                            },
+                            {
+                                "Path":  "outputs\\35644e3d-e79e-4084-a129-9755ea523a8f\\Woodkid - Run Boy Run 여자 커버 - Note comparison.csv",
+                                "Bytes":  129091,
+                                "Sha256":  "5489e8ccedc25409487902048689669e4d48fbced8431ef7acc228b1e9464668"
+                            },
+                            {
+                                "Path":  "outputs\\35644e3d-e79e-4084-a129-9755ea523a8f\\Woodkid - Run Boy Run 여자 커버 - Lyric verification.csv",
+                                "Bytes":  61647,
+                                "Sha256":  "0072f4b60dd07af3e68c87a0b79c383483effa58b80e89c5ca84420fb7546c1c"
+                            },
+                            {
+                                "Path":  "outputs\\893ce3e6-1fc8-47df-8f28-c59f6d06a517\\BTS (방탄소년단) DNA 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  444203,
+                                "Sha256":  "89b2ea8c7e1c200b2fd33d0cb036e023b90136e15be9c4031ab54bffb72cf89e"
+                            },
+                            {
+                                "Path":  "outputs\\893ce3e6-1fc8-47df-8f28-c59f6d06a517\\BTS (방탄소년단) DNA 여자 커버 - Verification.md",
+                                "Bytes":  158568,
+                                "Sha256":  "68f3701db68473ee1d5538682d32237b813623e7f57bb0323e4b0b77d221cc36"
+                            },
+                            {
+                                "Path":  "outputs\\893ce3e6-1fc8-47df-8f28-c59f6d06a517\\BTS (방탄소년단) DNA 여자 커버 - Note comparison.csv",
+                                "Bytes":  408663,
+                                "Sha256":  "ece59264b9083d6db74ebe17c0e8ac361f0f8379dbb5d76f6a536a9dd18357b2"
+                            },
+                            {
+                                "Path":  "outputs\\893ce3e6-1fc8-47df-8f28-c59f6d06a517\\BTS (방탄소년단) DNA 여자 커버 - Lyric verification.csv",
+                                "Bytes":  192908,
+                                "Sha256":  "24f699d8600468882b40b7fc7fbb9112e9be2bf0dee234d404f5dfe7389ce091"
+                            },
+                            {
+                                "Path":  "outputs\\d4a54c90-615c-4103-92f1-b5dcbdc8528f\\Shooting Stars 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  209637,
+                                "Sha256":  "6302e2643db67261f03eeb7d1230fe174340ac55c8342f3fb54ff1a75104f35d"
+                            },
+                            {
+                                "Path":  "outputs\\d4a54c90-615c-4103-92f1-b5dcbdc8528f\\Shooting Stars 여자 커버 - Verification.md",
+                                "Bytes":  46750,
+                                "Sha256":  "dadabe209311206a096f96d1a5d719722032740190214bb9f9133555063dc0aa"
+                            },
+                            {
+                                "Path":  "outputs\\d4a54c90-615c-4103-92f1-b5dcbdc8528f\\Shooting Stars 여자 커버 - Note comparison.csv",
+                                "Bytes":  105499,
+                                "Sha256":  "334a7608de94fecdff6c331a0607bfd0fcaffda7abdfc2573cd35a9fad5a5cf0"
+                            },
+                            {
+                                "Path":  "outputs\\d4a54c90-615c-4103-92f1-b5dcbdc8528f\\Shooting Stars 여자 커버 - Lyric verification.csv",
+                                "Bytes":  37080,
+                                "Sha256":  "82859679fdc8af8934c22dee50824280b042e0da0d37a5f67eadd1af0bbeab80"
+                            },
+                            {
+                                "Path":  "outputs\\755861f6-04c1-4e40-b158-2c92326d1555\\The Script - Hall of Fame 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  400201,
+                                "Sha256":  "adb58660ef4021bf5685d2cc21be637b77ce5292a8012444070453ce396dd82e"
+                            },
+                            {
+                                "Path":  "outputs\\755861f6-04c1-4e40-b158-2c92326d1555\\The Script - Hall of Fame 여자 커버 - Verification.md",
+                                "Bytes":  125267,
+                                "Sha256":  "5d5eece2434bb688c5489e25c4aa1ba4f7940254b459b0ef9217cfbcf268be90"
+                            },
+                            {
+                                "Path":  "outputs\\755861f6-04c1-4e40-b158-2c92326d1555\\The Script - Hall of Fame 여자 커버 - Note comparison.csv",
+                                "Bytes":  310974,
+                                "Sha256":  "db7b101f5d771ef763f035aa6fdc5f42906fa237e2afac8bfbd9b7a4885b461b"
+                            },
+                            {
+                                "Path":  "outputs\\755861f6-04c1-4e40-b158-2c92326d1555\\The Script - Hall of Fame 여자 커버 - Lyric verification.csv",
+                                "Bytes":  168411,
+                                "Sha256":  "3b548cf8688fb2d1b84ae0f6ec8b638e6596afe487a54d25b57a190d33fa7245"
+                            },
+                            {
+                                "Path":  "outputs\\c0e4cb21-7086-439c-a312-0edcb9fb8146\\Shooting Stars 여자 커버_TIMING_FIXED.svp",
+                                "Bytes":  209635,
+                                "Sha256":  "643f2233cd68fa78e5c7847b012367ef368522812fbebb3dc8dd70d1b7e02b65"
+                            },
+                            {
+                                "Path":  "outputs\\c0e4cb21-7086-439c-a312-0edcb9fb8146\\Shooting Stars 여자 커버 - Note comparison.csv",
+                                "Bytes":  109804,
+                                "Sha256":  "5d95bb60be50d08491e6eb0e66e2912ffac942208811a60e23d0dfb224d927ba"
+                            },
+                            {
+                                "Path":  "outputs\\c0e4cb21-7086-439c-a312-0edcb9fb8146\\Shooting Stars 여자 커버 - Lyric verification.csv",
+                                "Bytes":  41874,
+                                "Sha256":  "e14d880e6e478c14e4cfa5ce810c09048bed5f4802f11c2e911ade7657bc3ca6"
+                            },
+                            {
+                                "Path":  "outputs\\c0e4cb21-7086-439c-a312-0edcb9fb8146\\Shooting Stars 여자 커버 - Verification.md",
+                                "Bytes":  56539,
+                                "Sha256":  "95aa9a4e3f27b90cf944012ad1478f534193c251d7c7dec712278eb03bd88fb1"
+                            },
+                            {
+                                "Path":  "outputs\\Counting Stars - Note comparison.csv",
+                                "Bytes":  136872,
+                                "Sha256":  "27d4cb60ffb6685a81a8d6608db84d281580b6e8d49b78486b1499db6a0dbb7c"
+                            },
+                            {
+                                "Path":  "outputs\\Counting Stars - Verification.md",
+                                "Bytes":  12003,
+                                "Sha256":  "3acc962cfff981f97eb135ba67d7e5ec895ca35fe67947c4dce232c95ed92648"
+                            },
+                            {
+                                "Path":  "outputs\\Counting Stars - Lyric verification.csv",
+                                "Bytes":  58201,
+                                "Sha256":  "ada2120a82b43dc6f6931721a19da1ed9e71a9e04c8a1089af3b181c4bd50339"
+                            },
+                            {
+                                "Path":  "outputs\\bdbdc903-4563-4bff-99da-98094bcac24c\\Woodkid - Run Boy Run 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  192549,
+                                "Sha256":  "a653516cc146ea52d54edaa98eebf5c0f74fb7f703b89e716f064a5cdc5ae55f"
+                            },
+                            {
+                                "Path":  "outputs\\bdbdc903-4563-4bff-99da-98094bcac24c\\Woodkid - Run Boy Run 여자 커버 - Verification.md",
+                                "Bytes":  29584,
+                                "Sha256":  "f8ab89b8b19b7734f46890d4b871711b3c42d3ab5fdfdea731515896b62b6532"
+                            },
+                            {
+                                "Path":  "outputs\\bdbdc903-4563-4bff-99da-98094bcac24c\\Woodkid - Run Boy Run 여자 커버 - Note comparison.csv",
+                                "Bytes":  87321,
+                                "Sha256":  "b2f45f2a5faac794a8df630fa7b3b4229fa672e89f6002f4430857d4f315fe7e"
+                            },
+                            {
+                                "Path":  "outputs\\bdbdc903-4563-4bff-99da-98094bcac24c\\Woodkid - Run Boy Run 여자 커버 - Lyric verification.csv",
+                                "Bytes":  30334,
+                                "Sha256":  "ad2fa2a9a889b032cbaa52d549301f8d0300c58a26e0c66767d65e9ed28cc12a"
+                            },
+                            {
+                                "Path":  "outputs\\66c32721-4b83-4918-9267-07fa77561b0f\\BTS (방탄소년단) DNA 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  444385,
+                                "Sha256":  "13455888a603a00c7f5c747a249e5051c2777ed530c0c59e4c1e427e82402842"
+                            },
+                            {
+                                "Path":  "outputs\\66c32721-4b83-4918-9267-07fa77561b0f\\BTS (방탄소년단) DNA 여자 커버 - Verification.md",
+                                "Bytes":  170016,
+                                "Sha256":  "877e998293d1e29acee2cc59a95d734f68b8b814e125506ff27770a93ba3dfe1"
+                            },
+                            {
+                                "Path":  "outputs\\66c32721-4b83-4918-9267-07fa77561b0f\\BTS (방탄소년단) DNA 여자 커버 - Note comparison.csv",
+                                "Bytes":  412890,
+                                "Sha256":  "431903d043e54f70e8af21cdebb252f427dc53bd988def9d648d3aa146239579"
+                            },
+                            {
+                                "Path":  "outputs\\66c32721-4b83-4918-9267-07fa77561b0f\\BTS (방탄소년단) DNA 여자 커버 - Lyric verification.csv",
+                                "Bytes":  211782,
+                                "Sha256":  "1f6fb4e8e80bf228a99b4939ee8216a981c012ffdaf2f9710d9bb91507aac937"
+                            },
+                            {
+                                "Path":  "outputs\\buzz-hwalju-20261124\\활주_음원기준_전곡가사.txt",
+                                "Bytes":  1508,
+                                "Sha256":  "27914cf1e44cd3f1e453742e557d86a02f52ee8c835c172b9288ac561d10012b"
+                            },
+                            {
+                                "Path":  "outputs\\buzz-hwalju-20261124\\음표_비교.csv",
+                                "Bytes":  85467,
+                                "Sha256":  "234c5ea5361d388f419aed4e9399b42ef99227d7acd94f65b1e158a7fb44cb0e"
+                            },
+                            {
+                                "Path":  "outputs\\buzz-hwalju-20261124\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버_FIXED.svp",
+                                "Bytes":  190046,
+                                "Sha256":  "7be2d76a229511c2fd02cee9c30ff750e699de29667f8e95d24a8ce6a025e704"
+                            },
+                            {
+                                "Path":  "outputs\\buzz-hwalju-20261124\\검증_보고서.txt",
+                                "Bytes":  6953,
+                                "Sha256":  "571678a810402b55b54666dbd2e1abc3a196763df6f6373012dd1b8947dceeb0"
+                            },
+                            {
+                                "Path":  "outputs\\buzz-hwalju-20261124\\검증_데이터.json",
+                                "Bytes":  24909,
+                                "Sha256":  "60a41ee1ddda3243fd8a9a0bb2f810a5a7c5ce7c5a5e9fdb488537a5622e2544"
+                            },
+                            {
+                                "Path":  "outputs\\buzz-hwalju-20261124\\가사_음절_대응.csv",
+                                "Bytes":  77474,
+                                "Sha256":  "55665222a0b99173d98103614fe258ba637dfe17a317be9ebfe65223416d1e14"
+                            },
+                            {
+                                "Path":  "outputs\\d028717c-7249-4db8-bdc7-37782bdf3576\\The Script - Hall of Fame 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  400201,
+                                "Sha256":  "adb58660ef4021bf5685d2cc21be637b77ce5292a8012444070453ce396dd82e"
+                            },
+                            {
+                                "Path":  "outputs\\d028717c-7249-4db8-bdc7-37782bdf3576\\The Script - Hall of Fame 여자 커버 - Verification.md",
+                                "Bytes":  125269,
+                                "Sha256":  "6d63b33fdc7eb105f40e9752eef1a3d9b1c818aa1a726d98db888125d2cef2e8"
+                            },
+                            {
+                                "Path":  "outputs\\d028717c-7249-4db8-bdc7-37782bdf3576\\The Script - Hall of Fame 여자 커버 - Note comparison.csv",
+                                "Bytes":  310974,
+                                "Sha256":  "db7b101f5d771ef763f035aa6fdc5f42906fa237e2afac8bfbd9b7a4885b461b"
+                            },
+                            {
+                                "Path":  "outputs\\d028717c-7249-4db8-bdc7-37782bdf3576\\The Script - Hall of Fame 여자 커버 - Lyric verification.csv",
+                                "Bytes":  168411,
+                                "Sha256":  "3b548cf8688fb2d1b84ae0f6ec8b638e6596afe487a54d25b57a190d33fa7245"
+                            },
+                            {
+                                "Path":  "outputs\\bf1513c3-9663-4ab6-a5a1-7bb1ad29d974\\Shooting Stars 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  209469,
+                                "Sha256":  "8c5de6a73c4a8557d8e2a5fb7e9a2f34566980960953747f8de48572c08388f9"
+                            },
+                            {
+                                "Path":  "outputs\\bf1513c3-9663-4ab6-a5a1-7bb1ad29d974\\Shooting Stars 여자 커버 - Verification.md",
+                                "Bytes":  76331,
+                                "Sha256":  "2fe27af5c6c02c7c81b10bb73ddd81fe81ff8b544645567f4fa685b3c24dcb8e"
+                            },
+                            {
+                                "Path":  "outputs\\bf1513c3-9663-4ab6-a5a1-7bb1ad29d974\\Shooting Stars 여자 커버 - Note comparison.csv",
+                                "Bytes":  117408,
+                                "Sha256":  "ebdee64e86646cc5d536b43b8a4fcaea28607a294a11f005b76adc222b3b1579"
+                            },
+                            {
+                                "Path":  "outputs\\bf1513c3-9663-4ab6-a5a1-7bb1ad29d974\\Shooting Stars 여자 커버 - Lyric verification.csv",
+                                "Bytes":  70005,
+                                "Sha256":  "57c5dcf883b8e3b00bdfb450d98830d25b2cf416d35f6aa31e66f4ea784ce459"
+                            },
+                            {
+                                "Path":  "outputs\\a7da05ed-9aa2-426d-a772-032b84ecb955\\Shooting Stars 여자 커버_LYRICS_FILLED.svp",
+                                "Bytes":  209637,
+                                "Sha256":  "6302e2643db67261f03eeb7d1230fe174340ac55c8342f3fb54ff1a75104f35d"
+                            },
+                            {
+                                "Path":  "outputs\\a7da05ed-9aa2-426d-a772-032b84ecb955\\Shooting Stars 여자 커버 - Verification.md",
+                                "Bytes":  46750,
+                                "Sha256":  "00a1081fb65734e69a2c9a90580e6125ccc6d549e7811492123f03adf32a62f5"
+                            },
+                            {
+                                "Path":  "outputs\\a7da05ed-9aa2-426d-a772-032b84ecb955\\Shooting Stars 여자 커버 - Note comparison.csv",
+                                "Bytes":  105499,
+                                "Sha256":  "334a7608de94fecdff6c331a0607bfd0fcaffda7abdfc2573cd35a9fad5a5cf0"
+                            },
+                            {
+                                "Path":  "outputs\\a7da05ed-9aa2-426d-a772-032b84ecb955\\Shooting Stars 여자 커버 - Lyric verification.csv",
+                                "Bytes":  37080,
+                                "Sha256":  "82859679fdc8af8934c22dee50824280b042e0da0d37a5f67eadd1af0bbeab80"
+                            }
+                        ]
+}

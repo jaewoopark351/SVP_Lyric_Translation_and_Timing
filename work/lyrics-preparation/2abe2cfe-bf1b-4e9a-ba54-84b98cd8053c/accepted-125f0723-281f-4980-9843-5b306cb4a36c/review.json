@@ -1,0 +1,31 @@
+{
+  "schema": "reviewed-lyrics-v1",
+  "preparation_id": "2abe2cfe-bf1b-4e9a-ba54-84b98cd8053c",
+  "original_inputs": [
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\uploads\\2f2e186e-6891-4974-8448-db106eb40d71\\버즈(Buzz) - 활주 (Opening) 나루토 여자 커버.svp",
+      "sha256": "bd03506f8df264d5241b060e2add3ef69723e2f1631739c2d519271b2c50a694"
+    },
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\uploads\\f0509aee-f65b-4cc6-bb65-afa8da142eb3\\버즈(Buzz) - 활주 (Opening) 나루토 가사.txt",
+      "sha256": "b98a61124b8c9753405bac679df92409542dc3137776d25236b809699465d811"
+    },
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\uploads\\7433e9c4-c41b-4e04-b0dc-22ccbef36a75\\1_버즈(Buzz) - 활주 (Opening) 나루토_(Vocals).wav",
+      "sha256": "bb7ed6afb9ab2447507120c9220ba827ebe55c651f001fea9b323dca0b58f92f"
+    }
+  ],
+  "original_word_count": 109,
+  "accepted_word_count": 188,
+  "accepted_sha256": "2ec0129f2bc2dea8094c0408dce590725ab56aa771ba069b0680950835dd3a82",
+  "candidate_edited": true,
+  "confirmation": "explicit-text-review",
+  "confirmed": true,
+  "confirmed_at": "2026-11-23T19:26:02.584332+00:00",
+  "source": "ASR candidate + explicit text review",
+  "preparation_evidence": {
+    "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\lyrics-preparation\\2abe2cfe-bf1b-4e9a-ba54-84b98cd8053c\\preparation.json",
+    "sha256": "6a29805a6c0c8cc3d6cbb86f6e309db72fd99fdc489286cddbb821032955bbe7"
+  },
+  "overall": "NOT_VERIFIED"
+}

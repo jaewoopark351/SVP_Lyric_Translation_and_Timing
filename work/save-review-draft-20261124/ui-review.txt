@@ -1,0 +1,24 @@
+Review-draft saving: UI and observation report responsibility review — 2026-11-24
+
+Root: C:\Vtuber_Souorce_Code\SVP_Lyric_Translation_and_Timing.
+This task preserves the dirty working state. Only the seven assigned existing
+UI/reporting/documentation/test files and this record are owned here. Original
+SVP/TXT/WAV, existing job snapshots and completed artifacts remain unchanged.
+No production/test/documentation edits start before baseline capture completes.
+
+| 변경 전 담당자와 소스 근거 | 책임과 배치 | 변경 후 담당자와 실제 경로 | 상태·쓰기·수명 이전 | 호출자·호환성·검증 | 남은 책임과 판정 |
+| --- | --- | --- | --- | --- | --- |
+| ui/callbacks.py::make_callbacks.render maps manager snapshots to 19 Gradio outputs and disables export for summary.export_blocked; ui/presentation.py formats state/review labels. | Presentation of save availability, warning severity and review evidence belongs to the current UI adapter/formatting owners. Assessment status is retained, but correspondence warnings no longer masquerade as file-save failure. | Existing svp_alignment/ui/callbacks.py and svp_alignment/ui/presentation.py; no files or public APIs move. | Manager continues owning all job/session mutation. UI reads summary.export_warning and falls back to stored observation consistency for historical snapshots. It does not rewrite saved files. | Preserve callback output count/order, session binding, model/policy/input guards and completed downloads. Focused tests will cover enabled warning draft/run/recovery/export, nonwarning behavior, reset/invalid state, historical completed fallback and reason/time display. | NO_SPLIT_REQUIRED: callbacks delegate pure formatting, and presentation remains one read-only formatting responsibility. Backend export policy and structural rejection remain with root-owned jobs/verification modules. |
+| verification/observation_reporting.py::blocking_message/markdown_lines formats correspondence assessment for GUI/report consumers. Existing BLOCKING labels are persisted evidence. | Explain serious correspondence mismatches as review-draft warnings, with concrete source/time details and NOT_VERIFIED, without changing assessment severity or core alignment. | Existing svp_alignment/verification/observation_reporting.py; public blocking_message name remains as compatibility API. | Pure string/list generation; no state, resources or filesystem ownership changes. | Existing calls in UI, general_reporting and backend continue resolving. BLOCKING remains observable in assessment/report, while wording explicitly allows saving a review draft and does not claim singing quality. Focused UI/report text checks plus linked regression tests will validate wording. | NO_SPLIT_REQUIRED: this is one cohesive observation-evidence formatting responsibility, already separate from the assessor and backend save policy. |
+| ui/gradio_app.py owns component layout/static guidance; README.md GUI step 5 describes the same workflow. | State plainly that mismatched correspondence may be saved/downloaded as a review draft; retain warnings and manual review/replacement guidance. | Existing svp_alignment/ui/gradio_app.py and README.md step 5 only. | No component IDs, event bindings or resource lifetimes change. Existing artifacts are preserved. | Keep export-guidance elem_id and existing button placement/output contracts. tests/test_export_hold_guidance.py will validate the visible copy and transitions. | NO_SPLIT_REQUIRED: static layout/workflow documentation remains with existing owners. |
+
+Planned decisions:
+- Serious assessment status BLOCKING remains compatibility/severity evidence.
+- Eligible REVIEW_READY warnings use '검토용 초안 저장 · 다운로드 준비';
+  warning status says '가사·음원 대응 확인 필요 · 초안 저장 가능'.
+- Completed warnings say '검토용 초안 저장 완료 · 가사·음원 대응 확인 필요'.
+- Original inputs, note timing/pitch and source text are not silently changed.
+- Actual singing correctness/listening/Studio opening remain NOT_RUN and the
+  overall result remains NOT_VERIFIED. Technical saving does not validate them.
+
+Implementation/validation: pending baseline capture and assigned UI changes.

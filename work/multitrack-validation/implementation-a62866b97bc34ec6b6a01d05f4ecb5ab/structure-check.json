@@ -1,0 +1,12 @@
+{
+  "syntax": "PASS",
+  "production_python_files": 75,
+  "public_class_boundary_violations": [],
+  "top_level_import_cycles": [],
+  "legacy_write_bundle_reexport": "PASS",
+  "app_components": 81,
+  "multitrack_ui_registered": "PASS",
+  "hall_latest_recovery": "PASS",
+  "hall_original_hashes_unchanged": true,
+  "overall_structure": "PASS"
+}
