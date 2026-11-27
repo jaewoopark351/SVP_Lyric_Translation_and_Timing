@@ -31,22 +31,25 @@ def resolve_uploaded_svp(store, selections, svp, request):
     return path
 
 
-def make_upload_callbacks(manager, store, selections, reset_view, skip_view, reset_tracks=None):
+def make_upload_callbacks(manager, store, selections, reset_view, skip_view, reset_tracks=None,
+                          reset_preparation=None):
     """Delegate selection generations, persistence, and job state to their owners."""
     callbacks = {}
 
     def skipped():
-        return skip_view() + ((gr.skip(),) * 5 if reset_tracks is not None else ())
+        return (skip_view() + ((gr.skip(),) * 5 if reset_tracks is not None else ())
+                + ((gr.skip(),) * 5 if reset_preparation is not None else ()))
 
-    def reset(message, kind):
+    def reset(message, kind, preparation):
         controls = (() if reset_tracks is None else reset_tracks() if kind == "svp" else (gr.skip(),) * 5)
-        return reset_view(message) + controls
+        return reset_view(message) + controls + preparation
 
     for kind in KINDS:
         def make_upload(selected_kind):
             def upload_file(value, request: gr.Request):
                 identity = browser_session(request)
                 manager.invalidate_session(identity)
+                preparation = reset_preparation(identity) if reset_preparation is not None else ()
                 revision = manager.session_revision(identity)
                 token = selections.begin(identity, selected_kind, value)
                 try:
@@ -62,7 +65,7 @@ def make_upload_callbacks(manager, store, selections, reset_view, skip_view, res
                     message = f"**{LABELS[selected_kind]} 업로드 실패**\n\n{exc}"
                 if manager.session_revision(identity) != revision:
                     return skipped()
-                return reset(message, selected_kind)
+                return reset(message, selected_kind, preparation)
             upload_file.__name__ = f"upload_{selected_kind}"
             return upload_file
 
@@ -70,10 +73,11 @@ def make_upload_callbacks(manager, store, selections, reset_view, skip_view, res
             def clear_file(request: gr.Request):
                 identity = browser_session(request)
                 manager.invalidate_session(identity)
+                preparation = reset_preparation(identity) if reset_preparation is not None else ()
                 selections.clear(identity, selected_kind)
                 return reset(
                     f"{LABELS[selected_kind]} 선택을 해제했습니다. 파일을 다시 올리고 입력 검사를 실행하세요. "
-                    "이미 보관한 파일은 유지됩니다.", selected_kind
+                    "이미 보관한 파일은 유지됩니다.", selected_kind, preparation
                 )
             clear_file.__name__ = f"clear_{selected_kind}"
             return clear_file

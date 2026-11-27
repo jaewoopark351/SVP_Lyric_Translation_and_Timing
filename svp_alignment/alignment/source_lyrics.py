@@ -34,13 +34,18 @@ def parse_words(text):
     return words
 
 
-def read_words(path):
-    """Read UTF-8 or Korean Windows TXT without changing the original file."""
+def read_text(path):
+    """Decode a source TXT without changing its spelling, lines or encoding."""
     data = Path(path).read_bytes()
     encodings = ('utf-16',) if data.startswith((b'\xff\xfe', b'\xfe\xff')) else ('utf-8-sig', 'cp949')
     for encoding in encodings:
         try:
-            return parse_words(data.decode(encoding))
+            return data.decode(encoding)
         except UnicodeError:
             continue
     raise ValueError('TXT 인코딩을 읽을 수 없습니다. UTF-8 TXT를 사용하세요.')
+
+
+def read_words(path):
+    """Read UTF-8 or Korean Windows TXT without changing the original file."""
+    return parse_words(read_text(path))

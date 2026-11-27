@@ -34,8 +34,16 @@ def inspect_job_inputs(paths, language='auto', model_choice='auto', selection=No
                 "기존 발음 관측은 가사 대응에만 사용하며 음표의 시작·길이·음높이와 가사 외 모든 필드는 유지합니다.")
             return summary
     from svp_alignment.general_pipeline import inspect_song
+    from svp_alignment.verification.lyrics_review import reviewed_lyrics
     options = {'selection': selection} if selection is not None else {}
-    return inspect_song(*paths, language=language, model_choice=model_choice, **options)
+    summary = inspect_song(*paths, language=language, model_choice=model_choice, **options)
+    review = reviewed_lyrics(paths)
+    if review is not None:
+        summary['lyrics_review'] = review
+        summary['evidence_hashes']['lyrics_review'] = review['manifest_sha256']
+        summary['evidence_hashes']['lyrics_preparation'] = review['preparation_evidence']['sha256']
+        summary['warnings'].append('원본 TXT를 보존하고, 앱에서 검토·확정한 전곡 가사를 배치 기준으로 사용합니다. 가창 검증은 별도입니다.')
+    return summary
 
 
 def prepare_job(paths, summary, workspace, progress=None, cancelled=None):

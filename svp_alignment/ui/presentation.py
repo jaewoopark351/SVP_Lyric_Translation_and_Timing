@@ -129,21 +129,37 @@ def table_data(rows: list[dict], columns=NOTE_COLUMNS) -> dict:
     return {"headers": [label for _, label in columns], "data": data}
 
 
+def observation_result(snapshot: dict) -> dict:
+    """Read persisted assessment evidence without rewriting historical jobs."""
+    summary = snapshot.get("summary", {})
+    return (summary.get("observation_consistency")
+            or (summary.get("provenance") or {}).get("observation_consistency") or {})
+
+
+def export_warning(snapshot: dict) -> bool:
+    """Retain correspondence warnings in old completed results as well."""
+    return bool(snapshot.get("summary", {}).get("export_warning")
+                or observation_result(snapshot).get("status") == "BLOCKING")
+
+
 def status_text(snapshot: dict) -> str:
     status = snapshot.get("status", "CREATED")
     label = STATUS_LABELS.get(status, status)
     quality = snapshot.get("summary", {})
-    if status == "REVIEW_READY" and quality.get("export_blocked"):
-        label = "가사·음원 대응 확인 필요 · 저장 보류"
+    warning = export_warning(snapshot)
+    if status == "REVIEW_READY" and warning:
+        label = "가사·음원 대응 확인 필요 · 초안 저장 가능"
     if status == "COMPLETED":
-        if not quality.get("quality_known"):
+        if warning:
+            label = "검토용 초안 저장 완료 · 가사·음원 대응 확인 필요"
+        elif not quality.get("quality_known"):
             label = "이전 결과 저장 완료 · 가사 완성도 확인 불가"
         elif not quality.get("placement_complete"):
             label = "부분 초안 저장 완료"
         else:
             label = "가사 배치 초안 저장 완료 · 청취 확인 필요"
     text = f"**{label}** · `{status}`"
-    if snapshot.get("stage"):
+    if snapshot.get("stage") and not (warning and status in REVIEW_STATES):
         text += f"\n\n{snapshot['stage']}"
     if snapshot.get("input_summary"):
         text += "\n\n" + model_text(snapshot)
@@ -158,10 +174,12 @@ def status_text(snapshot: dict) -> str:
         text += "\n\n**이전 타이밍 수정 작업**입니다. 가사 전용 결과를 만들려면 입력 검사를 다시 실행하세요."
     if snapshot.get("input_summary", {}).get("filename_mismatches"):
         text += "\n\n선택한 파일명이 AGENTS.md 계약과 다릅니다. 내용은 고정 프로필 해시와 일치하며, 원래 파일명을 보존합니다. 검사 상세를 확인하세요."
-    if quality.get("export_blocked"):
+    if warning:
         from ..verification.observation_reporting import blocking_message
-        text += "\n\n" + fenced(blocking_message(quality.get("observation_consistency", {})))
-    elif snapshot.get("error"):
+        message = (blocking_message(observation_result(snapshot))
+                   or "가사·음원 대응을 확인해야 하는 검토용 초안입니다. 전체 가창 판정: NOT_VERIFIED.")
+        text += "\n\n" + fenced(message)
+    if snapshot.get("error"):
         text += "\n\n오류 사유:\n\n" + fenced(snapshot["error"])
     return text
 
@@ -251,9 +269,11 @@ def review_text(snapshot: dict) -> str:
     unknown_words = sum(row.get("status") == "UNKNOWN" for row in lyrics)
     missing = sum(not str(row.get("note_numbers", "")).strip() for row in lyrics)
     summary = snapshot.get("summary", {})
-    if summary.get("export_blocked"):
+    if export_warning(snapshot):
         from ..verification.observation_reporting import blocking_message
-        hold = "**저장 보류**\n\n" + fenced(blocking_message(summary.get("observation_consistency", {}))) + "\n\n"
+        message = (blocking_message(observation_result(snapshot))
+                   or "가사·음원 대응을 확인해야 하는 검토용 초안입니다. 전체 가창 판정: NOT_VERIFIED.")
+        hold = "**검토용 초안 · 가사·음원 대응 확인 필요**\n\n" + fenced(message) + "\n\n"
     else:
         hold = ""
     information = snapshot.get("input_summary", {})
@@ -325,7 +345,9 @@ def review_text(snapshot: dict) -> str:
         quality_text = ("**이전 작업 · 새 검토 분류 기록 없음**. 기존 파일과 보고서는 그대로 보존합니다. "
                         "현재 분류 기준의 배치 완료·사용자 확인 여부는 알 수 없습니다.\n\n")
     else:
-        completion = "가사 배치 완료 · 청취 확인 필요" if summary.get("placement_complete") else "부분 초안 · 미해결 항목 있음"
+        completion = ("검토용 초안 · 가사·음원 대응 확인 필요" if export_warning(snapshot) else
+                      "가사 배치 완료 · 청취 확인 필요" if summary.get("placement_complete") else
+                      "부분 초안 · 미해결 항목 있음")
         quality_text = (
             f"**{completion}**\n\n"
             f"미대응 음표 {summary.get('unresolved_notes', 0)}개 · "

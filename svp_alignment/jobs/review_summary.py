@@ -21,10 +21,9 @@ def summarize_review(job, prepared, rows, lyrics):
         'fresh_analysis': 'COMPLETED' if fresh else 'NOT_RUN',
         'provenance': provenance,
         'observation_consistency': consistency,
-        'export_blocked': consistency.get('status') == 'BLOCKING',
         'placement_policy': job.input_summary.get('placement_policy', ''),
         'draft_revision': job.draft_revision,
-        **summarize_quality(rows, lyrics),
+        **summarize_quality(rows, lyrics, consistency),
         'listening': 'NOT_RUN', 'studio': 'NOT_RUN', 'synthesis': 'NOT_RUN',
         'overall': 'NOT_VERIFIED',
     }

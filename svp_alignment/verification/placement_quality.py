@@ -15,8 +15,11 @@ def _risk(value):
     return None
 
 
-def summarize_quality(rows, lyrics):
+def summarize_quality(rows, lyrics, observation_result=None):
     """Do not infer historical ownership or confirmation from lyric strings."""
+    warning = (isinstance(observation_result, dict)
+               and observation_result.get('status') == 'BLOCKING')
+    disposition = dict(export_warning=warning, export_blocked=False)
     known = bool(rows) and all(
         row.get('placement_policy') in ('word_note_groups_v1', 'multi_track_flows_v1')
         and row.get('placement_action') in _ACTIONS
@@ -24,7 +27,8 @@ def summarize_quality(rows, lyrics):
         and _risk(row.get('symbol_risk')) is not None for row in rows)
     if not known:
         return dict(quality_known=False, unresolved_notes=None, review_required_notes=None,
-                    confirmed_notes=None, symbol_risks=None, placement_complete=None)
+                    confirmed_notes=None, symbol_risks=None,
+                    placement_complete=False if warning else None, **disposition)
     unresolved = sum(row['placement_action'] == 'UNASSIGNED_ORIGINAL' for row in rows)
     review = sum(row['placement_action'] != 'UNASSIGNED_ORIGINAL'
                  and row['review_status'] == 'NEEDS_REVIEW' for row in rows)
@@ -33,4 +37,5 @@ def summarize_quality(rows, lyrics):
     missing = any(not row.get('note_numbers') for row in lyrics)
     return dict(quality_known=True, unresolved_notes=unresolved, review_required_notes=review,
                 confirmed_notes=confirmed, symbol_risks=risks,
-                placement_complete=not unresolved and not missing and not risks)
+                placement_complete=not warning and not unresolved and not missing and not risks,
+                **disposition)

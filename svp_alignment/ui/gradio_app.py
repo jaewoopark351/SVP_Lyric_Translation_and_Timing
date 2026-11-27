@@ -8,6 +8,7 @@ from ..audio.model_catalog import DEFAULT_MODEL_CHOICE, MODEL_CHOICES
 from ..jobs.manager import JobManager
 from ..jobs.input_selection import InputSelectionRegistry
 from ..jobs.uploads import UploadStore
+from ..jobs.lyrics_preparation import LyricsPreparationStore
 from ..profiles.counting_stars import ROOT
 from .callbacks import make_callbacks
 from .presentation import LYRIC_COLUMNS, NOTE_COLUMNS, QUALITY_FILTERS, table_data
@@ -15,22 +16,34 @@ from .upload_callbacks import make_upload_callbacks, resolve_uploaded_inputs
 from .upload_callbacks import resolve_uploaded_svp
 from .track_callbacks import empty_track_controls, make_track_callbacks, update_track_visibility
 from .track_selection import RANGE_HEADERS, TRACK_MODES
+from .lyrics_preparation_callbacks import make_lyrics_preparation_callbacks
 
 
-def build_app(manager=None, upload_store=None) -> gr.Blocks:
+def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Blocks:
     """Return a screen without starting a server, allowing direct integration checks."""
     manager = manager if manager is not None else JobManager(root=ROOT)
     upload_store = upload_store if upload_store is not None else UploadStore(root=manager.store.root)
     selections = InputSelectionRegistry()
+    preparation = lyrics_preparation if lyrics_preparation is not None else LyricsPreparationStore(manager.store.root)
+
+    def originals(svp, txt, wav, request):
+        return resolve_uploaded_inputs(upload_store, selections, svp, txt, wav, request)
+
+    def reset_inputs(identity):
+        selections.reset(identity)
+        preparation.reset(identity)
+
     callbacks = make_callbacks(
         manager,
-        resolve_inputs=lambda svp, txt, wav, request: resolve_uploaded_inputs(
-            upload_store, selections, svp, txt, wav, request),
-        reset_inputs=selections.reset,
+        resolve_inputs=lambda svp, txt, wav, request: preparation.resolve(
+            request.session_hash, originals(svp, txt, wav, request)),
+        reset_inputs=reset_inputs,
     )
+    lyrics_callbacks = make_lyrics_preparation_callbacks(
+        manager, preparation, originals, callbacks['reset_view'], callbacks['skip_view'])
     upload_callbacks = make_upload_callbacks(
         manager, upload_store, selections, callbacks["reset_view"], callbacks["skip_view"],
-        reset_tracks=empty_track_controls)
+        reset_tracks=empty_track_controls, reset_preparation=lyrics_callbacks['reset_selection'])
     track_callbacks = make_track_callbacks(
         manager,
         lambda svp, request: resolve_uploaded_svp(upload_store, selections, svp, request),
@@ -55,6 +68,20 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
                           file_count="single", type="filepath", elem_id="txt-upload")
             wav = gr.File(label="원본 보컬 WAV · 드래그하거나 클릭", file_types=[".wav"],
                           file_count="single", type="filepath", elem_id="wav-upload")
+            with gr.Accordion('가사가 빠졌거나 반복이 다를 때 · 전곡 가사 검토', open=False):
+                gr.Markdown('음원에서 전곡 가사 후보를 만들 수 있습니다. 인식 오류·누락·반복을 수정하고 '
+                            '확정하면 그 가사로 배치합니다. 원본 TXT는 보존됩니다. '
+                            '전곡 후보는 Qwen ASR 모델을 사용하며 처음에는 모델을 내려받을 수 있습니다.')
+                preparation_token = gr.State(None)
+                preparation_button = gr.Button('음원에서 전곡 가사 후보 만들기', elem_id='prepare-lyrics')
+                candidate_text = gr.Textbox(label='검토할 전곡 가사 · 직접 수정 가능', lines=14,
+                                             elem_id='candidate-lyrics')
+                candidate_info = gr.Markdown('음원 후보 생성 대기', elem_id='candidate-info')
+                candidate_confirmed = gr.Checkbox(value=False,
+                    label='전곡 가사·반복을 검토하고 인식 오류를 수정했음', elem_id='candidate-confirmed')
+                accept_lyrics = gr.Button('검토한 전곡 가사 확정', elem_id='accept-lyrics')
+                original_lyrics = gr.Button('원본 TXT 사용 · 후보 분석 취소', elem_id='original-lyrics')
+                preparation_status = gr.Markdown('현재 배치 기준: 업로드한 원본 TXT', elem_id='preparation-status')
             discover_button = gr.Button("보컬 트랙 찾기", elem_id="discover-tracks")
             track_info = gr.Markdown("SVP를 올린 뒤 **보컬 트랙 찾기**를 누르세요.", elem_id="track-info")
             tracks = gr.CheckboxGroup(choices=[], value=[], label="가사를 넣을 보컬 트랙 · 여러 개 선택 가능",
@@ -174,9 +201,9 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
         export_button = gr.Button("새 결과 저장 · 다운로드 준비", variant="primary", interactive=False, elem_id="export")
         gr.Markdown(
             "미해결 항목만 남은 결과는 부분 초안으로 저장할 수 있습니다. "
-            "**가사와 음원·악보의 대응에 큰 불일치가 있으면 저장을 보류합니다.** "
-            "저장이 보류되면 상단 안내에 표시된 단어와 시간 구간을 확인하세요. "
-            "가사가 빠졌다면 **1번에서 전곡 가사가 담긴 TXT로 교체한 뒤 입력 검사를 다시 실행**하세요. "
+            "**가사와 음원·악보의 대응에 큰 불일치가 있으면 검토용 초안으로 저장하며 경고를 함께 남깁니다.** "
+            "상단 안내에 표시된 단어와 시간 구간을 확인하세요. "
+            "가사가 빠졌다면 **1번의 전곡 가사 검토에서 후보를 수정·확정하거나 TXT를 교체한 뒤 입력 검사를 다시 실행**하세요. "
             "파일 저장은 가창 확인 완료를 뜻하지 않습니다.", elem_id="export-guidance")
         downloads = gr.File(label="새 SVP · 음표 비교 CSV · 가사 검증 CSV · Markdown 보고서",
                             file_count="multiple", type="filepath", interactive=False, elem_id="downloads")
@@ -188,12 +215,13 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
                    notes, lyrics, report, downloads, run_button, export_button, cancel_button,
                    audio, *paths, language, model]
         track_outputs = [tracks, track_mode, track_ranges, track_info, selection]
+        preparation_outputs = [preparation_token, candidate_text, candidate_info, candidate_confirmed, preparation_status]
         serial = dict(concurrency_id="svp-alignment", concurrency_limit=1, api_visibility="private")
         for kind, component in zip(("svp", "txt", "wav"), paths):
             component.upload(upload_callbacks[f"upload_{kind}"], inputs=component,
-                             outputs=[*outputs, *track_outputs], queue=False, api_visibility="private",
+                             outputs=[*outputs, *track_outputs, *preparation_outputs], queue=False, api_visibility="private",
                              show_progress="minimal", trigger_mode="multiple")
-            component.clear(upload_callbacks[f"clear_{kind}"], outputs=[*outputs, *track_outputs],
+            component.clear(upload_callbacks[f"clear_{kind}"], outputs=[*outputs, *track_outputs, *preparation_outputs],
                             queue=False, api_visibility="private", show_progress="hidden")
         language.input(callbacks["invalidate"], outputs=outputs, queue=False, api_visibility="private",
                        show_progress="hidden")
@@ -209,11 +237,23 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
         job_state.change(track_callbacks["restore"], inputs=job_state, outputs=track_outputs,
                          queue=False, api_visibility="private", show_progress="hidden")
         inspect_button.click(callbacks["inspect"], inputs=[*paths, *filters, language, model, quality_filter, selection], outputs=outputs, **serial)
+        preparation_button.click(lyrics_callbacks['prepare'], inputs=[*paths, language],
+                                 outputs=[*preparation_outputs, *outputs], **serial)
+        accept_lyrics.click(lyrics_callbacks['accept'],
+                            inputs=[preparation_token, candidate_text, candidate_confirmed, *paths],
+                            outputs=[*preparation_outputs, *outputs], **serial)
+        candidate_text.input(lyrics_callbacks['edit'], inputs=preparation_token,
+                             outputs=[candidate_confirmed, preparation_status, *outputs],
+                             queue=False, api_visibility='private', show_progress='hidden')
+        original_lyrics.click(lyrics_callbacks['original'], outputs=[*preparation_outputs, *outputs],
+                              queue=False, api_visibility='private', show_progress='hidden')
         run_button.click(callbacks["run"], inputs=bound_inputs, outputs=outputs, **serial)
         cancel_button.click(callbacks["cancel"], inputs=bound_inputs, outputs=outputs,
                             queue=False, api_visibility="private", show_progress="hidden")
         export_button.click(callbacks["export"], inputs=bound_inputs, outputs=outputs, **serial)
-        recover_button.click(callbacks["recover"], inputs=[saved_job_id, *filters, quality_filter], outputs=outputs, **serial)
+        recover_button.click(callbacks["recover"], inputs=[saved_job_id, *filters, quality_filter], outputs=outputs, **serial).then(
+            lyrics_callbacks['empty_view'], outputs=preparation_outputs, queue=False,
+            api_visibility='private', show_progress='hidden')
         for component in [*filters, quality_filter]:
             component.change(callbacks["filter"], inputs=bound_inputs, outputs=[notes, lyrics],
                              queue=False, api_visibility="private", show_progress="hidden")

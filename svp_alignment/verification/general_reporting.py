@@ -175,6 +175,33 @@ def _cell(value):
     return str(value).replace('|', '\\|').replace('\n', ' ').replace('`', "'")
 
 
+def _lyrics_review_lines(review):
+    """Render the inspected text-review lineage without claiming audio truth."""
+    if not isinstance(review, dict):
+        return []
+    original = review.get('original_inputs', [])
+    original_txt = original[1] if len(original) > 1 else {}
+    evidence = review.get('preparation_evidence', {})
+    lines = ['', '## 사용자 검토로 확정한 가사 입력', '',
+             f"- 확정 출처: {_cell(review.get('source', ''))}. "
+             f"확정 방식: `{_cell(review.get('confirmation', ''))}`.",
+             f"- 원본 TXT {review.get('original_word_count', '')}단어 → "
+             f"사용자 검토·확정 TXT {review.get('accepted_word_count', '')}단어.",
+             f"- 원본 TXT SHA-256: `{_cell(original_txt.get('sha256', ''))}`.",
+             f"- 확정 TXT SHA-256: `{_cell(review.get('accepted_sha256', ''))}`.",
+             f"- ASR 후보를 사용자 편집: `{bool(review.get('candidate_edited'))}`. "
+             f"명시적 텍스트 확인: `{bool(review.get('confirmed'))}`. "
+             f"확정 시각: {_cell(review.get('confirmed_at', ''))}.",
+             f"- 입력 검토 근거 SHA-256: `{_cell(evidence.get('sha256', ''))}`.",
+             '- ASR 후보를 사용자가 검토해 문자 내용을 확정한 이력입니다. '
+             '실제 가창·음절 시각·가사와 음원의 일치가 검증됐다는 뜻이 아닙니다. '
+             '전체 가창 판정은 `NOT_VERIFIED`입니다.']
+    for index, item in enumerate(original):
+        lines.append(f"- 보존한 원본 입력 {index + 1}: {_cell(item.get('path', ''))} · "
+                     f"SHA-256 `{_cell(item.get('sha256', ''))}`.")
+    return lines + ['']
+
+
 def markdown(rows, lyrics, input_summary, provenance):
     from .observation_reporting import markdown_lines, recovery_markdown_lines
     lyrics_only = input_summary.get('operation') == 'lyrics_only'
@@ -188,7 +215,7 @@ def markdown(rows, lyrics, input_summary, provenance):
     unknown_notes = [row for row in rows if row['assignment'] == 'UNKNOWN']
     unknown_words = [row for row in lyrics if row['status'] == 'UNKNOWN']
     missing = [row for row in lyrics if not row['note_numbers']]
-    quality = summarize_quality(rows, lyrics)
+    quality = summarize_quality(rows, lyrics, provenance.get('observation_consistency'))
     large = [row for row in rows if any(row.get(key, '') != '' and abs(row[key]) >= LARGE_ERROR_MS
              for key in ('onset_error_before_ms', 'onset_error_after_ms',
                          'end_error_before_ms', 'end_error_after_ms'))]
@@ -251,7 +278,8 @@ def markdown(rows, lyrics, input_summary, provenance):
          if lyrics_only else
          '- UNKNOWN 경계는 기존 시각을 유지합니다. 40 ms 미만 길이, 0.75초 초과 이동과 '
          '새 음표 겹침을 만드는 후보는 적용하지 않습니다. ALIGNED는 자동 대응 상태이며 가창 검증 PASS가 아닙니다.'),
-        ('- 배치 품질: ' + ('자동 배치 완료 후보' if quality['placement_complete'] else '부분 초안')
+        ('- 배치 품질: ' + ('관측 불일치가 있는 검토용 초안' if quality['export_warning'] else
+                         '자동 배치 완료 후보' if quality['placement_complete'] else '부분 초안')
          + f". 미대응 원문 유지 {quality['unresolved_notes']}음표, 배치 후 검토 필요 "
          + f"{quality['review_required_notes']}음표, 사용자 확인 {quality['confirmed_notes']}음표, "
          + f"기호 연결 이상 {quality['symbol_risks']}곳. 기술적 파일 저장과 가창 확인은 별도입니다."
@@ -259,6 +287,7 @@ def markdown(rows, lyrics, input_summary, provenance):
          '- 배치 품질: 이전 정책 자료로 세부 행동·기호 연결을 복원할 수 없어 미상입니다. 확인 완료로 승격하지 않습니다.'),
         *markdown_lines(provenance.get('observation_consistency')),
         *recovery_markdown_lines(provenance),
+        *_lyrics_review_lines(input_summary.get('lyrics_review')),
         '', '## 입력 및 새 분석 이력', '',
         '```json', json.dumps(dict(inputs=input_summary, analysis=provenance), ensure_ascii=False,
                               indent=2, default=str).replace('```', "'''"), '```',

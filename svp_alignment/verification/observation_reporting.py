@@ -2,11 +2,13 @@
 
 
 def blocking_message(result):
-    """Give the same actionable publication hold in the GUI and file boundary."""
+    """Describe an unresolved observation warning without withholding a draft."""
     if not isinstance(result, dict) or result.get('status') != 'BLOCKING':
         return ''
     issues = result.get('blocking_issues', [])
-    lines = ['가사와 음원·악보의 대응에 큰 불일치가 있어 결과 저장을 보류합니다.',
+    lines = ['가사와 음원·악보의 대응에 큰 불일치가 있는 검토용 초안입니다.',
+             '경고와 미확정 항목을 유지한 채 저장·다운로드할 수 있습니다. '
+             '저장 완료는 가사 대응 또는 실제 가창의 확인을 뜻하지 않습니다.',
              'TXT에 전곡 가사와 후렴 반복이 포함됐는지, WAV와 SVP가 같은 곡·구간인지 확인하세요. '
              '표와 원본 보컬을 검토해 잘못된 대응을 교정할 수 있습니다.']
     for item in issues[:5]:

@@ -13,6 +13,7 @@ from .presentation import (
     LYRIC_COLUMNS, NOTE_COLUMNS, REVIEW_STATES, filtered_lyrics, filtered_notes,
     fenced, input_text, lyrics_only, report_text, review_text, preview_interval,
     correction_syllable_number, current_placement_policy, selected_model, status_text, table_data,
+    export_warning,
 )
 
 OUTPUT_COUNT = 19
@@ -54,7 +55,7 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
             report_text(snapshot) if reviewed else "",
             snapshot.get("files", []) if state == "COMPLETED" else None,
             gr.update(interactive=state == "READY" and lyrics_only(snapshot) and selected_model(snapshot) and current_placement_policy(snapshot)),
-            gr.update(value="저장 보류 · 가사·음원 대응 확인 필요" if export_blocked else "새 결과 저장 · 다운로드 준비",
+            gr.update(value="검토용 초안 저장 · 경고 포함" if export_warning(snapshot) else "새 결과 저장 · 다운로드 준비",
                       interactive=state == "REVIEW_READY" and lyrics_only(snapshot) and selected_model(snapshot) and current_placement_policy(snapshot)
                       and not export_blocked),
             gr.update(interactive=state in {"READY", "RUNNING", "CANCEL_REQUESTED"}),

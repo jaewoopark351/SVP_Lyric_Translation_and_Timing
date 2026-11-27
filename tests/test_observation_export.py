@@ -1,4 +1,4 @@
-"""Contradictory observations remain editable drafts at every publish boundary."""
+"""Save contradictory observations as review drafts without hiding evidence."""
 
 from copy import deepcopy
 import json
@@ -49,7 +49,9 @@ class ObservationExportTests(unittest.TestCase):
         with patch('svp_alignment.general_pipeline.match_words_to_notes',
                    side_effect=contradictory_assignment):
             review = self.run_review()
-        self.assertTrue(review['summary']['export_blocked'])
+        self.assertFalse(review['summary']['export_blocked'])
+        self.assertTrue(review['summary']['export_warning'])
+        self.assertFalse(review['summary']['placement_complete'])
         self.assertEqual('BLOCKING', review['summary']['observation_consistency']['status'])
         self.assertEqual('PASS', review['summary']['preservation'])
         self.assertTrue(review['summary']['quality_known'])
@@ -93,7 +95,19 @@ class ObservationExportTests(unittest.TestCase):
         self.assertFalse(manager.store.result_folder(snapshot['job_id']).exists())
         self.assertFalse((manager.store.output / ('.publish-' + snapshot['job_id'])).exists())
 
-    def test_blocked_export_keeps_review_and_draft_without_creating_outputs(self):
+    def assert_review_draft_saved(self, snapshot):
+        self.assertEqual('COMPLETED', snapshot['status'], snapshot.get('error'))
+        self.assertEqual(4, len(snapshot['files']))
+        self.assertTrue(snapshot['summary']['export_warning'])
+        self.assertFalse(snapshot['summary']['export_blocked'])
+        self.assertFalse(snapshot['summary']['placement_complete'])
+        self.assertEqual('BLOCKING', snapshot['summary']['observation_consistency']['status'])
+        self.assertEqual('NOT_VERIFIED', snapshot['summary']['overall'])
+        self.assertIn('검토용 초안', snapshot['stage'])
+        self.assertIn('검토용 초안', snapshot['report'])
+        self.assertNotIn('저장을 보류', snapshot['report'])
+
+    def test_observation_warning_exports_without_changing_existing_draft(self):
         review = self.blocked_review()
         job = self.manager._job(review['job_id'])
         folder = self.manager.store.draft_folder(job)
@@ -101,24 +115,28 @@ class ObservationExportTests(unittest.TestCase):
         with patch('svp_alignment.audio.alignment.align_words') as inference:
             exported = self.manager.export(job.job_id)
         inference.assert_not_called()
-        self.assert_unpublished(self.manager, exported)
-        self.assertTrue(exported['error'])
-        self.assertIn('보류', exported['stage'])
+        self.assert_review_draft_saved(exported)
+        self.assertFalse(exported['error'])
+        self.assertEqual(review['summary']['observation_consistency'],
+                         exported['summary']['observation_consistency'])
         self.assertEqual(original_draft, {path.name: path.read_bytes() for path in folder.iterdir()})
 
-    def test_restart_preserves_block_and_does_not_rerun_the_model(self):
+    def test_restart_preserves_warning_and_does_not_rerun_the_model(self):
         review = self.blocked_review()
         restart = JobManager(root=self.workspace)
         with patch('svp_alignment.audio.alignment.align_words') as inference:
             restored = restart.recover(review['job_id'])
             self.assert_unpublished(restart, restored)
-            self.assertTrue(restored['summary']['export_blocked'])
+            self.assertFalse(restored['summary']['export_blocked'])
+            self.assertTrue(restored['summary']['export_warning'])
             exported = restart.export(review['job_id'])
         inference.assert_not_called()
-        self.assert_unpublished(restart, exported)
-        self.assertEqual('BLOCKING', exported['summary']['observation_consistency']['status'])
+        self.assert_review_draft_saved(exported)
+        recovered = JobManager(root=self.workspace).recover(review['job_id'])
+        self.assert_review_draft_saved(recovered)
+        self.assertEqual(exported['summary'], recovered['summary'])
 
-    def test_forged_summary_pass_does_not_allow_manager_export(self):
+    def test_forged_summary_pass_is_reassessed_before_review_draft_export(self):
         review = self.blocked_review()
         job = self.manager._job(review['job_id'])
         forged = dict(policy='observed-note-consistency-v1', status='PASS',
@@ -128,9 +146,7 @@ class ObservationExportTests(unittest.TestCase):
         job.summary['provenance']['observation_consistency'] = deepcopy(forged)
         self.manager.store.save_manifest(job)
         exported = self.manager.export(job.job_id)
-        self.assert_unpublished(self.manager, exported)
-        self.assertTrue(exported['summary']['export_blocked'])
-        self.assertEqual('BLOCKING', exported['summary']['observation_consistency']['status'])
+        self.assert_review_draft_saved(exported)
 
     def test_direct_publish_reassesses_even_forged_summary_and_context_provenance(self):
         review = self.blocked_review()
@@ -188,7 +204,7 @@ class ObservationExportTests(unittest.TestCase):
         self.assertEqual('COMPLETED', completed['status'], completed.get('error'))
         self.assertEqual(4, len(completed['files']))
 
-    def test_two_source_heads_in_a_score_rest_block_real_matching_and_export(self):
+    def test_two_source_heads_in_a_score_rest_remain_warning_in_saved_draft(self):
         project = general_jobs.synthetic_project()
         project['time'].update(startTimeSeconds=0., tempo=[dict(position=0, bpm=120)])
         project['tracks'][0]['groups'][0]['blickOffset'] = 0
@@ -205,12 +221,14 @@ class ObservationExportTests(unittest.TestCase):
         with patch('svp_alignment.audio.alignment.align_words', side_effect=score_rest_observations):
             review = self.manager.run(ready['job_id'])
         self.assert_unpublished(self.manager, review)
-        self.assertTrue(review['summary']['export_blocked'])
+        self.assertTrue(review['summary']['export_warning'])
+        self.assertFalse(review['summary']['export_blocked'])
         codes = {issue['code'] for issue in review['summary']['observation_consistency']['blocking_issues']}
         self.assertIn('WORD_HEADS_IN_SCORE_REST', codes)
         self.assertEqual(2, review['summary']['unplaced_words'])
         exported = self.manager.export(review['job_id'])
-        self.assert_unpublished(self.manager, exported)
+        self.assert_review_draft_saved(exported)
+        self.assertEqual(2, exported['summary']['unplaced_words'])
 
     def test_partial_draft_without_contradictory_observations_can_still_be_exported(self):
         review = self.partial_review()
@@ -240,7 +258,7 @@ class ObservationExportTests(unittest.TestCase):
         self.assertEqual(4, len(completed['files']))
         self.assertEqual(original_context, context_path.read_bytes())
 
-    def test_historical_bad_context_is_reassessed_and_still_blocked_after_restart(self):
+    def test_historical_bad_context_gets_new_diagnostic_revision_after_restart(self):
         review = self.blocked_review()
         context_path, original_context = self.historical_context(review)
         restart = JobManager(root=self.workspace)
@@ -249,9 +267,8 @@ class ObservationExportTests(unittest.TestCase):
             self.assert_unpublished(restart, restored)
             exported = restart.export(review['job_id'])
         inference.assert_not_called()
-        self.assert_unpublished(restart, exported)
-        self.assertTrue(exported['summary']['export_blocked'])
-        self.assertEqual('BLOCKING', exported['summary']['observation_consistency']['status'])
+        self.assert_review_draft_saved(exported)
+        self.assertEqual(1, exported['draft_revision'])
         self.assertEqual(original_context, context_path.read_bytes())
 
 

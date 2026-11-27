@@ -93,7 +93,7 @@ class GuiUiDisplayTests(unittest.TestCase):
         self.assertFalse(model_events[0].queue)
         # The screen owns job/input identifiers and a small revision-bound correction selection.
         states = [component for component in app.blocks.values() if isinstance(component, gr.State)]
-        self.assertEqual(3, len(states))
+        self.assertEqual(4, len(states))
         self.assertTrue(all(component.value is None for component in states))
 
     def test_lyrics_only_review_states_full_note_preservation_without_legacy_timing_warning(self):

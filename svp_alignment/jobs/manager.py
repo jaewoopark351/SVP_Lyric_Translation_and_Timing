@@ -18,7 +18,7 @@ from svp_alignment.alignment.general_matching import PLACEMENT_POLICY
 from svp_alignment.alignment.multitrack import MULTITRACK_POLICY
 from .review_summary import summarize_review
 from svp_alignment.verification.job_result import result_observation_assessment
-from svp_alignment.verification.observation_reporting import blocking_message
+from svp_alignment.verification.placement_quality import summarize_quality
 
 
 REVIEW_STATUSES = frozenset({'REVIEW_READY', 'EXPORTING', 'COMPLETED'})
@@ -131,7 +131,9 @@ class JobManager:
         context = self.store.read_context(job) if job.review_context_hash else None
         result = result_observation_assessment(job.input_summary, context)
         job.summary['observation_consistency'] = result
-        job.summary['export_blocked'] = result.get('status') == 'BLOCKING'
+        job.summary['provenance'] = {
+            **deepcopy(job.summary.get('provenance', {})), 'observation_consistency': deepcopy(result)}
+        job.summary.update(summarize_quality(job.comparison_rows, job.lyric_rows, result))
         return result
 
     def _require_current_revision(self, job):
@@ -202,7 +204,7 @@ class JobManager:
                 job.review_context_hash = (self.store.context_hash(job)
                                            if getattr(prepared, 'review_context', None) is not None else '')
                 job.summary = self._review_summary(job, prepared, rows, lyrics)
-                stage = ('가사·음원 대응 확인 필요 · 저장 보류' if job.summary.get('export_blocked')
+                stage = ('검토용 초안 준비 · 가사·음원 대응 확인 필요' if job.summary.get('export_warning')
                          else '검토 준비 완료 · UNKNOWN 확인 필요')
                 self._save(job, status='REVIEW_READY', stage=stage, progress=1.0)
         except Exception as error:
@@ -248,21 +250,30 @@ class JobManager:
             self._revalidate(job)
             self._cancelled(job)
             prepared = job.prepared
-            if prepared is None:
-                paths = tuple(Path(path) for path in job.input_summary['paths'])
-                if job.review_context_hash:
-                    from svp_alignment.general_pipeline import restore_song
-                    prepared = restore_song(paths, job.input_summary, self.store.read_context(job))
-                else:
-                    prepared = prepare_job(paths, job.input_summary, self.store.job_folder(job_id),
-                                           progress=self._progress(job, None),
-                                           cancelled=job.cancel_event.is_set)
+            context = None
+            paths = tuple(Path(path) for path in job.input_summary['paths'])
+            if job.review_context_hash:
+                # Re-render the current review policy from immutable observed
+                # evidence. Export never re-runs an acoustic model here.
+                from svp_alignment.general_pipeline import restore_song
+                context = self.store.read_context(job)
+                prepared = restore_song(paths, job.input_summary, context)
+            elif prepared is None:
+                prepared = prepare_job(paths, job.input_summary, self.store.job_folder(job_id),
+                                       progress=self._progress(job, None),
+                                       cancelled=job.cancel_event.is_set)
             self.store.validate_bundle(job, prepared=prepared)
-            result = self._refresh_observation_summary(job)
-            if result.get('status') == 'BLOCKING':
-                self._save(job, status='REVIEW_READY', stage='가사·음원 대응 확인 필요 · 저장 보류',
-                           progress=1.0, error=blocking_message(result))
-                return self.snapshot(job_id)
+            if context is not None and (
+                    prepared.report != job.report
+                    or context.get('provenance', {}).get('observation_consistency')
+                    != prepared.provenance.get('observation_consistency')):
+                with job.lock:
+                    self._cancelled(job)
+                    self._commit_review_revision(job, prepared, '최신 검토 보고서 준비 완료')
+            else:
+                job.summary = self._review_summary(
+                    job, prepared, job.comparison_rows, job.lyric_rows)
+            self._refresh_observation_summary(job)
             self._revalidate(job)
             # Cancel owns this same lock. A request arriving after commit sees
             # COMPLETED and cannot relabel a published result as CANCELLED.
@@ -272,7 +283,9 @@ class JobManager:
                 job.prepared = prepared
                 partial = job.summary.get('placement_complete') is False
                 self._save(job, status='COMPLETED',
-                           stage='부분 초안 저장 완료' if partial else '새 결과 폴더 저장 완료',
+                           stage=('검토용 초안 저장 완료 · 가사·음원 대응 확인 필요'
+                                  if job.summary.get('export_warning') else
+                                  '부분 초안 저장 완료' if partial else '새 결과 폴더 저장 완료'),
                            progress=1.0, error='')
         except Exception as error:
             # A manifest write failure after commit still must not pretend a
@@ -308,29 +321,37 @@ class JobManager:
                         end_note_number=end_note_number)
             paths = tuple(Path(path) for path in job.input_summary['paths'])
             prepared = restore_song(paths, job.input_summary, context, edit=edit)
-            candidate = JobState.from_manifest(deepcopy(job.manifest()))
-            candidate.draft_revision += 1
-            while self.store.draft_folder(candidate).exists():
-                candidate.draft_revision += 1
-            rows, lyrics, report, hashes = self.store.write_draft(candidate, prepared)
-            candidate.artifact_hashes = hashes
-            candidate.review_context_hash = self.store.context_hash(candidate)
-            candidate.summary = self._review_summary(candidate, prepared, rows, lyrics)
-            candidate.stage = ('가사·음원 대응 확인 필요 · 저장 보류'
-                               if candidate.summary.get('export_blocked') else '가사 교정 초안 검증 완료')
-            candidate.progress, candidate.error = 1.0, ''
-            self.store.validate_bundle(candidate, prepared=prepared)
-            self._revalidate(job)
-            self._cancelled(job)
-            # The atomic manifest replacement is the revision commit. Failed
-            # validation/writes leave the existing job and its draft untouched.
-            self.store.save_manifest(candidate)
-            for name in ('draft_revision', 'review_context_hash', 'artifact_hashes', 'summary',
-                         'stage', 'progress', 'error'):
-                setattr(job, name, getattr(candidate, name))
-            job.prepared = prepared
-            job.comparison_rows, job.lyric_rows, job.report = rows, lyrics, report
+            self._commit_review_revision(job, prepared, '가사 교정 초안 검증 완료')
         return self.snapshot(job_id)
+
+    def _commit_review_revision(self, job, prepared, stage):
+        """Commit one immutable revision through the artifact owner.
+
+        Export and correction hold the same revision/job locks. Quality policy
+        stays in summarize_review; all file creation and validation stays in
+        ArtifactStore. A failed candidate leaves the prior revision intact.
+        """
+        candidate = JobState.from_manifest(deepcopy(job.manifest()))
+        candidate.draft_revision += 1
+        while self.store.draft_folder(candidate).exists():
+            candidate.draft_revision += 1
+        rows, lyrics, report, hashes = self.store.write_draft(candidate, prepared)
+        candidate.artifact_hashes = hashes
+        candidate.review_context_hash = self.store.context_hash(candidate)
+        candidate.summary = self._review_summary(candidate, prepared, rows, lyrics)
+        candidate.stage = ('검토용 초안 준비 · 가사·음원 대응 확인 필요'
+                           if candidate.summary.get('export_warning') else stage)
+        candidate.progress, candidate.error = 1.0, ''
+        self.store.validate_bundle(candidate, prepared=prepared)
+        self._revalidate(job)
+        self._cancelled(job)
+        # The atomic manifest replacement is the revision commit.
+        self.store.save_manifest(candidate)
+        for name in ('draft_revision', 'review_context_hash', 'artifact_hashes', 'summary',
+                     'stage', 'progress', 'error'):
+            setattr(job, name, getattr(candidate, name))
+        job.prepared = prepared
+        job.comparison_rows, job.lyric_rows, job.report = rows, lyrics, report
 
     def snapshot(self, job_id):
         job = self._job(job_id)
