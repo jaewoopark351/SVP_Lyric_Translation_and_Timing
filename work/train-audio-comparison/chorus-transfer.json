@@ -1,0 +1,882 @@
+[
+  {
+    "group": 6,
+    "word": "Shake",
+    "position": 0,
+    "svp_onset": 196.285,
+    "comparison": [
+      [
+        196.3,
+        0.683
+      ],
+      [
+        196.28,
+        0.587
+      ],
+      [
+        196.28,
+        0.609
+      ]
+    ],
+    "note_minus_consensus_ms": 5,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "it",
+    "position": 1,
+    "svp_onset": 196.475,
+    "comparison": [
+      [
+        196.46,
+        0.545
+      ],
+      [
+        196.46,
+        0.496
+      ],
+      [
+        196.48,
+        0.579
+      ]
+    ],
+    "note_minus_consensus_ms": 15,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "up",
+    "position": 2,
+    "svp_onset": 196.655,
+    "comparison": [
+      [
+        196.66,
+        0.659
+      ],
+      [
+        196.66,
+        0.457
+      ],
+      [
+        196.66,
+        0.692
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.0
+  },
+  {
+    "group": 6,
+    "word": "Shake",
+    "position": 3,
+    "svp_onset": 197.225,
+    "comparison": [
+      [
+        197.22,
+        0.787
+      ],
+      [
+        197.22,
+        0.655
+      ],
+      [
+        197.22,
+        0.795
+      ]
+    ],
+    "note_minus_consensus_ms": 5,
+    "spread_s": 0.0
+  },
+  {
+    "group": 6,
+    "word": "up",
+    "position": 4,
+    "svp_onset": 197.565,
+    "comparison": [
+      [
+        197.56,
+        0.773
+      ],
+      [
+        197.56,
+        0.802
+      ],
+      [
+        197.56,
+        0.766
+      ]
+    ],
+    "note_minus_consensus_ms": 5,
+    "spread_s": 0.0
+  },
+  {
+    "group": 6,
+    "word": "the",
+    "position": 5,
+    "svp_onset": 197.895,
+    "comparison": [
+      [
+        197.88,
+        0.74
+      ],
+      [
+        197.9,
+        0.756
+      ],
+      [
+        197.9,
+        0.692
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "happiness",
+    "position": 6,
+    "svp_onset": 198.285,
+    "comparison": [
+      [
+        198.14,
+        0.617
+      ],
+      [
+        198.14,
+        0.617
+      ],
+      [
+        198.14,
+        0.598
+      ]
+    ],
+    "note_minus_consensus_ms": 145,
+    "spread_s": 0.0
+  },
+  {
+    "group": 6,
+    "word": "Wake",
+    "position": 7,
+    "svp_onset": 199.18,
+    "comparison": [
+      [
+        199.18,
+        0.624
+      ],
+      [
+        199.2,
+        0.618
+      ],
+      [
+        199.18,
+        0.647
+      ]
+    ],
+    "note_minus_consensus_ms": 0,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "it",
+    "position": 8,
+    "svp_onset": 199.385,
+    "comparison": [
+      [
+        199.38,
+        0.551
+      ],
+      [
+        199.38,
+        0.563
+      ],
+      [
+        199.4,
+        0.595
+      ]
+    ],
+    "note_minus_consensus_ms": 5,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "up",
+    "position": 9,
+    "svp_onset": 199.575,
+    "comparison": [
+      [
+        199.56,
+        0.682
+      ],
+      [
+        199.58,
+        0.662
+      ],
+      [
+        199.58,
+        0.655
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "Wake",
+    "position": 10,
+    "svp_onset": 200.12,
+    "comparison": [
+      [
+        200.08,
+        0.796
+      ],
+      [
+        200.1,
+        0.83
+      ],
+      [
+        200.08,
+        0.82
+      ]
+    ],
+    "note_minus_consensus_ms": 40,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "up",
+    "position": 11,
+    "svp_onset": 200.445,
+    "comparison": [
+      [
+        200.46,
+        0.765
+      ],
+      [
+        200.44,
+        0.776
+      ],
+      [
+        200.44,
+        0.858
+      ]
+    ],
+    "note_minus_consensus_ms": 5,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "the",
+    "position": 12,
+    "svp_onset": 200.79,
+    "comparison": [
+      [
+        200.78,
+        0.792
+      ],
+      [
+        200.78,
+        0.803
+      ],
+      [
+        200.78,
+        0.819
+      ]
+    ],
+    "note_minus_consensus_ms": 10,
+    "spread_s": 0.0
+  },
+  {
+    "group": 6,
+    "word": "happiness",
+    "position": 13,
+    "svp_onset": 201.19,
+    "comparison": [
+      [
+        201.02,
+        0.584
+      ],
+      [
+        201.04,
+        0.585
+      ],
+      [
+        201.04,
+        0.567
+      ]
+    ],
+    "note_minus_consensus_ms": 150,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "Come",
+    "position": 14,
+    "svp_onset": 202.105,
+    "comparison": [
+      [
+        202.1,
+        0.741
+      ],
+      [
+        202.1,
+        0.767
+      ],
+      [
+        202.1,
+        0.779
+      ]
+    ],
+    "note_minus_consensus_ms": 5,
+    "spread_s": 0.0
+  },
+  {
+    "group": 6,
+    "word": "on",
+    "position": 15,
+    "svp_onset": 202.505,
+    "comparison": [
+      [
+        202.28,
+        0.644
+      ],
+      [
+        202.3,
+        0.627
+      ],
+      [
+        202.3,
+        0.661
+      ]
+    ],
+    "note_minus_consensus_ms": 205,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "y'all",
+    "position": 16,
+    "svp_onset": 202.855,
+    "comparison": [
+      [
+        202.86,
+        0.653
+      ],
+      [
+        202.84,
+        0.615
+      ],
+      [
+        202.86,
+        0.639
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.02
+  },
+  {
+    "group": 6,
+    "word": "It's",
+    "position": 17,
+    "svp_onset": 203.565,
+    "comparison": [
+      [
+        203.58,
+        0.87
+      ],
+      [
+        203.58,
+        0.856
+      ],
+      [
+        203.58,
+        0.864
+      ]
+    ],
+    "note_minus_consensus_ms": -15,
+    "spread_s": 0.0
+  },
+  {
+    "group": 6,
+    "word": "Christmas",
+    "position": 18,
+    "svp_onset": 203.785,
+    "comparison": [
+      [
+        203.8,
+        0.798
+      ],
+      [
+        203.8,
+        0.802
+      ],
+      [
+        203.8,
+        0.777
+      ]
+    ],
+    "note_minus_consensus_ms": -15,
+    "spread_s": 0.0
+  },
+  {
+    "group": 6,
+    "word": "time",
+    "position": 19,
+    "svp_onset": 204.515,
+    "comparison": [
+      [
+        204.5,
+        0.717
+      ],
+      [
+        204.52,
+        0.754
+      ],
+      [
+        204.54,
+        0.66
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.04
+  },
+  {
+    "group": 7,
+    "word": "Shake",
+    "position": 0,
+    "svp_onset": 207.03,
+    "comparison": [
+      [
+        207.04,
+        0.468
+      ],
+      [
+        207.16,
+        0.484
+      ],
+      [
+        207.04,
+        0.436
+      ]
+    ],
+    "note_minus_consensus_ms": -10,
+    "spread_s": 0.12
+  },
+  {
+    "group": 7,
+    "word": "it",
+    "position": 1,
+    "svp_onset": 207.435,
+    "comparison": [
+      [
+        207.44,
+        0.422
+      ],
+      [
+        207.44,
+        0.412
+      ],
+      [
+        207.44,
+        0.434
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.0
+  },
+  {
+    "group": 7,
+    "word": "up",
+    "position": 2,
+    "svp_onset": 207.615,
+    "comparison": [
+      [
+        207.62,
+        0.357
+      ],
+      [
+        207.62,
+        0.297
+      ],
+      [
+        207.62,
+        0.313
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.0
+  },
+  {
+    "group": 7,
+    "word": "Shake",
+    "position": 3,
+    "svp_onset": 208.175,
+    "comparison": [
+      [
+        208.18,
+        0.566
+      ],
+      [
+        208.16,
+        0.559
+      ],
+      [
+        208.18,
+        0.534
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "up",
+    "position": 4,
+    "svp_onset": 208.545,
+    "comparison": [
+      [
+        208.54,
+        0.632
+      ],
+      [
+        208.52,
+        0.595
+      ],
+      [
+        208.52,
+        0.591
+      ]
+    ],
+    "note_minus_consensus_ms": 25,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "the",
+    "position": 5,
+    "svp_onset": 208.855,
+    "comparison": [
+      [
+        208.86,
+        0.801
+      ],
+      [
+        208.86,
+        0.817
+      ],
+      [
+        208.86,
+        0.81
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.0
+  },
+  {
+    "group": 7,
+    "word": "happiness",
+    "position": 6,
+    "svp_onset": 209.08,
+    "comparison": [
+      [
+        209.08,
+        0.856
+      ],
+      [
+        209.06,
+        0.862
+      ],
+      [
+        209.08,
+        0.881
+      ]
+    ],
+    "note_minus_consensus_ms": 0,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "Wake",
+    "position": 7,
+    "svp_onset": 209.95,
+    "comparison": [
+      [
+        210.1,
+        0.423
+      ],
+      [
+        210.1,
+        0.478
+      ],
+      [
+        210.12,
+        0.459
+      ]
+    ],
+    "note_minus_consensus_ms": -150,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "it",
+    "position": 8,
+    "svp_onset": 210.53,
+    "comparison": [
+      [
+        210.34,
+        0.451
+      ],
+      [
+        210.32,
+        0.555
+      ],
+      [
+        210.36,
+        0.397
+      ]
+    ],
+    "note_minus_consensus_ms": 190,
+    "spread_s": 0.04
+  },
+  {
+    "group": 7,
+    "word": "up",
+    "position": 9,
+    "svp_onset": 210.79,
+    "comparison": [
+      [
+        210.54,
+        0.341
+      ],
+      [
+        210.54,
+        0.285
+      ],
+      [
+        210.56,
+        0.333
+      ]
+    ],
+    "note_minus_consensus_ms": 250,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "Wake",
+    "position": 10,
+    "svp_onset": 211.09,
+    "comparison": [
+      [
+        211.06,
+        0.512
+      ],
+      [
+        211.06,
+        0.495
+      ],
+      [
+        211.08,
+        0.478
+      ]
+    ],
+    "note_minus_consensus_ms": 30,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "up",
+    "position": 11,
+    "svp_onset": 211.44,
+    "comparison": [
+      [
+        211.44,
+        0.59
+      ],
+      [
+        211.42,
+        0.658
+      ],
+      [
+        211.44,
+        0.678
+      ]
+    ],
+    "note_minus_consensus_ms": 0,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "the",
+    "position": 12,
+    "svp_onset": 211.755,
+    "comparison": [
+      [
+        211.76,
+        0.734
+      ],
+      [
+        211.74,
+        0.734
+      ],
+      [
+        211.76,
+        0.756
+      ]
+    ],
+    "note_minus_consensus_ms": -5,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "happiness",
+    "position": 13,
+    "svp_onset": 212.01,
+    "comparison": [
+      [
+        212.02,
+        0.82
+      ],
+      [
+        211.98,
+        0.78
+      ],
+      [
+        212.0,
+        0.8
+      ]
+    ],
+    "note_minus_consensus_ms": 10,
+    "spread_s": 0.04
+  },
+  {
+    "group": 7,
+    "word": "Come",
+    "position": 14,
+    "svp_onset": 212.885,
+    "comparison": [
+      [
+        213.28,
+        0.329
+      ],
+      [
+        213.06,
+        0.31
+      ],
+      [
+        213.28,
+        0.331
+      ]
+    ],
+    "note_minus_consensus_ms": -395,
+    "spread_s": 0.22
+  },
+  {
+    "group": 7,
+    "word": "on",
+    "position": 15,
+    "svp_onset": 213.46,
+    "comparison": [
+      [
+        213.62,
+        0.585
+      ],
+      [
+        213.52,
+        0.586
+      ],
+      [
+        213.62,
+        0.555
+      ]
+    ],
+    "note_minus_consensus_ms": -160,
+    "spread_s": 0.1
+  },
+  {
+    "group": 7,
+    "word": "y'all",
+    "position": 16,
+    "svp_onset": 213.865,
+    "comparison": [
+      [
+        213.88,
+        0.582
+      ],
+      [
+        213.88,
+        0.596
+      ],
+      [
+        213.86,
+        0.56
+      ]
+    ],
+    "note_minus_consensus_ms": -15,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "It's",
+    "position": 17,
+    "svp_onset": 215.23,
+    "comparison": [
+      [
+        215.24,
+        0.822
+      ],
+      [
+        215.24,
+        0.846
+      ],
+      [
+        215.24,
+        0.864
+      ]
+    ],
+    "note_minus_consensus_ms": -10,
+    "spread_s": 0.0
+  },
+  {
+    "group": 7,
+    "word": "Christmas",
+    "position": 18,
+    "svp_onset": 215.51,
+    "comparison": [
+      [
+        215.54,
+        0.78
+      ],
+      [
+        215.54,
+        0.74
+      ],
+      [
+        215.52,
+        0.786
+      ]
+    ],
+    "note_minus_consensus_ms": -30,
+    "spread_s": 0.02
+  },
+  {
+    "group": 7,
+    "word": "time",
+    "position": 19,
+    "svp_onset": 216.2,
+    "comparison": [
+      [
+        216.22,
+        0.647
+      ],
+      [
+        216.22,
+        0.686
+      ],
+      [
+        216.22,
+        0.725
+      ]
+    ],
+    "note_minus_consensus_ms": -20,
+    "spread_s": 0.0
+  }
+]

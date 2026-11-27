@@ -1,0 +1,2253 @@
+{
+  "metadata": {
+    "duration": 241.03,
+    "sample_rate": 44100,
+    "channels": 2,
+    "frames": 10629423,
+    "subtype": "PCM_16",
+    "model_sample_rate": 16000
+  },
+  "device": "cpu",
+  "words": [
+    {
+      "text": "hohoho",
+      "start_time": 2.1525,
+      "end_time": 2.8525
+    },
+    {
+      "text": "shag",
+      "start_time": 3.6525,
+      "end_time": 3.9125
+    },
+    {
+      "text": "up",
+      "start_time": 4.0925,
+      "end_time": 4.1525
+    },
+    {
+      "text": "tha",
+      "start_time": 4.2525,
+      "end_time": 4.3525
+    },
+    {
+      "text": "hav",
+      "start_time": 4.4525,
+      "end_time": 4.6525
+    },
+    {
+      "text": "been",
+      "start_time": 4.7725,
+      "end_time": 4.9725
+    },
+    {
+      "text": "nass",
+      "start_time": 5.0525,
+      "end_time": 5.5725
+    },
+    {
+      "text": "wag",
+      "start_time": 6.5525,
+      "end_time": 6.7725
+    },
+    {
+      "text": "up",
+      "start_time": 6.9525,
+      "end_time": 7.0125
+    },
+    {
+      "text": "tha",
+      "start_time": 7.1125,
+      "end_time": 7.2125
+    },
+    {
+      "text": "hav",
+      "start_time": 7.3325,
+      "end_time": 7.5725
+    },
+    {
+      "text": "ee",
+      "start_time": 7.7125,
+      "end_time": 7.8325
+    },
+    {
+      "text": "nass",
+      "start_time": 7.9325,
+      "end_time": 8.4725
+    },
+    {
+      "text": "shag",
+      "start_time": 9.4325,
+      "end_time": 9.7125
+    },
+    {
+      "text": "up",
+      "start_time": 9.9125,
+      "end_time": 9.9725
+    },
+    {
+      "text": "tha",
+      "start_time": 10.0725,
+      "end_time": 10.1725
+    },
+    {
+      "text": "hav",
+      "start_time": 10.2925,
+      "end_time": 10.5125
+    },
+    {
+      "text": "been",
+      "start_time": 10.6325,
+      "end_time": 10.8325
+    },
+    {
+      "text": "assit's",
+      "start_time": 11.2125,
+      "end_time": 12.1525
+    },
+    {
+      "text": "christmas",
+      "start_time": 12.2525,
+      "end_time": 12.8725
+    },
+    {
+      "text": "tie",
+      "start_time": 13.0325,
+      "end_time": 14.0525
+    },
+    {
+      "text": "ther's",
+      "start_time": 14.9525,
+      "end_time": 15.1725
+    },
+    {
+      "text": "a",
+      "start_time": 15.2525,
+      "end_time": 15.2725
+    },
+    {
+      "text": "story",
+      "start_time": 15.3125,
+      "end_time": 15.6725
+    },
+    {
+      "text": "that",
+      "start_time": 15.7525,
+      "end_time": 15.9125
+    },
+    {
+      "text": "i",
+      "start_time": 16.1125,
+      "end_time": 16.1325
+    },
+    {
+      "text": "waz",
+      "start_time": 16.2525,
+      "end_time": 16.5125
+    },
+    {
+      "text": "told",
+      "start_time": 16.6725,
+      "end_time": 17.1925
+    },
+    {
+      "text": "an",
+      "start_time": 17.3125,
+      "end_time": 17.3725
+    },
+    {
+      "text": "i",
+      "start_time": 17.4725,
+      "end_time": 17.4925
+    },
+    {
+      "text": "want",
+      "start_time": 17.5725,
+      "end_time": 17.7725
+    },
+    {
+      "text": "to",
+      "start_time": 17.8125,
+      "end_time": 17.8525
+    },
+    {
+      "text": "tell",
+      "start_time": 17.9325,
+      "end_time": 18.1325
+    },
+    {
+      "text": "the",
+      "start_time": 18.1925,
+      "end_time": 18.2725
+    },
+    {
+      "text": "world",
+      "start_time": 18.3325,
+      "end_time": 18.6525
+    },
+    {
+      "text": "wit",
+      "start_time": 18.7125,
+      "end_time": 18.8325
+    },
+    {
+      "text": "mar",
+      "start_time": 18.9125,
+      "end_time": 19.2325
+    },
+    {
+      "text": "i",
+      "start_time": 19.2925,
+      "end_time": 19.3125
+    },
+    {
+      "text": "gets",
+      "start_time": 19.4325,
+      "end_time": 19.6925
+    },
+    {
+      "text": "too",
+      "start_time": 19.7725,
+      "end_time": 20.0125
+    },
+    {
+      "text": "old",
+      "start_time": 20.3525,
+      "end_time": 20.4925
+    },
+    {
+      "text": "an",
+      "start_time": 20.7125,
+      "end_time": 20.7525
+    },
+    {
+      "text": "don't",
+      "start_time": 20.8325,
+      "end_time": 21.0325
+    },
+    {
+      "text": "relemble",
+      "start_time": 21.0525,
+      "end_time": 21.5725
+    },
+    {
+      "text": "rett",
+      "start_time": 21.6525,
+      "end_time": 21.8725
+    },
+    {
+      "text": "so",
+      "start_time": 22.0925,
+      "end_time": 22.1925
+    },
+    {
+      "text": "lets",
+      "start_time": 22.2725,
+      "end_time": 22.4525
+    },
+    {
+      "text": "te",
+      "start_time": 22.4925,
+      "end_time": 22.5925
+    },
+    {
+      "text": "semb",
+      "start_time": 22.6925,
+      "end_time": 22.9525
+    },
+    {
+      "text": "rett",
+      "start_time": 23.1525,
+      "end_time": 23.3725
+    },
+    {
+      "text": "an",
+      "start_time": 23.6325,
+      "end_time": 23.6725
+    },
+    {
+      "text": "re",
+      "start_time": 23.7725,
+      "end_time": 23.8925
+    },
+    {
+      "text": "assemble",
+      "start_time": 24.0325,
+      "end_time": 24.4925
+    },
+    {
+      "text": "let",
+      "start_time": 24.6125,
+      "end_time": 24.8125
+    },
+    {
+      "text": "ar",
+      "start_time": 25.2725,
+      "end_time": 25.3325
+    },
+    {
+      "text": "yar",
+      "start_time": 25.5525,
+      "end_time": 26.0325
+    },
+    {
+      "text": "wat's",
+      "start_time": 26.3125,
+      "end_time": 26.5125
+    },
+    {
+      "text": "upon",
+      "start_time": 26.6125,
+      "end_time": 26.8725
+    },
+    {
+      "text": "a",
+      "start_time": 26.9725,
+      "end_time": 26.9925
+    },
+    {
+      "text": "thime",
+      "start_time": 27.0725,
+      "end_time": 27.4125
+    },
+    {
+      "text": "in",
+      "start_time": 27.5125,
+      "end_time": 27.5725
+    },
+    {
+      "text": "de",
+      "start_time": 27.6325,
+      "end_time": 27.7125
+    },
+    {
+      "text": "town",
+      "start_time": 27.7925,
+      "end_time": 28.1125
+    },
+    {
+      "text": "like",
+      "start_time": 28.2525,
+      "end_time": 28.4925
+    },
+    {
+      "text": "des",
+      "start_time": 28.5925,
+      "end_time": 29.0325
+    },
+    {
+      "text": "a",
+      "start_time": 29.5325,
+      "end_time": 29.5525
+    },
+    {
+      "text": "lettle",
+      "start_time": 29.6325,
+      "end_time": 29.9125
+    },
+    {
+      "text": "girl",
+      "start_time": 30.0125,
+      "end_time": 30.2925
+    },
+    {
+      "text": "made",
+      "start_time": 30.3725,
+      "end_time": 30.5525
+    },
+    {
+      "text": "a",
+      "start_time": 30.6325,
+      "end_time": 30.6525
+    },
+    {
+      "text": "great",
+      "start_time": 30.7525,
+      "end_time": 30.9925
+    },
+    {
+      "text": "big",
+      "start_time": 31.1125,
+      "end_time": 31.3525
+    },
+    {
+      "text": "wesh",
+      "start_time": 31.4725,
+      "end_time": 31.9725
+    },
+    {
+      "text": "te",
+      "start_time": 32.3325,
+      "end_time": 32.4325
+    },
+    {
+      "text": "fell",
+      "start_time": 32.5125,
+      "end_time": 32.7125
+    },
+    {
+      "text": "de",
+      "start_time": 32.7725,
+      "end_time": 32.8325
+    },
+    {
+      "text": "whirlful",
+      "start_time": 32.9125,
+      "end_time": 33.3925
+    },
+    {
+      "text": "a",
+      "start_time": 33.5525,
+      "end_time": 33.5725
+    },
+    {
+      "text": "happin",
+      "start_time": 33.6725,
+      "end_time": 34.1125
+    },
+    {
+      "text": "des",
+      "start_time": 34.1925,
+      "end_time": 34.5725
+    },
+    {
+      "text": "san",
+      "start_time": 34.6925,
+      "end_time": 34.9725
+    },
+    {
+      "text": "feel",
+      "start_time": 35.2725,
+      "end_time": 35.6525
+    },
+    {
+      "text": "san",
+      "start_time": 35.8125,
+      "end_time": 36.1525
+    },
+    {
+      "text": "os",
+      "start_time": 36.3325,
+      "end_time": 36.4525
+    },
+    {
+      "text": "mat",
+      "start_time": 36.5525,
+      "end_time": 36.8125
+    },
+    {
+      "text": "jig",
+      "start_time": 36.9325,
+      "end_time": 37.1925
+    },
+    {
+      "text": "les",
+      "start_time": 37.3125,
+      "end_time": 37.7925
+    },
+    {
+      "text": "shagg",
+      "start_time": 38.3525,
+      "end_time": 38.5925
+    },
+    {
+      "text": "it",
+      "start_time": 38.6925,
+      "end_time": 38.7525
+    },
+    {
+      "text": "up",
+      "start_time": 38.9525,
+      "end_time": 39.0125
+    },
+    {
+      "text": "shike",
+      "start_time": 39.2925,
+      "end_time": 39.5925
+    },
+    {
+      "text": "up",
+      "start_time": 39.8125,
+      "end_time": 39.9125
+    },
+    {
+      "text": "the",
+      "start_time": 40.0325,
+      "end_time": 40.1525
+    },
+    {
+      "text": "happ",
+      "start_time": 40.2325,
+      "end_time": 40.5525
+    },
+    {
+      "text": "i",
+      "start_time": 40.6725,
+      "end_time": 40.6925
+    },
+    {
+      "text": "ness",
+      "start_time": 40.8325,
+      "end_time": 41.1125
+    },
+    {
+      "text": "wite",
+      "start_time": 41.2725,
+      "end_time": 41.5125
+    },
+    {
+      "text": "it",
+      "start_time": 41.6125,
+      "end_time": 41.6725
+    },
+    {
+      "text": "u",
+      "start_time": 41.8725,
+      "end_time": 41.9125
+    },
+    {
+      "text": "wite",
+      "start_time": 42.2125,
+      "end_time": 42.4925
+    },
+    {
+      "text": "up",
+      "start_time": 42.7125,
+      "end_time": 42.7925
+    },
+    {
+      "text": "the",
+      "start_time": 42.9325,
+      "end_time": 43.0525
+    },
+    {
+      "text": "happ",
+      "start_time": 43.1125,
+      "end_time": 43.4325
+    },
+    {
+      "text": "in",
+      "start_time": 43.5525,
+      "end_time": 43.6125
+    },
+    {
+      "text": "ess",
+      "start_time": 43.8925,
+      "end_time": 44.0725
+    },
+    {
+      "text": "come",
+      "start_time": 44.1925,
+      "end_time": 44.3925
+    },
+    {
+      "text": "on",
+      "start_time": 44.6925,
+      "end_time": 44.7925
+    },
+    {
+      "text": "yo",
+      "start_time": 44.9325,
+      "end_time": 45.2125
+    },
+    {
+      "text": "it's",
+      "start_time": 45.7125,
+      "end_time": 45.8125
+    },
+    {
+      "text": "crismes",
+      "start_time": 45.8725,
+      "end_time": 46.5125
+    },
+    {
+      "text": "as",
+      "start_time": 48.6325,
+      "end_time": 48.8525
+    },
+    {
+      "text": "shit",
+      "start_time": 49.2925,
+      "end_time": 49.5325
+    },
+    {
+      "text": "it",
+      "start_time": 49.6525,
+      "end_time": 49.7125
+    },
+    {
+      "text": "up",
+      "start_time": 49.8925,
+      "end_time": 49.9725
+    },
+    {
+      "text": "shike",
+      "start_time": 50.2525,
+      "end_time": 50.5525
+    },
+    {
+      "text": "up",
+      "start_time": 50.7925,
+      "end_time": 50.8725
+    },
+    {
+      "text": "th",
+      "start_time": 50.9925,
+      "end_time": 51.0325
+    },
+    {
+      "text": "happ",
+      "start_time": 51.1725,
+      "end_time": 51.4725
+    },
+    {
+      "text": "in",
+      "start_time": 51.6125,
+      "end_time": 51.6725
+    },
+    {
+      "text": "nes",
+      "start_time": 51.7725,
+      "end_time": 51.9725
+    },
+    {
+      "text": "wayin",
+      "start_time": 52.2325,
+      "end_time": 52.6125
+    },
+    {
+      "text": "up",
+      "start_time": 52.8125,
+      "end_time": 52.8925
+    },
+    {
+      "text": "wha",
+      "start_time": 53.1725,
+      "end_time": 53.3325
+    },
+    {
+      "text": "go",
+      "start_time": 53.5525,
+      "end_time": 53.7125
+    },
+    {
+      "text": "tha",
+      "start_time": 53.8725,
+      "end_time": 53.9925
+    },
+    {
+      "text": "happin",
+      "start_time": 54.1125,
+      "end_time": 54.6125
+    },
+    {
+      "text": "as",
+      "start_time": 54.8525,
+      "end_time": 55.0125
+    },
+    {
+      "text": "come",
+      "start_time": 55.1525,
+      "end_time": 55.4125
+    },
+    {
+      "text": "on",
+      "start_time": 55.7525,
+      "end_time": 55.8325
+    },
+    {
+      "text": "yow",
+      "start_time": 55.9525,
+      "end_time": 56.2925
+    },
+    {
+      "text": "its",
+      "start_time": 57.3725,
+      "end_time": 57.4925
+    },
+    {
+      "text": "christmas",
+      "start_time": 57.5525,
+      "end_time": 58.1525
+    },
+    {
+      "text": "s",
+      "start_time": 58.2725,
+      "end_time": 58.2925
+    },
+    {
+      "text": "pa",
+      "start_time": 60.4725,
+      "end_time": 60.5925
+    },
+    {
+      "text": "pa",
+      "start_time": 60.8125,
+      "end_time": 60.9725
+    },
+    {
+      "text": "pa",
+      "start_time": 61.1925,
+      "end_time": 62.1125
+    },
+    {
+      "text": "pa",
+      "start_time": 63.3925,
+      "end_time": 63.5725
+    },
+    {
+      "text": "pa",
+      "start_time": 63.7525,
+      "end_time": 63.9325
+    },
+    {
+      "text": "po",
+      "start_time": 64.1325,
+      "end_time": 65.1325
+    },
+    {
+      "text": "istresmass",
+      "start_time": 66.2125,
+      "end_time": 67.0325
+    },
+    {
+      "text": "ha",
+      "start_time": 67.1325,
+      "end_time": 69.0325
+    },
+    {
+      "text": "at",
+      "start_time": 70.6325,
+      "end_time": 70.6725
+    },
+    {
+      "text": "the",
+      "start_time": 70.7525,
+      "end_time": 70.8525
+    },
+    {
+      "text": "same",
+      "start_time": 70.9325,
+      "end_time": 71.2125
+    },
+    {
+      "text": "time",
+      "start_time": 71.3125,
+      "end_time": 71.6325
+    },
+    {
+      "text": "miles",
+      "start_time": 71.7525,
+      "end_time": 72.1925
+    },
+    {
+      "text": "away",
+      "start_time": 72.3525,
+      "end_time": 72.8525
+    },
+    {
+      "text": "a",
+      "start_time": 73.3525,
+      "end_time": 73.3725
+    },
+    {
+      "text": "little",
+      "start_time": 73.4725,
+      "end_time": 73.7525
+    },
+    {
+      "text": "boy",
+      "start_time": 73.8325,
+      "end_time": 74.1125
+    },
+    {
+      "text": "made",
+      "start_time": 74.2125,
+      "end_time": 74.4125
+    },
+    {
+      "text": "a",
+      "start_time": 74.4725,
+      "end_time": 74.4925
+    },
+    {
+      "text": "wish",
+      "start_time": 74.5725,
+      "end_time": 74.8325
+    },
+    {
+      "text": "that",
+      "start_time": 74.9525,
+      "end_time": 75.1925
+    },
+    {
+      "text": "day",
+      "start_time": 75.3325,
+      "end_time": 75.7325
+    },
+    {
+      "text": "that",
+      "start_time": 76.3525,
+      "end_time": 76.5125
+    },
+    {
+      "text": "the",
+      "start_time": 76.5925,
+      "end_time": 76.6725
+    },
+    {
+      "text": "world",
+      "start_time": 76.7725,
+      "end_time": 77.0925
+    },
+    {
+      "text": "wold",
+      "start_time": 77.1725,
+      "end_time": 77.3925
+    },
+    {
+      "text": "be",
+      "start_time": 77.5325,
+      "end_time": 77.6925
+    },
+    {
+      "text": "o",
+      "start_time": 77.9125,
+      "end_time": 77.9325
+    },
+    {
+      "text": "kay",
+      "start_time": 78.0725,
+      "end_time": 78.4325
+    },
+    {
+      "text": "an",
+      "start_time": 78.6525,
+      "end_time": 78.7125
+    },
+    {
+      "text": "sand",
+      "start_time": 78.9125,
+      "end_time": 79.3525
+    },
+    {
+      "text": "ols",
+      "start_time": 79.4925,
+      "end_time": 79.6125
+    },
+    {
+      "text": "cars",
+      "start_time": 79.6925,
+      "end_time": 80.0325
+    },
+    {
+      "text": "would",
+      "start_time": 80.1325,
+      "end_time": 80.3725
+    },
+    {
+      "text": "hear",
+      "start_time": 80.4325,
+      "end_time": 80.6125
+    },
+    {
+      "text": "him",
+      "start_time": 80.6925,
+      "end_time": 80.8125
+    },
+    {
+      "text": "say",
+      "start_time": 80.9525,
+      "end_time": 81.2925
+    },
+    {
+      "text": "i",
+      "start_time": 81.4325,
+      "end_time": 81.4525
+    },
+    {
+      "text": "got",
+      "start_time": 81.5325,
+      "end_time": 81.7325
+    },
+    {
+      "text": "dreams",
+      "start_time": 81.8325,
+      "end_time": 82.2325
+    },
+    {
+      "text": "an",
+      "start_time": 82.3725,
+      "end_time": 82.4125
+    },
+    {
+      "text": "not",
+      "start_time": 82.5125,
+      "end_time": 82.7125
+    },
+    {
+      "text": "got",
+      "start_time": 82.8125,
+      "end_time": 83.0525
+    },
+    {
+      "text": "luk",
+      "start_time": 83.1525,
+      "end_time": 83.4925
+    },
+    {
+      "text": "i",
+      "start_time": 83.9325,
+      "end_time": 83.9525
+    },
+    {
+      "text": "got",
+      "start_time": 84.0725,
+      "end_time": 84.2525
+    },
+    {
+      "text": "my",
+      "start_time": 84.3725,
+      "end_time": 84.4925
+    },
+    {
+      "text": "feet",
+      "start_time": 84.6525,
+      "end_time": 84.9325
+    },
+    {
+      "text": "on",
+      "start_time": 85.1725,
+      "end_time": 85.2325
+    },
+    {
+      "text": "thes",
+      "start_time": 85.3325,
+      "end_time": 85.4725
+    },
+    {
+      "text": "gound",
+      "start_time": 85.5325,
+      "end_time": 85.8925
+    },
+    {
+      "text": "an",
+      "start_time": 86.0125,
+      "end_time": 86.0525
+    },
+    {
+      "text": "family",
+      "start_time": 86.2325,
+      "end_time": 86.6525
+    },
+    {
+      "text": "yells",
+      "start_time": 86.7125,
+      "end_time": 86.9725
+    },
+    {
+      "text": "off",
+      "start_time": 87.1925,
+      "end_time": 87.2725
+    },
+    {
+      "text": "can",
+      "start_time": 87.3725,
+      "end_time": 87.5325
+    },
+    {
+      "text": "yo",
+      "start_time": 87.5925,
+      "end_time": 87.6525
+    },
+    {
+      "text": "since",
+      "start_time": 87.9725,
+      "end_time": 88.2325
+    },
+    {
+      "text": "oll",
+      "start_time": 88.3325,
+      "end_time": 88.4725
+    },
+    {
+      "text": "have",
+      "start_time": 88.5125,
+      "end_time": 88.7325
+    },
+    {
+      "text": "been",
+      "start_time": 88.8125,
+      "end_time": 88.9725
+    },
+    {
+      "text": "nest",
+      "start_time": 89.0525,
+      "end_time": 89.2925
+    },
+    {
+      "text": "wip",
+      "start_time": 89.4125,
+      "end_time": 89.6125
+    },
+    {
+      "text": "my",
+      "start_time": 89.7525,
+      "end_time": 89.8525
+    },
+    {
+      "text": "best",
+      "start_time": 89.9525,
+      "end_time": 90.1725
+    },
+    {
+      "text": "to",
+      "start_time": 90.2725,
+      "end_time": 90.3725
+    },
+    {
+      "text": "the",
+      "start_time": 90.4925,
+      "end_time": 90.5725
+    },
+    {
+      "text": "rest",
+      "start_time": 90.6525,
+      "end_time": 90.8525
+    },
+    {
+      "text": "o",
+      "start_time": 91.0925,
+      "end_time": 91.1125
+    },
+    {
+      "text": "the",
+      "start_time": 91.2325,
+      "end_time": 91.3125
+    },
+    {
+      "text": "people",
+      "start_time": 91.3925,
+      "end_time": 91.6925
+    },
+    {
+      "text": "o",
+      "start_time": 91.8325,
+      "end_time": 91.8525
+    },
+    {
+      "text": "the",
+      "start_time": 91.9525,
+      "end_time": 92.0325
+    },
+    {
+      "text": "east",
+      "start_time": 92.2125,
+      "end_time": 92.3925
+    },
+    {
+      "text": "an",
+      "start_time": 92.5525,
+      "end_time": 92.5925
+    },
+    {
+      "text": "the",
+      "start_time": 92.6925,
+      "end_time": 92.7725
+    },
+    {
+      "text": "westman",
+      "start_time": 92.8525,
+      "end_time": 93.4125
+    },
+    {
+      "text": "maybe",
+      "start_time": 93.8325,
+      "end_time": 94.2325
+    },
+    {
+      "text": "every",
+      "start_time": 94.4725,
+      "end_time": 94.7325
+    },
+    {
+      "text": "once",
+      "start_time": 94.9925,
+      "end_time": 95.1925
+    },
+    {
+      "text": "in",
+      "start_time": 95.3725,
+      "end_time": 95.4525
+    },
+    {
+      "text": "te",
+      "start_time": 95.5725,
+      "end_time": 95.6525
+    },
+    {
+      "text": "while",
+      "start_time": 95.7325,
+      "end_time": 96.0925
+    },
+    {
+      "text": "yo",
+      "start_time": 96.1525,
+      "end_time": 96.2725
+    },
+    {
+      "text": "give",
+      "start_time": 96.6925,
+      "end_time": 96.9325
+    },
+    {
+      "text": "my",
+      "start_time": 97.0125,
+      "end_time": 97.1325
+    },
+    {
+      "text": "grandma",
+      "start_time": 97.2525,
+      "end_time": 97.7925
+    },
+    {
+      "text": "reezin",
+      "start_time": 98.0125,
+      "end_time": 98.4725
+    },
+    {
+      "text": "the",
+      "start_time": 98.5725,
+      "end_time": 98.6925
+    },
+    {
+      "text": "smil",
+      "start_time": 98.7925,
+      "end_time": 99.2925
+    },
+    {
+      "text": "tis",
+      "start_time": 99.6925,
+      "end_time": 99.9325
+    },
+    {
+      "text": "the",
+      "start_time": 100.0525,
+      "end_time": 100.1525
+    },
+    {
+      "text": "season",
+      "start_time": 100.2925,
+      "end_time": 100.8325
+    },
+    {
+      "text": "the",
+      "start_time": 100.9725,
+      "end_time": 101.0725
+    },
+    {
+      "text": "smile",
+      "start_time": 101.1925,
+      "end_time": 101.6725
+    },
+    {
+      "text": "is",
+      "start_time": 102.0725,
+      "end_time": 102.1325
+    },
+    {
+      "text": "cold",
+      "start_time": 102.2525,
+      "end_time": 102.6725
+    },
+    {
+      "text": "be",
+      "start_time": 102.7925,
+      "end_time": 102.8925
+    },
+    {
+      "text": "will",
+      "start_time": 103.0125,
+      "end_time": 103.2525
+    },
+    {
+      "text": "be",
+      "start_time": 103.3125,
+      "end_time": 103.4125
+    },
+    {
+      "text": "freezin",
+      "start_time": 103.6125,
+      "end_time": 104.2325
+    },
+    {
+      "text": "in",
+      "start_time": 104.4325,
+      "end_time": 104.4725
+    },
+    {
+      "text": "skyle",
+      "start_time": 104.6325,
+      "end_time": 105.1925
+    },
+    {
+      "text": "an",
+      "start_time": 105.4725,
+      "end_time": 105.5125
+    },
+    {
+      "text": "let",
+      "start_time": 105.6125,
+      "end_time": 105.8125
+    },
+    {
+      "text": "me",
+      "start_time": 105.9125,
+      "end_time": 106.0325
+    },
+    {
+      "text": "meet",
+      "start_time": 106.2325,
+      "end_time": 106.5325
+    },
+    {
+      "text": "a",
+      "start_time": 106.6525,
+      "end_time": 106.6725
+    },
+    {
+      "text": "girl",
+      "start_time": 106.7525,
+      "end_time": 107.0525
+    },
+    {
+      "text": "one",
+      "start_time": 107.2725,
+      "end_time": 107.3725
+    },
+    {
+      "text": "day",
+      "start_time": 107.4925,
+      "end_time": 107.7525
+    },
+    {
+      "text": "that",
+      "start_time": 107.8925,
+      "end_time": 108.0725
+    },
+    {
+      "text": "most",
+      "start_time": 108.3925,
+      "end_time": 108.6325
+    },
+    {
+      "text": "uspress",
+      "start_time": 108.7525,
+      "end_time": 109.1525
+    },
+    {
+      "text": "some",
+      "start_time": 109.2725,
+      "end_time": 109.5525
+    },
+    {
+      "text": "lav",
+      "start_time": 109.6525,
+      "end_time": 109.8925
+    },
+    {
+      "text": "this",
+      "start_time": 110.0325,
+      "end_time": 110.2525
+    },
+    {
+      "text": "way",
+      "start_time": 110.4125,
+      "end_time": 110.7725
+    },
+    {
+      "text": "we",
+      "start_time": 111.3325,
+      "end_time": 111.4525
+    },
+    {
+      "text": "kin",
+      "start_time": 111.5725,
+      "end_time": 111.7325
+    },
+    {
+      "text": "let",
+      "start_time": 111.8525,
+      "end_time": 112.0525
+    },
+    {
+      "text": "oursolves",
+      "start_time": 112.1925,
+      "end_time": 112.8725
+    },
+    {
+      "text": "run",
+      "start_time": 112.9725,
+      "end_time": 113.1525
+    },
+    {
+      "text": "freein",
+      "start_time": 113.3325,
+      "end_time": 113.8525
+    },
+    {
+      "text": "shekin",
+      "start_time": 114.2925,
+      "end_time": 114.6725
+    },
+    {
+      "text": "no",
+      "start_time": 114.8125,
+      "end_time": 114.9325
+    },
+    {
+      "text": "bessum",
+      "start_time": 115.0925,
+      "end_time": 115.5525
+    },
+    {
+      "text": "hal",
+      "start_time": 115.6925,
+      "end_time": 115.8525
+    },
+    {
+      "text": "ben",
+      "start_time": 115.9725,
+      "end_time": 116.1525
+    },
+    {
+      "text": "nest",
+      "start_time": 116.2725,
+      "end_time": 116.5725
+    },
+    {
+      "text": "win",
+      "start_time": 116.6525,
+      "end_time": 116.8525
+    },
+    {
+      "text": "shit",
+      "start_time": 117.3125,
+      "end_time": 117.5325
+    },
+    {
+      "text": "it",
+      "start_time": 117.6325,
+      "end_time": 117.7125
+    },
+    {
+      "text": "i",
+      "start_time": 117.8725,
+      "end_time": 117.8925
+    },
+    {
+      "text": "e",
+      "start_time": 118.0925,
+      "end_time": 118.1125
+    },
+    {
+      "text": "si",
+      "start_time": 118.2525,
+      "end_time": 118.4325
+    },
+    {
+      "text": "up",
+      "start_time": 118.7525,
+      "end_time": 118.8525
+    },
+    {
+      "text": "tha",
+      "start_time": 118.9725,
+      "end_time": 119.0925
+    },
+    {
+      "text": "happi",
+      "start_time": 119.2325,
+      "end_time": 119.6325
+    },
+    {
+      "text": "ness",
+      "start_time": 119.7725,
+      "end_time": 120.0525
+    },
+    {
+      "text": "white",
+      "start_time": 120.2325,
+      "end_time": 120.4725
+    },
+    {
+      "text": "it",
+      "start_time": 120.5725,
+      "end_time": 120.6325
+    },
+    {
+      "text": "up",
+      "start_time": 120.8125,
+      "end_time": 120.8925
+    },
+    {
+      "text": "whit",
+      "start_time": 121.1525,
+      "end_time": 121.3925
+    },
+    {
+      "text": "up",
+      "start_time": 121.6325,
+      "end_time": 121.7325
+    },
+    {
+      "text": "tha",
+      "start_time": 121.8525,
+      "end_time": 121.9925
+    },
+    {
+      "text": "appi",
+      "start_time": 122.2525,
+      "end_time": 122.5325
+    },
+    {
+      "text": "ness",
+      "start_time": 122.6525,
+      "end_time": 123.0125
+    },
+    {
+      "text": "come",
+      "start_time": 123.1325,
+      "end_time": 123.3325
+    },
+    {
+      "text": "o",
+      "start_time": 123.6325,
+      "end_time": 123.6525
+    },
+    {
+      "text": "yo",
+      "start_time": 123.8725,
+      "end_time": 124.1525
+    },
+    {
+      "text": "it's",
+      "start_time": 124.6525,
+      "end_time": 124.7725
+    },
+    {
+      "text": "christmas",
+      "start_time": 124.8125,
+      "end_time": 125.4525
+    },
+    {
+      "text": "an",
+      "start_time": 127.6125,
+      "end_time": 127.7725
+    },
+    {
+      "text": "shut",
+      "start_time": 128.2325,
+      "end_time": 128.4725
+    },
+    {
+      "text": "it",
+      "start_time": 128.6125,
+      "end_time": 128.6725
+    },
+    {
+      "text": "up",
+      "start_time": 128.8525,
+      "end_time": 128.9125
+    },
+    {
+      "text": "shite",
+      "start_time": 129.1925,
+      "end_time": 129.4925
+    },
+    {
+      "text": "up",
+      "start_time": 129.7125,
+      "end_time": 129.8125
+    },
+    {
+      "text": "the",
+      "start_time": 129.9325,
+      "end_time": 130.0525
+    },
+    {
+      "text": "hapinest",
+      "start_time": 130.1325,
+      "end_time": 130.9925
+    },
+    {
+      "text": "wat",
+      "start_time": 131.1725,
+      "end_time": 131.3725
+    },
+    {
+      "text": "it",
+      "start_time": 131.5325,
+      "end_time": 131.5925
+    },
+    {
+      "text": "up",
+      "start_time": 131.7725,
+      "end_time": 131.8525
+    },
+    {
+      "text": "whike",
+      "start_time": 132.1125,
+      "end_time": 132.4125
+    },
+    {
+      "text": "up",
+      "start_time": 132.6525,
+      "end_time": 132.7125
+    },
+    {
+      "text": "the",
+      "start_time": 132.8325,
+      "end_time": 132.9525
+    },
+    {
+      "text": "happinest",
+      "start_time": 133.0725,
+      "end_time": 133.9725
+    },
+    {
+      "text": "come",
+      "start_time": 134.1125,
+      "end_time": 134.3725
+    },
+    {
+      "text": "a",
+      "start_time": 134.6925,
+      "end_time": 134.7125
+    },
+    {
+      "text": "yow",
+      "start_time": 134.9125,
+      "end_time": 135.2525
+    },
+    {
+      "text": "its",
+      "start_time": 136.3125,
+      "end_time": 136.4325
+    },
+    {
+      "text": "christmas",
+      "start_time": 136.5125,
+      "end_time": 137.1325
+    },
+    {
+      "text": "a",
+      "start_time": 138.9325,
+      "end_time": 138.9525
+    },
+    {
+      "text": "a",
+      "start_time": 139.4325,
+      "end_time": 139.4525
+    },
+    {
+      "text": "know",
+      "start_time": 139.6325,
+      "end_time": 139.8925
+    },
+    {
+      "text": "yo",
+      "start_time": 140.0525,
+      "end_time": 140.1925
+    },
+    {
+      "text": "aw",
+      "start_time": 140.8125,
+      "end_time": 140.8525
+    },
+    {
+      "text": "heh",
+      "start_time": 141.1525,
+      "end_time": 141.6525
+    },
+    {
+      "text": "ah",
+      "start_time": 142.4125,
+      "end_time": 142.4725
+    },
+    {
+      "text": "y",
+      "start_time": 142.5925,
+      "end_time": 142.6125
+    },
+    {
+      "text": "rendeenn",
+      "start_time": 143.3725,
+      "end_time": 144.6125
+    },
+    {
+      "text": "i",
+      "start_time": 145.2325,
+      "end_time": 145.2525
+    },
+    {
+      "text": "see",
+      "start_time": 145.5125,
+      "end_time": 145.8325
+    },
+    {
+      "text": "the",
+      "start_time": 146.0125,
+      "end_time": 146.1325
+    },
+    {
+      "text": "snow",
+      "start_time": 146.2525,
+      "end_time": 146.7725
+    },
+    {
+      "text": "wher",
+      "start_time": 147.0125,
+      "end_time": 147.5325
+    },
+    {
+      "text": "yot",
+      "start_time": 147.9925,
+      "end_time": 148.2925
+    },
+    {
+      "text": "bot",
+      "start_time": 148.4325,
+      "end_time": 148.7725
+    },
+    {
+      "text": "save",
+      "start_time": 148.9325,
+      "end_time": 149.3925
+    },
+    {
+      "text": "ten",
+      "start_time": 149.5325,
+      "end_time": 149.9925
+    },
+    {
+      "text": "i'll",
+      "start_time": 151.1125,
+      "end_time": 151.2725
+    },
+    {
+      "text": "gon",
+      "start_time": 151.3725,
+      "end_time": 151.7525
+    },
+    {
+      "text": "to",
+      "start_time": 151.8525,
+      "end_time": 151.9325
+    },
+    {
+      "text": "show",
+      "start_time": 152.0925,
+      "end_time": 152.5325
+    },
+    {
+      "text": "then",
+      "start_time": 152.8125,
+      "end_time": 153.3725
+    },
+    {
+      "text": "so",
+      "start_time": 153.8525,
+      "end_time": 154.0725
+    },
+    {
+      "text": "they",
+      "start_time": 154.2925,
+      "end_time": 154.5325
+    },
+    {
+      "text": "will",
+      "start_time": 154.7125,
+      "end_time": 154.9525
+    },
+    {
+      "text": "now",
+      "start_time": 155.0725,
+      "end_time": 155.4925
+    },
+    {
+      "text": "din",
+      "start_time": 155.7925,
+      "end_time": 156.3525
+    },
+    {
+      "text": "ther's",
+      "start_time": 156.7725,
+      "end_time": 157.1325
+    },
+    {
+      "text": "nob",
+      "start_time": 157.1925,
+      "end_time": 157.5525
+    },
+    {
+      "text": "wi'll",
+      "start_time": 157.6725,
+      "end_time": 157.9125
+    },
+    {
+      "text": "gro",
+      "start_time": 158.0325,
+      "end_time": 158.4925
+    },
+    {
+      "text": "ain",
+      "start_time": 159.1125,
+      "end_time": 159.3125
+    },
+    {
+      "text": "thet's",
+      "start_time": 159.7525,
+      "end_time": 160.0125
+    },
+    {
+      "text": "a",
+      "start_time": 160.1525,
+      "end_time": 160.1725
+    },
+    {
+      "text": "lm",
+      "start_time": 160.3325,
+      "end_time": 161.8725
+    },
+    {
+      "text": "ag",
+      "start_time": 161.9925,
+      "end_time": 162.1125
+    },
+    {
+      "text": "i",
+      "start_time": 163.4925,
+      "end_time": 163.5125
+    },
+    {
+      "text": "ain't",
+      "start_time": 163.6125,
+      "end_time": 163.7725
+    },
+    {
+      "text": "i'll",
+      "start_time": 163.8925,
+      "end_time": 164.0325
+    },
+    {
+      "text": "shi",
+      "start_time": 164.0925,
+      "end_time": 164.2525
+    },
+    {
+      "text": "it",
+      "start_time": 164.4325,
+      "end_time": 164.4925
+    },
+    {
+      "text": "up",
+      "start_time": 164.6725,
+      "end_time": 164.7325
+    },
+    {
+      "text": "shake",
+      "start_time": 165.0325,
+      "end_time": 165.3325
+    },
+    {
+      "text": "up",
+      "start_time": 165.5325,
+      "end_time": 165.6325
+    },
+    {
+      "text": "that",
+      "start_time": 165.7525,
+      "end_time": 165.9125
+    },
+    {
+      "text": "haffiness",
+      "start_time": 165.9925,
+      "end_time": 166.8325
+    },
+    {
+      "text": "fi",
+      "start_time": 166.9925,
+      "end_time": 167.1525
+    },
+    {
+      "text": "it",
+      "start_time": 167.3525,
+      "end_time": 167.4125
+    },
+    {
+      "text": "up",
+      "start_time": 167.5925,
+      "end_time": 167.6525
+    },
+    {
+      "text": "wake",
+      "start_time": 167.9525,
+      "end_time": 168.2325
+    },
+    {
+      "text": "up",
+      "start_time": 168.4325,
+      "end_time": 168.5325
+    },
+    {
+      "text": "that",
+      "start_time": 168.6325,
+      "end_time": 168.8125
+    },
+    {
+      "text": "happin",
+      "start_time": 168.8925,
+      "end_time": 169.3325
+    },
+    {
+      "text": "es",
+      "start_time": 169.6125,
+      "end_time": 169.7725
+    },
+    {
+      "text": "come",
+      "start_time": 169.9325,
+      "end_time": 170.1325
+    },
+    {
+      "text": "a",
+      "start_time": 170.4125,
+      "end_time": 170.4325
+    },
+    {
+      "text": "yo",
+      "start_time": 170.6525,
+      "end_time": 170.9125
+    },
+    {
+      "text": "its",
+      "start_time": 171.4525,
+      "end_time": 171.5525
+    },
+    {
+      "text": "chrstmas",
+      "start_time": 171.5925,
+      "end_time": 172.2125
+    },
+    {
+      "text": "san",
+      "start_time": 172.3325,
+      "end_time": 174.5325
+    },
+    {
+      "text": "shit",
+      "start_time": 175.0125,
+      "end_time": 175.2725
+    },
+    {
+      "text": "it",
+      "start_time": 175.3925,
+      "end_time": 175.4325
+    },
+    {
+      "text": "up",
+      "start_time": 175.6325,
+      "end_time": 175.6925
+    },
+    {
+      "text": "shike",
+      "start_time": 175.9725,
+      "end_time": 176.2925
+    },
+    {
+      "text": "o",
+      "start_time": 176.5125,
+      "end_time": 176.5325
+    },
+    {
+      "text": "tha",
+      "start_time": 176.7125,
+      "end_time": 176.8325
+    },
+    {
+      "text": "appin",
+      "start_time": 177.0725,
+      "end_time": 177.3925
+    },
+    {
+      "text": "es",
+      "start_time": 177.6325,
+      "end_time": 177.7525
+    },
+    {
+      "text": "wit",
+      "start_time": 177.9525,
+      "end_time": 178.1725
+    },
+    {
+      "text": "it",
+      "start_time": 178.3125,
+      "end_time": 178.3725
+    },
+    {
+      "text": "u",
+      "start_time": 178.5325,
+      "end_time": 178.5725
+    },
+    {
+      "text": "whie",
+      "start_time": 178.9125,
+      "end_time": 179.1925
+    },
+    {
+      "text": "op",
+      "start_time": 179.4125,
+      "end_time": 179.5125
+    },
+    {
+      "text": "that",
+      "start_time": 179.6125,
+      "end_time": 179.7925
+    },
+    {
+      "text": "happin",
+      "start_time": 179.8525,
+      "end_time": 180.3325
+    },
+    {
+      "text": "es",
+      "start_time": 180.5725,
+      "end_time": 180.7325
+    },
+    {
+      "text": "come",
+      "start_time": 180.8925,
+      "end_time": 181.1525
+    },
+    {
+      "text": "al",
+      "start_time": 181.4725,
+      "end_time": 181.5125
+    },
+    {
+      "text": "y",
+      "start_time": 181.6925,
+      "end_time": 181.7125
+    },
+    {
+      "text": "is",
+      "start_time": 183.1125,
+      "end_time": 183.2125
+    },
+    {
+      "text": "chrisma",
+      "start_time": 183.2925,
+      "end_time": 183.8125
+    },
+    {
+      "text": "s",
+      "start_time": 183.9925,
+      "end_time": 184.0125
+    },
+    {
+      "text": "pa",
+      "start_time": 186.1925,
+      "end_time": 186.3525
+    },
+    {
+      "text": "a",
+      "start_time": 186.7325,
+      "end_time": 186.7525
+    },
+    {
+      "text": "po",
+      "start_time": 186.9325,
+      "end_time": 187.8125
+    },
+    {
+      "text": "pa",
+      "start_time": 189.1125,
+      "end_time": 189.3125
+    },
+    {
+      "text": "pa",
+      "start_time": 189.4925,
+      "end_time": 189.6725
+    },
+    {
+      "text": "po",
+      "start_time": 189.8525,
+      "end_time": 190.8125
+    },
+    {
+      "text": "is",
+      "start_time": 191.9325,
+      "end_time": 192.0325
+    },
+    {
+      "text": "chrisma",
+      "start_time": 192.0925,
+      "end_time": 192.6325
+    },
+    {
+      "text": "s",
+      "start_time": 192.8125,
+      "end_time": 192.8525
+    },
+    {
+      "text": "a",
+      "start_time": 196.3925,
+      "end_time": 196.4125
+    },
+    {
+      "text": "up",
+      "start_time": 196.7725,
+      "end_time": 196.8725
+    },
+    {
+      "text": "shi",
+      "start_time": 197.1725,
+      "end_time": 197.3325
+    },
+    {
+      "text": "got",
+      "start_time": 197.5525,
+      "end_time": 197.7925
+    },
+    {
+      "text": "that",
+      "start_time": 197.8925,
+      "end_time": 198.0925
+    },
+    {
+      "text": "helpe",
+      "start_time": 198.1925,
+      "end_time": 198.5925
+    },
+    {
+      "text": "way",
+      "start_time": 198.6725,
+      "end_time": 198.8125
+    },
+    {
+      "text": "a",
+      "start_time": 199.3125,
+      "end_time": 199.3325
+    },
+    {
+      "text": "up",
+      "start_time": 199.7125,
+      "end_time": 199.7925
+    },
+    {
+      "text": "what",
+      "start_time": 200.1125,
+      "end_time": 200.2725
+    },
+    {
+      "text": "go",
+      "start_time": 200.4525,
+      "end_time": 200.5925
+    },
+    {
+      "text": "that",
+      "start_time": 200.8125,
+      "end_time": 200.9925
+    },
+    {
+      "text": "hel",
+      "start_time": 201.1125,
+      "end_time": 201.2725
+    },
+    {
+      "text": "e",
+      "start_time": 201.4725,
+      "end_time": 201.4925
+    },
+    {
+      "text": "wy",
+      "start_time": 201.5725,
+      "end_time": 201.7325
+    },
+    {
+      "text": "as",
+      "start_time": 201.8725,
+      "end_time": 201.9525
+    },
+    {
+      "text": "g",
+      "start_time": 202.0925,
+      "end_time": 202.1125
+    },
+    {
+      "text": "o",
+      "start_time": 203.0325,
+      "end_time": 203.0525
+    },
+    {
+      "text": "s",
+      "start_time": 203.6925,
+      "end_time": 203.7125
+    },
+    {
+      "text": "crismis",
+      "start_time": 203.7725,
+      "end_time": 204.3325
+    },
+    {
+      "text": "aoa",
+      "start_time": 206.5325,
+      "end_time": 207.3525
+    },
+    {
+      "text": "wt",
+      "start_time": 207.4525,
+      "end_time": 207.6125
+    },
+    {
+      "text": "tt",
+      "start_time": 208.1925,
+      "end_time": 208.4525
+    },
+    {
+      "text": "got",
+      "start_time": 208.5325,
+      "end_time": 208.7525
+    },
+    {
+      "text": "teapy",
+      "start_time": 208.8725,
+      "end_time": 209.5125
+    },
+    {
+      "text": "gacs",
+      "start_time": 209.6125,
+      "end_time": 209.9125
+    },
+    {
+      "text": "oi",
+      "start_time": 210.0325,
+      "end_time": 210.2725
+    },
+    {
+      "text": "ga",
+      "start_time": 210.3725,
+      "end_time": 210.4925
+    },
+    {
+      "text": "t",
+      "start_time": 211.3525,
+      "end_time": 211.3725
+    },
+    {
+      "text": "gout",
+      "start_time": 211.4525,
+      "end_time": 211.6525
+    },
+    {
+      "text": "tahapy",
+      "start_time": 211.7725,
+      "end_time": 212.4525
+    },
+    {
+      "text": "gls",
+      "start_time": 212.5325,
+      "end_time": 212.8725
+    },
+    {
+      "text": "o",
+      "start_time": 212.9925,
+      "end_time": 213.0125
+    },
+    {
+      "text": "paogo",
+      "start_time": 213.2525,
+      "end_time": 214.2125
+    },
+    {
+      "text": "hes",
+      "start_time": 215.2325,
+      "end_time": 215.4125
+    },
+    {
+      "text": "goods",
+      "start_time": 215.4525,
+      "end_time": 215.7525
+    },
+    {
+      "text": "gi",
+      "start_time": 215.8325,
+      "end_time": 215.9325
+    },
+    {
+      "text": "sat",
+      "start_time": 216.1725,
+      "end_time": 216.3925
+    },
+    {
+      "text": "a",
+      "start_time": 218.1125,
+      "end_time": 218.1325
+    },
+    {
+      "text": "pa",
+      "start_time": 218.7125,
+      "end_time": 218.8925
+    },
+    {
+      "text": "p",
+      "start_time": 219.1125,
+      "end_time": 219.1325
+    },
+    {
+      "text": "pa",
+      "start_time": 221.2725,
+      "end_time": 221.4525
+    },
+    {
+      "text": "pa",
+      "start_time": 221.6325,
+      "end_time": 221.8325
+    },
+    {
+      "text": "p",
+      "start_time": 222.0125,
+      "end_time": 222.0325
+    },
+    {
+      "text": "pa",
+      "start_time": 224.2125,
+      "end_time": 224.4325
+    },
+    {
+      "text": "pa",
+      "start_time": 224.5725,
+      "end_time": 224.7525
+    },
+    {
+      "text": "p",
+      "start_time": 224.9325,
+      "end_time": 224.9725
+    },
+    {
+      "text": "is",
+      "start_time": 226.9925,
+      "end_time": 227.1125
+    },
+    {
+      "text": "chrisman",
+      "start_time": 227.1725,
+      "end_time": 227.6925
+    },
+    {
+      "text": "san",
+      "start_time": 227.8725,
+      "end_time": 230.0725
+    }
+  ]
+}

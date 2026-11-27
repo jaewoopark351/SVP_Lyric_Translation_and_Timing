@@ -1,0 +1,12 @@
+영어 후렴의 추가 반복과 겹치는 보컬 트랙 배치
+프로젝트 루트 C:\Vtuber_Souorce_Code\SVP_Lyric_Translation_and_Timing
+실제 업로드·저장·복원 결과 f81e4fc4-8f45-4148-a256-9138e723bc40.json
+표의 파일 경로는 프로젝트 루트 기준이다.
+
+변경 전 담당자와 소스 근거 | 책임과 배치 | 변경 후 담당자와 실제 경로 | 상태·쓰기·수명 이전 | 호출자·호환성·검증 | 남은 책임과 판정
+audio/worker.py의 영어 강제 정렬 | 동일 추론 프레임의 자유 인식과 구절의 음향 반복 비교 | svp_alignment/audio/ctc_recognition.py, svp_alignment/audio/acoustic_repeats.py | 모델·GPU·결과 파일은 기존 worker 소유. 신규 분석은 함수 호출 안에서만 데이터를 보유 | worker → repeated_stanzas → 감지기. 실제 입력에서 여덟 번의 후렴 관측 | COMPLETE
+원본 위치를 읽는 alignment/source_lyrics.py와 기존 전곡 가사 검토 | 원본 행의 추가 가창 판정 및 발생 순서 복원 | svp_alignment/alignment/stanza_repeats.py, svp_alignment/alignment/performed_lyrics.py | 입력 TXT를 읽고 별도의 단어 목록을 반환. 각 발생 순서와 원본 행·열·단어 인덱스 보존 | 최초 정렬·결과 저장·복원에서 같은 원본 인덱스 사용. 사용자 확정 TXT 및 독립 성부 범위 보존 | COMPLETE
+audio/ctc_decoding.py의 전곡 CTC 해독 | 관측한 후렴 범위 안에서 벗어난 단어를 같은 모델 프레임으로 재정렬 | svp_alignment/audio/repeated_stanzas.py | 워커의 기존 추론 결과 재사용. 파일 쓰기는 기존 음성 작업 담당자 유지 | 새로운 분석 요청에만 캐시 서명을 추가. 첫 후렴 time 46.5725–48.7525초, 마지막 후렴 time 216.1525–217.4925초 | COMPLETE
+alignment/multitrack.py의 시간순 매칭과 트랙 경계 보류 | 독립된 악보 패턴 대조와 물리 음표별 배치 병합 | svp_alignment/alignment/sequence_repetition.py, svp_alignment/alignment/sequence_overlap.py | 원래 트랙·그룹·음표 ID에 가사 후보만 대응. 단어와 음표 원장의 쓰기 주체는 기존 match_tracks | 3번 트랙 아홉 음과 1번 트랙 후속 구절 확인. 저장과 복원에서 트랙 간 기호 연결 0개 | COMPLETE
+verification/general_lyrics.py, verification/multitrack.py와 교정 경로 | 모든 음표의 계수 및 같은 물리 성부의 기호 소유 확인 | svp_alignment/verification/general_lyrics.py, svp_alignment/verification/multitrack.py, svp_alignment/alignment/track_review.py | 검사와 수동 교정에서 동일한 물리 그룹 경계 적용. 초안 쓰기와 버전 관리는 기존 JobManager 담당 | 구버전 복원, 수동 교정, 최신 결과 검증 및 HTTP 재다운로드 | NO_SPLIT_REQUIRED
+기존 GUI와 비교표·보고서 | 화면에 추가 반복 횟수와 행·초 표시, CSV에서 원본 위치와 가창 발생 구분 | svp_alignment/ui/presentation.py, svp_alignment/verification/observation_reporting.py, svp_alignment/verification/general_reporting.py, svp_alignment/verification/multitrack_reporting.py | 결과 값만 읽는 화면 및 보고 담당. 작업 상태 소유권 보존 | 기존 입력 검사 → 가사 넣기 → 저장 동작으로 원본 325단어에서 반복 포함 405건을 재현 | NO_SPLIT_REQUIRED

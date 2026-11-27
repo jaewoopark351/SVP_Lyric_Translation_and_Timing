@@ -1,0 +1,5482 @@
+[
+  {
+    "line": 1,
+    "word": "Shake",
+    "notes": [
+      1
+    ],
+    "starts": [
+      3.7
+    ],
+    "start_word": 3.6325,
+    "end_word": 3.9525
+  },
+  {
+    "line": 1,
+    "word": "up",
+    "notes": [
+      2
+    ],
+    "starts": [
+      3.94
+    ],
+    "start_word": 4.0725,
+    "end_word": 4.1525
+  },
+  {
+    "line": 1,
+    "word": "the",
+    "notes": [
+      3
+    ],
+    "starts": [
+      4.23
+    ],
+    "start_word": 4.2325,
+    "end_word": 4.3325
+  },
+  {
+    "line": 1,
+    "word": "happiness",
+    "notes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "starts": [
+      4.465,
+      4.77,
+      5.025,
+      5.345
+    ],
+    "start_word": 4.4525,
+    "end_word": 5.5325
+  },
+  {
+    "line": 2,
+    "word": "Wake",
+    "notes": [
+      8
+    ],
+    "starts": [
+      6.525
+    ],
+    "start_word": 6.5525,
+    "end_word": 6.8125
+  },
+  {
+    "line": 2,
+    "word": "up",
+    "notes": [
+      9
+    ],
+    "starts": [
+      6.8
+    ],
+    "start_word": 6.9525,
+    "end_word": 7.0125
+  },
+  {
+    "line": 2,
+    "word": "the",
+    "notes": [
+      10
+    ],
+    "starts": [
+      7.095
+    ],
+    "start_word": 7.0925,
+    "end_word": 7.2125
+  },
+  {
+    "line": 2,
+    "word": "happiness",
+    "notes": [
+      11,
+      12,
+      13
+    ],
+    "starts": [
+      7.32,
+      7.69,
+      7.91
+    ],
+    "start_word": 7.3125,
+    "end_word": 8.4525
+  },
+  {
+    "line": 3,
+    "word": "Shake",
+    "notes": [
+      14
+    ],
+    "starts": [
+      9.485
+    ],
+    "start_word": 9.4125,
+    "end_word": 9.7525
+  },
+  {
+    "line": 3,
+    "word": "up",
+    "notes": [
+      15
+    ],
+    "starts": [
+      9.755
+    ],
+    "start_word": 9.8925,
+    "end_word": 9.9725
+  },
+  {
+    "line": 3,
+    "word": "the",
+    "notes": [
+      16
+    ],
+    "starts": [
+      10.05
+    ],
+    "start_word": 10.0525,
+    "end_word": 10.1725
+  },
+  {
+    "line": 3,
+    "word": "happiness",
+    "notes": [
+      17,
+      18,
+      19
+    ],
+    "starts": [
+      10.285,
+      10.635,
+      10.895
+    ],
+    "start_word": 10.2725,
+    "end_word": 11.4125
+  },
+  {
+    "line": 4,
+    "word": "It's",
+    "notes": [
+      20
+    ],
+    "starts": [
+      12.025
+    ],
+    "start_word": 12.0525,
+    "end_word": 12.1725
+  },
+  {
+    "line": 4,
+    "word": "Christmas",
+    "notes": [
+      21,
+      22
+    ],
+    "starts": [
+      12.285,
+      12.66
+    ],
+    "start_word": 12.2325,
+    "end_word": 12.8725
+  },
+  {
+    "line": 4,
+    "word": "time",
+    "notes": [
+      23
+    ],
+    "starts": [
+      13.05
+    ],
+    "start_word": 13.0125,
+    "end_word": 14.0925
+  },
+  {
+    "line": 6,
+    "word": "There's",
+    "notes": [
+      24
+    ],
+    "starts": [
+      14.98
+    ],
+    "start_word": 14.9725,
+    "end_word": 15.1725
+  },
+  {
+    "line": 6,
+    "word": "a",
+    "notes": [
+      25
+    ],
+    "starts": [
+      15.175
+    ],
+    "start_word": 15.2325,
+    "end_word": 15.2525
+  },
+  {
+    "line": 6,
+    "word": "story",
+    "notes": [
+      26,
+      27
+    ],
+    "starts": [
+      15.38,
+      15.59
+    ],
+    "start_word": 15.3125,
+    "end_word": 15.6725
+  },
+  {
+    "line": 6,
+    "word": "that",
+    "notes": [
+      28
+    ],
+    "starts": [
+      15.735
+    ],
+    "start_word": 15.7325,
+    "end_word": 15.9125
+  },
+  {
+    "line": 6,
+    "word": "I",
+    "notes": [
+      29
+    ],
+    "starts": [
+      15.91
+    ],
+    "start_word": 16.0925,
+    "end_word": 16.1125
+  },
+  {
+    "line": 6,
+    "word": "was",
+    "notes": [
+      30
+    ],
+    "starts": [
+      16.275
+    ],
+    "start_word": 16.2725,
+    "end_word": 16.4925
+  },
+  {
+    "line": 6,
+    "word": "told",
+    "notes": [
+      31,
+      32
+    ],
+    "starts": [
+      16.68,
+      17.04
+    ],
+    "start_word": 16.6325,
+    "end_word": 17.1725
+  },
+  {
+    "line": 7,
+    "word": "And",
+    "notes": [
+      33
+    ],
+    "starts": [
+      17.225
+    ],
+    "start_word": 17.3125,
+    "end_word": 17.3925
+  },
+  {
+    "line": 7,
+    "word": "I",
+    "notes": [
+      34
+    ],
+    "starts": [
+      17.38
+    ],
+    "start_word": 17.4525,
+    "end_word": 17.4725
+  },
+  {
+    "line": 7,
+    "word": "wanna",
+    "notes": [
+      35,
+      36
+    ],
+    "starts": [
+      17.58,
+      17.76
+    ],
+    "start_word": 17.5925,
+    "end_word": 17.8325
+  },
+  {
+    "line": 7,
+    "word": "tell",
+    "notes": [
+      37
+    ],
+    "starts": [
+      17.955
+    ],
+    "start_word": 17.9125,
+    "end_word": 18.1325
+  },
+  {
+    "line": 7,
+    "word": "the",
+    "notes": [
+      38
+    ],
+    "starts": [
+      18.15
+    ],
+    "start_word": 18.1725,
+    "end_word": 18.2525
+  },
+  {
+    "line": 7,
+    "word": "world",
+    "notes": [
+      39
+    ],
+    "starts": [
+      18.345
+    ],
+    "start_word": 18.3125,
+    "end_word": 18.6725
+  },
+  {
+    "line": 8,
+    "word": "Before",
+    "notes": [
+      40,
+      41
+    ],
+    "starts": [
+      18.715,
+      18.915
+    ],
+    "start_word": 18.7125,
+    "end_word": 19.1725
+  },
+  {
+    "line": 8,
+    "word": "I",
+    "notes": [
+      42
+    ],
+    "starts": [
+      19.215
+    ],
+    "start_word": 19.2925,
+    "end_word": 19.3125
+  },
+  {
+    "line": 8,
+    "word": "get",
+    "notes": [
+      43
+    ],
+    "starts": [
+      19.43
+    ],
+    "start_word": 19.4125,
+    "end_word": 19.6125
+  },
+  {
+    "line": 8,
+    "word": "to",
+    "notes": [
+      44
+    ],
+    "starts": [
+      19.82
+    ],
+    "start_word": 19.7725,
+    "end_word": 20.0325
+  },
+  {
+    "line": 8,
+    "word": "old",
+    "notes": [
+      45
+    ],
+    "starts": [
+      20.225
+    ],
+    "start_word": 20.3925,
+    "end_word": 20.5125
+  },
+  {
+    "line": 9,
+    "word": "And",
+    "notes": [
+      46
+    ],
+    "starts": [
+      20.67
+    ],
+    "start_word": 20.7125,
+    "end_word": 20.7725
+  },
+  {
+    "line": 9,
+    "word": "don't",
+    "notes": [
+      47
+    ],
+    "starts": [
+      20.84
+    ],
+    "start_word": 20.8325,
+    "end_word": 21.0125
+  },
+  {
+    "line": 9,
+    "word": "remember",
+    "notes": [
+      48,
+      49,
+      50
+    ],
+    "starts": [
+      21.045,
+      21.25,
+      21.47
+    ],
+    "start_word": 21.0725,
+    "end_word": 21.5525
+  },
+  {
+    "line": 9,
+    "word": "it",
+    "notes": [
+      51
+    ],
+    "starts": [
+      21.68
+    ],
+    "start_word": 21.7925,
+    "end_word": 21.8725
+  },
+  {
+    "line": 10,
+    "word": "So",
+    "notes": [
+      52
+    ],
+    "starts": [
+      22.135
+    ],
+    "start_word": 22.0925,
+    "end_word": 22.1725
+  },
+  {
+    "line": 10,
+    "word": "let's",
+    "notes": [
+      53
+    ],
+    "starts": [
+      22.250451
+    ],
+    "start_word": 22.2525,
+    "end_word": 22.4525
+  },
+  {
+    "line": 10,
+    "word": "December",
+    "notes": [
+      54,
+      55,
+      56
+    ],
+    "starts": [
+      22.510551,
+      22.73,
+      22.96
+    ],
+    "start_word": 22.4925,
+    "end_word": 23.0725
+  },
+  {
+    "line": 10,
+    "word": "it",
+    "notes": [
+      57
+    ],
+    "starts": [
+      23.17
+    ],
+    "start_word": 23.2925,
+    "end_word": 23.3725
+  },
+  {
+    "line": 11,
+    "word": "And",
+    "notes": [
+      58
+    ],
+    "starts": [
+      23.58
+    ],
+    "start_word": 23.6125,
+    "end_word": 23.6925
+  },
+  {
+    "line": 11,
+    "word": "reassemble",
+    "notes": [
+      59,
+      60,
+      61,
+      62
+    ],
+    "starts": [
+      23.76,
+      23.93,
+      24.195,
+      24.415
+    ],
+    "start_word": 23.7725,
+    "end_word": 24.5325
+  },
+  {
+    "line": 11,
+    "word": "it",
+    "notes": [
+      63
+    ],
+    "starts": [
+      24.615
+    ],
+    "start_word": 24.7325,
+    "end_word": 24.8125
+  },
+  {
+    "line": 11,
+    "word": "oh",
+    "notes": [
+      64
+    ],
+    "starts": [
+      24.94
+    ],
+    "start_word": 25.2525,
+    "end_word": 25.4925
+  },
+  {
+    "line": 11,
+    "word": "yeah",
+    "notes": [
+      65,
+      66
+    ],
+    "starts": [
+      25.575,
+      25.97
+    ],
+    "start_word": 25.5525,
+    "end_word": 26.0525
+  },
+  {
+    "line": 13,
+    "word": "Once",
+    "notes": [
+      67
+    ],
+    "starts": [
+      26.315
+    ],
+    "start_word": 26.4125,
+    "end_word": 26.5325
+  },
+  {
+    "line": 13,
+    "word": "upon",
+    "notes": [
+      68,
+      69
+    ],
+    "starts": [
+      26.525,
+      26.69
+    ],
+    "start_word": 26.6125,
+    "end_word": 26.8725
+  },
+  {
+    "line": 13,
+    "word": "a",
+    "notes": [
+      70
+    ],
+    "starts": [
+      26.88
+    ],
+    "start_word": 26.9525,
+    "end_word": 26.9725
+  },
+  {
+    "line": 13,
+    "word": "time",
+    "notes": [
+      71
+    ],
+    "starts": [
+      27.07
+    ],
+    "start_word": 27.0525,
+    "end_word": 27.4125
+  },
+  {
+    "line": 13,
+    "word": "in",
+    "notes": [
+      72
+    ],
+    "starts": [
+      27.445
+    ],
+    "start_word": 27.5325,
+    "end_word": 27.5725
+  },
+  {
+    "line": 13,
+    "word": "a",
+    "notes": [
+      73
+    ],
+    "starts": [
+      27.595
+    ],
+    "start_word": 27.6725,
+    "end_word": 27.6925
+  },
+  {
+    "line": 13,
+    "word": "town",
+    "notes": [
+      74
+    ],
+    "starts": [
+      27.815
+    ],
+    "start_word": 27.7725,
+    "end_word": 28.1325
+  },
+  {
+    "line": 13,
+    "word": "like",
+    "notes": [
+      75
+    ],
+    "starts": [
+      28.225
+    ],
+    "start_word": 28.2325,
+    "end_word": 28.5125
+  },
+  {
+    "line": 13,
+    "word": "this",
+    "notes": [
+      76
+    ],
+    "starts": [
+      28.605
+    ],
+    "start_word": 28.5725,
+    "end_word": 29.0325
+  },
+  {
+    "line": 14,
+    "word": "A",
+    "notes": [
+      77
+    ],
+    "starts": [
+      29.45
+    ],
+    "start_word": 29.4925,
+    "end_word": 29.5125
+  },
+  {
+    "line": 14,
+    "word": "little",
+    "notes": [
+      78,
+      79
+    ],
+    "starts": [
+      29.63,
+      29.8
+    ],
+    "start_word": 29.6325,
+    "end_word": 29.9125
+  },
+  {
+    "line": 14,
+    "word": "girl",
+    "notes": [
+      80
+    ],
+    "starts": [
+      30.0
+    ],
+    "start_word": 29.9725,
+    "end_word": 30.2725
+  },
+  {
+    "line": 14,
+    "word": "made",
+    "notes": [
+      81
+    ],
+    "starts": [
+      30.375
+    ],
+    "start_word": 30.3725,
+    "end_word": 30.5525
+  },
+  {
+    "line": 14,
+    "word": "a",
+    "notes": [
+      82
+    ],
+    "starts": [
+      30.55
+    ],
+    "start_word": 30.6125,
+    "end_word": 30.6325
+  },
+  {
+    "line": 14,
+    "word": "great",
+    "notes": [
+      83
+    ],
+    "starts": [
+      30.755
+    ],
+    "start_word": 30.7125,
+    "end_word": 30.9725
+  },
+  {
+    "line": 14,
+    "word": "big",
+    "notes": [
+      84
+    ],
+    "starts": [
+      31.115
+    ],
+    "start_word": 31.0925,
+    "end_word": 31.3325
+  },
+  {
+    "line": 14,
+    "word": "wish",
+    "notes": [
+      85,
+      86
+    ],
+    "starts": [
+      31.44,
+      31.765
+    ],
+    "start_word": 31.4525,
+    "end_word": 31.9725
+  },
+  {
+    "line": 15,
+    "word": "To",
+    "notes": [
+      87
+    ],
+    "starts": [
+      32.355
+    ],
+    "start_word": 32.3325,
+    "end_word": 32.4125
+  },
+  {
+    "line": 15,
+    "word": "fill",
+    "notes": [
+      88
+    ],
+    "starts": [
+      32.54
+    ],
+    "start_word": 32.5125,
+    "end_word": 32.7125
+  },
+  {
+    "line": 15,
+    "word": "the",
+    "notes": [
+      89
+    ],
+    "starts": [
+      32.74
+    ],
+    "start_word": 32.7725,
+    "end_word": 32.8525
+  },
+  {
+    "line": 15,
+    "word": "world",
+    "notes": [
+      90,
+      91
+    ],
+    "starts": [
+      32.93,
+      33.085
+    ],
+    "start_word": 32.9125,
+    "end_word": 33.1925
+  },
+  {
+    "line": 15,
+    "word": "full",
+    "notes": [
+      92
+    ],
+    "starts": [
+      33.295
+    ],
+    "start_word": 33.2525,
+    "end_word": 33.4525
+  },
+  {
+    "line": 15,
+    "word": "of",
+    "notes": [
+      93
+    ],
+    "starts": [
+      33.46
+    ],
+    "start_word": 33.5325,
+    "end_word": 33.5725
+  },
+  {
+    "line": 15,
+    "word": "happiness",
+    "notes": [
+      94,
+      95,
+      96,
+      97
+    ],
+    "starts": [
+      33.66,
+      34.0,
+      34.195,
+      34.385
+    ],
+    "start_word": 33.6725,
+    "end_word": 34.5725
+  },
+  {
+    "line": 16,
+    "word": "And",
+    "notes": [
+      98
+    ],
+    "starts": [
+      34.73
+    ],
+    "start_word": 34.9325,
+    "end_word": 35.0325
+  },
+  {
+    "line": 16,
+    "word": "be",
+    "notes": [
+      99
+    ],
+    "starts": [
+      35.3
+    ],
+    "start_word": 35.2725,
+    "end_word": 35.4725
+  },
+  {
+    "line": 16,
+    "word": "on",
+    "notes": [
+      100
+    ],
+    "starts": [
+      35.475
+    ],
+    "start_word": 35.5925,
+    "end_word": 35.6525
+  },
+  {
+    "line": 16,
+    "word": "Santa's",
+    "notes": [
+      101,
+      102
+    ],
+    "starts": [
+      35.865,
+      36.2
+    ],
+    "start_word": 35.7925,
+    "end_word": 36.4525
+  },
+  {
+    "line": 16,
+    "word": "magic",
+    "notes": [
+      103,
+      104
+    ],
+    "starts": [
+      36.555,
+      36.975
+    ],
+    "start_word": 36.5325,
+    "end_word": 37.1925
+  },
+  {
+    "line": 16,
+    "word": "list",
+    "notes": [
+      105
+    ],
+    "starts": [
+      37.325
+    ],
+    "start_word": 37.3125,
+    "end_word": 37.7925
+  },
+  {
+    "line": 18,
+    "word": "Shake",
+    "notes": [
+      106
+    ],
+    "starts": [
+      38.39
+    ],
+    "start_word": 38.3325,
+    "end_word": 38.6125
+  },
+  {
+    "line": 18,
+    "word": "it",
+    "notes": [
+      107
+    ],
+    "starts": [
+      38.58
+    ],
+    "start_word": 38.7125,
+    "end_word": 38.7525
+  },
+  {
+    "line": 18,
+    "word": "up",
+    "notes": [
+      108
+    ],
+    "starts": [
+      38.77
+    ],
+    "start_word": 38.9325,
+    "end_word": 39.0125
+  },
+  {
+    "line": 19,
+    "word": "Shake",
+    "notes": [
+      109
+    ],
+    "starts": [
+      39.335
+    ],
+    "start_word": 39.2725,
+    "end_word": 39.6325
+  },
+  {
+    "line": 19,
+    "word": "up",
+    "notes": [
+      110
+    ],
+    "starts": [
+      39.675
+    ],
+    "start_word": 39.8125,
+    "end_word": 39.8925
+  },
+  {
+    "line": 19,
+    "word": "the",
+    "notes": [
+      111
+    ],
+    "starts": [
+      40.005
+    ],
+    "start_word": 39.9925,
+    "end_word": 40.1325
+  },
+  {
+    "line": 19,
+    "word": "happiness",
+    "notes": [
+      112,
+      113,
+      114
+    ],
+    "starts": [
+      40.25,
+      40.59,
+      40.815
+    ],
+    "start_word": 40.2525,
+    "end_word": 41.0925
+  },
+  {
+    "line": 20,
+    "word": "Wake",
+    "notes": [
+      115
+    ],
+    "starts": [
+      41.305
+    ],
+    "start_word": 41.2925,
+    "end_word": 41.5325
+  },
+  {
+    "line": 20,
+    "word": "it",
+    "notes": [
+      116
+    ],
+    "starts": [
+      41.47
+    ],
+    "start_word": 41.6125,
+    "end_word": 41.6725
+  },
+  {
+    "line": 20,
+    "word": "up",
+    "notes": [
+      117
+    ],
+    "starts": [
+      41.69
+    ],
+    "start_word": 41.8525,
+    "end_word": 41.9325
+  },
+  {
+    "line": 21,
+    "word": "Wake",
+    "notes": [
+      118
+    ],
+    "starts": [
+      42.19
+    ],
+    "start_word": 42.2125,
+    "end_word": 42.5325
+  },
+  {
+    "line": 21,
+    "word": "up",
+    "notes": [
+      119
+    ],
+    "starts": [
+      42.55
+    ],
+    "start_word": 42.7125,
+    "end_word": 42.7925
+  },
+  {
+    "line": 21,
+    "word": "the",
+    "notes": [
+      120
+    ],
+    "starts": [
+      42.885
+    ],
+    "start_word": 42.8925,
+    "end_word": 43.0125
+  },
+  {
+    "line": 21,
+    "word": "happiness",
+    "notes": [
+      121,
+      122,
+      123
+    ],
+    "starts": [
+      43.125,
+      43.47,
+      43.695
+    ],
+    "start_word": 43.1525,
+    "end_word": 44.0525
+  },
+  {
+    "line": 22,
+    "word": "Come",
+    "notes": [
+      124
+    ],
+    "starts": [
+      44.215
+    ],
+    "start_word": 44.1725,
+    "end_word": 44.4125
+  },
+  {
+    "line": 22,
+    "word": "on",
+    "notes": [
+      125
+    ],
+    "starts": [
+      44.395
+    ],
+    "start_word": 44.7325,
+    "end_word": 44.7925
+  },
+  {
+    "line": 22,
+    "word": "y'all",
+    "notes": [
+      126
+    ],
+    "starts": [
+      44.965
+    ],
+    "start_word": 44.8925,
+    "end_word": 45.3725
+  },
+  {
+    "line": 23,
+    "word": "It's",
+    "notes": [
+      127
+    ],
+    "starts": [
+      45.685
+    ],
+    "start_word": 45.7125,
+    "end_word": 45.8125
+  },
+  {
+    "line": 23,
+    "word": "Christmas",
+    "notes": [
+      128,
+      129
+    ],
+    "starts": [
+      45.895,
+      46.275
+    ],
+    "start_word": 45.8525,
+    "end_word": 46.4725
+  },
+  {
+    "line": 23,
+    "word": "time",
+    "notes": [
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137
+    ],
+    "starts": [
+      46.605,
+      46.805,
+      46.985,
+      47.175,
+      47.575,
+      47.965,
+      48.25,
+      48.44
+    ],
+    "start_word": 46.5725,
+    "end_word": 48.7525
+  },
+  {
+    "line": 25,
+    "word": "Shake",
+    "notes": [
+      138
+    ],
+    "starts": [
+      49.325
+    ],
+    "start_word": 49.2725,
+    "end_word": 49.5725
+  },
+  {
+    "line": 25,
+    "word": "it",
+    "notes": [
+      139
+    ],
+    "starts": [
+      49.555
+    ],
+    "start_word": 49.6725,
+    "end_word": 49.7325
+  },
+  {
+    "line": 25,
+    "word": "up",
+    "notes": [
+      140
+    ],
+    "starts": [
+      49.73
+    ],
+    "start_word": 49.8925,
+    "end_word": 49.9525
+  },
+  {
+    "line": 26,
+    "word": "Shake",
+    "notes": [
+      141
+    ],
+    "starts": [
+      50.28
+    ],
+    "start_word": 50.2125,
+    "end_word": 50.5925
+  },
+  {
+    "line": 26,
+    "word": "up",
+    "notes": [
+      142
+    ],
+    "starts": [
+      50.635
+    ],
+    "start_word": 50.7725,
+    "end_word": 50.8725
+  },
+  {
+    "line": 26,
+    "word": "the",
+    "notes": [
+      143
+    ],
+    "starts": [
+      50.975
+    ],
+    "start_word": 50.9725,
+    "end_word": 51.0725
+  },
+  {
+    "line": 26,
+    "word": "happiness",
+    "notes": [
+      144,
+      145,
+      146
+    ],
+    "starts": [
+      51.2,
+      51.52,
+      51.74
+    ],
+    "start_word": 51.1925,
+    "end_word": 52.0325
+  },
+  {
+    "line": 27,
+    "word": "Wake",
+    "notes": [
+      147
+    ],
+    "starts": [
+      52.235
+    ],
+    "start_word": 52.2325,
+    "end_word": 52.4525
+  },
+  {
+    "line": 27,
+    "word": "it",
+    "notes": [
+      148
+    ],
+    "starts": [
+      52.46
+    ],
+    "start_word": 52.5725,
+    "end_word": 52.6725
+  },
+  {
+    "line": 27,
+    "word": "up",
+    "notes": [
+      149
+    ],
+    "starts": [
+      52.655
+    ],
+    "start_word": 52.8125,
+    "end_word": 52.9125
+  },
+  {
+    "line": 28,
+    "word": "Wake",
+    "notes": [
+      150
+    ],
+    "starts": [
+      53.17
+    ],
+    "start_word": 53.1725,
+    "end_word": 53.4525
+  },
+  {
+    "line": 28,
+    "word": "up",
+    "notes": [
+      151
+    ],
+    "starts": [
+      53.54
+    ],
+    "start_word": 53.6525,
+    "end_word": 53.7725
+  },
+  {
+    "line": 28,
+    "word": "the",
+    "notes": [
+      152
+    ],
+    "starts": [
+      53.86
+    ],
+    "start_word": 53.8525,
+    "end_word": 54.0125
+  },
+  {
+    "line": 28,
+    "word": "happiness",
+    "notes": [
+      153,
+      154,
+      155
+    ],
+    "starts": [
+      54.125,
+      54.435,
+      54.68
+    ],
+    "start_word": 54.1125,
+    "end_word": 55.0125
+  },
+  {
+    "line": 29,
+    "word": "Come",
+    "notes": [
+      156,
+      157
+    ],
+    "starts": [
+      55.175,
+      55.41
+    ],
+    "start_word": 55.1325,
+    "end_word": 55.4125
+  },
+  {
+    "line": 29,
+    "word": "on",
+    "notes": [
+      158
+    ],
+    "starts": [
+      55.72
+    ],
+    "start_word": 55.7325,
+    "end_word": 55.8125
+  },
+  {
+    "line": 29,
+    "word": "y'all",
+    "notes": [
+      159,
+      160
+    ],
+    "starts": [
+      55.985,
+      56.32
+    ],
+    "start_word": 55.9525,
+    "end_word": 56.3325
+  },
+  {
+    "line": 30,
+    "word": "It's",
+    "notes": [
+      161
+    ],
+    "starts": [
+      57.335
+    ],
+    "start_word": 57.3725,
+    "end_word": 57.4925
+  },
+  {
+    "line": 30,
+    "word": "Christmas",
+    "notes": [
+      162,
+      163
+    ],
+    "starts": [
+      57.615,
+      57.95
+    ],
+    "start_word": 57.5525,
+    "end_word": 58.1525
+  },
+  {
+    "line": 30,
+    "word": "time",
+    "notes": [
+      164,
+      165,
+      166,
+      167
+    ],
+    "starts": [
+      58.305,
+      58.55,
+      58.92,
+      59.305
+    ],
+    "start_word": 58.2525,
+    "end_word": 60.1325
+  },
+  {
+    "line": 32,
+    "word": "Ho",
+    "notes": [
+      168
+    ],
+    "starts": [
+      60.465
+    ],
+    "start_word": 60.4725,
+    "end_word": 60.6125
+  },
+  {
+    "line": 32,
+    "word": "Ho",
+    "notes": [
+      169
+    ],
+    "starts": [
+      60.84
+    ],
+    "start_word": 60.8325,
+    "end_word": 60.9925
+  },
+  {
+    "line": 32,
+    "word": "Ho",
+    "notes": [
+      170,
+      171
+    ],
+    "starts": [
+      61.21,
+      62.165
+    ],
+    "start_word": 61.1925,
+    "end_word": 62.0125
+  },
+  {
+    "line": 33,
+    "word": "Ho",
+    "notes": [
+      172
+    ],
+    "starts": [
+      63.395
+    ],
+    "start_word": 63.3925,
+    "end_word": 63.5525
+  },
+  {
+    "line": 33,
+    "word": "Ho",
+    "notes": [
+      173
+    ],
+    "starts": [
+      63.76
+    ],
+    "start_word": 63.7525,
+    "end_word": 63.9325
+  },
+  {
+    "line": 33,
+    "word": "Ho",
+    "notes": [
+      174,
+      175,
+      176,
+      177
+    ],
+    "starts": [
+      64.135,
+      64.36,
+      65.075,
+      65.255
+    ],
+    "start_word": 64.1125,
+    "end_word": 65.2525
+  },
+  {
+    "line": 34,
+    "word": "It's",
+    "notes": [
+      178
+    ],
+    "starts": [
+      66.14
+    ],
+    "start_word": 66.1925,
+    "end_word": 66.2925
+  },
+  {
+    "line": 34,
+    "word": "Christmas",
+    "notes": [
+      179,
+      180
+    ],
+    "starts": [
+      66.39,
+      66.78
+    ],
+    "start_word": 66.3525,
+    "end_word": 66.9925
+  },
+  {
+    "line": 34,
+    "word": "time",
+    "notes": [
+      181,
+      182,
+      183,
+      184,
+      185
+    ],
+    "starts": [
+      67.125,
+      67.77,
+      68.17,
+      68.37,
+      68.595
+    ],
+    "start_word": 67.0925,
+    "end_word": 69.2125
+  },
+  {
+    "line": 36,
+    "word": "At",
+    "notes": [
+      186
+    ],
+    "starts": [
+      70.535
+    ],
+    "start_word": 70.6325,
+    "end_word": 70.6925
+  },
+  {
+    "line": 36,
+    "word": "the",
+    "notes": [
+      187
+    ],
+    "starts": [
+      70.75
+    ],
+    "start_word": 70.7525,
+    "end_word": 70.8325
+  },
+  {
+    "line": 36,
+    "word": "same",
+    "notes": [
+      188
+    ],
+    "starts": [
+      70.965
+    ],
+    "start_word": 70.9325,
+    "end_word": 71.2125
+  },
+  {
+    "line": 36,
+    "word": "time",
+    "notes": [
+      189
+    ],
+    "starts": [
+      71.335
+    ],
+    "start_word": 71.3125,
+    "end_word": 71.6325
+  },
+  {
+    "line": 36,
+    "word": "miles",
+    "notes": [
+      190
+    ],
+    "starts": [
+      71.74
+    ],
+    "start_word": 71.7325,
+    "end_word": 72.2125
+  },
+  {
+    "line": 36,
+    "word": "away",
+    "notes": [
+      191,
+      192
+    ],
+    "starts": [
+      72.245,
+      72.475
+    ],
+    "start_word": 72.3325,
+    "end_word": 72.8925
+  },
+  {
+    "line": 37,
+    "word": "A",
+    "notes": [
+      193
+    ],
+    "starts": [
+      73.28
+    ],
+    "start_word": 73.3325,
+    "end_word": 73.3525
+  },
+  {
+    "line": 37,
+    "word": "little",
+    "notes": [
+      194,
+      195
+    ],
+    "starts": [
+      73.475,
+      73.63
+    ],
+    "start_word": 73.4725,
+    "end_word": 73.7525
+  },
+  {
+    "line": 37,
+    "word": "boy",
+    "notes": [
+      196
+    ],
+    "starts": [
+      73.835
+    ],
+    "start_word": 73.8325,
+    "end_word": 74.0925
+  },
+  {
+    "line": 37,
+    "word": "made",
+    "notes": [
+      197
+    ],
+    "starts": [
+      74.215
+    ],
+    "start_word": 74.2125,
+    "end_word": 74.3925
+  },
+  {
+    "line": 37,
+    "word": "a",
+    "notes": [
+      198
+    ],
+    "starts": [
+      74.39
+    ],
+    "start_word": 74.4525,
+    "end_word": 74.4725
+  },
+  {
+    "line": 37,
+    "word": "wish",
+    "notes": [
+      199
+    ],
+    "starts": [
+      74.595
+    ],
+    "start_word": 74.5725,
+    "end_word": 74.8325
+  },
+  {
+    "line": 37,
+    "word": "that",
+    "notes": [
+      200
+    ],
+    "starts": [
+      74.945
+    ],
+    "start_word": 74.9525,
+    "end_word": 75.2125
+  },
+  {
+    "line": 37,
+    "word": "day",
+    "notes": [
+      201
+    ],
+    "starts": [
+      75.34
+    ],
+    "start_word": 75.3125,
+    "end_word": 75.7525
+  },
+  {
+    "line": 38,
+    "word": "That",
+    "notes": [
+      202
+    ],
+    "starts": [
+      76.365
+    ],
+    "start_word": 76.3525,
+    "end_word": 76.5325
+  },
+  {
+    "line": 38,
+    "word": "the",
+    "notes": [
+      203
+    ],
+    "starts": [
+      76.58
+    ],
+    "start_word": 76.5725,
+    "end_word": 76.6525
+  },
+  {
+    "line": 38,
+    "word": "world",
+    "notes": [
+      204
+    ],
+    "starts": [
+      76.77
+    ],
+    "start_word": 76.7525,
+    "end_word": 77.0925
+  },
+  {
+    "line": 38,
+    "word": "would",
+    "notes": [
+      205
+    ],
+    "starts": [
+      77.15
+    ],
+    "start_word": 77.1525,
+    "end_word": 77.3925
+  },
+  {
+    "line": 38,
+    "word": "be",
+    "notes": [
+      206
+    ],
+    "starts": [
+      77.525
+    ],
+    "start_word": 77.5125,
+    "end_word": 77.7125
+  },
+  {
+    "line": 38,
+    "word": "okay",
+    "notes": [
+      207,
+      208,
+      209
+    ],
+    "starts": [
+      77.735,
+      78.09,
+      78.31
+    ],
+    "start_word": 77.8925,
+    "end_word": 78.4125
+  },
+  {
+    "line": 39,
+    "word": "And",
+    "notes": [
+      210
+    ],
+    "starts": [
+      78.575
+    ],
+    "start_word": 78.6725,
+    "end_word": 78.7725
+  },
+  {
+    "line": 39,
+    "word": "Santa",
+    "notes": [
+      211,
+      212
+    ],
+    "starts": [
+      78.965,
+      79.365
+    ],
+    "start_word": 78.8925,
+    "end_word": 79.5125
+  },
+  {
+    "line": 39,
+    "word": "Claus",
+    "notes": [
+      213
+    ],
+    "starts": [
+      79.68
+    ],
+    "start_word": 79.6725,
+    "end_word": 80.0525
+  },
+  {
+    "line": 39,
+    "word": "would",
+    "notes": [
+      214
+    ],
+    "starts": [
+      80.12
+    ],
+    "start_word": 80.1125,
+    "end_word": 80.3525
+  },
+  {
+    "line": 39,
+    "word": "hear",
+    "notes": [
+      215
+    ],
+    "starts": [
+      80.435
+    ],
+    "start_word": 80.4325,
+    "end_word": 80.5925
+  },
+  {
+    "line": 39,
+    "word": "him",
+    "notes": [
+      216
+    ],
+    "starts": [
+      80.64
+    ],
+    "start_word": 80.6725,
+    "end_word": 80.7925
+  },
+  {
+    "line": 39,
+    "word": "say",
+    "notes": [
+      217
+    ],
+    "starts": [
+      80.985
+    ],
+    "start_word": 80.9325,
+    "end_word": 81.2925
+  },
+  {
+    "line": 40,
+    "word": "I",
+    "notes": [
+      218
+    ],
+    "starts": [
+      81.33
+    ],
+    "start_word": 81.4125,
+    "end_word": 81.4325
+  },
+  {
+    "line": 40,
+    "word": "got",
+    "notes": [
+      219
+    ],
+    "starts": [
+      81.51
+    ],
+    "start_word": 81.5325,
+    "end_word": 81.7125
+  },
+  {
+    "line": 40,
+    "word": "dreams",
+    "notes": [
+      220
+    ],
+    "starts": [
+      81.89
+    ],
+    "start_word": 81.7925,
+    "end_word": 82.2325
+  },
+  {
+    "line": 40,
+    "word": "and",
+    "notes": [
+      221
+    ],
+    "starts": [
+      82.275
+    ],
+    "start_word": 82.3725,
+    "end_word": 82.4525
+  },
+  {
+    "line": 40,
+    "word": "I",
+    "notes": [
+      222
+    ],
+    "starts": [
+      82.49
+    ],
+    "start_word": 82.6325,
+    "end_word": 82.6525
+  },
+  {
+    "line": 40,
+    "word": "got",
+    "notes": [
+      223
+    ],
+    "starts": [
+      82.815
+    ],
+    "start_word": 82.8125,
+    "end_word": 83.0325
+  },
+  {
+    "line": 40,
+    "word": "love",
+    "notes": [
+      224
+    ],
+    "starts": [
+      83.155
+    ],
+    "start_word": 83.1525,
+    "end_word": 83.5325
+  },
+  {
+    "line": 41,
+    "word": "I",
+    "notes": [
+      225
+    ],
+    "starts": [
+      83.865
+    ],
+    "start_word": 83.9125,
+    "end_word": 83.9325
+  },
+  {
+    "line": 41,
+    "word": "got",
+    "notes": [
+      226
+    ],
+    "starts": [
+      84.055
+    ],
+    "start_word": 84.0725,
+    "end_word": 84.2525
+  },
+  {
+    "line": 41,
+    "word": "my",
+    "notes": [
+      227
+    ],
+    "starts": [
+      84.345
+    ],
+    "start_word": 84.3525,
+    "end_word": 84.4725
+  },
+  {
+    "line": 41,
+    "word": "feet",
+    "notes": [
+      228
+    ],
+    "starts": [
+      84.67
+    ],
+    "start_word": 84.6525,
+    "end_word": 84.9125
+  },
+  {
+    "line": 41,
+    "word": "on",
+    "notes": [
+      229
+    ],
+    "starts": [
+      85.0
+    ],
+    "start_word": 85.1725,
+    "end_word": 85.2325
+  },
+  {
+    "line": 41,
+    "word": "the",
+    "notes": [
+      230
+    ],
+    "starts": [
+      85.325
+    ],
+    "start_word": 85.3125,
+    "end_word": 85.3925
+  },
+  {
+    "line": 41,
+    "word": "ground",
+    "notes": [
+      231
+    ],
+    "starts": [
+      85.545
+    ],
+    "start_word": 85.4725,
+    "end_word": 85.9125
+  },
+  {
+    "line": 42,
+    "word": "And",
+    "notes": [
+      232
+    ],
+    "starts": [
+      85.925
+    ],
+    "start_word": 86.0125,
+    "end_word": 86.0725
+  },
+  {
+    "line": 42,
+    "word": "family",
+    "notes": [
+      233,
+      234,
+      235
+    ],
+    "starts": [
+      86.25,
+      86.54,
+      86.73
+    ],
+    "start_word": 86.2325,
+    "end_word": 86.6525
+  },
+  {
+    "line": 42,
+    "word": "above",
+    "notes": [
+      236,
+      237
+    ],
+    "starts": [
+      86.975,
+      87.12
+    ],
+    "start_word": 86.8325,
+    "end_word": 87.2925
+  },
+  {
+    "line": 43,
+    "word": "Can",
+    "notes": [
+      238
+    ],
+    "starts": [
+      87.39
+    ],
+    "start_word": 87.3525,
+    "end_word": 87.5325
+  },
+  {
+    "line": 43,
+    "word": "you",
+    "notes": [
+      239
+    ],
+    "starts": [
+      87.57
+    ],
+    "start_word": 87.5925,
+    "end_word": 87.6925
+  },
+  {
+    "line": 43,
+    "word": "send",
+    "notes": [
+      240
+    ],
+    "starts": [
+      88.0
+    ],
+    "start_word": 87.9525,
+    "end_word": 88.2125
+  },
+  {
+    "line": 43,
+    "word": "some",
+    "notes": [
+      241
+    ],
+    "starts": [
+      88.285
+    ],
+    "start_word": 88.2725,
+    "end_word": 88.4725
+  },
+  {
+    "line": 43,
+    "word": "happiness",
+    "notes": [
+      242,
+      243,
+      244
+    ],
+    "starts": [
+      88.5,
+      88.81,
+      89.055
+    ],
+    "start_word": 88.5125,
+    "end_word": 89.2925
+  },
+  {
+    "line": 44,
+    "word": "With",
+    "notes": [
+      245
+    ],
+    "starts": [
+      89.405
+    ],
+    "start_word": 89.4125,
+    "end_word": 89.6525
+  },
+  {
+    "line": 44,
+    "word": "my",
+    "notes": [
+      246
+    ],
+    "starts": [
+      89.735
+    ],
+    "start_word": 89.7125,
+    "end_word": 89.8325
+  },
+  {
+    "line": 44,
+    "word": "best",
+    "notes": [
+      247
+    ],
+    "starts": [
+      89.94
+    ],
+    "start_word": 89.9325,
+    "end_word": 90.1725
+  },
+  {
+    "line": 44,
+    "word": "to",
+    "notes": [
+      248
+    ],
+    "starts": [
+      90.305
+    ],
+    "start_word": 90.2725,
+    "end_word": 90.3725
+  },
+  {
+    "line": 44,
+    "word": "the",
+    "notes": [
+      249
+    ],
+    "starts": [
+      90.465
+    ],
+    "start_word": 90.4725,
+    "end_word": 90.5525
+  },
+  {
+    "line": 44,
+    "word": "rest",
+    "notes": [
+      250
+    ],
+    "starts": [
+      90.655
+    ],
+    "start_word": 90.6325,
+    "end_word": 90.8525
+  },
+  {
+    "line": 45,
+    "word": "Of",
+    "notes": [
+      251
+    ],
+    "starts": [
+      91.03
+    ],
+    "start_word": 91.1125,
+    "end_word": 91.1525
+  },
+  {
+    "line": 45,
+    "word": "the",
+    "notes": [
+      252
+    ],
+    "starts": [
+      91.205
+    ],
+    "start_word": 91.2125,
+    "end_word": 91.2925
+  },
+  {
+    "line": 45,
+    "word": "people",
+    "notes": [
+      253,
+      254
+    ],
+    "starts": [
+      91.395,
+      91.575
+    ],
+    "start_word": 91.3725,
+    "end_word": 91.6925
+  },
+  {
+    "line": 45,
+    "word": "of",
+    "notes": [
+      255
+    ],
+    "starts": [
+      91.745
+    ],
+    "start_word": 91.8325,
+    "end_word": 91.8725
+  },
+  {
+    "line": 45,
+    "word": "the",
+    "notes": [
+      256
+    ],
+    "starts": [
+      91.92
+    ],
+    "start_word": 91.9325,
+    "end_word": 92.0325
+  },
+  {
+    "line": 45,
+    "word": "East",
+    "notes": [
+      257
+    ],
+    "starts": [
+      92.1
+    ],
+    "start_word": 92.2125,
+    "end_word": 92.3925
+  },
+  {
+    "line": 45,
+    "word": "and",
+    "notes": [
+      258
+    ],
+    "starts": [
+      92.47
+    ],
+    "start_word": 92.5525,
+    "end_word": 92.6325
+  },
+  {
+    "line": 45,
+    "word": "the",
+    "notes": [
+      259
+    ],
+    "starts": [
+      92.665
+    ],
+    "start_word": 92.6725,
+    "end_word": 92.7525
+  },
+  {
+    "line": 45,
+    "word": "West",
+    "notes": [
+      260
+    ],
+    "starts": [
+      92.855
+    ],
+    "start_word": 92.8525,
+    "end_word": 93.1525
+  },
+  {
+    "line": 45,
+    "word": "And",
+    "notes": [
+      261
+    ],
+    "starts": [
+      93.215
+    ],
+    "start_word": 93.3525,
+    "end_word": 93.4525
+  },
+  {
+    "line": 46,
+    "word": "Maybe",
+    "notes": [
+      262,
+      263
+    ],
+    "starts": [
+      93.825,
+      94.11
+    ],
+    "start_word": 93.8125,
+    "end_word": 94.2525
+  },
+  {
+    "line": 46,
+    "word": "every",
+    "notes": [
+      264,
+      265
+    ],
+    "starts": [
+      94.34,
+      94.595
+    ],
+    "start_word": 94.4525,
+    "end_word": 94.7325
+  },
+  {
+    "line": 46,
+    "word": "once",
+    "notes": [
+      266,
+      267
+    ],
+    "starts": [
+      94.885,
+      95.245
+    ],
+    "start_word": 95.0325,
+    "end_word": 95.1725
+  },
+  {
+    "line": 46,
+    "word": "in",
+    "notes": [
+      268
+    ],
+    "starts": [
+      95.385
+    ],
+    "start_word": 95.3925,
+    "end_word": 95.4525
+  },
+  {
+    "line": 46,
+    "word": "a",
+    "notes": [
+      269
+    ],
+    "starts": [
+      95.53
+    ],
+    "start_word": 95.6125,
+    "end_word": 95.6325
+  },
+  {
+    "line": 46,
+    "word": "while",
+    "notes": [
+      270
+    ],
+    "starts": [
+      95.74
+    ],
+    "start_word": 95.7325,
+    "end_word": 96.0925
+  },
+  {
+    "line": 46,
+    "word": "you",
+    "notes": [
+      271
+    ],
+    "starts": [
+      96.195
+    ],
+    "start_word": 96.1525,
+    "end_word": 96.2725
+  },
+  {
+    "line": 47,
+    "word": "Get",
+    "notes": [
+      272
+    ],
+    "starts": [
+      96.715
+    ],
+    "start_word": 96.6925,
+    "end_word": 96.8925
+  },
+  {
+    "line": 47,
+    "word": "my",
+    "notes": [
+      273
+    ],
+    "starts": [
+      97.005
+    ],
+    "start_word": 96.9925,
+    "end_word": 97.1125
+  },
+  {
+    "line": 47,
+    "word": "grandma",
+    "notes": [
+      274,
+      275
+    ],
+    "starts": [
+      97.28,
+      97.585
+    ],
+    "start_word": 97.2325,
+    "end_word": 97.7125
+  },
+  {
+    "line": 47,
+    "word": "a",
+    "notes": [
+      276
+    ],
+    "starts": [
+      97.775
+    ],
+    "start_word": 97.8725,
+    "end_word": 97.8925
+  },
+  {
+    "line": 47,
+    "word": "reason",
+    "notes": [
+      277,
+      278,
+      279
+    ],
+    "starts": [
+      98.015,
+      98.17,
+      98.355
+    ],
+    "start_word": 98.0125,
+    "end_word": 98.4725
+  },
+  {
+    "line": 47,
+    "word": "to",
+    "notes": [
+      280
+    ],
+    "starts": [
+      98.56
+    ],
+    "start_word": 98.5725,
+    "end_word": 98.6725
+  },
+  {
+    "line": 47,
+    "word": "smile",
+    "notes": [
+      281
+    ],
+    "starts": [
+      98.905
+    ],
+    "start_word": 98.7725,
+    "end_word": 99.3325
+  },
+  {
+    "line": 48,
+    "word": "Tis",
+    "notes": [
+      282
+    ],
+    "starts": [
+      99.735
+    ],
+    "start_word": 99.6925,
+    "end_word": 99.9325
+  },
+  {
+    "line": 48,
+    "word": "the",
+    "notes": [
+      283
+    ],
+    "starts": [
+      100.02
+    ],
+    "start_word": 100.0325,
+    "end_word": 100.1325
+  },
+  {
+    "line": 48,
+    "word": "season",
+    "notes": [
+      284,
+      285
+    ],
+    "starts": [
+      100.33,
+      100.705
+    ],
+    "start_word": 100.2925,
+    "end_word": 100.8525
+  },
+  {
+    "line": 48,
+    "word": "of",
+    "notes": [
+      286
+    ],
+    "starts": [
+      100.96
+    ],
+    "start_word": 101.0325,
+    "end_word": 101.0925
+  },
+  {
+    "line": 48,
+    "word": "smile",
+    "notes": [
+      287
+    ],
+    "starts": [
+      101.295
+    ],
+    "start_word": 101.1725,
+    "end_word": 101.6925
+  },
+  {
+    "line": 49,
+    "word": "It's",
+    "notes": [
+      288
+    ],
+    "starts": [
+      102.005
+    ],
+    "start_word": 102.0525,
+    "end_word": 102.1725
+  },
+  {
+    "line": 49,
+    "word": "cold",
+    "notes": [
+      289
+    ],
+    "starts": [
+      102.26
+    ],
+    "start_word": 102.2325,
+    "end_word": 102.6725
+  },
+  {
+    "line": 49,
+    "word": "but",
+    "notes": [
+      290
+    ],
+    "starts": [
+      102.78
+    ],
+    "start_word": 102.7725,
+    "end_word": 102.9325
+  },
+  {
+    "line": 49,
+    "word": "we'll",
+    "notes": [
+      291
+    ],
+    "starts": [
+      103.015
+    ],
+    "start_word": 103.0125,
+    "end_word": 103.2525
+  },
+  {
+    "line": 49,
+    "word": "be",
+    "notes": [
+      292
+    ],
+    "starts": [
+      103.29
+    ],
+    "start_word": 103.2925,
+    "end_word": 103.4125
+  },
+  {
+    "line": 49,
+    "word": "freezing",
+    "notes": [
+      293,
+      294
+    ],
+    "starts": [
+      103.65,
+      104.06
+    ],
+    "start_word": 103.5725,
+    "end_word": 104.2725
+  },
+  {
+    "line": 49,
+    "word": "in",
+    "notes": [
+      295
+    ],
+    "starts": [
+      104.315
+    ],
+    "start_word": 104.4325,
+    "end_word": 104.4925
+  },
+  {
+    "line": 49,
+    "word": "style",
+    "notes": [
+      296,
+      297,
+      298
+    ],
+    "starts": [
+      104.735,
+      105.095,
+      105.435
+    ],
+    "start_word": 104.6325,
+    "end_word": 105.2125
+  },
+  {
+    "line": 50,
+    "word": "Let",
+    "notes": [
+      299
+    ],
+    "starts": [
+      105.61
+    ],
+    "start_word": 105.6325,
+    "end_word": 105.8125
+  },
+  {
+    "line": 50,
+    "word": "me",
+    "notes": [
+      300
+    ],
+    "starts": [
+      105.92
+    ],
+    "start_word": 105.8925,
+    "end_word": 106.0525
+  },
+  {
+    "line": 50,
+    "word": "meet",
+    "notes": [
+      301
+    ],
+    "starts": [
+      106.245
+    ],
+    "start_word": 106.2125,
+    "end_word": 106.4925
+  },
+  {
+    "line": 50,
+    "word": "a",
+    "notes": [
+      302
+    ],
+    "starts": [
+      106.535
+    ],
+    "start_word": 106.6125,
+    "end_word": 106.6325
+  },
+  {
+    "line": 50,
+    "word": "girl",
+    "notes": [
+      303
+    ],
+    "starts": [
+      106.74
+    ],
+    "start_word": 106.7125,
+    "end_word": 107.0325
+  },
+  {
+    "line": 50,
+    "word": "one",
+    "notes": [
+      304
+    ],
+    "starts": [
+      107.12
+    ],
+    "start_word": 107.2925,
+    "end_word": 107.3925
+  },
+  {
+    "line": 50,
+    "word": "day",
+    "notes": [
+      305
+    ],
+    "starts": [
+      107.49
+    ],
+    "start_word": 107.4725,
+    "end_word": 107.7725
+  },
+  {
+    "line": 50,
+    "word": "that",
+    "notes": [
+      306
+    ],
+    "starts": [
+      107.89
+    ],
+    "start_word": 107.8925,
+    "end_word": 108.0725
+  },
+  {
+    "line": 51,
+    "word": "Wants",
+    "notes": [
+      307
+    ],
+    "starts": [
+      108.39
+    ],
+    "start_word": 108.3725,
+    "end_word": 108.6525
+  },
+  {
+    "line": 51,
+    "word": "to",
+    "notes": [
+      308
+    ],
+    "starts": [
+      108.695
+    ],
+    "start_word": 108.6925,
+    "end_word": 108.7725
+  },
+  {
+    "line": 51,
+    "word": "spread",
+    "notes": [
+      309
+    ],
+    "starts": [
+      108.93
+    ],
+    "start_word": 108.8325,
+    "end_word": 109.1525
+  },
+  {
+    "line": 51,
+    "word": "some",
+    "notes": [
+      310
+    ],
+    "starts": [
+      109.295
+    ],
+    "start_word": 109.2725,
+    "end_word": 109.5325
+  },
+  {
+    "line": 51,
+    "word": "love",
+    "notes": [
+      311
+    ],
+    "starts": [
+      109.66
+    ],
+    "start_word": 109.6525,
+    "end_word": 109.9725
+  },
+  {
+    "line": 51,
+    "word": "this",
+    "notes": [
+      312
+    ],
+    "starts": [
+      110.045
+    ],
+    "start_word": 110.0325,
+    "end_word": 110.2725
+  },
+  {
+    "line": 51,
+    "word": "way",
+    "notes": [
+      313,
+      314,
+      315
+    ],
+    "starts": [
+      110.405,
+      110.79,
+      110.995
+    ],
+    "start_word": 110.4125,
+    "end_word": 110.7925
+  },
+  {
+    "line": 52,
+    "word": "We",
+    "notes": [
+      316
+    ],
+    "starts": [
+      111.325
+    ],
+    "start_word": 111.3325,
+    "end_word": 111.4725
+  },
+  {
+    "line": 52,
+    "word": "can",
+    "notes": [
+      317
+    ],
+    "starts": [
+      111.595
+    ],
+    "start_word": 111.5725,
+    "end_word": 111.7325
+  },
+  {
+    "line": 52,
+    "word": "let",
+    "notes": [
+      318
+    ],
+    "starts": [
+      111.875
+    ],
+    "start_word": 111.8725,
+    "end_word": 112.0525
+  },
+  {
+    "line": 52,
+    "word": "our",
+    "notes": [
+      319
+    ],
+    "starts": [
+      112.05
+    ],
+    "start_word": 112.1925,
+    "end_word": 112.2725
+  },
+  {
+    "line": 52,
+    "word": "souls",
+    "notes": [
+      320,
+      321
+    ],
+    "starts": [
+      112.435,
+      112.715
+    ],
+    "start_word": 112.3725,
+    "end_word": 112.8725
+  },
+  {
+    "line": 52,
+    "word": "run",
+    "notes": [
+      322
+    ],
+    "starts": [
+      112.965
+    ],
+    "start_word": 112.9725,
+    "end_word": 113.1725
+  },
+  {
+    "line": 52,
+    "word": "free",
+    "notes": [
+      323
+    ],
+    "starts": [
+      113.36
+    ],
+    "start_word": 113.3325,
+    "end_word": 113.6125
+  },
+  {
+    "line": 52,
+    "word": "and",
+    "notes": [
+      324
+    ],
+    "starts": [
+      113.705
+    ],
+    "start_word": 113.8325,
+    "end_word": 113.9125
+  },
+  {
+    "line": 53,
+    "word": "She",
+    "notes": [
+      325
+    ],
+    "starts": [
+      114.345
+    ],
+    "start_word": 114.2925,
+    "end_word": 114.4525
+  },
+  {
+    "line": 53,
+    "word": "can",
+    "notes": [
+      326
+    ],
+    "starts": [
+      114.575
+    ],
+    "start_word": 114.5525,
+    "end_word": 114.6925
+  },
+  {
+    "line": 53,
+    "word": "open",
+    "notes": [
+      327,
+      328
+    ],
+    "starts": [
+      114.8,
+      115.1
+    ],
+    "start_word": 114.9125,
+    "end_word": 115.2725
+  },
+  {
+    "line": 53,
+    "word": "some",
+    "notes": [
+      329
+    ],
+    "starts": [
+      115.405
+    ],
+    "start_word": 115.3925,
+    "end_word": 115.5725
+  },
+  {
+    "line": 53,
+    "word": "happiness",
+    "notes": [
+      330,
+      331,
+      332
+    ],
+    "starts": [
+      115.695,
+      115.975,
+      116.275
+    ],
+    "start_word": 115.6725,
+    "end_word": 116.5325
+  },
+  {
+    "line": 53,
+    "word": "with",
+    "notes": [
+      333
+    ],
+    "starts": [
+      116.635
+    ],
+    "start_word": 116.6525,
+    "end_word": 116.8925
+  },
+  {
+    "line": 53,
+    "word": "me",
+    "notes": [
+      334
+    ],
+    "starts": [
+      116.9
+    ],
+    "start_word": 117.0125,
+    "end_word": 117.1125
+  },
+  {
+    "line": 55,
+    "word": "Shake",
+    "notes": [
+      336
+    ],
+    "starts": [
+      117.335906
+    ],
+    "start_word": 117.2725,
+    "end_word": 117.5525
+  },
+  {
+    "line": 55,
+    "word": "it",
+    "notes": [
+      338
+    ],
+    "starts": [
+      117.525906
+    ],
+    "start_word": 117.6725,
+    "end_word": 117.7125
+  },
+  {
+    "line": 55,
+    "word": "up",
+    "notes": [
+      341
+    ],
+    "starts": [
+      117.715906
+    ],
+    "start_word": 117.8525,
+    "end_word": 117.9325
+  },
+  {
+    "line": 56,
+    "word": "Shake",
+    "notes": [
+      343
+    ],
+    "starts": [
+      118.280906
+    ],
+    "start_word": 118.2325,
+    "end_word": 118.5525
+  },
+  {
+    "line": 56,
+    "word": "up",
+    "notes": [
+      346
+    ],
+    "starts": [
+      118.620906
+    ],
+    "start_word": 118.7325,
+    "end_word": 118.8725
+  },
+  {
+    "line": 56,
+    "word": "the",
+    "notes": [
+      347
+    ],
+    "starts": [
+      118.950906
+    ],
+    "start_word": 118.9525,
+    "end_word": 119.0725
+  },
+  {
+    "line": 56,
+    "word": "happiness",
+    "notes": [
+      348,
+      349,
+      350
+    ],
+    "starts": [
+      119.195906,
+      119.535906,
+      119.760906
+    ],
+    "start_word": 119.2125,
+    "end_word": 120.0325
+  },
+  {
+    "line": 57,
+    "word": "Wake",
+    "notes": [
+      351
+    ],
+    "starts": [
+      120.255
+    ],
+    "start_word": 120.2325,
+    "end_word": 120.4725
+  },
+  {
+    "line": 57,
+    "word": "it",
+    "notes": [
+      352
+    ],
+    "starts": [
+      120.45
+    ],
+    "start_word": 120.5725,
+    "end_word": 120.6125
+  },
+  {
+    "line": 57,
+    "word": "up",
+    "notes": [
+      353
+    ],
+    "starts": [
+      120.63
+    ],
+    "start_word": 120.7925,
+    "end_word": 120.8725
+  },
+  {
+    "line": 58,
+    "word": "Wake",
+    "notes": [
+      354
+    ],
+    "starts": [
+      121.155
+    ],
+    "start_word": 121.1525,
+    "end_word": 121.4725
+  },
+  {
+    "line": 58,
+    "word": "up",
+    "notes": [
+      355
+    ],
+    "starts": [
+      121.5
+    ],
+    "start_word": 121.6525,
+    "end_word": 121.7325
+  },
+  {
+    "line": 58,
+    "word": "the",
+    "notes": [
+      356
+    ],
+    "starts": [
+      121.845
+    ],
+    "start_word": 121.8325,
+    "end_word": 121.9725
+  },
+  {
+    "line": 58,
+    "word": "happiness",
+    "notes": [
+      357,
+      358,
+      359
+    ],
+    "starts": [
+      122.08,
+      122.42,
+      122.64
+    ],
+    "start_word": 122.1125,
+    "end_word": 122.9925
+  },
+  {
+    "line": 59,
+    "word": "Come",
+    "notes": [
+      360
+    ],
+    "starts": [
+      123.165
+    ],
+    "start_word": 123.1325,
+    "end_word": 123.3525
+  },
+  {
+    "line": 59,
+    "word": "on",
+    "notes": [
+      361
+    ],
+    "starts": [
+      123.35
+    ],
+    "start_word": 123.6925,
+    "end_word": 123.7325
+  },
+  {
+    "line": 59,
+    "word": "y'all",
+    "notes": [
+      362,
+      363
+    ],
+    "starts": [
+      123.89,
+      124.115
+    ],
+    "start_word": 123.8325,
+    "end_word": 124.2925
+  },
+  {
+    "line": 60,
+    "word": "It's",
+    "notes": [
+      364
+    ],
+    "starts": [
+      124.615
+    ],
+    "start_word": 124.6525,
+    "end_word": 124.7725
+  },
+  {
+    "line": 60,
+    "word": "Christmas",
+    "notes": [
+      365,
+      366
+    ],
+    "starts": [
+      124.835,
+      125.225
+    ],
+    "start_word": 124.8125,
+    "end_word": 125.4325
+  },
+  {
+    "line": 60,
+    "word": "time",
+    "notes": [
+      367,
+      368,
+      369,
+      370,
+      371
+    ],
+    "starts": [
+      125.565,
+      125.765,
+      126.015,
+      126.435,
+      127.015
+    ],
+    "start_word": 125.5325,
+    "end_word": 127.7925
+  },
+  {
+    "line": 62,
+    "word": "Shake",
+    "notes": [
+      372
+    ],
+    "starts": [
+      128.275
+    ],
+    "start_word": 128.2125,
+    "end_word": 128.5125
+  },
+  {
+    "line": 62,
+    "word": "it",
+    "notes": [
+      373
+    ],
+    "starts": [
+      128.5
+    ],
+    "start_word": 128.6125,
+    "end_word": 128.6725
+  },
+  {
+    "line": 62,
+    "word": "up",
+    "notes": [
+      374
+    ],
+    "starts": [
+      128.675
+    ],
+    "start_word": 128.8325,
+    "end_word": 128.9125
+  },
+  {
+    "line": 63,
+    "word": "Shake",
+    "notes": [
+      375
+    ],
+    "starts": [
+      129.23
+    ],
+    "start_word": 129.1725,
+    "end_word": 129.5125
+  },
+  {
+    "line": 63,
+    "word": "up",
+    "notes": [
+      376
+    ],
+    "starts": [
+      129.585
+    ],
+    "start_word": 129.6925,
+    "end_word": 129.8325
+  },
+  {
+    "line": 63,
+    "word": "the",
+    "notes": [
+      377
+    ],
+    "starts": [
+      129.915
+    ],
+    "start_word": 129.9125,
+    "end_word": 130.0325
+  },
+  {
+    "line": 63,
+    "word": "happiness",
+    "notes": [
+      378,
+      379,
+      380
+    ],
+    "starts": [
+      130.11,
+      130.475,
+      130.685
+    ],
+    "start_word": 130.1325,
+    "end_word": 130.9725
+  },
+  {
+    "line": 64,
+    "word": "Wake",
+    "notes": [
+      381
+    ],
+    "starts": [
+      131.18
+    ],
+    "start_word": 131.1725,
+    "end_word": 131.4125
+  },
+  {
+    "line": 64,
+    "word": "it",
+    "notes": [
+      382
+    ],
+    "starts": [
+      131.39
+    ],
+    "start_word": 131.5125,
+    "end_word": 131.5925
+  },
+  {
+    "line": 64,
+    "word": "up",
+    "notes": [
+      383
+    ],
+    "starts": [
+      131.59
+    ],
+    "start_word": 131.7525,
+    "end_word": 131.8525
+  },
+  {
+    "line": 65,
+    "word": "Wake",
+    "notes": [
+      384
+    ],
+    "starts": [
+      132.105
+    ],
+    "start_word": 132.1125,
+    "end_word": 132.4125
+  },
+  {
+    "line": 65,
+    "word": "up",
+    "notes": [
+      385
+    ],
+    "starts": [
+      132.485
+    ],
+    "start_word": 132.6125,
+    "end_word": 132.7325
+  },
+  {
+    "line": 65,
+    "word": "the",
+    "notes": [
+      386
+    ],
+    "starts": [
+      132.8
+    ],
+    "start_word": 132.8125,
+    "end_word": 133.0325
+  },
+  {
+    "line": 65,
+    "word": "happiness",
+    "notes": [
+      387,
+      388,
+      389
+    ],
+    "starts": [
+      133.045,
+      133.375,
+      133.62
+    ],
+    "start_word": 133.0725,
+    "end_word": 133.9725
+  },
+  {
+    "line": 66,
+    "word": "Come",
+    "notes": [
+      390,
+      391
+    ],
+    "starts": [
+      134.12,
+      134.36
+    ],
+    "start_word": 134.0925,
+    "end_word": 134.3525
+  },
+  {
+    "line": 66,
+    "word": "on",
+    "notes": [
+      392
+    ],
+    "starts": [
+      134.575
+    ],
+    "start_word": 134.7125,
+    "end_word": 134.7925
+  },
+  {
+    "line": 66,
+    "word": "y'all",
+    "notes": [
+      393,
+      394
+    ],
+    "starts": [
+      134.94,
+      135.155
+    ],
+    "start_word": 134.8925,
+    "end_word": 135.3925
+  },
+  {
+    "line": 67,
+    "word": "It's",
+    "notes": [
+      395
+    ],
+    "starts": [
+      136.28
+    ],
+    "start_word": 136.3125,
+    "end_word": 136.4325
+  },
+  {
+    "line": 67,
+    "word": "Christmas",
+    "notes": [
+      396,
+      397
+    ],
+    "starts": [
+      136.56,
+      136.89
+    ],
+    "start_word": 136.4925,
+    "end_word": 137.1125
+  },
+  {
+    "line": 67,
+    "word": "time",
+    "notes": [
+      398,
+      399,
+      400,
+      401,
+      402,
+      403
+    ],
+    "starts": [
+      137.255,
+      137.53,
+      137.805,
+      138.49,
+      138.655,
+      138.905
+    ],
+    "start_word": 137.2125,
+    "end_word": 139.0925
+  },
+  {
+    "line": 69,
+    "word": "I",
+    "notes": [
+      404
+    ],
+    "starts": [
+      139.23
+    ],
+    "start_word": 139.4325,
+    "end_word": 139.4525
+  },
+  {
+    "line": 69,
+    "word": "know",
+    "notes": [
+      405,
+      406
+    ],
+    "starts": [
+      139.63,
+      139.805
+    ],
+    "start_word": 139.6125,
+    "end_word": 139.8725
+  },
+  {
+    "line": 69,
+    "word": "you're",
+    "notes": [
+      407
+    ],
+    "starts": [
+      140.07
+    ],
+    "start_word": 140.0325,
+    "end_word": 140.3125
+  },
+  {
+    "line": 69,
+    "word": "out",
+    "notes": [
+      408
+    ],
+    "starts": [
+      140.38
+    ],
+    "start_word": 140.7725,
+    "end_word": 140.9925
+  },
+  {
+    "line": 69,
+    "word": "there",
+    "notes": [
+      409
+    ],
+    "starts": [
+      141.11
+    ],
+    "start_word": 141.1125,
+    "end_word": 141.6925
+  },
+  {
+    "line": 70,
+    "word": "I",
+    "notes": [
+      410
+    ],
+    "starts": [
+      142.13
+    ],
+    "start_word": 142.3725,
+    "end_word": 142.3925
+  },
+  {
+    "line": 70,
+    "word": "hear",
+    "notes": [
+      411,
+      412
+    ],
+    "starts": [
+      142.58,
+      142.76
+    ],
+    "start_word": 142.5725,
+    "end_word": 142.8725
+  },
+  {
+    "line": 70,
+    "word": "your",
+    "notes": [
+      413
+    ],
+    "starts": [
+      142.99
+    ],
+    "start_word": 142.9925,
+    "end_word": 143.2525
+  },
+  {
+    "line": 70,
+    "word": "reindeer",
+    "notes": [
+      414,
+      415
+    ],
+    "starts": [
+      143.36,
+      144.05
+    ],
+    "start_word": 143.3525,
+    "end_word": 144.5725
+  },
+  {
+    "line": 71,
+    "word": "I",
+    "notes": [
+      416
+    ],
+    "starts": [
+      145.07
+    ],
+    "start_word": 145.2125,
+    "end_word": 145.2325
+  },
+  {
+    "line": 71,
+    "word": "see",
+    "notes": [
+      417,
+      418
+    ],
+    "starts": [
+      145.545,
+      145.725
+    ],
+    "start_word": 145.4925,
+    "end_word": 145.8525
+  },
+  {
+    "line": 71,
+    "word": "the",
+    "notes": [
+      419
+    ],
+    "starts": [
+      145.98
+    ],
+    "start_word": 145.9925,
+    "end_word": 146.1125
+  },
+  {
+    "line": 71,
+    "word": "snow",
+    "notes": [
+      420
+    ],
+    "starts": [
+      146.355
+    ],
+    "start_word": 146.2325,
+    "end_word": 146.8325
+  },
+  {
+    "line": 71,
+    "word": "where",
+    "notes": [
+      421,
+      422
+    ],
+    "starts": [
+      146.98,
+      147.575
+    ],
+    "start_word": 146.9725,
+    "end_word": 147.6325
+  },
+  {
+    "line": 72,
+    "word": "Your",
+    "notes": [
+      423
+    ],
+    "starts": [
+      148.0
+    ],
+    "start_word": 147.9925,
+    "end_word": 148.2325
+  },
+  {
+    "line": 72,
+    "word": "boots",
+    "notes": [
+      424
+    ],
+    "starts": [
+      148.435
+    ],
+    "start_word": 148.4125,
+    "end_word": 148.8325
+  },
+  {
+    "line": 72,
+    "word": "have",
+    "notes": [
+      425
+    ],
+    "starts": [
+      148.95
+    ],
+    "start_word": 148.9525,
+    "end_word": 149.3925
+  },
+  {
+    "line": 72,
+    "word": "been",
+    "notes": [
+      426,
+      427
+    ],
+    "starts": [
+      149.54,
+      150.035
+    ],
+    "start_word": 149.5125,
+    "end_word": 149.9925
+  },
+  {
+    "line": 73,
+    "word": "I'm",
+    "notes": [
+      428
+    ],
+    "starts": [
+      150.96
+    ],
+    "start_word": 151.1125,
+    "end_word": 151.2525
+  },
+  {
+    "line": 73,
+    "word": "gonna",
+    "notes": [
+      429,
+      430,
+      431
+    ],
+    "starts": [
+      151.365,
+      151.53,
+      151.78
+    ],
+    "start_word": 151.3525,
+    "end_word": 151.9125
+  },
+  {
+    "line": 73,
+    "word": "show",
+    "notes": [
+      432
+    ],
+    "starts": [
+      152.145
+    ],
+    "start_word": 152.0525,
+    "end_word": 152.5925
+  },
+  {
+    "line": 73,
+    "word": "them",
+    "notes": [
+      433,
+      434
+    ],
+    "starts": [
+      152.81,
+      153.315
+    ],
+    "start_word": 152.7925,
+    "end_word": 153.3525
+  },
+  {
+    "line": 74,
+    "word": "So",
+    "notes": [
+      435
+    ],
+    "starts": [
+      153.895
+    ],
+    "start_word": 153.8325,
+    "end_word": 154.0925
+  },
+  {
+    "line": 74,
+    "word": "they",
+    "notes": [
+      436,
+      437
+    ],
+    "starts": [
+      154.29,
+      154.495
+    ],
+    "start_word": 154.2925,
+    "end_word": 154.5525
+  },
+  {
+    "line": 74,
+    "word": "will",
+    "notes": [
+      438
+    ],
+    "starts": [
+      154.715
+    ],
+    "start_word": 154.6925,
+    "end_word": 154.9525
+  },
+  {
+    "line": 74,
+    "word": "know",
+    "notes": [
+      439,
+      440
+    ],
+    "starts": [
+      155.055,
+      155.465
+    ],
+    "start_word": 155.0325,
+    "end_word": 155.5525
+  },
+  {
+    "line": 74,
+    "word": "then",
+    "notes": [
+      441
+    ],
+    "starts": [
+      155.795
+    ],
+    "start_word": 155.7925,
+    "end_word": 156.4125
+  },
+  {
+    "line": 75,
+    "word": "Then",
+    "notes": [
+      442
+    ],
+    "starts": [
+      156.775
+    ],
+    "start_word": 156.7725,
+    "end_word": 157.0725
+  },
+  {
+    "line": 75,
+    "word": "love",
+    "notes": [
+      443,
+      444
+    ],
+    "starts": [
+      157.185,
+      157.41
+    ],
+    "start_word": 157.1925,
+    "end_word": 157.5925
+  },
+  {
+    "line": 75,
+    "word": "will",
+    "notes": [
+      445
+    ],
+    "starts": [
+      157.67
+    ],
+    "start_word": 157.6725,
+    "end_word": 157.9325
+  },
+  {
+    "line": 75,
+    "word": "grow",
+    "notes": [
+      446,
+      447,
+      448
+    ],
+    "starts": [
+      158.02,
+      158.425,
+      158.72
+    ],
+    "start_word": 157.9925,
+    "end_word": 158.5325
+  },
+  {
+    "line": 75,
+    "word": "in",
+    "notes": [
+      449
+    ],
+    "starts": [
+      159.225
+    ],
+    "start_word": 159.2325,
+    "end_word": 159.3525
+  },
+  {
+    "line": 76,
+    "word": "Than",
+    "notes": [
+      450
+    ],
+    "starts": [
+      159.75
+    ],
+    "start_word": 159.7325,
+    "end_word": 159.9525
+  },
+  {
+    "line": 76,
+    "word": "to",
+    "notes": [
+      451
+    ],
+    "starts": [
+      160.025
+    ],
+    "start_word": 160.0525,
+    "end_word": 160.1325
+  },
+  {
+    "line": 76,
+    "word": "live",
+    "notes": [
+      452
+    ],
+    "starts": [
+      160.325
+    ],
+    "start_word": 160.2925,
+    "end_word": 161.8925
+  },
+  {
+    "line": 76,
+    "word": "again",
+    "notes": [
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459
+    ],
+    "starts": [
+      161.88,
+      162.08,
+      162.475,
+      162.635,
+      163.395,
+      163.59,
+      163.76
+    ],
+    "start_word": 161.9725,
+    "end_word": 163.9725
+  },
+  {
+    "line": 78,
+    "word": "Shake",
+    "notes": [
+      460
+    ],
+    "starts": [
+      164.125
+    ],
+    "start_word": 164.0725,
+    "end_word": 164.3325
+  },
+  {
+    "line": 78,
+    "word": "it",
+    "notes": [
+      461
+    ],
+    "starts": [
+      164.325
+    ],
+    "start_word": 164.4525,
+    "end_word": 164.4925
+  },
+  {
+    "line": 78,
+    "word": "up",
+    "notes": [
+      462
+    ],
+    "starts": [
+      164.495
+    ],
+    "start_word": 164.6725,
+    "end_word": 164.7325
+  },
+  {
+    "line": 79,
+    "word": "Shake",
+    "notes": [
+      463
+    ],
+    "starts": [
+      165.065
+    ],
+    "start_word": 164.9925,
+    "end_word": 165.3325
+  },
+  {
+    "line": 79,
+    "word": "up",
+    "notes": [
+      464
+    ],
+    "starts": [
+      165.41
+    ],
+    "start_word": 165.5325,
+    "end_word": 165.6325
+  },
+  {
+    "line": 79,
+    "word": "the",
+    "notes": [
+      465
+    ],
+    "starts": [
+      165.735
+    ],
+    "start_word": 165.7325,
+    "end_word": 165.8525
+  },
+  {
+    "line": 79,
+    "word": "happiness",
+    "notes": [
+      466,
+      467,
+      468
+    ],
+    "starts": [
+      165.97,
+      166.315,
+      166.54
+    ],
+    "start_word": 165.9725,
+    "end_word": 166.8525
+  },
+  {
+    "line": 80,
+    "word": "Wake",
+    "notes": [
+      469
+    ],
+    "starts": [
+      167.02
+    ],
+    "start_word": 167.0125,
+    "end_word": 167.2525
+  },
+  {
+    "line": 80,
+    "word": "it",
+    "notes": [
+      470
+    ],
+    "starts": [
+      167.235
+    ],
+    "start_word": 167.3525,
+    "end_word": 167.4125
+  },
+  {
+    "line": 80,
+    "word": "up",
+    "notes": [
+      471
+    ],
+    "starts": [
+      167.42
+    ],
+    "start_word": 167.5925,
+    "end_word": 167.6725
+  },
+  {
+    "line": 81,
+    "word": "Wake",
+    "notes": [
+      472
+    ],
+    "starts": [
+      167.925
+    ],
+    "start_word": 167.9325,
+    "end_word": 168.2125
+  },
+  {
+    "line": 81,
+    "word": "up",
+    "notes": [
+      473
+    ],
+    "starts": [
+      168.274872
+    ],
+    "start_word": 168.4125,
+    "end_word": 168.5125
+  },
+  {
+    "line": 81,
+    "word": "the",
+    "notes": [
+      474
+    ],
+    "starts": [
+      168.625
+    ],
+    "start_word": 168.6125,
+    "end_word": 168.7325
+  },
+  {
+    "line": 81,
+    "word": "happiness",
+    "notes": [
+      475,
+      476,
+      477
+    ],
+    "starts": [
+      168.875,
+      169.2,
+      169.43
+    ],
+    "start_word": 168.8925,
+    "end_word": 169.7925
+  },
+  {
+    "line": 82,
+    "word": "Come",
+    "notes": [
+      478
+    ],
+    "starts": [
+      169.945
+    ],
+    "start_word": 169.9125,
+    "end_word": 170.1125
+  },
+  {
+    "line": 82,
+    "word": "on",
+    "notes": [
+      479
+    ],
+    "starts": [
+      170.135
+    ],
+    "start_word": 170.4525,
+    "end_word": 170.5125
+  },
+  {
+    "line": 82,
+    "word": "y'all",
+    "notes": [
+      480
+    ],
+    "starts": [
+      170.68
+    ],
+    "start_word": 170.6325,
+    "end_word": 171.0925
+  },
+  {
+    "line": 83,
+    "word": "It's",
+    "notes": [
+      481
+    ],
+    "starts": [
+      171.39
+    ],
+    "start_word": 171.4325,
+    "end_word": 171.5525
+  },
+  {
+    "line": 83,
+    "word": "Christmas",
+    "notes": [
+      482,
+      483
+    ],
+    "starts": [
+      171.62,
+      172.005
+    ],
+    "start_word": 171.5925,
+    "end_word": 172.1925
+  },
+  {
+    "line": 83,
+    "word": "time",
+    "notes": [
+      484,
+      485,
+      486,
+      487
+    ],
+    "starts": [
+      172.355,
+      172.545,
+      172.92,
+      173.64
+    ],
+    "start_word": 172.3125,
+    "end_word": 174.5725
+  },
+  {
+    "line": 85,
+    "word": "Shake",
+    "notes": [
+      488
+    ],
+    "starts": [
+      175.065
+    ],
+    "start_word": 174.9925,
+    "end_word": 175.2925
+  },
+  {
+    "line": 85,
+    "word": "it",
+    "notes": [
+      489
+    ],
+    "starts": [
+      175.285
+    ],
+    "start_word": 175.3925,
+    "end_word": 175.4525
+  },
+  {
+    "line": 85,
+    "word": "up",
+    "notes": [
+      490
+    ],
+    "starts": [
+      175.455
+    ],
+    "start_word": 175.6325,
+    "end_word": 175.6925
+  },
+  {
+    "line": 86,
+    "word": "Shake",
+    "notes": [
+      491
+    ],
+    "starts": [
+      176.015
+    ],
+    "start_word": 175.9525,
+    "end_word": 176.2925
+  },
+  {
+    "line": 86,
+    "word": "up",
+    "notes": [
+      492
+    ],
+    "starts": [
+      176.36
+    ],
+    "start_word": 176.4925,
+    "end_word": 176.6125
+  },
+  {
+    "line": 86,
+    "word": "the",
+    "notes": [
+      493
+    ],
+    "starts": [
+      176.695
+    ],
+    "start_word": 176.6925,
+    "end_word": 176.8125
+  },
+  {
+    "line": 86,
+    "word": "happiness",
+    "notes": [
+      494,
+      495,
+      496
+    ],
+    "starts": [
+      176.91,
+      177.265,
+      177.465
+    ],
+    "start_word": 176.9325,
+    "end_word": 177.7725
+  },
+  {
+    "line": 87,
+    "word": "Wake",
+    "notes": [
+      497
+    ],
+    "starts": [
+      177.975
+    ],
+    "start_word": 177.9525,
+    "end_word": 178.1925
+  },
+  {
+    "line": 87,
+    "word": "it",
+    "notes": [
+      498
+    ],
+    "starts": [
+      178.19
+    ],
+    "start_word": 178.3125,
+    "end_word": 178.3725
+  },
+  {
+    "line": 87,
+    "word": "up",
+    "notes": [
+      499
+    ],
+    "starts": [
+      178.375
+    ],
+    "start_word": 178.5325,
+    "end_word": 178.6125
+  },
+  {
+    "line": 88,
+    "word": "Wake",
+    "notes": [
+      500
+    ],
+    "starts": [
+      178.895
+    ],
+    "start_word": 178.8925,
+    "end_word": 179.2125
+  },
+  {
+    "line": 88,
+    "word": "up",
+    "notes": [
+      501
+    ],
+    "starts": [
+      179.27
+    ],
+    "start_word": 179.4125,
+    "end_word": 179.5125
+  },
+  {
+    "line": 88,
+    "word": "the",
+    "notes": [
+      502
+    ],
+    "starts": [
+      179.59
+    ],
+    "start_word": 179.5925,
+    "end_word": 179.8125
+  },
+  {
+    "line": 88,
+    "word": "happiness",
+    "notes": [
+      503,
+      504,
+      505
+    ],
+    "starts": [
+      179.845,
+      180.185,
+      180.405
+    ],
+    "start_word": 179.8525,
+    "end_word": 180.7525
+  },
+  {
+    "line": 89,
+    "word": "Come",
+    "notes": [
+      506,
+      507
+    ],
+    "starts": [
+      180.905,
+      181.13
+    ],
+    "start_word": 180.8725,
+    "end_word": 181.1325
+  },
+  {
+    "line": 89,
+    "word": "on",
+    "notes": [
+      508
+    ],
+    "starts": [
+      181.465
+    ],
+    "start_word": 181.4725,
+    "end_word": 181.5325
+  },
+  {
+    "line": 89,
+    "word": "y'all",
+    "notes": [
+      509
+    ],
+    "starts": [
+      181.7
+    ],
+    "start_word": 181.6725,
+    "end_word": 182.1525
+  },
+  {
+    "line": 90,
+    "word": "It's",
+    "notes": [
+      510
+    ],
+    "starts": [
+      183.06
+    ],
+    "start_word": 183.1125,
+    "end_word": 183.2125
+  },
+  {
+    "line": 90,
+    "word": "Christmas",
+    "notes": [
+      511,
+      512
+    ],
+    "starts": [
+      183.345,
+      183.675
+    ],
+    "start_word": 183.2725,
+    "end_word": 183.8925
+  },
+  {
+    "line": 90,
+    "word": "time",
+    "notes": [
+      513,
+      514,
+      515
+    ],
+    "starts": [
+      184.04,
+      184.585,
+      185.49
+    ],
+    "start_word": 183.9925,
+    "end_word": 185.8925
+  },
+  {
+    "line": 92,
+    "word": "Ho",
+    "notes": [
+      516
+    ],
+    "starts": [
+      186.195
+    ],
+    "start_word": 186.1925,
+    "end_word": 186.3325
+  },
+  {
+    "line": 92,
+    "word": "Ho",
+    "notes": [
+      517
+    ],
+    "starts": [
+      186.565
+    ],
+    "start_word": 186.5525,
+    "end_word": 186.7125
+  },
+  {
+    "line": 92,
+    "word": "Ho",
+    "notes": [
+      518
+    ],
+    "starts": [
+      186.94
+    ],
+    "start_word": 186.9125,
+    "end_word": 187.7525
+  },
+  {
+    "line": 93,
+    "word": "Ho",
+    "notes": [
+      519
+    ],
+    "starts": [
+      189.27
+    ],
+    "start_word": 189.1125,
+    "end_word": 189.2725
+  },
+  {
+    "line": 93,
+    "word": "Ho",
+    "notes": [
+      520
+    ],
+    "starts": [
+      189.49
+    ],
+    "start_word": 189.4725,
+    "end_word": 189.6525
+  },
+  {
+    "line": 93,
+    "word": "Ho",
+    "notes": [
+      521,
+      522,
+      523
+    ],
+    "starts": [
+      189.87,
+      190.835,
+      190.975
+    ],
+    "start_word": 189.8325,
+    "end_word": 190.8525
+  },
+  {
+    "line": 94,
+    "word": "It's",
+    "notes": [
+      524
+    ],
+    "starts": [
+      191.885
+    ],
+    "start_word": 191.9125,
+    "end_word": 192.0325
+  },
+  {
+    "line": 94,
+    "word": "Christmas",
+    "notes": [
+      525,
+      526
+    ],
+    "starts": [
+      192.115,
+      192.505
+    ],
+    "start_word": 192.0725,
+    "end_word": 192.7325
+  },
+  {
+    "line": 94,
+    "word": "time",
+    "notes": [
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534
+    ],
+    "starts": [
+      192.855,
+      192.995,
+      193.35,
+      193.51,
+      193.78,
+      194.66,
+      194.825,
+      194.975
+    ],
+    "start_word": 192.8125,
+    "end_word": 194.9125
+  },
+  {
+    "line": 96,
+    "word": "Shake",
+    "notes": [
+      535,
+      536,
+      537,
+      538
+    ],
+    "starts": [
+      195.34,
+      195.715,
+      196.062822,
+      196.285
+    ],
+    "start_word": 195.1725,
+    "end_word": 195.8525
+  },
+  {
+    "line": 96,
+    "word": "it",
+    "notes": [
+      539
+    ],
+    "starts": [
+      196.475
+    ],
+    "start_word": 196.5525,
+    "end_word": 196.6325
+  },
+  {
+    "line": 96,
+    "word": "up",
+    "notes": [
+      540
+    ],
+    "starts": [
+      196.655
+    ],
+    "start_word": 196.8125,
+    "end_word": 196.9125
+  },
+  {
+    "line": 97,
+    "word": "Shake",
+    "notes": [
+      541
+    ],
+    "starts": [
+      197.225
+    ],
+    "start_word": 197.1725,
+    "end_word": 197.5125
+  },
+  {
+    "line": 97,
+    "word": "up",
+    "notes": [
+      542
+    ],
+    "starts": [
+      197.565
+    ],
+    "start_word": 197.6525,
+    "end_word": 197.7525
+  },
+  {
+    "line": 97,
+    "word": "the",
+    "notes": [
+      543,
+      544
+    ],
+    "starts": [
+      197.895,
+      198.135
+    ],
+    "start_word": 197.8725,
+    "end_word": 198.0325
+  },
+  {
+    "line": 97,
+    "word": "happiness",
+    "notes": [
+      545,
+      546,
+      547
+    ],
+    "starts": [
+      198.285,
+      198.485,
+      198.645
+    ],
+    "start_word": 198.2325,
+    "end_word": 199.0325
+  },
+  {
+    "line": 98,
+    "word": "Wake",
+    "notes": [
+      548
+    ],
+    "starts": [
+      199.18
+    ],
+    "start_word": 199.2125,
+    "end_word": 199.3725
+  },
+  {
+    "line": 98,
+    "word": "it",
+    "notes": [
+      549
+    ],
+    "starts": [
+      199.385
+    ],
+    "start_word": 199.4925,
+    "end_word": 199.5725
+  },
+  {
+    "line": 98,
+    "word": "up",
+    "notes": [
+      550
+    ],
+    "starts": [
+      199.575
+    ],
+    "start_word": 199.7525,
+    "end_word": 199.8325
+  },
+  {
+    "line": 99,
+    "word": "Wake",
+    "notes": [
+      551,
+      552
+    ],
+    "starts": [
+      200.12,
+      200.265
+    ],
+    "start_word": 200.0925,
+    "end_word": 200.3925
+  },
+  {
+    "line": 99,
+    "word": "up",
+    "notes": [
+      553
+    ],
+    "starts": [
+      200.445
+    ],
+    "start_word": 200.5525,
+    "end_word": 200.6925
+  },
+  {
+    "line": 99,
+    "word": "the",
+    "notes": [
+      554,
+      555
+    ],
+    "starts": [
+      200.79,
+      201.015
+    ],
+    "start_word": 200.7725,
+    "end_word": 200.9325
+  },
+  {
+    "line": 99,
+    "word": "happiness",
+    "notes": [
+      556,
+      557,
+      558,
+      559
+    ],
+    "starts": [
+      201.19,
+      201.385,
+      201.565,
+      201.77
+    ],
+    "start_word": 201.1525,
+    "end_word": 201.9925
+  },
+  {
+    "line": 100,
+    "word": "Come",
+    "notes": [
+      560,
+      561
+    ],
+    "starts": [
+      202.105,
+      202.3
+    ],
+    "start_word": 202.0725,
+    "end_word": 202.3325
+  },
+  {
+    "line": 100,
+    "word": "on",
+    "notes": [
+      562
+    ],
+    "starts": [
+      202.505
+    ],
+    "start_word": 202.5925,
+    "end_word": 202.6525
+  },
+  {
+    "line": 100,
+    "word": "y'all",
+    "notes": [
+      563
+    ],
+    "starts": [
+      202.855
+    ],
+    "start_word": 202.7925,
+    "end_word": 203.2725
+  },
+  {
+    "line": 101,
+    "word": "It's",
+    "notes": [
+      564
+    ],
+    "starts": [
+      203.565
+    ],
+    "start_word": 203.6125,
+    "end_word": 203.7125
+  },
+  {
+    "line": 101,
+    "word": "Christmas",
+    "notes": [
+      565,
+      566
+    ],
+    "starts": [
+      203.785,
+      204.18
+    ],
+    "start_word": 203.7725,
+    "end_word": 204.3925
+  },
+  {
+    "line": 101,
+    "word": "time",
+    "notes": [
+      567,
+      568,
+      569,
+      570
+    ],
+    "starts": [
+      204.515,
+      204.695,
+      205.130496,
+      206.67296
+    ],
+    "start_word": 204.4925,
+    "end_word": 206.6125
+  },
+  {
+    "line": 103,
+    "word": "Shake",
+    "notes": [
+      571,
+      572
+    ],
+    "starts": [
+      207.03,
+      207.225
+    ],
+    "start_word": 206.9125,
+    "end_word": 207.3525
+  },
+  {
+    "line": 103,
+    "word": "it",
+    "notes": [
+      573
+    ],
+    "starts": [
+      207.435
+    ],
+    "start_word": 207.5325,
+    "end_word": 207.6125
+  },
+  {
+    "line": 103,
+    "word": "up",
+    "notes": [
+      574
+    ],
+    "starts": [
+      207.615
+    ],
+    "start_word": 207.7725,
+    "end_word": 207.8325
+  },
+  {
+    "line": 104,
+    "word": "Shake",
+    "notes": [
+      575
+    ],
+    "starts": [
+      208.175
+    ],
+    "start_word": 208.0725,
+    "end_word": 208.4525
+  },
+  {
+    "line": 104,
+    "word": "up",
+    "notes": [
+      576
+    ],
+    "starts": [
+      208.545
+    ],
+    "start_word": 208.6525,
+    "end_word": 208.7525
+  },
+  {
+    "line": 104,
+    "word": "the",
+    "notes": [
+      577
+    ],
+    "starts": [
+      208.855
+    ],
+    "start_word": 208.8525,
+    "end_word": 209.0125
+  },
+  {
+    "line": 104,
+    "word": "happiness",
+    "notes": [
+      578,
+      579,
+      580,
+      581
+    ],
+    "starts": [
+      209.08,
+      209.415,
+      209.585,
+      209.78
+    ],
+    "start_word": 209.0925,
+    "end_word": 209.9525
+  },
+  {
+    "line": 105,
+    "word": "Wake",
+    "notes": [
+      582,
+      583,
+      584
+    ],
+    "starts": [
+      209.95,
+      210.115,
+      210.345
+    ],
+    "start_word": 209.9725,
+    "end_word": 210.3325
+  },
+  {
+    "line": 105,
+    "word": "it",
+    "notes": [
+      585
+    ],
+    "starts": [
+      210.53
+    ],
+    "start_word": 210.4725,
+    "end_word": 210.5125
+  },
+  {
+    "line": 105,
+    "word": "up",
+    "notes": [
+      586
+    ],
+    "starts": [
+      210.79
+    ],
+    "start_word": 210.8125,
+    "end_word": 210.8725
+  },
+  {
+    "line": 106,
+    "word": "Wake",
+    "notes": [
+      587
+    ],
+    "starts": [
+      211.09
+    ],
+    "start_word": 211.0925,
+    "end_word": 211.3725
+  },
+  {
+    "line": 106,
+    "word": "up",
+    "notes": [
+      588
+    ],
+    "starts": [
+      211.44
+    ],
+    "start_word": 211.5725,
+    "end_word": 211.6525
+  },
+  {
+    "line": 106,
+    "word": "the",
+    "notes": [
+      589
+    ],
+    "starts": [
+      211.755
+    ],
+    "start_word": 211.7525,
+    "end_word": 211.9925
+  },
+  {
+    "line": 106,
+    "word": "happiness",
+    "notes": [
+      590,
+      591,
+      592
+    ],
+    "starts": [
+      212.01,
+      212.335,
+      212.515
+    ],
+    "start_word": 212.0325,
+    "end_word": 212.8725
+  },
+  {
+    "line": 107,
+    "word": "Come",
+    "notes": [
+      593,
+      594
+    ],
+    "starts": [
+      212.885,
+      213.29
+    ],
+    "start_word": 212.9325,
+    "end_word": 213.1725
+  },
+  {
+    "line": 107,
+    "word": "on",
+    "notes": [
+      595
+    ],
+    "starts": [
+      213.46
+    ],
+    "start_word": 213.7125,
+    "end_word": 213.7725
+  },
+  {
+    "line": 107,
+    "word": "y'all",
+    "notes": [
+      596,
+      597
+    ],
+    "starts": [
+      213.865,
+      214.16
+    ],
+    "start_word": 213.9125,
+    "end_word": 214.3525
+  },
+  {
+    "line": 108,
+    "word": "It's",
+    "notes": [
+      598
+    ],
+    "starts": [
+      215.23
+    ],
+    "start_word": 215.2925,
+    "end_word": 215.3725
+  },
+  {
+    "line": 108,
+    "word": "Christmas",
+    "notes": [
+      599,
+      600
+    ],
+    "starts": [
+      215.51,
+      215.82
+    ],
+    "start_word": 215.4325,
+    "end_word": 216.0525
+  },
+  {
+    "line": 108,
+    "word": "time",
+    "notes": [
+      601,
+      602,
+      603,
+      604,
+      605,
+      606
+    ],
+    "starts": [
+      216.2,
+      216.38,
+      216.785,
+      217.0,
+      217.24,
+      217.855
+    ],
+    "start_word": 216.1525,
+    "end_word": 218.3125
+  },
+  {
+    "line": 110,
+    "word": "Ho",
+    "notes": [
+      607
+    ],
+    "starts": [
+      218.375
+    ],
+    "start_word": 218.3725,
+    "end_word": 218.4925
+  },
+  {
+    "line": 110,
+    "word": "Ho",
+    "notes": [
+      608
+    ],
+    "starts": [
+      218.72
+    ],
+    "start_word": 218.6525,
+    "end_word": 218.8725
+  },
+  {
+    "line": 110,
+    "word": "Ho",
+    "notes": [
+      609,
+      610,
+      611
+    ],
+    "starts": [
+      219.1,
+      219.475,
+      220.03
+    ],
+    "start_word": 219.0725,
+    "end_word": 219.9525
+  },
+  {
+    "line": 111,
+    "word": "Ho",
+    "notes": [
+      612
+    ],
+    "starts": [
+      221.28
+    ],
+    "start_word": 221.2725,
+    "end_word": 221.4125
+  },
+  {
+    "line": 111,
+    "word": "Ho",
+    "notes": [
+      613
+    ],
+    "starts": [
+      221.64
+    ],
+    "start_word": 221.6125,
+    "end_word": 221.8325
+  },
+  {
+    "line": 111,
+    "word": "Ho",
+    "notes": [
+      614,
+      615
+    ],
+    "starts": [
+      222.025,
+      222.215
+    ],
+    "start_word": 221.9925,
+    "end_word": 222.8725
+  },
+  {
+    "line": 112,
+    "word": "Ho",
+    "notes": [
+      616
+    ],
+    "starts": [
+      224.2
+    ],
+    "start_word": 224.2125,
+    "end_word": 224.3725
+  },
+  {
+    "line": 112,
+    "word": "Ho",
+    "notes": [
+      617
+    ],
+    "starts": [
+      224.575
+    ],
+    "start_word": 224.5525,
+    "end_word": 224.7525
+  },
+  {
+    "line": 112,
+    "word": "Ho",
+    "notes": [
+      618,
+      619,
+      620,
+      621
+    ],
+    "starts": [
+      224.94,
+      225.16,
+      225.53,
+      225.91
+    ],
+    "start_word": 224.9125,
+    "end_word": 226.0325
+  },
+  {
+    "line": 113,
+    "word": "It's",
+    "notes": [
+      622
+    ],
+    "starts": [
+      226.945
+    ],
+    "start_word": 226.9925,
+    "end_word": 227.0925
+  },
+  {
+    "line": 113,
+    "word": "Christmas",
+    "notes": [
+      623,
+      624,
+      625,
+      626,
+      627,
+      628
+    ],
+    "starts": [
+      227.205,
+      227.55,
+      227.905,
+      228.105,
+      228.26,
+      228.445
+    ],
+    "start_word": 227.1525,
+    "end_word": 227.7725
+  },
+  {
+    "line": 113,
+    "word": "time",
+    "notes": [],
+    "starts": [],
+    "start_word": 237.0325,
+    "end_word": 237.7525
+  }
+]

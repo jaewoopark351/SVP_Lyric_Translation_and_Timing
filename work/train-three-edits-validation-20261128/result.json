@@ -1,0 +1,146 @@
+{
+  "sha256": [
+    "5007d1198894f4b032661c2402d64d1d755571165ed0693edcc12cdcc5ceafd0",
+    "8142193cd6b55ade4f121cbc6a190323d642b3f3f2856707b6ad030f03aa7805",
+    "eb8d1dfa2aec5665a6e5bc30ec484832422ecb088c46f0c16b24dd96b107ff2d"
+  ],
+  "input_preserved": true,
+  "job": "aa0a2194-fc99-4dc1-b1fe-87d1ecb42501",
+  "designated_files": [
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\train-three-edits-validation-20261128\\outputs\\aa0a2194-fc99-4dc1-b1fe-87d1ecb42501\\Train - Shake Up Christmas 여자 커버_LYRICS_FILLED.svp",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\train-three-edits-validation-20261128\\outputs\\aa0a2194-fc99-4dc1-b1fe-87d1ecb42501\\Train - Shake Up Christmas 여자 커버 - Note comparison.csv",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\train-three-edits-validation-20261128\\outputs\\aa0a2194-fc99-4dc1-b1fe-87d1ecb42501\\Train - Shake Up Christmas 여자 커버 - Lyric verification.csv",
+    "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\train-three-edits-validation-20261128\\outputs\\aa0a2194-fc99-4dc1-b1fe-87d1ecb42501\\Train - Shake Up Christmas 여자 커버 - Verification.md"
+  ],
+  "diff_vs_5a171508": [
+    {
+      "note": "272",
+      "time": "96.715",
+      "before": "Get",
+      "after": "Give"
+    },
+    {
+      "note": "286",
+      "time": "100.96",
+      "before": "of",
+      "after": "to"
+    },
+    {
+      "note": "298",
+      "time": "105.435",
+      "before": "-",
+      "after": "And"
+    },
+    {
+      "note": "299",
+      "time": "105.61",
+      "before": "Let",
+      "after": "let"
+    }
+  ],
+  "other_changes_vs_12347272": 37,
+  "local_diff_vs_12347272": [],
+  "repeats": {
+    "policy": "observed-english-stanza-copies-v1",
+    "insertions": [
+      {
+        "after_line": 23,
+        "first_line": 18,
+        "last_line": 23,
+        "start_s": 49.2725,
+        "end_s": 60.6525,
+        "evidence": "UNPROMPTED_WORDS",
+        "edit_distance": 25,
+        "first_unit": 96,
+        "last_unit": 114
+      },
+      {
+        "after_line": 53,
+        "first_line": 48,
+        "last_line": 53,
+        "start_s": 128.2125,
+        "end_s": 139.4525,
+        "evidence": "UNPROMPTED_WORDS",
+        "edit_distance": 23,
+        "first_unit": 266,
+        "last_unit": 289
+      },
+      {
+        "after_line": 69,
+        "first_line": 64,
+        "last_line": 69,
+        "start_s": 174.9925,
+        "end_s": 185.8325,
+        "evidence": "UNPROMPTED_WORDS",
+        "edit_distance": 22,
+        "first_unit": 350,
+        "last_unit": 371
+      },
+      {
+        "after_line": 78,
+        "first_line": 73,
+        "last_line": 78,
+        "start_s": 207.16,
+        "end_s": 217.82,
+        "evidence": "VOCAL_SPECTRAL_RECURRENCE",
+        "template_matches": [
+          {
+            "start_s": 49.2725,
+            "correlation": 0.6445,
+            "thirds": [
+              0.577,
+              0.5193,
+              0.7556
+            ],
+            "tail": 0.6255
+          },
+          {
+            "start_s": 128.2125,
+            "correlation": 0.6749,
+            "thirds": [
+              0.5701,
+              0.526,
+              0.7914
+            ],
+            "tail": 0.6999
+          },
+          {
+            "start_s": 174.9925,
+            "correlation": 0.6831,
+            "thirds": [
+              0.5798,
+              0.5357,
+              0.8095
+            ],
+            "tail": 0.6676
+          }
+        ]
+      }
+    ],
+    "refined_intervals": [
+      {
+        "first_word": 343,
+        "word_stop": 363,
+        "start_s": 174.9925,
+        "end_s": 185.8325
+      },
+      {
+        "first_word": 366,
+        "word_stop": 386,
+        "start_s": 196.24,
+        "end_s": 206.9
+      },
+      {
+        "first_word": 386,
+        "word_stop": 406,
+        "start_s": 207.16,
+        "end_s": 217.82
+      }
+    ]
+  },
+  "word_count": 326,
+  "assigned": 406,
+  "unplaced": 0,
+  "unknown": 41,
+  "verified_lyrics_only": true
+}

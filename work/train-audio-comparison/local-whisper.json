@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "duration": 241.03,
+    "sample_rate": 44100,
+    "channels": 2,
+    "frames": 10629423,
+    "subtype": "PCM_16",
+    "model_sample_rate": 16000
+  },
+  "windows": [
+    [
+      92,
+      107,
+      "<|0.00|> East and the West and maybe every once in a while you give my grandma a reason to smile<|7.36|><|7.36|> tis the season to smile it's cold but we'll be freezing in style and let me meet a girl<|15.00|>"
+    ],
+    [
+      96,
+      112,
+      "<|0.00|> you give my grandma a reason to smile tis the season to smile it's cold but we'll be freezing<|8.32|><|8.32|> in style and let me meet a girl one day that wants to spread some love this way we can let<|16.00|>"
+    ],
+    [
+      98,
+      106,
+      "<|0.00|> reason to smile. Tis the season to smile. It's cold, but we'll be freezing in style. Let me<|8.00|>"
+    ],
+    [
+      100,
+      118,
+      "<|0.00|> the season to smile.<|1.68|><|1.96|> It's cold, but we'll be freezing<|4.08|><|4.08|> in style. Let me<|6.06|><|6.06|> meet a girl one day that<|8.14|><|8.14|> wants to spread some love<|9.96|><|9.96|> this way. We can let<|12.06|><|12.06|> our souls run free and<|13.96|><|13.96|> she can open some happiness<|16.30|><|16.30|> with me. Shake it up,<|18.00|>"
+    ],
+    [
+      103,
+      114,
+      "<|0.00|> We'll be freezing in style.<|2.22|><|2.46|> Let me meet a girl one day that wants to spread some love this way.<|7.82|><|8.24|> We can let our souls run free.<|10.66|>"
+    ],
+    [
+      96,
+      102,
+      "<|0.00|> you give my grandma a reason to smile tis the season to smile<|6.00|>"
+    ]
+  ]
+}

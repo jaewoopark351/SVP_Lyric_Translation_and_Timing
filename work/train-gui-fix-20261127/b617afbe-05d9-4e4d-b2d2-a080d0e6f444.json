@@ -1,0 +1,442 @@
+{
+  "url": "http://127.0.0.1:28670",
+  "app_id": 2853493733736801256,
+  "job": "b617afbe-05d9-4e4d-b2d2-a080d0e6f444",
+  "svp": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\outputs\\b617afbe-05d9-4e4d-b2d2-a080d0e6f444\\Train - Shake Up Christmas 여자 커버_LYRICS_FILLED.svp",
+  "immutable_ids": 629,
+  "source_sha256": [
+    "5007d1198894f4b032661c2402d64d1d755571165ed0693edcc12cdcc5ceafd0",
+    "8142193cd6b55ade4f121cbc6a190323d642b3f3f2856707b6ad030f03aa7805",
+    "eb8d1dfa2aec5665a6e5bc30ec484832422ecb088c46f0c16b24dd96b107ff2d"
+  ],
+  "downloads_verified": 4,
+  "fresh_session_and_disk_recovery": true,
+  "summary": {
+    "word_count": 405,
+    "source_word_count": 325,
+    "unplaced_words": 0,
+    "unresolved_notes": 45,
+    "unknown_words": 199,
+    "symbol_risks": 0,
+    "preservation": "PASS",
+    "parse": "PASS",
+    "overall": "NOT_VERIFIED"
+  },
+  "words_in_csv": 405,
+  "cross_track_continuations": [],
+  "unplaced_words": [],
+  "audible_reference_checks": {
+    "all_eight_chorus_starts_within_0.35_s": true,
+    "secondary_nine_text_and_symbols": true,
+    "main_next_nine_text_and_symbols": true,
+    "verse_tail_completed_before_chorus_handoff": true
+  },
+  "spans": [
+    {
+      "start": 114.34,
+      "end": 118.94,
+      "track": 1,
+      "old": [
+        "She",
+        "can",
+        "open",
+        "+",
+        "some",
+        "-",
+        "-",
+        "-",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la"
+      ],
+      "new": [
+        "She",
+        "can",
+        "open",
+        "+",
+        "some",
+        "happiness",
+        "+",
+        "+",
+        "with",
+        "me",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la"
+      ]
+    },
+    {
+      "start": 117.33,
+      "end": 120.251,
+      "track": 3,
+      "old": [
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la"
+      ],
+      "new": [
+        "Shake",
+        "it",
+        "up",
+        "Shake",
+        "up",
+        "the",
+        "happiness",
+        "+",
+        "+"
+      ]
+    },
+    {
+      "start": 120.254,
+      "end": 123.16,
+      "track": 1,
+      "old": [
+        "la",
+        "la",
+        "la",
+        "with",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "new": [
+        "Wake",
+        "it",
+        "up",
+        "Wake",
+        "up",
+        "the",
+        "happiness",
+        "+",
+        "+"
+      ]
+    },
+    {
+      "start": 123.16,
+      "end": 128,
+      "track": 1,
+      "old": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "la",
+        "la",
+        "me",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "new": [
+        "Come",
+        "on",
+        "y'all",
+        "-",
+        "It's",
+        "Christmas",
+        "+",
+        "time",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    {
+      "start": 128.26,
+      "end": 131.17,
+      "track": 1,
+      "old": [
+        "Shake",
+        "it",
+        "up",
+        "Shake",
+        "up",
+        "the",
+        "happiness",
+        "+",
+        "+"
+      ],
+      "new": [
+        "Shake",
+        "it",
+        "up",
+        "Shake",
+        "up",
+        "the",
+        "happiness",
+        "+",
+        "+"
+      ]
+    },
+    {
+      "start": 226.8,
+      "end": 230,
+      "track": 1,
+      "old": [
+        "It's",
+        "Christmas",
+        "+",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "new": [
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "la",
+        "-"
+      ]
+    }
+  ],
+  "original_placeholders": [
+    "134",
+    "135",
+    "136",
+    "137",
+    "335",
+    "337",
+    "339",
+    "340",
+    "342",
+    "344",
+    "345",
+    "516",
+    "517",
+    "518",
+    "519",
+    "520",
+    "521",
+    "522",
+    "523",
+    "536",
+    "537",
+    "606",
+    "607",
+    "608",
+    "609",
+    "610",
+    "611",
+    "612",
+    "613",
+    "614",
+    "615",
+    "616",
+    "617",
+    "618",
+    "619",
+    "620",
+    "621",
+    "622",
+    "623",
+    "624",
+    "625",
+    "626",
+    "627",
+    "628",
+    "629"
+  ],
+  "chorus_word_starts": [
+    [
+      "3.7",
+      "Shake",
+      "1"
+    ],
+    [
+      "6.525",
+      "Wake",
+      "1"
+    ],
+    [
+      "9.485",
+      "Shake",
+      "1"
+    ],
+    [
+      "38.39",
+      "Shake",
+      "1"
+    ],
+    [
+      "39.335",
+      "Shake",
+      "1"
+    ],
+    [
+      "41.305",
+      "Wake",
+      "1"
+    ],
+    [
+      "42.19",
+      "Wake",
+      "1"
+    ],
+    [
+      "49.325",
+      "Shake",
+      "1"
+    ],
+    [
+      "50.28",
+      "Shake",
+      "1"
+    ],
+    [
+      "52.235",
+      "Wake",
+      "1"
+    ],
+    [
+      "53.17",
+      "Wake",
+      "1"
+    ],
+    [
+      "117.335906",
+      "Shake",
+      "3"
+    ],
+    [
+      "118.280906",
+      "Shake",
+      "3"
+    ],
+    [
+      "120.255",
+      "Wake",
+      "1"
+    ],
+    [
+      "121.155",
+      "Wake",
+      "1"
+    ],
+    [
+      "128.275",
+      "Shake",
+      "1"
+    ],
+    [
+      "129.23",
+      "Shake",
+      "1"
+    ],
+    [
+      "131.18",
+      "Wake",
+      "1"
+    ],
+    [
+      "132.105",
+      "Wake",
+      "1"
+    ],
+    [
+      "164.125",
+      "Shake",
+      "1"
+    ],
+    [
+      "165.065",
+      "Shake",
+      "1"
+    ],
+    [
+      "167.02",
+      "Wake",
+      "1"
+    ],
+    [
+      "167.925",
+      "Wake",
+      "1"
+    ],
+    [
+      "175.065",
+      "Shake",
+      "1"
+    ],
+    [
+      "176.015",
+      "Shake",
+      "1"
+    ],
+    [
+      "177.975",
+      "Wake",
+      "1"
+    ],
+    [
+      "178.895",
+      "Wake",
+      "1"
+    ],
+    [
+      "196.285",
+      "Shake",
+      "1"
+    ],
+    [
+      "197.225",
+      "Shake",
+      "1"
+    ],
+    [
+      "199.18",
+      "Wake",
+      "1"
+    ],
+    [
+      "200.12",
+      "Wake",
+      "1"
+    ],
+    [
+      "207.03",
+      "Shake",
+      "1"
+    ],
+    [
+      "208.175",
+      "Shake",
+      "1"
+    ],
+    [
+      "209.95",
+      "Wake",
+      "1"
+    ],
+    [
+      "211.09",
+      "Wake",
+      "1"
+    ]
+  ]
+}

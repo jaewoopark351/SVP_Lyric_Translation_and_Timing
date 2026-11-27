@@ -1,0 +1,7811 @@
+{
+  "signature": "2efe106bbf3e9fbd1ade44b3d2b4399f42c071980b802629ea189de4a4b3dbb8",
+  "words": [
+    {
+      "column": 1,
+      "line": 1,
+      "normalized": "shake",
+      "reason": "",
+      "source": "Shake",
+      "status": "AUTO",
+      "word_index": 0,
+      "start": 3.52,
+      "end": 3.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        3
+      ],
+      "observed_units": [
+        {
+          "text": "shake",
+          "start": 3.52,
+          "end": 3.92
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 1,
+      "normalized": "up",
+      "reason": "",
+      "source": "up",
+      "status": "AUTO",
+      "word_index": 1,
+      "start": 4.08,
+      "end": 4.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        4
+      ],
+      "observed_units": [
+        {
+          "text": "up",
+          "start": 4.08,
+          "end": 4.16
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 1,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 2,
+      "start": 4.16,
+      "end": 4.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        5
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 4.16,
+          "end": 4.32
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 1,
+      "normalized": "happiness",
+      "reason": "",
+      "source": "happiness",
+      "status": "AUTO",
+      "word_index": 3,
+      "start": 4.32,
+      "end": 5.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        6
+      ],
+      "observed_units": [
+        {
+          "text": "happiness",
+          "start": 4.32,
+          "end": 5.84
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 2,
+      "normalized": "wake",
+      "reason": "",
+      "source": "Wake",
+      "status": "AUTO",
+      "word_index": 4,
+      "start": 6.4,
+      "end": 6.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        7
+      ],
+      "observed_units": [
+        {
+          "text": "wake",
+          "start": 6.4,
+          "end": 6.88
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 2,
+      "normalized": "up",
+      "reason": "",
+      "source": "up",
+      "status": "AUTO",
+      "word_index": 5,
+      "start": 6.88,
+      "end": 7.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        8
+      ],
+      "observed_units": [
+        {
+          "text": "up",
+          "start": 6.88,
+          "end": 7.04
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 2,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 6,
+      "start": 7.04,
+      "end": 7.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        9
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 7.04,
+          "end": 7.2
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 2,
+      "normalized": "happiness",
+      "reason": "",
+      "source": "happiness",
+      "status": "AUTO",
+      "word_index": 7,
+      "start": 7.2,
+      "end": 8.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        10
+      ],
+      "observed_units": [
+        {
+          "text": "happiness",
+          "start": 7.2,
+          "end": 8.8
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 3,
+      "normalized": "shake",
+      "reason": "",
+      "source": "Shake",
+      "status": "AUTO",
+      "word_index": 8,
+      "start": 9.28,
+      "end": 9.6,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        11
+      ],
+      "observed_units": [
+        {
+          "text": "shake",
+          "start": 9.28,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 3,
+      "normalized": "up",
+      "reason": "",
+      "source": "up",
+      "status": "AUTO",
+      "word_index": 9,
+      "start": 9.76,
+      "end": 10.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        12
+      ],
+      "observed_units": [
+        {
+          "text": "up",
+          "start": 9.76,
+          "end": 10.0
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 3,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 10,
+      "start": 10.0,
+      "end": 10.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        13
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 10.0,
+          "end": 10.08
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 3,
+      "normalized": "happiness",
+      "reason": "",
+      "source": "happiness",
+      "status": "AUTO",
+      "word_index": 11,
+      "start": 10.08,
+      "end": 11.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        14
+      ],
+      "observed_units": [
+        {
+          "text": "happiness",
+          "start": 10.08,
+          "end": 11.68
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 4,
+      "normalized": "it's",
+      "reason": "",
+      "source": "It's",
+      "status": "AUTO",
+      "word_index": 12,
+      "start": 12.0,
+      "end": 12.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        15
+      ],
+      "observed_units": [
+        {
+          "text": "it's",
+          "start": 12.0,
+          "end": 12.16
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 4,
+      "normalized": "christmas",
+      "reason": "",
+      "source": "Christmas",
+      "status": "AUTO",
+      "word_index": 13,
+      "start": 12.16,
+      "end": 12.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        16
+      ],
+      "observed_units": [
+        {
+          "text": "christmas",
+          "start": 12.16,
+          "end": 12.56
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 4,
+      "normalized": "time",
+      "reason": "",
+      "source": "time",
+      "status": "AUTO",
+      "word_index": 14,
+      "start": 12.56,
+      "end": 14.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        17
+      ],
+      "observed_units": [
+        {
+          "text": "time",
+          "start": 12.56,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 6,
+      "normalized": "there's",
+      "reason": "",
+      "source": "There's",
+      "status": "AUTO",
+      "word_index": 15,
+      "start": 14.96,
+      "end": 15.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        18
+      ],
+      "observed_units": [
+        {
+          "text": "there's",
+          "start": 14.96,
+          "end": 15.2
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 6,
+      "normalized": "a",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "a",
+      "status": "UNKNOWN",
+      "word_index": 16,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 6,
+      "normalized": "story",
+      "reason": "",
+      "source": "story",
+      "status": "AUTO",
+      "word_index": 17,
+      "start": 15.2,
+      "end": 15.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        20
+      ],
+      "observed_units": [
+        {
+          "text": "story",
+          "start": 15.2,
+          "end": 15.68
+        }
+      ]
+    },
+    {
+      "column": 17,
+      "line": 6,
+      "normalized": "that",
+      "reason": "",
+      "source": "that",
+      "status": "AUTO",
+      "word_index": 18,
+      "start": 15.68,
+      "end": 15.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        21
+      ],
+      "observed_units": [
+        {
+          "text": "that",
+          "start": 15.68,
+          "end": 15.92
+        }
+      ]
+    },
+    {
+      "column": 22,
+      "line": 6,
+      "normalized": "i",
+      "reason": "",
+      "source": "I",
+      "status": "AUTO",
+      "word_index": 19,
+      "start": 15.92,
+      "end": 16.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        22
+      ],
+      "observed_units": [
+        {
+          "text": "i",
+          "start": 15.92,
+          "end": 16.16
+        }
+      ]
+    },
+    {
+      "column": 24,
+      "line": 6,
+      "normalized": "was",
+      "reason": "",
+      "source": "was",
+      "status": "AUTO",
+      "word_index": 20,
+      "start": 16.16,
+      "end": 16.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        23
+      ],
+      "observed_units": [
+        {
+          "text": "was",
+          "start": 16.16,
+          "end": 16.56
+        }
+      ]
+    },
+    {
+      "column": 28,
+      "line": 6,
+      "normalized": "told",
+      "reason": "",
+      "source": "told",
+      "status": "AUTO",
+      "word_index": 21,
+      "start": 16.56,
+      "end": 17.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        24
+      ],
+      "observed_units": [
+        {
+          "text": "told",
+          "start": 16.56,
+          "end": 17.2
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 7,
+      "normalized": "and",
+      "reason": "",
+      "source": "And",
+      "status": "AUTO",
+      "word_index": 22,
+      "start": 17.2,
+      "end": 17.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        25
+      ],
+      "observed_units": [
+        {
+          "text": "and",
+          "start": 17.2,
+          "end": 17.36
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 7,
+      "normalized": "i",
+      "reason": "",
+      "source": "I",
+      "status": "AUTO",
+      "word_index": 23,
+      "start": 17.36,
+      "end": 17.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        26
+      ],
+      "observed_units": [
+        {
+          "text": "i",
+          "start": 17.36,
+          "end": 17.52
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 7,
+      "normalized": "wanna",
+      "reason": "",
+      "source": "wanna",
+      "status": "AUTO",
+      "word_index": 24,
+      "start": 17.52,
+      "end": 17.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        27
+      ],
+      "observed_units": [
+        {
+          "text": "wanna",
+          "start": 17.52,
+          "end": 17.84
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 7,
+      "normalized": "tell",
+      "reason": "",
+      "source": "tell",
+      "status": "AUTO",
+      "word_index": 25,
+      "start": 17.84,
+      "end": 18.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        28
+      ],
+      "observed_units": [
+        {
+          "text": "tell",
+          "start": 17.84,
+          "end": 18.16
+        }
+      ]
+    },
+    {
+      "column": 18,
+      "line": 7,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 26,
+      "start": 18.16,
+      "end": 18.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        29
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 18.16,
+          "end": 18.24
+        }
+      ]
+    },
+    {
+      "column": 22,
+      "line": 7,
+      "normalized": "world",
+      "reason": "",
+      "source": "world",
+      "status": "AUTO",
+      "word_index": 27,
+      "start": 18.24,
+      "end": 18.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        30
+      ],
+      "observed_units": [
+        {
+          "text": "world",
+          "start": 18.24,
+          "end": 18.72
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 8,
+      "normalized": "before",
+      "reason": "",
+      "source": "Before",
+      "status": "AUTO",
+      "word_index": 28,
+      "start": 18.72,
+      "end": 19.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        31
+      ],
+      "observed_units": [
+        {
+          "text": "before",
+          "start": 18.72,
+          "end": 19.2
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 8,
+      "normalized": "i",
+      "reason": "",
+      "source": "I",
+      "status": "AUTO",
+      "word_index": 29,
+      "start": 19.2,
+      "end": 19.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        32
+      ],
+      "observed_units": [
+        {
+          "text": "i",
+          "start": 19.2,
+          "end": 19.36
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 8,
+      "normalized": "get",
+      "reason": "",
+      "source": "get",
+      "status": "AUTO",
+      "word_index": 30,
+      "start": 19.36,
+      "end": 19.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        33
+      ],
+      "observed_units": [
+        {
+          "text": "get",
+          "start": 19.36,
+          "end": 19.68
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 8,
+      "normalized": "to",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "to",
+      "status": "UNKNOWN",
+      "word_index": 31,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 17,
+      "line": 8,
+      "normalized": "old",
+      "reason": "",
+      "source": "old",
+      "status": "AUTO",
+      "word_index": 32,
+      "start": 19.84,
+      "end": 20.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        35
+      ],
+      "observed_units": [
+        {
+          "text": "old",
+          "start": 19.84,
+          "end": 20.56
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 9,
+      "normalized": "and",
+      "reason": "",
+      "source": "And",
+      "status": "AUTO",
+      "word_index": 33,
+      "start": 20.64,
+      "end": 20.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        36
+      ],
+      "observed_units": [
+        {
+          "text": "and",
+          "start": 20.64,
+          "end": 20.8
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 9,
+      "normalized": "don't",
+      "reason": "",
+      "source": "don't",
+      "status": "AUTO",
+      "word_index": 34,
+      "start": 20.8,
+      "end": 21.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        37
+      ],
+      "observed_units": [
+        {
+          "text": "don't",
+          "start": 20.8,
+          "end": 21.04
+        }
+      ]
+    },
+    {
+      "column": 11,
+      "line": 9,
+      "normalized": "remember",
+      "reason": "",
+      "source": "remember",
+      "status": "AUTO",
+      "word_index": 35,
+      "start": 21.2,
+      "end": 21.6,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        38
+      ],
+      "observed_units": [
+        {
+          "text": "remember",
+          "start": 21.2,
+          "end": 21.6
+        }
+      ]
+    },
+    {
+      "column": 20,
+      "line": 9,
+      "normalized": "it",
+      "reason": "",
+      "source": "it",
+      "status": "AUTO",
+      "word_index": 36,
+      "start": 21.76,
+      "end": 21.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        39
+      ],
+      "observed_units": [
+        {
+          "text": "it",
+          "start": 21.76,
+          "end": 21.92
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 10,
+      "normalized": "so",
+      "reason": "",
+      "source": "So",
+      "status": "AUTO",
+      "word_index": 37,
+      "start": 22.08,
+      "end": 22.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        40
+      ],
+      "observed_units": [
+        {
+          "text": "so",
+          "start": 22.08,
+          "end": 22.16
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 10,
+      "normalized": "let's",
+      "reason": "",
+      "source": "let's",
+      "status": "AUTO",
+      "word_index": 38,
+      "start": 22.16,
+      "end": 22.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        41
+      ],
+      "observed_units": [
+        {
+          "text": "let's",
+          "start": 22.16,
+          "end": 22.48
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 10,
+      "normalized": "december",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "December",
+      "status": "UNKNOWN",
+      "word_index": 39,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 19,
+      "line": 10,
+      "normalized": "it",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 40,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 11,
+      "normalized": "and",
+      "reason": "",
+      "source": "And",
+      "status": "AUTO",
+      "word_index": 41,
+      "start": 23.52,
+      "end": 23.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        44
+      ],
+      "observed_units": [
+        {
+          "text": "and",
+          "start": 23.52,
+          "end": 23.76
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 11,
+      "normalized": "reassemble",
+      "reason": "",
+      "source": "reassemble",
+      "status": "AUTO",
+      "word_index": 42,
+      "start": 23.76,
+      "end": 24.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        45
+      ],
+      "observed_units": [
+        {
+          "text": "reassemble",
+          "start": 23.76,
+          "end": 24.56
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 11,
+      "normalized": "it",
+      "reason": "",
+      "source": "it",
+      "status": "AUTO",
+      "word_index": 43,
+      "start": 24.56,
+      "end": 24.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        46
+      ],
+      "observed_units": [
+        {
+          "text": "it",
+          "start": 24.56,
+          "end": 24.8
+        }
+      ]
+    },
+    {
+      "column": 19,
+      "line": 11,
+      "normalized": "oh",
+      "reason": "",
+      "source": "oh",
+      "status": "AUTO",
+      "word_index": 44,
+      "start": 24.96,
+      "end": 25.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        47
+      ],
+      "observed_units": [
+        {
+          "text": "oh",
+          "start": 24.96,
+          "end": 25.44
+        }
+      ]
+    },
+    {
+      "column": 22,
+      "line": 11,
+      "normalized": "yeah",
+      "reason": "",
+      "source": "yeah",
+      "status": "AUTO",
+      "word_index": 45,
+      "start": 25.44,
+      "end": 26.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        48
+      ],
+      "observed_units": [
+        {
+          "text": "yeah",
+          "start": 25.44,
+          "end": 26.16
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 13,
+      "normalized": "once",
+      "reason": "",
+      "source": "Once",
+      "status": "AUTO",
+      "word_index": 46,
+      "start": 26.16,
+      "end": 26.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        49
+      ],
+      "observed_units": [
+        {
+          "text": "once",
+          "start": 26.16,
+          "end": 26.24
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 13,
+      "normalized": "upon",
+      "reason": "",
+      "source": "upon",
+      "status": "AUTO",
+      "word_index": 47,
+      "start": 26.56,
+      "end": 26.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        50
+      ],
+      "observed_units": [
+        {
+          "text": "upon",
+          "start": 26.56,
+          "end": 26.96
+        }
+      ]
+    },
+    {
+      "column": 11,
+      "line": 13,
+      "normalized": "a",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "a",
+      "status": "UNKNOWN",
+      "word_index": 48,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 13,
+      "normalized": "time",
+      "reason": "",
+      "source": "time",
+      "status": "AUTO",
+      "word_index": 49,
+      "start": 26.96,
+      "end": 27.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        52
+      ],
+      "observed_units": [
+        {
+          "text": "time",
+          "start": 26.96,
+          "end": 27.52
+        }
+      ]
+    },
+    {
+      "column": 18,
+      "line": 13,
+      "normalized": "in",
+      "reason": "",
+      "source": "in",
+      "status": "AUTO",
+      "word_index": 50,
+      "start": 27.52,
+      "end": 27.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        53
+      ],
+      "observed_units": [
+        {
+          "text": "in",
+          "start": 27.52,
+          "end": 27.68
+        }
+      ]
+    },
+    {
+      "column": 21,
+      "line": 13,
+      "normalized": "a",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "a",
+      "status": "UNKNOWN",
+      "word_index": 51,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 23,
+      "line": 13,
+      "normalized": "town",
+      "reason": "",
+      "source": "town",
+      "status": "AUTO",
+      "word_index": 52,
+      "start": 27.68,
+      "end": 28.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        55
+      ],
+      "observed_units": [
+        {
+          "text": "town",
+          "start": 27.68,
+          "end": 28.16
+        }
+      ]
+    },
+    {
+      "column": 28,
+      "line": 13,
+      "normalized": "like",
+      "reason": "",
+      "source": "like",
+      "status": "AUTO",
+      "word_index": 53,
+      "start": 28.16,
+      "end": 28.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        56
+      ],
+      "observed_units": [
+        {
+          "text": "like",
+          "start": 28.16,
+          "end": 28.56
+        }
+      ]
+    },
+    {
+      "column": 33,
+      "line": 13,
+      "normalized": "this",
+      "reason": "",
+      "source": "this",
+      "status": "AUTO",
+      "word_index": 54,
+      "start": 28.56,
+      "end": 29.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        57
+      ],
+      "observed_units": [
+        {
+          "text": "this",
+          "start": 28.56,
+          "end": 29.2
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 14,
+      "normalized": "a",
+      "reason": "",
+      "source": "A",
+      "status": "AUTO",
+      "word_index": 55,
+      "start": 29.44,
+      "end": 29.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        58
+      ],
+      "observed_units": [
+        {
+          "text": "a",
+          "start": 29.44,
+          "end": 29.52
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "line": 14,
+      "normalized": "little",
+      "reason": "",
+      "source": "little",
+      "status": "AUTO",
+      "word_index": 56,
+      "start": 29.52,
+      "end": 29.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        59
+      ],
+      "observed_units": [
+        {
+          "text": "little",
+          "start": 29.52,
+          "end": 29.92
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 14,
+      "normalized": "girl",
+      "reason": "",
+      "source": "girl",
+      "status": "AUTO",
+      "word_index": 57,
+      "start": 29.92,
+      "end": 30.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        60
+      ],
+      "observed_units": [
+        {
+          "text": "girl",
+          "start": 29.92,
+          "end": 30.32
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 14,
+      "normalized": "made",
+      "reason": "",
+      "source": "made",
+      "status": "AUTO",
+      "word_index": 58,
+      "start": 30.32,
+      "end": 30.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        61
+      ],
+      "observed_units": [
+        {
+          "text": "made",
+          "start": 30.32,
+          "end": 30.56
+        }
+      ]
+    },
+    {
+      "column": 20,
+      "line": 14,
+      "normalized": "a",
+      "reason": "",
+      "source": "a",
+      "status": "AUTO",
+      "word_index": 59,
+      "start": 30.56,
+      "end": 30.64,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        62
+      ],
+      "observed_units": [
+        {
+          "text": "a",
+          "start": 30.56,
+          "end": 30.64
+        }
+      ]
+    },
+    {
+      "column": 22,
+      "line": 14,
+      "normalized": "great",
+      "reason": "",
+      "source": "great",
+      "status": "AUTO",
+      "word_index": 60,
+      "start": 30.64,
+      "end": 31.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        63
+      ],
+      "observed_units": [
+        {
+          "text": "great",
+          "start": 30.64,
+          "end": 31.04
+        }
+      ]
+    },
+    {
+      "column": 28,
+      "line": 14,
+      "normalized": "big",
+      "reason": "",
+      "source": "big",
+      "status": "AUTO",
+      "word_index": 61,
+      "start": 31.12,
+      "end": 31.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        64
+      ],
+      "observed_units": [
+        {
+          "text": "big",
+          "start": 31.12,
+          "end": 31.44
+        }
+      ]
+    },
+    {
+      "column": 32,
+      "line": 14,
+      "normalized": "wish",
+      "reason": "",
+      "source": "wish",
+      "status": "AUTO",
+      "word_index": 62,
+      "start": 31.44,
+      "end": 32.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        65
+      ],
+      "observed_units": [
+        {
+          "text": "wish",
+          "start": 31.44,
+          "end": 32.16
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 15,
+      "normalized": "to",
+      "reason": "",
+      "source": "To",
+      "status": "AUTO",
+      "word_index": 63,
+      "start": 32.32,
+      "end": 32.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        66
+      ],
+      "observed_units": [
+        {
+          "text": "to",
+          "start": 32.32,
+          "end": 32.4
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 15,
+      "normalized": "fill",
+      "reason": "",
+      "source": "fill",
+      "status": "AUTO",
+      "word_index": 64,
+      "start": 32.4,
+      "end": 32.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        67
+      ],
+      "observed_units": [
+        {
+          "text": "fill",
+          "start": 32.4,
+          "end": 32.72
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 15,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 65,
+      "start": 32.72,
+      "end": 32.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        68
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 32.72,
+          "end": 32.88
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 15,
+      "normalized": "world",
+      "reason": "",
+      "source": "world",
+      "status": "AUTO",
+      "word_index": 66,
+      "start": 32.88,
+      "end": 33.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        69
+      ],
+      "observed_units": [
+        {
+          "text": "world",
+          "start": 32.88,
+          "end": 33.28
+        }
+      ]
+    },
+    {
+      "column": 19,
+      "line": 15,
+      "normalized": "full",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "full",
+      "status": "UNKNOWN",
+      "word_index": 67,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 24,
+      "line": 15,
+      "normalized": "of",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "of",
+      "status": "UNKNOWN",
+      "word_index": 68,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 27,
+      "line": 15,
+      "normalized": "happiness",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "happiness",
+      "status": "UNKNOWN",
+      "word_index": 69,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 16,
+      "normalized": "and",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "And",
+      "status": "UNKNOWN",
+      "word_index": 70,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 16,
+      "normalized": "be",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "be",
+      "status": "UNKNOWN",
+      "word_index": 71,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 16,
+      "normalized": "on",
+      "reason": "",
+      "source": "on",
+      "status": "AUTO",
+      "word_index": 72,
+      "start": 44.4,
+      "end": 44.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        92
+      ],
+      "observed_units": [
+        {
+          "text": "on",
+          "start": 44.4,
+          "end": 44.88
+        }
+      ]
+    },
+    {
+      "column": 11,
+      "line": 16,
+      "normalized": "santa's",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Santa's",
+      "status": "UNKNOWN",
+      "word_index": 73,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 19,
+      "line": 16,
+      "normalized": "magic",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "magic",
+      "status": "UNKNOWN",
+      "word_index": 74,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 25,
+      "line": 16,
+      "normalized": "list",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "list",
+      "status": "UNKNOWN",
+      "word_index": 75,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 18,
+      "normalized": "shake",
+      "reason": "",
+      "source": "Shake",
+      "status": "AUTO",
+      "word_index": 76,
+      "start": 46.72,
+      "end": 49.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        97
+      ],
+      "observed_units": [
+        {
+          "text": "shake",
+          "start": 46.72,
+          "end": 49.44
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 18,
+      "normalized": "it",
+      "reason": "",
+      "source": "it",
+      "status": "AUTO",
+      "word_index": 77,
+      "start": 49.52,
+      "end": 49.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        98
+      ],
+      "observed_units": [
+        {
+          "text": "it",
+          "start": 49.52,
+          "end": 49.76
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 18,
+      "normalized": "up",
+      "reason": "",
+      "source": "up",
+      "status": "AUTO",
+      "word_index": 78,
+      "start": 49.76,
+      "end": 50.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        99
+      ],
+      "observed_units": [
+        {
+          "text": "up",
+          "start": 49.76,
+          "end": 50.0
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 19,
+      "normalized": "shake",
+      "reason": "",
+      "source": "Shake",
+      "status": "AUTO",
+      "word_index": 79,
+      "start": 50.24,
+      "end": 50.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        100
+      ],
+      "observed_units": [
+        {
+          "text": "shake",
+          "start": 50.24,
+          "end": 50.48
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 19,
+      "normalized": "up",
+      "reason": "",
+      "source": "up",
+      "status": "AUTO",
+      "word_index": 80,
+      "start": 50.72,
+      "end": 50.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        101
+      ],
+      "observed_units": [
+        {
+          "text": "up",
+          "start": 50.72,
+          "end": 50.96
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 19,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 81,
+      "start": 50.96,
+      "end": 51.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        102
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 50.96,
+          "end": 51.04
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 19,
+      "normalized": "happiness",
+      "reason": "",
+      "source": "happiness",
+      "status": "AUTO",
+      "word_index": 82,
+      "start": 51.04,
+      "end": 52.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        103
+      ],
+      "observed_units": [
+        {
+          "text": "happiness",
+          "start": 51.04,
+          "end": 52.16
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 20,
+      "normalized": "wake",
+      "reason": "",
+      "source": "Wake",
+      "status": "AUTO",
+      "word_index": 83,
+      "start": 52.16,
+      "end": 52.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        104
+      ],
+      "observed_units": [
+        {
+          "text": "wake",
+          "start": 52.16,
+          "end": 52.48
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 20,
+      "normalized": "it",
+      "reason": "",
+      "source": "it",
+      "status": "AUTO",
+      "word_index": 84,
+      "start": 52.48,
+      "end": 52.64,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        105
+      ],
+      "observed_units": [
+        {
+          "text": "it",
+          "start": 52.48,
+          "end": 52.64
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 20,
+      "normalized": "up",
+      "reason": "",
+      "source": "up",
+      "status": "AUTO",
+      "word_index": 85,
+      "start": 52.64,
+      "end": 52.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        106
+      ],
+      "observed_units": [
+        {
+          "text": "up",
+          "start": 52.64,
+          "end": 52.96
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 21,
+      "normalized": "wake",
+      "reason": "",
+      "source": "Wake",
+      "status": "AUTO",
+      "word_index": 86,
+      "start": 53.12,
+      "end": 53.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        107
+      ],
+      "observed_units": [
+        {
+          "text": "wake",
+          "start": 53.12,
+          "end": 53.28
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 21,
+      "normalized": "up",
+      "reason": "",
+      "source": "up",
+      "status": "AUTO",
+      "word_index": 87,
+      "start": 53.6,
+      "end": 53.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        108
+      ],
+      "observed_units": [
+        {
+          "text": "up",
+          "start": 53.6,
+          "end": 53.84
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 21,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 88,
+      "start": 53.84,
+      "end": 53.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        109
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 53.84,
+          "end": 53.92
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 21,
+      "normalized": "happiness",
+      "reason": "",
+      "source": "happiness",
+      "status": "AUTO",
+      "word_index": 89,
+      "start": 54.4,
+      "end": 55.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        110
+      ],
+      "observed_units": [
+        {
+          "text": "happiness",
+          "start": 54.4,
+          "end": 55.04
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 22,
+      "normalized": "come",
+      "reason": "",
+      "source": "Come",
+      "status": "AUTO",
+      "word_index": 90,
+      "start": 55.04,
+      "end": 55.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        111
+      ],
+      "observed_units": [
+        {
+          "text": "come",
+          "start": 55.04,
+          "end": 55.44
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 22,
+      "normalized": "on",
+      "reason": "",
+      "source": "on",
+      "status": "AUTO",
+      "word_index": 91,
+      "start": 55.44,
+      "end": 55.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        112
+      ],
+      "observed_units": [
+        {
+          "text": "on",
+          "start": 55.44,
+          "end": 55.92
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 22,
+      "normalized": "y'all",
+      "reason": "",
+      "source": "y'all",
+      "status": "AUTO",
+      "word_index": 92,
+      "start": 55.92,
+      "end": 56.64,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        113
+      ],
+      "observed_units": [
+        {
+          "text": "y'all",
+          "start": 55.92,
+          "end": 56.64
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 23,
+      "normalized": "it's",
+      "reason": "",
+      "source": "It's",
+      "status": "AUTO",
+      "word_index": 93,
+      "start": 57.28,
+      "end": 57.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        114
+      ],
+      "observed_units": [
+        {
+          "text": "it's",
+          "start": 57.28,
+          "end": 57.44
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 23,
+      "normalized": "christmas",
+      "reason": "",
+      "source": "Christmas",
+      "status": "AUTO",
+      "word_index": 94,
+      "start": 57.44,
+      "end": 58.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        115
+      ],
+      "observed_units": [
+        {
+          "text": "christmas",
+          "start": 57.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 23,
+      "normalized": "time",
+      "reason": "",
+      "source": "time",
+      "status": "AUTO",
+      "word_index": 95,
+      "start": 58.24,
+      "end": 58.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        116
+      ],
+      "observed_units": [
+        {
+          "text": "time",
+          "start": 58.24,
+          "end": 58.4
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 25,
+      "normalized": "ho",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Ho",
+      "status": "UNKNOWN",
+      "word_index": 96,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 25,
+      "normalized": "ho",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Ho",
+      "status": "UNKNOWN",
+      "word_index": 97,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 25,
+      "normalized": "ho",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Ho",
+      "status": "UNKNOWN",
+      "word_index": 98,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 26,
+      "normalized": "ho",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Ho",
+      "status": "UNKNOWN",
+      "word_index": 99,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 26,
+      "normalized": "ho",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Ho",
+      "status": "UNKNOWN",
+      "word_index": 100,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 26,
+      "normalized": "ho",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Ho",
+      "status": "UNKNOWN",
+      "word_index": 101,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 27,
+      "normalized": "it's",
+      "reason": "",
+      "source": "It's",
+      "status": "AUTO",
+      "word_index": 102,
+      "start": 66.08,
+      "end": 66.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        123
+      ],
+      "observed_units": [
+        {
+          "text": "it's",
+          "start": 66.08,
+          "end": 66.32
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 27,
+      "normalized": "christmas",
+      "reason": "",
+      "source": "Christmas",
+      "status": "AUTO",
+      "word_index": 103,
+      "start": 66.32,
+      "end": 67.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        124
+      ],
+      "observed_units": [
+        {
+          "text": "christmas",
+          "start": 66.32,
+          "end": 67.12
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 27,
+      "normalized": "time",
+      "reason": "",
+      "source": "time",
+      "status": "AUTO",
+      "word_index": 104,
+      "start": 67.12,
+      "end": 70.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        125
+      ],
+      "observed_units": [
+        {
+          "text": "time",
+          "start": 67.12,
+          "end": 70.56
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 29,
+      "normalized": "at",
+      "reason": "",
+      "source": "At",
+      "status": "AUTO",
+      "word_index": 105,
+      "start": 70.56,
+      "end": 70.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        126
+      ],
+      "observed_units": [
+        {
+          "text": "at",
+          "start": 70.56,
+          "end": 70.72
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 29,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 106,
+      "start": 70.72,
+      "end": 70.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        127
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 70.72,
+          "end": 70.8
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 29,
+      "normalized": "same",
+      "reason": "",
+      "source": "same",
+      "status": "AUTO",
+      "word_index": 107,
+      "start": 70.8,
+      "end": 71.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        128
+      ],
+      "observed_units": [
+        {
+          "text": "same",
+          "start": 70.8,
+          "end": 71.28
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 29,
+      "normalized": "time",
+      "reason": "",
+      "source": "time",
+      "status": "AUTO",
+      "word_index": 108,
+      "start": 71.28,
+      "end": 71.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        129
+      ],
+      "observed_units": [
+        {
+          "text": "time",
+          "start": 71.28,
+          "end": 71.68
+        }
+      ]
+    },
+    {
+      "column": 18,
+      "line": 29,
+      "normalized": "miles",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "miles",
+      "status": "UNKNOWN",
+      "word_index": 109,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 24,
+      "line": 29,
+      "normalized": "away",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "away",
+      "status": "UNKNOWN",
+      "word_index": 110,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 30,
+      "normalized": "a",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "A",
+      "status": "UNKNOWN",
+      "word_index": 111,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 30,
+      "normalized": "little",
+      "reason": "",
+      "source": "little",
+      "status": "AUTO",
+      "word_index": 112,
+      "start": 72.32,
+      "end": 72.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        133
+      ],
+      "observed_units": [
+        {
+          "text": "little",
+          "start": 72.32,
+          "end": 72.48
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 30,
+      "normalized": "boy",
+      "reason": "",
+      "source": "boy",
+      "status": "AUTO",
+      "word_index": 113,
+      "start": 72.48,
+      "end": 72.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        134
+      ],
+      "observed_units": [
+        {
+          "text": "boy",
+          "start": 72.48,
+          "end": 72.56
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 30,
+      "normalized": "made",
+      "reason": "",
+      "source": "made",
+      "status": "AUTO",
+      "word_index": 114,
+      "start": 74.16,
+      "end": 74.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        135
+      ],
+      "observed_units": [
+        {
+          "text": "made",
+          "start": 74.16,
+          "end": 74.4
+        }
+      ]
+    },
+    {
+      "column": 19,
+      "line": 30,
+      "normalized": "a",
+      "reason": "",
+      "source": "a",
+      "status": "AUTO",
+      "word_index": 115,
+      "start": 74.4,
+      "end": 74.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        136
+      ],
+      "observed_units": [
+        {
+          "text": "a",
+          "start": 74.4,
+          "end": 74.48
+        }
+      ]
+    },
+    {
+      "column": 21,
+      "line": 30,
+      "normalized": "wish",
+      "reason": "",
+      "source": "wish",
+      "status": "AUTO",
+      "word_index": 116,
+      "start": 74.48,
+      "end": 74.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        137
+      ],
+      "observed_units": [
+        {
+          "text": "wish",
+          "start": 74.48,
+          "end": 74.88
+        }
+      ]
+    },
+    {
+      "column": 26,
+      "line": 30,
+      "normalized": "that",
+      "reason": "",
+      "source": "that",
+      "status": "AUTO",
+      "word_index": 117,
+      "start": 74.96,
+      "end": 75.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        138
+      ],
+      "observed_units": [
+        {
+          "text": "that",
+          "start": 74.96,
+          "end": 75.28
+        }
+      ]
+    },
+    {
+      "column": 31,
+      "line": 30,
+      "normalized": "day",
+      "reason": "",
+      "source": "day",
+      "status": "AUTO",
+      "word_index": 118,
+      "start": 75.28,
+      "end": 76.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        139
+      ],
+      "observed_units": [
+        {
+          "text": "day",
+          "start": 75.28,
+          "end": 76.0
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 31,
+      "normalized": "that",
+      "reason": "",
+      "source": "That",
+      "status": "AUTO",
+      "word_index": 119,
+      "start": 76.32,
+      "end": 76.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        140
+      ],
+      "observed_units": [
+        {
+          "text": "that",
+          "start": 76.32,
+          "end": 76.56
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 31,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 120,
+      "start": 76.56,
+      "end": 76.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        141
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 76.56,
+          "end": 76.72
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 31,
+      "normalized": "world",
+      "reason": "",
+      "source": "world",
+      "status": "AUTO",
+      "word_index": 121,
+      "start": 76.72,
+      "end": 77.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        142
+      ],
+      "observed_units": [
+        {
+          "text": "world",
+          "start": 76.72,
+          "end": 77.44
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 31,
+      "normalized": "would",
+      "reason": "",
+      "source": "would",
+      "status": "AUTO",
+      "word_index": 122,
+      "start": 77.44,
+      "end": 77.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        143
+      ],
+      "observed_units": [
+        {
+          "text": "would",
+          "start": 77.44,
+          "end": 77.52
+        }
+      ]
+    },
+    {
+      "column": 22,
+      "line": 31,
+      "normalized": "be",
+      "reason": "",
+      "source": "be",
+      "status": "AUTO",
+      "word_index": 123,
+      "start": 77.52,
+      "end": 77.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        144
+      ],
+      "observed_units": [
+        {
+          "text": "be",
+          "start": 77.52,
+          "end": 77.76
+        }
+      ]
+    },
+    {
+      "column": 25,
+      "line": 31,
+      "normalized": "okay",
+      "reason": "",
+      "source": "okay",
+      "status": "AUTO",
+      "word_index": 124,
+      "start": 78.0,
+      "end": 78.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        145
+      ],
+      "observed_units": [
+        {
+          "text": "okay",
+          "start": 78.0,
+          "end": 78.72
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 32,
+      "normalized": "and",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "And",
+      "status": "UNKNOWN",
+      "word_index": 125,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 32,
+      "normalized": "santa",
+      "reason": "",
+      "source": "Santa",
+      "status": "AUTO",
+      "word_index": 126,
+      "start": 78.8,
+      "end": 79.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        147
+      ],
+      "observed_units": [
+        {
+          "text": "santa",
+          "start": 78.8,
+          "end": 79.04
+        }
+      ]
+    },
+    {
+      "column": 11,
+      "line": 32,
+      "normalized": "claus",
+      "reason": "",
+      "source": "Claus",
+      "status": "AUTO",
+      "word_index": 127,
+      "start": 79.04,
+      "end": 79.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        148
+      ],
+      "observed_units": [
+        {
+          "text": "claus",
+          "start": 79.04,
+          "end": 79.2
+        }
+      ]
+    },
+    {
+      "column": 17,
+      "line": 32,
+      "normalized": "would",
+      "reason": "",
+      "source": "would",
+      "status": "AUTO",
+      "word_index": 128,
+      "start": 79.2,
+      "end": 80.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        149
+      ],
+      "observed_units": [
+        {
+          "text": "would",
+          "start": 79.2,
+          "end": 80.32
+        }
+      ]
+    },
+    {
+      "column": 23,
+      "line": 32,
+      "normalized": "hear",
+      "reason": "",
+      "source": "hear",
+      "status": "AUTO",
+      "word_index": 129,
+      "start": 80.32,
+      "end": 80.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        150
+      ],
+      "observed_units": [
+        {
+          "text": "hear",
+          "start": 80.32,
+          "end": 80.56
+        }
+      ]
+    },
+    {
+      "column": 28,
+      "line": 32,
+      "normalized": "him",
+      "reason": "",
+      "source": "him",
+      "status": "AUTO",
+      "word_index": 130,
+      "start": 80.56,
+      "end": 80.64,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        151
+      ],
+      "observed_units": [
+        {
+          "text": "him",
+          "start": 80.56,
+          "end": 80.64
+        }
+      ]
+    },
+    {
+      "column": 32,
+      "line": 32,
+      "normalized": "say",
+      "reason": "",
+      "source": "say",
+      "status": "AUTO",
+      "word_index": 131,
+      "start": 80.8,
+      "end": 81.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        152
+      ],
+      "observed_units": [
+        {
+          "text": "say",
+          "start": 80.8,
+          "end": 81.36
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 33,
+      "normalized": "i",
+      "reason": "",
+      "source": "I",
+      "status": "AUTO",
+      "word_index": 132,
+      "start": 81.36,
+      "end": 81.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        153
+      ],
+      "observed_units": [
+        {
+          "text": "i",
+          "start": 81.36,
+          "end": 81.52
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "line": 33,
+      "normalized": "got",
+      "reason": "",
+      "source": "got",
+      "status": "AUTO",
+      "word_index": 133,
+      "start": 81.52,
+      "end": 81.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        154
+      ],
+      "observed_units": [
+        {
+          "text": "got",
+          "start": 81.52,
+          "end": 81.76
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 33,
+      "normalized": "dreams",
+      "reason": "",
+      "source": "dreams",
+      "status": "AUTO",
+      "word_index": 134,
+      "start": 81.76,
+      "end": 82.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        155
+      ],
+      "observed_units": [
+        {
+          "text": "dreams",
+          "start": 81.76,
+          "end": 82.24
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 33,
+      "normalized": "and",
+      "reason": "",
+      "source": "and",
+      "status": "AUTO",
+      "word_index": 135,
+      "start": 82.24,
+      "end": 82.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        156
+      ],
+      "observed_units": [
+        {
+          "text": "and",
+          "start": 82.24,
+          "end": 82.48
+        }
+      ]
+    },
+    {
+      "column": 18,
+      "line": 33,
+      "normalized": "i",
+      "reason": "",
+      "source": "I",
+      "status": "AUTO",
+      "word_index": 136,
+      "start": 82.48,
+      "end": 83.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        157
+      ],
+      "observed_units": [
+        {
+          "text": "i",
+          "start": 82.48,
+          "end": 83.52
+        }
+      ]
+    },
+    {
+      "column": 20,
+      "line": 33,
+      "normalized": "got",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "got",
+      "status": "UNKNOWN",
+      "word_index": 137,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 24,
+      "line": 33,
+      "normalized": "love",
+      "reason": "",
+      "source": "love",
+      "status": "AUTO",
+      "word_index": 138,
+      "start": 83.52,
+      "end": 84.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        159
+      ],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 83.52,
+          "end": 84.0
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 34,
+      "normalized": "i",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "I",
+      "status": "UNKNOWN",
+      "word_index": 139,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 34,
+      "normalized": "got",
+      "reason": "",
+      "source": "got",
+      "status": "AUTO",
+      "word_index": 140,
+      "start": 84.16,
+      "end": 84.64,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        161
+      ],
+      "observed_units": [
+        {
+          "text": "got",
+          "start": 84.16,
+          "end": 84.64
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 34,
+      "normalized": "my",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "my",
+      "status": "UNKNOWN",
+      "word_index": 141,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 34,
+      "normalized": "feet",
+      "reason": "",
+      "source": "feet",
+      "status": "AUTO",
+      "word_index": 142,
+      "start": 84.64,
+      "end": 84.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        163
+      ],
+      "observed_units": [
+        {
+          "text": "feet",
+          "start": 84.64,
+          "end": 84.96
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 34,
+      "normalized": "on",
+      "reason": "",
+      "source": "on",
+      "status": "AUTO",
+      "word_index": 143,
+      "start": 84.96,
+      "end": 85.28,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        164
+      ],
+      "observed_units": [
+        {
+          "text": "on",
+          "start": 84.96,
+          "end": 85.28
+        }
+      ]
+    },
+    {
+      "column": 18,
+      "line": 34,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 144,
+      "start": 85.28,
+      "end": 85.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        165
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 85.28,
+          "end": 85.44
+        }
+      ]
+    },
+    {
+      "column": 22,
+      "line": 34,
+      "normalized": "ground",
+      "reason": "",
+      "source": "ground",
+      "status": "AUTO",
+      "word_index": 145,
+      "start": 85.68,
+      "end": 86.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        166
+      ],
+      "observed_units": [
+        {
+          "text": "ground",
+          "start": 85.68,
+          "end": 86.16
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 35,
+      "normalized": "and",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "And",
+      "status": "UNKNOWN",
+      "word_index": 146,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 35,
+      "normalized": "family",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "family",
+      "status": "UNKNOWN",
+      "word_index": 147,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 12,
+      "line": 35,
+      "normalized": "above",
+      "reason": "",
+      "source": "above",
+      "status": "AUTO",
+      "word_index": 148,
+      "start": 86.72,
+      "end": 87.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        169
+      ],
+      "observed_units": [
+        {
+          "text": "above",
+          "start": 86.72,
+          "end": 87.36
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 36,
+      "normalized": "can",
+      "reason": "",
+      "source": "Can",
+      "status": "AUTO",
+      "word_index": 149,
+      "start": 87.36,
+      "end": 87.6,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        170
+      ],
+      "observed_units": [
+        {
+          "text": "can",
+          "start": 87.36,
+          "end": 87.6
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 36,
+      "normalized": "you",
+      "reason": "",
+      "source": "you",
+      "status": "AUTO",
+      "word_index": 150,
+      "start": 87.6,
+      "end": 87.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        171
+      ],
+      "observed_units": [
+        {
+          "text": "you",
+          "start": 87.6,
+          "end": 87.76
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 36,
+      "normalized": "send",
+      "reason": "",
+      "source": "send",
+      "status": "AUTO",
+      "word_index": 151,
+      "start": 87.76,
+      "end": 87.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        172
+      ],
+      "observed_units": [
+        {
+          "text": "send",
+          "start": 87.76,
+          "end": 87.92
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 36,
+      "normalized": "some",
+      "reason": "",
+      "source": "some",
+      "status": "AUTO",
+      "word_index": 152,
+      "start": 88.16,
+      "end": 88.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        173
+      ],
+      "observed_units": [
+        {
+          "text": "some",
+          "start": 88.16,
+          "end": 88.48
+        }
+      ]
+    },
+    {
+      "column": 19,
+      "line": 36,
+      "normalized": "happiness",
+      "reason": "",
+      "source": "happiness",
+      "status": "AUTO",
+      "word_index": 153,
+      "start": 88.48,
+      "end": 89.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        174
+      ],
+      "observed_units": [
+        {
+          "text": "happiness",
+          "start": 88.48,
+          "end": 89.36
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 37,
+      "normalized": "with",
+      "reason": "",
+      "source": "With",
+      "status": "AUTO",
+      "word_index": 154,
+      "start": 89.36,
+      "end": 89.6,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        175
+      ],
+      "observed_units": [
+        {
+          "text": "with",
+          "start": 89.36,
+          "end": 89.6
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 37,
+      "normalized": "my",
+      "reason": "",
+      "source": "my",
+      "status": "AUTO",
+      "word_index": 155,
+      "start": 89.68,
+      "end": 89.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        176
+      ],
+      "observed_units": [
+        {
+          "text": "my",
+          "start": 89.68,
+          "end": 89.84
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 37,
+      "normalized": "best",
+      "reason": "",
+      "source": "best",
+      "status": "AUTO",
+      "word_index": 156,
+      "start": 89.84,
+      "end": 90.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        177
+      ],
+      "observed_units": [
+        {
+          "text": "best",
+          "start": 89.84,
+          "end": 90.24
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 37,
+      "normalized": "to",
+      "reason": "",
+      "source": "to",
+      "status": "AUTO",
+      "word_index": 157,
+      "start": 90.24,
+      "end": 90.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        178
+      ],
+      "observed_units": [
+        {
+          "text": "to",
+          "start": 90.24,
+          "end": 90.32
+        }
+      ]
+    },
+    {
+      "column": 17,
+      "line": 37,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 158,
+      "start": 90.4,
+      "end": 90.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        179
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 90.4,
+          "end": 90.56
+        }
+      ]
+    },
+    {
+      "column": 21,
+      "line": 37,
+      "normalized": "rest",
+      "reason": "",
+      "source": "rest",
+      "status": "AUTO",
+      "word_index": 159,
+      "start": 90.56,
+      "end": 90.88,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        180
+      ],
+      "observed_units": [
+        {
+          "text": "rest",
+          "start": 90.56,
+          "end": 90.88
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 38,
+      "normalized": "of",
+      "reason": "",
+      "source": "Of",
+      "status": "AUTO",
+      "word_index": 160,
+      "start": 90.96,
+      "end": 91.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        181
+      ],
+      "observed_units": [
+        {
+          "text": "of",
+          "start": 90.96,
+          "end": 91.2
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 38,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 161,
+      "start": 91.2,
+      "end": 91.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        182
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 91.2,
+          "end": 91.36
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 38,
+      "normalized": "people",
+      "reason": "",
+      "source": "people",
+      "status": "AUTO",
+      "word_index": 162,
+      "start": 91.36,
+      "end": 91.68,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        183
+      ],
+      "observed_units": [
+        {
+          "text": "people",
+          "start": 91.36,
+          "end": 91.68
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 38,
+      "normalized": "of",
+      "reason": "",
+      "source": "of",
+      "status": "AUTO",
+      "word_index": 163,
+      "start": 91.68,
+      "end": 91.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        184
+      ],
+      "observed_units": [
+        {
+          "text": "of",
+          "start": 91.68,
+          "end": 91.84
+        }
+      ]
+    },
+    {
+      "column": 18,
+      "line": 38,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 164,
+      "start": 91.84,
+      "end": 92.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        185
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 91.84,
+          "end": 92.0
+        }
+      ]
+    },
+    {
+      "column": 22,
+      "line": 38,
+      "normalized": "east",
+      "reason": "",
+      "source": "East",
+      "status": "AUTO",
+      "word_index": 165,
+      "start": 92.24,
+      "end": 92.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        186
+      ],
+      "observed_units": [
+        {
+          "text": "east",
+          "start": 92.24,
+          "end": 92.48
+        }
+      ]
+    },
+    {
+      "column": 27,
+      "line": 38,
+      "normalized": "and",
+      "reason": "",
+      "source": "and",
+      "status": "AUTO",
+      "word_index": 166,
+      "start": 92.48,
+      "end": 92.64,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        187
+      ],
+      "observed_units": [
+        {
+          "text": "and",
+          "start": 92.48,
+          "end": 92.64
+        }
+      ]
+    },
+    {
+      "column": 31,
+      "line": 38,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 167,
+      "start": 92.64,
+      "end": 92.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        188
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 92.64,
+          "end": 92.72
+        }
+      ]
+    },
+    {
+      "column": 35,
+      "line": 38,
+      "normalized": "west",
+      "reason": "",
+      "source": "West",
+      "status": "AUTO",
+      "word_index": 168,
+      "start": 92.8,
+      "end": 93.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        189
+      ],
+      "observed_units": [
+        {
+          "text": "west",
+          "start": 92.8,
+          "end": 93.2
+        }
+      ]
+    },
+    {
+      "column": 40,
+      "line": 38,
+      "normalized": "and",
+      "reason": "",
+      "source": "And",
+      "status": "AUTO",
+      "word_index": 169,
+      "start": 93.2,
+      "end": 93.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        190
+      ],
+      "observed_units": [
+        {
+          "text": "and",
+          "start": 93.2,
+          "end": 93.52
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 39,
+      "normalized": "maybe",
+      "reason": "",
+      "source": "Maybe",
+      "status": "AUTO",
+      "word_index": 170,
+      "start": 93.52,
+      "end": 94.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        191
+      ],
+      "observed_units": [
+        {
+          "text": "maybe",
+          "start": 93.52,
+          "end": 94.32
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 39,
+      "normalized": "every",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "every",
+      "status": "UNKNOWN",
+      "word_index": 171,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 39,
+      "normalized": "once",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "once",
+      "status": "UNKNOWN",
+      "word_index": 172,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 18,
+      "line": 39,
+      "normalized": "in",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "in",
+      "status": "UNKNOWN",
+      "word_index": 173,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 21,
+      "line": 39,
+      "normalized": "a",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "a",
+      "status": "UNKNOWN",
+      "word_index": 174,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 23,
+      "line": 39,
+      "normalized": "while",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "while",
+      "status": "UNKNOWN",
+      "word_index": 175,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 29,
+      "line": 39,
+      "normalized": "you",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "you",
+      "status": "UNKNOWN",
+      "word_index": 176,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 40,
+      "normalized": "get",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Get",
+      "status": "UNKNOWN",
+      "word_index": 177,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 40,
+      "normalized": "my",
+      "reason": "",
+      "source": "my",
+      "status": "AUTO",
+      "word_index": 178,
+      "start": 96.16,
+      "end": 96.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        197
+      ],
+      "observed_units": [
+        {
+          "text": "my",
+          "start": 96.16,
+          "end": 96.48
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 40,
+      "normalized": "grandma",
+      "reason": "",
+      "source": "grandma",
+      "status": "AUTO",
+      "word_index": 179,
+      "start": 97.2,
+      "end": 97.92,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        198
+      ],
+      "observed_units": [
+        {
+          "text": "grandma",
+          "start": 97.2,
+          "end": 97.92
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 40,
+      "normalized": "a",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "a",
+      "status": "UNKNOWN",
+      "word_index": 180,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 18,
+      "line": 40,
+      "normalized": "reason",
+      "reason": "",
+      "source": "reason",
+      "status": "AUTO",
+      "word_index": 181,
+      "start": 97.92,
+      "end": 98.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        199
+      ],
+      "observed_units": [
+        {
+          "text": "reason",
+          "start": 97.92,
+          "end": 98.56
+        }
+      ]
+    },
+    {
+      "column": 25,
+      "line": 40,
+      "normalized": "to",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "to",
+      "status": "UNKNOWN",
+      "word_index": 182,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 28,
+      "line": 40,
+      "normalized": "smile",
+      "reason": "",
+      "source": "smile",
+      "status": "AUTO",
+      "word_index": 183,
+      "start": 98.72,
+      "end": 99.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        201
+      ],
+      "observed_units": [
+        {
+          "text": "smile",
+          "start": 98.72,
+          "end": 99.44
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 41,
+      "normalized": "tis",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Tis",
+      "status": "UNKNOWN",
+      "word_index": 184,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 41,
+      "normalized": "the",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "the",
+      "status": "UNKNOWN",
+      "word_index": 185,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 41,
+      "normalized": "season",
+      "reason": "",
+      "source": "season",
+      "status": "AUTO",
+      "word_index": 186,
+      "start": 100.32,
+      "end": 100.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        204
+      ],
+      "observed_units": [
+        {
+          "text": "season",
+          "start": 100.32,
+          "end": 100.96
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 41,
+      "normalized": "of",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "of",
+      "status": "UNKNOWN",
+      "word_index": 187,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 19,
+      "line": 41,
+      "normalized": "smile",
+      "reason": "",
+      "source": "smile",
+      "status": "AUTO",
+      "word_index": 188,
+      "start": 101.04,
+      "end": 101.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        206
+      ],
+      "observed_units": [
+        {
+          "text": "smile",
+          "start": 101.04,
+          "end": 101.76
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 42,
+      "normalized": "it's",
+      "reason": "",
+      "source": "It's",
+      "status": "AUTO",
+      "word_index": 189,
+      "start": 102.0,
+      "end": 102.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        207
+      ],
+      "observed_units": [
+        {
+          "text": "it's",
+          "start": 102.0,
+          "end": 102.16
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 42,
+      "normalized": "cold",
+      "reason": "",
+      "source": "cold",
+      "status": "AUTO",
+      "word_index": 190,
+      "start": 102.16,
+      "end": 102.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        208
+      ],
+      "observed_units": [
+        {
+          "text": "cold",
+          "start": 102.16,
+          "end": 102.72
+        }
+      ]
+    },
+    {
+      "column": 11,
+      "line": 42,
+      "normalized": "but",
+      "reason": "",
+      "source": "but",
+      "status": "AUTO",
+      "word_index": 191,
+      "start": 102.72,
+      "end": 102.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        209
+      ],
+      "observed_units": [
+        {
+          "text": "but",
+          "start": 102.72,
+          "end": 102.96
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 42,
+      "normalized": "we'll",
+      "reason": "",
+      "source": "we'll",
+      "status": "AUTO",
+      "word_index": 192,
+      "start": 102.96,
+      "end": 103.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        210
+      ],
+      "observed_units": [
+        {
+          "text": "we'll",
+          "start": 102.96,
+          "end": 103.2
+        }
+      ]
+    },
+    {
+      "column": 21,
+      "line": 42,
+      "normalized": "be",
+      "reason": "",
+      "source": "be",
+      "status": "AUTO",
+      "word_index": 193,
+      "start": 103.2,
+      "end": 103.36,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        211
+      ],
+      "observed_units": [
+        {
+          "text": "be",
+          "start": 103.2,
+          "end": 103.36
+        }
+      ]
+    },
+    {
+      "column": 24,
+      "line": 42,
+      "normalized": "freezing",
+      "reason": "",
+      "source": "freezing",
+      "status": "AUTO",
+      "word_index": 194,
+      "start": 103.44,
+      "end": 104.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        212
+      ],
+      "observed_units": [
+        {
+          "text": "freezing",
+          "start": 103.44,
+          "end": 104.16
+        }
+      ]
+    },
+    {
+      "column": 33,
+      "line": 42,
+      "normalized": "in",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "in",
+      "status": "UNKNOWN",
+      "word_index": 195,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 36,
+      "line": 42,
+      "normalized": "style",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "style",
+      "status": "UNKNOWN",
+      "word_index": 196,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 43,
+      "normalized": "let",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "Let",
+      "status": "UNKNOWN",
+      "word_index": 197,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 43,
+      "normalized": "me",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "me",
+      "status": "UNKNOWN",
+      "word_index": 198,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 43,
+      "normalized": "meet",
+      "reason": "",
+      "source": "meet",
+      "status": "AUTO",
+      "word_index": 199,
+      "start": 105.92,
+      "end": 106.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        217
+      ],
+      "observed_units": [
+        {
+          "text": "meet",
+          "start": 105.92,
+          "end": 106.56
+        }
+      ]
+    },
+    {
+      "column": 13,
+      "line": 43,
+      "normalized": "a",
+      "reason": "",
+      "source": "a",
+      "status": "AUTO",
+      "word_index": 200,
+      "start": 106.56,
+      "end": 106.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        218
+      ],
+      "observed_units": [
+        {
+          "text": "a",
+          "start": 106.56,
+          "end": 106.72
+        }
+      ]
+    },
+    {
+      "column": 15,
+      "line": 43,
+      "normalized": "girl",
+      "reason": "",
+      "source": "girl",
+      "status": "AUTO",
+      "word_index": 201,
+      "start": 106.72,
+      "end": 107.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        219
+      ],
+      "observed_units": [
+        {
+          "text": "girl",
+          "start": 106.72,
+          "end": 107.12
+        }
+      ]
+    },
+    {
+      "column": 20,
+      "line": 43,
+      "normalized": "one",
+      "reason": "",
+      "source": "one",
+      "status": "AUTO",
+      "word_index": 202,
+      "start": 107.12,
+      "end": 107.44,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        220
+      ],
+      "observed_units": [
+        {
+          "text": "one",
+          "start": 107.12,
+          "end": 107.44
+        }
+      ]
+    },
+    {
+      "column": 24,
+      "line": 43,
+      "normalized": "day",
+      "reason": "",
+      "source": "day",
+      "status": "AUTO",
+      "word_index": 203,
+      "start": 107.44,
+      "end": 107.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        221
+      ],
+      "observed_units": [
+        {
+          "text": "day",
+          "start": 107.44,
+          "end": 107.84
+        }
+      ]
+    },
+    {
+      "column": 28,
+      "line": 43,
+      "normalized": "that",
+      "reason": "",
+      "source": "that",
+      "status": "AUTO",
+      "word_index": 204,
+      "start": 107.84,
+      "end": 108.24,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        222
+      ],
+      "observed_units": [
+        {
+          "text": "that",
+          "start": 107.84,
+          "end": 108.24
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 44,
+      "normalized": "wants",
+      "reason": "",
+      "source": "Wants",
+      "status": "AUTO",
+      "word_index": 205,
+      "start": 108.32,
+      "end": 108.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        223
+      ],
+      "observed_units": [
+        {
+          "text": "wants",
+          "start": 108.32,
+          "end": 108.72
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 44,
+      "normalized": "to",
+      "reason": "",
+      "source": "to",
+      "status": "AUTO",
+      "word_index": 206,
+      "start": 108.72,
+      "end": 108.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        224
+      ],
+      "observed_units": [
+        {
+          "text": "to",
+          "start": 108.72,
+          "end": 108.8
+        }
+      ]
+    },
+    {
+      "column": 10,
+      "line": 44,
+      "normalized": "spread",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "spread",
+      "status": "UNKNOWN",
+      "word_index": 207,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 17,
+      "line": 44,
+      "normalized": "some",
+      "reason": "",
+      "source": "some",
+      "status": "AUTO",
+      "word_index": 208,
+      "start": 109.12,
+      "end": 109.6,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        226
+      ],
+      "observed_units": [
+        {
+          "text": "some",
+          "start": 109.12,
+          "end": 109.6
+        }
+      ]
+    },
+    {
+      "column": 22,
+      "line": 44,
+      "normalized": "love",
+      "reason": "",
+      "source": "love",
+      "status": "AUTO",
+      "word_index": 209,
+      "start": 109.6,
+      "end": 110.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        227
+      ],
+      "observed_units": [
+        {
+          "text": "love",
+          "start": 109.6,
+          "end": 110.0
+        }
+      ]
+    },
+    {
+      "column": 27,
+      "line": 44,
+      "normalized": "this",
+      "reason": "",
+      "source": "this",
+      "status": "AUTO",
+      "word_index": 210,
+      "start": 110.0,
+      "end": 110.32,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        228
+      ],
+      "observed_units": [
+        {
+          "text": "this",
+          "start": 110.0,
+          "end": 110.32
+        }
+      ]
+    },
+    {
+      "column": 32,
+      "line": 44,
+      "normalized": "way",
+      "reason": "",
+      "source": "way",
+      "status": "AUTO",
+      "word_index": 211,
+      "start": 110.32,
+      "end": 110.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        229
+      ],
+      "observed_units": [
+        {
+          "text": "way",
+          "start": 110.32,
+          "end": 110.96
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 45,
+      "normalized": "we",
+      "reason": "",
+      "source": "We",
+      "status": "AUTO",
+      "word_index": 212,
+      "start": 111.28,
+      "end": 111.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        230
+      ],
+      "observed_units": [
+        {
+          "text": "we",
+          "start": 111.28,
+          "end": 111.52
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "line": 45,
+      "normalized": "can",
+      "reason": "",
+      "source": "can",
+      "status": "AUTO",
+      "word_index": 213,
+      "start": 111.52,
+      "end": 111.84,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        231
+      ],
+      "observed_units": [
+        {
+          "text": "can",
+          "start": 111.52,
+          "end": 111.84
+        }
+      ]
+    },
+    {
+      "column": 8,
+      "line": 45,
+      "normalized": "let",
+      "reason": "",
+      "source": "let",
+      "status": "AUTO",
+      "word_index": 214,
+      "start": 111.84,
+      "end": 112.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        232
+      ],
+      "observed_units": [
+        {
+          "text": "let",
+          "start": 111.84,
+          "end": 112.08
+        }
+      ]
+    },
+    {
+      "column": 12,
+      "line": 45,
+      "normalized": "our",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "our",
+      "status": "UNKNOWN",
+      "word_index": 215,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 16,
+      "line": 45,
+      "normalized": "souls",
+      "reason": "",
+      "source": "souls",
+      "status": "AUTO",
+      "word_index": 216,
+      "start": 112.24,
+      "end": 112.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        234
+      ],
+      "observed_units": [
+        {
+          "text": "souls",
+          "start": 112.24,
+          "end": 112.96
+        }
+      ]
+    },
+    {
+      "column": 22,
+      "line": 45,
+      "normalized": "run",
+      "reason": "",
+      "source": "run",
+      "status": "AUTO",
+      "word_index": 217,
+      "start": 112.96,
+      "end": 113.2,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        235
+      ],
+      "observed_units": [
+        {
+          "text": "run",
+          "start": 112.96,
+          "end": 113.2
+        }
+      ]
+    },
+    {
+      "column": 26,
+      "line": 45,
+      "normalized": "free",
+      "reason": "",
+      "source": "free",
+      "status": "AUTO",
+      "word_index": 218,
+      "start": 113.2,
+      "end": 113.76,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        236
+      ],
+      "observed_units": [
+        {
+          "text": "free",
+          "start": 113.2,
+          "end": 113.76
+        }
+      ]
+    },
+    {
+      "column": 31,
+      "line": 45,
+      "normalized": "and",
+      "reason": "",
+      "source": "and",
+      "status": "AUTO",
+      "word_index": 219,
+      "start": 113.76,
+      "end": 114.0,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        237
+      ],
+      "observed_units": [
+        {
+          "text": "and",
+          "start": 113.76,
+          "end": 114.0
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 46,
+      "normalized": "she",
+      "reason": "",
+      "source": "She",
+      "status": "AUTO",
+      "word_index": 220,
+      "start": 114.16,
+      "end": 114.48,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        238
+      ],
+      "observed_units": [
+        {
+          "text": "she",
+          "start": 114.16,
+          "end": 114.48
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "line": 46,
+      "normalized": "can",
+      "reason": "",
+      "source": "can",
+      "status": "AUTO",
+      "word_index": 221,
+      "start": 114.56,
+      "end": 114.8,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        239
+      ],
+      "observed_units": [
+        {
+          "text": "can",
+          "start": 114.56,
+          "end": 114.8
+        }
+      ]
+    },
+    {
+      "column": 9,
+      "line": 46,
+      "normalized": "open",
+      "reason": "",
+      "source": "open",
+      "status": "AUTO",
+      "word_index": 222,
+      "start": 114.8,
+      "end": 115.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        240
+      ],
+      "observed_units": [
+        {
+          "text": "open",
+          "start": 114.8,
+          "end": 115.12
+        }
+      ]
+    },
+    {
+      "column": 14,
+      "line": 46,
+      "normalized": "some",
+      "reason": "",
+      "source": "some",
+      "status": "AUTO",
+      "word_index": 223,
+      "start": 115.28,
+      "end": 115.6,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        241
+      ],
+      "observed_units": [
+        {
+          "text": "some",
+          "start": 115.28,
+          "end": 115.6
+        }
+      ]
+    },
+    {
+      "column": 19,
+      "line": 46,
+      "normalized": "happiness",
+      "reason": "",
+      "source": "happiness",
+      "status": "AUTO",
+      "word_index": 224,
+      "start": 115.6,
+      "end": 116.56,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        242
+      ],
+      "observed_units": [
+        {
+          "text": "happiness",
+          "start": 115.6,
+          "end": 116.56
+        }
+      ]
+    },
+    {
+      "column": 29,
+      "line": 46,
+      "normalized": "with",
+      "reason": "",
+      "source": "with",
+      "status": "AUTO",
+      "word_index": 225,
+      "start": 116.56,
+      "end": 116.72,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        243
+      ],
+      "observed_units": [
+        {
+          "text": "with",
+          "start": 116.56,
+          "end": 116.72
+        }
+      ]
+    },
+    {
+      "column": 34,
+      "line": 46,
+      "normalized": "me",
+      "reason": "",
+      "source": "me",
+      "status": "AUTO",
+      "word_index": 226,
+      "start": 116.72,
+      "end": 117.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        244
+      ],
+      "observed_units": [
+        {
+          "text": "me",
+          "start": 116.72,
+          "end": 117.12
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 48,
+      "normalized": "shake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Shake",
+      "status": "UNKNOWN",
+      "word_index": 227,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 48,
+      "normalized": "it",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 228,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 48,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 229,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 49,
+      "normalized": "shake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Shake",
+      "status": "UNKNOWN",
+      "word_index": 230,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 49,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 231,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 49,
+      "normalized": "the",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "the",
+      "status": "UNKNOWN",
+      "word_index": 232,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 49,
+      "normalized": "happiness",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "happiness",
+      "status": "UNKNOWN",
+      "word_index": 233,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 50,
+      "normalized": "wake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Wake",
+      "status": "UNKNOWN",
+      "word_index": 234,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 50,
+      "normalized": "it",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 235,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 50,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 236,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 51,
+      "normalized": "wake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Wake",
+      "status": "UNKNOWN",
+      "word_index": 237,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 51,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 238,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 51,
+      "normalized": "the",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "the",
+      "status": "UNKNOWN",
+      "word_index": 239,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 51,
+      "normalized": "happiness",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "happiness",
+      "status": "UNKNOWN",
+      "word_index": 240,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 52,
+      "normalized": "come",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Come",
+      "status": "UNKNOWN",
+      "word_index": 241,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 52,
+      "normalized": "on",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "on",
+      "status": "UNKNOWN",
+      "word_index": 242,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 52,
+      "normalized": "y'all",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "y'all",
+      "status": "UNKNOWN",
+      "word_index": 243,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 53,
+      "normalized": "it's",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "It's",
+      "status": "UNKNOWN",
+      "word_index": 244,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 53,
+      "normalized": "christmas",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Christmas",
+      "status": "UNKNOWN",
+      "word_index": 245,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 16,
+      "line": 53,
+      "normalized": "time",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "time",
+      "status": "UNKNOWN",
+      "word_index": 246,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 55,
+      "normalized": "i",
+      "reason": "",
+      "source": "I",
+      "status": "AUTO",
+      "word_index": 247,
+      "start": 130.48,
+      "end": 130.52,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        285
+      ],
+      "observed_units": [
+        {
+          "text": "i",
+          "start": 130.48,
+          "end": 130.52
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "line": 55,
+      "normalized": "know",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "know",
+      "status": "UNKNOWN",
+      "word_index": 248,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 55,
+      "normalized": "you're",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "you're",
+      "status": "UNKNOWN",
+      "word_index": 249,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 15,
+      "line": 55,
+      "normalized": "out",
+      "reason": "",
+      "source": "out",
+      "status": "AUTO",
+      "word_index": 250,
+      "start": 137.6,
+      "end": 141.04,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        288
+      ],
+      "observed_units": [
+        {
+          "text": "out",
+          "start": 137.6,
+          "end": 141.04
+        }
+      ]
+    },
+    {
+      "column": 19,
+      "line": 55,
+      "normalized": "there",
+      "reason": "",
+      "source": "there",
+      "status": "AUTO",
+      "word_index": 251,
+      "start": 141.56,
+      "end": 142.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        289
+      ],
+      "observed_units": [
+        {
+          "text": "there",
+          "start": 141.56,
+          "end": 142.08
+        }
+      ]
+    },
+    {
+      "column": 1,
+      "line": 56,
+      "normalized": "i",
+      "reason": "",
+      "source": "I",
+      "status": "AUTO",
+      "word_index": 252,
+      "start": 142.6,
+      "end": 143.12,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        290
+      ],
+      "observed_units": [
+        {
+          "text": "i",
+          "start": 142.6,
+          "end": 143.12
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "line": 56,
+      "normalized": "hear",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "hear",
+      "status": "UNKNOWN",
+      "word_index": 253,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 8,
+      "line": 56,
+      "normalized": "your",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "your",
+      "status": "UNKNOWN",
+      "word_index": 254,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 56,
+      "normalized": "reindeer",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "reindeer",
+      "status": "UNKNOWN",
+      "word_index": 255,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 57,
+      "normalized": "i",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "I",
+      "status": "UNKNOWN",
+      "word_index": 256,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 3,
+      "line": 57,
+      "normalized": "see",
+      "reason": "",
+      "source": "see",
+      "status": "AUTO",
+      "word_index": 257,
+      "start": 143.12,
+      "end": 144.08,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        295
+      ],
+      "observed_units": [
+        {
+          "text": "see",
+          "start": 143.12,
+          "end": 144.08
+        }
+      ]
+    },
+    {
+      "column": 7,
+      "line": 57,
+      "normalized": "the",
+      "reason": "",
+      "source": "the",
+      "status": "AUTO",
+      "word_index": 258,
+      "start": 146.0,
+      "end": 146.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        296
+      ],
+      "observed_units": [
+        {
+          "text": "the",
+          "start": 146.0,
+          "end": 146.16
+        }
+      ]
+    },
+    {
+      "column": 11,
+      "line": 57,
+      "normalized": "snowing",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "snowing",
+      "status": "UNKNOWN",
+      "word_index": 259,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 58,
+      "normalized": "your",
+      "reason": "",
+      "source": "Your",
+      "status": "AUTO",
+      "word_index": 260,
+      "start": 148.0,
+      "end": 150.96,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        299
+      ],
+      "observed_units": [
+        {
+          "text": "your",
+          "start": 148.0,
+          "end": 150.96
+        }
+      ]
+    },
+    {
+      "column": 6,
+      "line": 58,
+      "normalized": "boots",
+      "reason": "",
+      "source": "boots",
+      "status": "AUTO",
+      "word_index": 261,
+      "start": 151.04,
+      "end": 151.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        300
+      ],
+      "observed_units": [
+        {
+          "text": "boots",
+          "start": 151.04,
+          "end": 151.16
+        }
+      ]
+    },
+    {
+      "column": 12,
+      "line": 58,
+      "normalized": "have",
+      "reason": "",
+      "source": "have",
+      "status": "AUTO",
+      "word_index": 262,
+      "start": 151.28,
+      "end": 151.4,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        301
+      ],
+      "observed_units": [
+        {
+          "text": "have",
+          "start": 151.28,
+          "end": 151.4
+        }
+      ]
+    },
+    {
+      "column": 17,
+      "line": 58,
+      "normalized": "been",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "been",
+      "status": "UNKNOWN",
+      "word_index": 263,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 59,
+      "normalized": "i'm",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "I'm",
+      "status": "UNKNOWN",
+      "word_index": 264,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 5,
+      "line": 59,
+      "normalized": "gonna",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "gonna",
+      "status": "UNKNOWN",
+      "word_index": 265,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 59,
+      "normalized": "show",
+      "reason": "",
+      "source": "show",
+      "status": "AUTO",
+      "word_index": 266,
+      "start": 151.92,
+      "end": 152.16,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        305
+      ],
+      "observed_units": [
+        {
+          "text": "show",
+          "start": 151.92,
+          "end": 152.16
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 59,
+      "normalized": "them",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "them",
+      "status": "UNKNOWN",
+      "word_index": 267,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 60,
+      "normalized": "so",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "So",
+      "status": "UNKNOWN",
+      "word_index": 268,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 4,
+      "line": 60,
+      "normalized": "they",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "they",
+      "status": "UNKNOWN",
+      "word_index": 269,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 60,
+      "normalized": "will",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "will",
+      "status": "UNKNOWN",
+      "word_index": 270,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 60,
+      "normalized": "know",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "know",
+      "status": "UNKNOWN",
+      "word_index": 271,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 19,
+      "line": 60,
+      "normalized": "then",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "then",
+      "status": "UNKNOWN",
+      "word_index": 272,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 61,
+      "normalized": "then",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "Then",
+      "status": "UNKNOWN",
+      "word_index": 273,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 61,
+      "normalized": "love",
+      "reason": "음성 인식 단위의 시각이 없거나 WAV 범위에서 유효하지 않습니다.",
+      "source": "love",
+      "status": "UNKNOWN",
+      "word_index": 274,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "INVALID_OBSERVATION",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 11,
+      "line": 61,
+      "normalized": "will",
+      "reason": "",
+      "source": "will",
+      "status": "AUTO",
+      "word_index": 275,
+      "start": 153.36,
+      "end": 153.98,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        313
+      ],
+      "observed_units": [
+        {
+          "text": "will",
+          "start": 153.36,
+          "end": 153.98
+        }
+      ]
+    },
+    {
+      "column": 16,
+      "line": 61,
+      "normalized": "grow",
+      "reason": "",
+      "source": "grow",
+      "status": "AUTO",
+      "word_index": 276,
+      "start": 154.6,
+      "end": 155.22,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "MATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [
+        314
+      ],
+      "observed_units": [
+        {
+          "text": "grow",
+          "start": 154.6,
+          "end": 155.22
+        }
+      ]
+    },
+    {
+      "column": 21,
+      "line": 61,
+      "normalized": "in",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "in",
+      "status": "UNKNOWN",
+      "word_index": 277,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 62,
+      "normalized": "than",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "Than",
+      "status": "UNKNOWN",
+      "word_index": 278,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 62,
+      "normalized": "to",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "to",
+      "status": "UNKNOWN",
+      "word_index": 279,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 62,
+      "normalized": "live",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "live",
+      "status": "UNKNOWN",
+      "word_index": 280,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 62,
+      "normalized": "again",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "again",
+      "status": "UNKNOWN",
+      "word_index": 281,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 64,
+      "normalized": "shake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Shake",
+      "status": "UNKNOWN",
+      "word_index": 282,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 64,
+      "normalized": "it",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 283,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 64,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 284,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 65,
+      "normalized": "shake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Shake",
+      "status": "UNKNOWN",
+      "word_index": 285,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 65,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 286,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 65,
+      "normalized": "the",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "the",
+      "status": "UNKNOWN",
+      "word_index": 287,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 65,
+      "normalized": "happiness",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "happiness",
+      "status": "UNKNOWN",
+      "word_index": 288,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 66,
+      "normalized": "wake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Wake",
+      "status": "UNKNOWN",
+      "word_index": 289,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 66,
+      "normalized": "it",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 290,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 66,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 291,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 67,
+      "normalized": "wake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Wake",
+      "status": "UNKNOWN",
+      "word_index": 292,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 67,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 293,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 67,
+      "normalized": "the",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "the",
+      "status": "UNKNOWN",
+      "word_index": 294,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 67,
+      "normalized": "happiness",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "happiness",
+      "status": "UNKNOWN",
+      "word_index": 295,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 68,
+      "normalized": "come",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Come",
+      "status": "UNKNOWN",
+      "word_index": 296,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 68,
+      "normalized": "on",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "on",
+      "status": "UNKNOWN",
+      "word_index": 297,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 68,
+      "normalized": "y'all",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "y'all",
+      "status": "UNKNOWN",
+      "word_index": 298,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 69,
+      "normalized": "it's",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "It's",
+      "status": "UNKNOWN",
+      "word_index": 299,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 69,
+      "normalized": "christmas",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Christmas",
+      "status": "UNKNOWN",
+      "word_index": 300,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 16,
+      "line": 69,
+      "normalized": "time",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "time",
+      "status": "UNKNOWN",
+      "word_index": 301,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 71,
+      "normalized": "it's",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "It's",
+      "status": "UNKNOWN",
+      "word_index": 302,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 71,
+      "normalized": "christmas",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Christmas",
+      "status": "UNKNOWN",
+      "word_index": 303,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 16,
+      "line": 71,
+      "normalized": "time",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "time",
+      "status": "UNKNOWN",
+      "word_index": 304,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 73,
+      "normalized": "shake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Shake",
+      "status": "UNKNOWN",
+      "word_index": 305,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 73,
+      "normalized": "it",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 306,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 73,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 307,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 74,
+      "normalized": "shake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Shake",
+      "status": "UNKNOWN",
+      "word_index": 308,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 7,
+      "line": 74,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 309,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 10,
+      "line": 74,
+      "normalized": "the",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "the",
+      "status": "UNKNOWN",
+      "word_index": 310,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 14,
+      "line": 74,
+      "normalized": "happiness",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "happiness",
+      "status": "UNKNOWN",
+      "word_index": 311,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 75,
+      "normalized": "wake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Wake",
+      "status": "UNKNOWN",
+      "word_index": 312,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 75,
+      "normalized": "it",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "it",
+      "status": "UNKNOWN",
+      "word_index": 313,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 75,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 314,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 76,
+      "normalized": "wake",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Wake",
+      "status": "UNKNOWN",
+      "word_index": 315,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 76,
+      "normalized": "up",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "up",
+      "status": "UNKNOWN",
+      "word_index": 316,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 76,
+      "normalized": "the",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "the",
+      "status": "UNKNOWN",
+      "word_index": 317,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 13,
+      "line": 76,
+      "normalized": "happiness",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "happiness",
+      "status": "UNKNOWN",
+      "word_index": 318,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 77,
+      "normalized": "come",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Come",
+      "status": "UNKNOWN",
+      "word_index": 319,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 77,
+      "normalized": "on",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "on",
+      "status": "UNKNOWN",
+      "word_index": 320,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 9,
+      "line": 77,
+      "normalized": "y'all",
+      "reason": "TXT 단어가 실제 음성 인식 결과와 정확히 대응하지 않습니다.",
+      "source": "y'all",
+      "status": "UNKNOWN",
+      "word_index": 321,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "UNMATCHED",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 1,
+      "line": 78,
+      "normalized": "it's",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "It's",
+      "status": "UNKNOWN",
+      "word_index": 322,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 6,
+      "line": 78,
+      "normalized": "christmas",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "Christmas",
+      "status": "UNKNOWN",
+      "word_index": 323,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    },
+    {
+      "column": 16,
+      "line": 78,
+      "normalized": "time",
+      "reason": "반복·누락 때문에 같은 비용의 다른 원문 대응이 있습니다. 인식 시각을 확정하지 않습니다.",
+      "source": "time",
+      "status": "UNKNOWN",
+      "word_index": 324,
+      "start": null,
+      "end": null,
+      "p": null,
+      "chars": [],
+      "alignment_unit": "word",
+      "score_unavailable": true,
+      "recognition_status": "AMBIGUOUS",
+      "recognition_policy": "global_exact_unique_min_edit_v1",
+      "recognized_unit_indices": [],
+      "observed_units": []
+    }
+  ],
+  "provenance": {
+    "method": "QWEN_ASR_REFERENCE_ALIGNMENT",
+    "model_id": "Qwen/Qwen3-ASR-1.7B+ForcedAligner-0.6B",
+    "model_choice": "Qwen/Qwen3-ASR-1.7B+ForcedAligner-0.6B",
+    "model_sha256": "4c34f3f5d6ea04d186afdbc4b4a7d0d7e0129aec6aefef5255543892996de29a",
+    "wav_sha256": "eb8d1dfa2aec5665a6e5bc30ec484832422ecb088c46f0c16b24dd96b107ff2d",
+    "text_sha256": "cec03536511fff17be3867533e54299c2f3afc5f43f3ca267302f92ac8ff0f72",
+    "request_signature": "2efe106bbf3e9fbd1ade44b3d2b4399f42c071980b802629ea189de4a4b3dbb8",
+    "language": "auto",
+    "versions": {
+      "accelerate": "1.12.0",
+      "nagisa": "0.2.11",
+      "qwen-asr": "0.0.6",
+      "soynlp": "0.0.493",
+      "torch": "2.8.0+cu128",
+      "torchaudio": "2.8.0+cu128",
+      "transformers": "4.57.6"
+    },
+    "settings": {
+      "algorithm_version": 2,
+      "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "chunk_frames": 650,
+      "context_frames": 150,
+      "frame_center": 200,
+      "frame_samples": 320,
+      "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+      "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+      "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+      "receptive_samples": 400,
+      "recognition_decoding": {
+        "max_inference_batch_size": 1,
+        "max_new_tokens": 4096,
+        "timestamps": true
+      },
+      "recognition_mapping": "global_exact_unique_min_edit_v1",
+      "sample_rate": 16000
+    },
+    "audio": {
+      "duration": 241.03,
+      "sample_rate": 44100,
+      "channels": 2,
+      "frames": 10629423,
+      "subtype": "PCM_16",
+      "model_sample_rate": 16000
+    },
+    "device": "cuda:0",
+    "cache_reused": false,
+    "listening": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "word_count": 325,
+    "unsupported_words": 133,
+    "model_components": {
+      "asr": {
+        "model_id": "Qwen/Qwen3-ASR-1.7B",
+        "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+        "weights_sha256": {
+          "model-00001-of-00002.safetensors": "a4cd1f1a04d90b757dc7f7dd26254e69a013b19e80efe590a83c6a3bde8608d6",
+          "model-00002-of-00002.safetensors": "6e0b9d9e09e2e0238e7ef3cc8a484ab387e91b90f1900bedf88bc92d7929ccfc"
+        }
+      },
+      "aligner": {
+        "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+        "revision": "1c85775dfe71a2a90e6aeea682c6eb9df3d8848b",
+        "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7"
+      }
+    },
+    "alignment_unit": "word",
+    "score_unavailable": true,
+    "recognition": {
+      "asr_model_id": "Qwen/Qwen3-ASR-1.7B",
+      "aligner_model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+      "recognized_text": "Oh oh oh, shake up the happiness, wake up the happiness, shake up the happiness. It's Christmas time. There's a story that I was told and I wanna tell the world before I get too old and don't remember it. So let's remember it and reassemble it. Oh yeah, once upon a time in a town like this, a little girl made a great big wish to fill the world with happiness and feel Santa magic lit. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Oh oh oh, oh oh oh, it's Christmas time. At the same time last year, a little boy made a wish that day that the world would be okay and Santa Claus would hear him say. I got dreams and I got love, I got my feet on the ground and family above. Can you send some happiness with my best to the rest of the people of the East and the West and maybe everyone in the wild? Give my grandma reason to smile, tears this season to smile. It's cold but we'll be freezing smile and let me meet a girl one day that wants to spend some love this way. We can let our souls run free and she can open some happiness with me. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. I know you're out there. I hear your reindeer. I see the snow where your boots have been. I'm gonna show them something we'll know then. Then love will grow and be living again. Shake it up, shake up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all.It's Christmas time, ho, ho, ho, ho, ho, ho. It's Christmas time, ho, ho, ho. Shake it up, shake up the happiness. Wake it up, wake up the happiness. Come on, yo! It's Christmas time, ho, ho, ho, ho, ho, ho. Shake it up, shake up the happiness. Wake it up, wake up the happiness. Come on, yo! It's Christmas time, ho, ho, ho, ho, ho, ho. It's Christmas time.",
+      "recognized_language": "English",
+      "recognized_word_count": 428,
+      "recognized_unit_count": 428,
+      "source_word_count": 325,
+      "max_new_tokens": 4096,
+      "max_inference_batch_size": 1,
+      "backend": "transformers",
+      "qwen_asr_version": "0.0.6",
+      "korean_units": null,
+      "timestamp_chunk_seconds": 180,
+      "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\train-model-comparison-20261127\\audio\\attempt-635c7afb59a44656a2023d1a322cc02b\\asr-observations.json",
+      "raw_observations_sha256": "d04331c92ec92314a465e49e5cea71ec8ea8de58b0cc9562531123c8c206866a",
+      "matched_word_count": 192,
+      "unmatched_word_count": 38,
+      "ambiguous_word_count": 65,
+      "invalid_observation_word_count": 30
+    },
+    "korean_units": null,
+    "timestamp_postprocessing": "official-qwen-monotonic-fix; exact-recognition-reference-unknown-only",
+    "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\train-model-comparison-20261127\\audio\\attempt-635c7afb59a44656a2023d1a322cc02b\\asr-observations.json",
+    "raw_observations_sha256": "d04331c92ec92314a465e49e5cea71ec8ea8de58b0cc9562531123c8c206866a"
+  }
+}

@@ -1,0 +1,2152 @@
+{
+  "source": "official-qwen-asr-returned-items-before-reference-mapping",
+  "asr_model_id": "Qwen/Qwen3-ASR-1.7B",
+  "aligner_model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+  "duration": 241.03,
+  "language": "English",
+  "korean_units": null,
+  "recognized_text": "Oh oh oh, shake up the happiness, wake up the happiness, shake up the happiness. It's Christmas time. There's a story that I was told and I wanna tell the world before I get too old and don't remember it. So let's remember it and reassemble it. Oh yeah, once upon a time in a town like this, a little girl made a great big wish to fill the world with happiness and feel Santa magic lit. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Oh oh oh, oh oh oh, it's Christmas time. At the same time last year, a little boy made a wish that day that the world would be okay and Santa Claus would hear him say. I got dreams and I got love, I got my feet on the ground and family above. Can you send some happiness with my best to the rest of the people of the East and the West and maybe everyone in the wild? Give my grandma reason to smile, tears this season to smile. It's cold but we'll be freezing smile and let me meet a girl one day that wants to spend some love this way. We can let our souls run free and she can open some happiness with me. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. I know you're out there. I hear your reindeer. I see the snow where your boots have been. I'm gonna show them something we'll know then. Then love will grow and be living again. Shake it up, shake up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all.It's Christmas time, ho, ho, ho, ho, ho, ho. It's Christmas time, ho, ho, ho. Shake it up, shake up the happiness. Wake it up, wake up the happiness. Come on, yo! It's Christmas time, ho, ho, ho, ho, ho, ho. Shake it up, shake up the happiness. Wake it up, wake up the happiness. Come on, yo! It's Christmas time, ho, ho, ho, ho, ho, ho. It's Christmas time.",
+  "recognized_language": "English",
+  "items": [
+    {
+      "text": "Oh",
+      "start_time": 2.16,
+      "end_time": 2.32
+    },
+    {
+      "text": "oh",
+      "start_time": 2.72,
+      "end_time": 3.12
+    },
+    {
+      "text": "oh",
+      "start_time": 3.12,
+      "end_time": 3.12
+    },
+    {
+      "text": "shake",
+      "start_time": 3.52,
+      "end_time": 3.92
+    },
+    {
+      "text": "up",
+      "start_time": 4.08,
+      "end_time": 4.16
+    },
+    {
+      "text": "the",
+      "start_time": 4.16,
+      "end_time": 4.32
+    },
+    {
+      "text": "happiness",
+      "start_time": 4.32,
+      "end_time": 5.84
+    },
+    {
+      "text": "wake",
+      "start_time": 6.4,
+      "end_time": 6.88
+    },
+    {
+      "text": "up",
+      "start_time": 6.88,
+      "end_time": 7.04
+    },
+    {
+      "text": "the",
+      "start_time": 7.04,
+      "end_time": 7.2
+    },
+    {
+      "text": "happiness",
+      "start_time": 7.2,
+      "end_time": 8.8
+    },
+    {
+      "text": "shake",
+      "start_time": 9.28,
+      "end_time": 9.6
+    },
+    {
+      "text": "up",
+      "start_time": 9.76,
+      "end_time": 10.0
+    },
+    {
+      "text": "the",
+      "start_time": 10.0,
+      "end_time": 10.08
+    },
+    {
+      "text": "happiness",
+      "start_time": 10.08,
+      "end_time": 11.68
+    },
+    {
+      "text": "It's",
+      "start_time": 12.0,
+      "end_time": 12.16
+    },
+    {
+      "text": "Christmas",
+      "start_time": 12.16,
+      "end_time": 12.56
+    },
+    {
+      "text": "time",
+      "start_time": 12.56,
+      "end_time": 14.4
+    },
+    {
+      "text": "There's",
+      "start_time": 14.96,
+      "end_time": 15.2
+    },
+    {
+      "text": "a",
+      "start_time": 15.2,
+      "end_time": 15.2
+    },
+    {
+      "text": "story",
+      "start_time": 15.2,
+      "end_time": 15.68
+    },
+    {
+      "text": "that",
+      "start_time": 15.68,
+      "end_time": 15.92
+    },
+    {
+      "text": "I",
+      "start_time": 15.92,
+      "end_time": 16.16
+    },
+    {
+      "text": "was",
+      "start_time": 16.16,
+      "end_time": 16.56
+    },
+    {
+      "text": "told",
+      "start_time": 16.56,
+      "end_time": 17.2
+    },
+    {
+      "text": "and",
+      "start_time": 17.2,
+      "end_time": 17.36
+    },
+    {
+      "text": "I",
+      "start_time": 17.36,
+      "end_time": 17.52
+    },
+    {
+      "text": "wanna",
+      "start_time": 17.52,
+      "end_time": 17.84
+    },
+    {
+      "text": "tell",
+      "start_time": 17.84,
+      "end_time": 18.16
+    },
+    {
+      "text": "the",
+      "start_time": 18.16,
+      "end_time": 18.24
+    },
+    {
+      "text": "world",
+      "start_time": 18.24,
+      "end_time": 18.72
+    },
+    {
+      "text": "before",
+      "start_time": 18.72,
+      "end_time": 19.2
+    },
+    {
+      "text": "I",
+      "start_time": 19.2,
+      "end_time": 19.36
+    },
+    {
+      "text": "get",
+      "start_time": 19.36,
+      "end_time": 19.68
+    },
+    {
+      "text": "too",
+      "start_time": 19.68,
+      "end_time": 19.84
+    },
+    {
+      "text": "old",
+      "start_time": 19.84,
+      "end_time": 20.56
+    },
+    {
+      "text": "and",
+      "start_time": 20.64,
+      "end_time": 20.8
+    },
+    {
+      "text": "don't",
+      "start_time": 20.8,
+      "end_time": 21.04
+    },
+    {
+      "text": "remember",
+      "start_time": 21.2,
+      "end_time": 21.6
+    },
+    {
+      "text": "it",
+      "start_time": 21.76,
+      "end_time": 21.92
+    },
+    {
+      "text": "So",
+      "start_time": 22.08,
+      "end_time": 22.16
+    },
+    {
+      "text": "let's",
+      "start_time": 22.16,
+      "end_time": 22.48
+    },
+    {
+      "text": "remember",
+      "start_time": 22.48,
+      "end_time": 23.04
+    },
+    {
+      "text": "it",
+      "start_time": 23.36,
+      "end_time": 23.36
+    },
+    {
+      "text": "and",
+      "start_time": 23.52,
+      "end_time": 23.76
+    },
+    {
+      "text": "reassemble",
+      "start_time": 23.76,
+      "end_time": 24.56
+    },
+    {
+      "text": "it",
+      "start_time": 24.56,
+      "end_time": 24.8
+    },
+    {
+      "text": "Oh",
+      "start_time": 24.96,
+      "end_time": 25.44
+    },
+    {
+      "text": "yeah",
+      "start_time": 25.44,
+      "end_time": 26.16
+    },
+    {
+      "text": "once",
+      "start_time": 26.16,
+      "end_time": 26.24
+    },
+    {
+      "text": "upon",
+      "start_time": 26.56,
+      "end_time": 26.96
+    },
+    {
+      "text": "a",
+      "start_time": 26.96,
+      "end_time": 26.96
+    },
+    {
+      "text": "time",
+      "start_time": 26.96,
+      "end_time": 27.52
+    },
+    {
+      "text": "in",
+      "start_time": 27.52,
+      "end_time": 27.68
+    },
+    {
+      "text": "a",
+      "start_time": 27.68,
+      "end_time": 27.68
+    },
+    {
+      "text": "town",
+      "start_time": 27.68,
+      "end_time": 28.16
+    },
+    {
+      "text": "like",
+      "start_time": 28.16,
+      "end_time": 28.56
+    },
+    {
+      "text": "this",
+      "start_time": 28.56,
+      "end_time": 29.2
+    },
+    {
+      "text": "a",
+      "start_time": 29.44,
+      "end_time": 29.52
+    },
+    {
+      "text": "little",
+      "start_time": 29.52,
+      "end_time": 29.92
+    },
+    {
+      "text": "girl",
+      "start_time": 29.92,
+      "end_time": 30.32
+    },
+    {
+      "text": "made",
+      "start_time": 30.32,
+      "end_time": 30.56
+    },
+    {
+      "text": "a",
+      "start_time": 30.56,
+      "end_time": 30.64
+    },
+    {
+      "text": "great",
+      "start_time": 30.64,
+      "end_time": 31.04
+    },
+    {
+      "text": "big",
+      "start_time": 31.12,
+      "end_time": 31.44
+    },
+    {
+      "text": "wish",
+      "start_time": 31.44,
+      "end_time": 32.16
+    },
+    {
+      "text": "to",
+      "start_time": 32.32,
+      "end_time": 32.4
+    },
+    {
+      "text": "fill",
+      "start_time": 32.4,
+      "end_time": 32.72
+    },
+    {
+      "text": "the",
+      "start_time": 32.72,
+      "end_time": 32.88
+    },
+    {
+      "text": "world",
+      "start_time": 32.88,
+      "end_time": 33.28
+    },
+    {
+      "text": "with",
+      "start_time": 33.28,
+      "end_time": 33.28
+    },
+    {
+      "text": "happiness",
+      "start_time": 33.52,
+      "end_time": 34.72
+    },
+    {
+      "text": "and",
+      "start_time": 34.72,
+      "end_time": 35.12
+    },
+    {
+      "text": "feel",
+      "start_time": 35.2,
+      "end_time": 35.68
+    },
+    {
+      "text": "Santa",
+      "start_time": 35.68,
+      "end_time": 36.4
+    },
+    {
+      "text": "magic",
+      "start_time": 36.48,
+      "end_time": 37.2
+    },
+    {
+      "text": "lit",
+      "start_time": 37.2,
+      "end_time": 37.92
+    },
+    {
+      "text": "Shake",
+      "start_time": 38.24,
+      "end_time": 38.56
+    },
+    {
+      "text": "it",
+      "start_time": 38.56,
+      "end_time": 38.72
+    },
+    {
+      "text": "up",
+      "start_time": 38.96,
+      "end_time": 39.12
+    },
+    {
+      "text": "shake",
+      "start_time": 39.2,
+      "end_time": 39.68
+    },
+    {
+      "text": "up",
+      "start_time": 39.68,
+      "end_time": 40.0
+    },
+    {
+      "text": "the",
+      "start_time": 40.0,
+      "end_time": 40.08
+    },
+    {
+      "text": "happiness",
+      "start_time": 40.08,
+      "end_time": 41.2
+    },
+    {
+      "text": "wake",
+      "start_time": 41.28,
+      "end_time": 41.44
+    },
+    {
+      "text": "it",
+      "start_time": 41.52,
+      "end_time": 41.68
+    },
+    {
+      "text": "up",
+      "start_time": 41.84,
+      "end_time": 41.84
+    },
+    {
+      "text": "wake",
+      "start_time": 42.16,
+      "end_time": 42.56
+    },
+    {
+      "text": "up",
+      "start_time": 42.56,
+      "end_time": 42.88
+    },
+    {
+      "text": "the",
+      "start_time": 42.88,
+      "end_time": 42.96
+    },
+    {
+      "text": "happiness",
+      "start_time": 42.96,
+      "end_time": 44.16
+    },
+    {
+      "text": "Come",
+      "start_time": 44.16,
+      "end_time": 44.4
+    },
+    {
+      "text": "on",
+      "start_time": 44.4,
+      "end_time": 44.88
+    },
+    {
+      "text": "y'all",
+      "start_time": 44.88,
+      "end_time": 45.44
+    },
+    {
+      "text": "it's",
+      "start_time": 45.68,
+      "end_time": 45.84
+    },
+    {
+      "text": "Christmas",
+      "start_time": 45.84,
+      "end_time": 46.64
+    },
+    {
+      "text": "time",
+      "start_time": 46.64,
+      "end_time": 46.72
+    },
+    {
+      "text": "Shake",
+      "start_time": 46.72,
+      "end_time": 49.44
+    },
+    {
+      "text": "it",
+      "start_time": 49.52,
+      "end_time": 49.76
+    },
+    {
+      "text": "up",
+      "start_time": 49.76,
+      "end_time": 50.0
+    },
+    {
+      "text": "shake",
+      "start_time": 50.24,
+      "end_time": 50.48
+    },
+    {
+      "text": "up",
+      "start_time": 50.72,
+      "end_time": 50.96
+    },
+    {
+      "text": "the",
+      "start_time": 50.96,
+      "end_time": 51.04
+    },
+    {
+      "text": "happiness",
+      "start_time": 51.04,
+      "end_time": 52.16
+    },
+    {
+      "text": "wake",
+      "start_time": 52.16,
+      "end_time": 52.48
+    },
+    {
+      "text": "it",
+      "start_time": 52.48,
+      "end_time": 52.64
+    },
+    {
+      "text": "up",
+      "start_time": 52.64,
+      "end_time": 52.96
+    },
+    {
+      "text": "wake",
+      "start_time": 53.12,
+      "end_time": 53.28
+    },
+    {
+      "text": "up",
+      "start_time": 53.6,
+      "end_time": 53.84
+    },
+    {
+      "text": "the",
+      "start_time": 53.84,
+      "end_time": 53.92
+    },
+    {
+      "text": "happiness",
+      "start_time": 54.4,
+      "end_time": 55.04
+    },
+    {
+      "text": "Come",
+      "start_time": 55.04,
+      "end_time": 55.44
+    },
+    {
+      "text": "on",
+      "start_time": 55.44,
+      "end_time": 55.92
+    },
+    {
+      "text": "y'all",
+      "start_time": 55.92,
+      "end_time": 56.64
+    },
+    {
+      "text": "it's",
+      "start_time": 57.28,
+      "end_time": 57.44
+    },
+    {
+      "text": "Christmas",
+      "start_time": 57.44,
+      "end_time": 58.24
+    },
+    {
+      "text": "time",
+      "start_time": 58.24,
+      "end_time": 58.4
+    },
+    {
+      "text": "Oh",
+      "start_time": 60.48,
+      "end_time": 60.48
+    },
+    {
+      "text": "oh",
+      "start_time": 62.32,
+      "end_time": 62.56
+    },
+    {
+      "text": "oh",
+      "start_time": 62.56,
+      "end_time": 62.56
+    },
+    {
+      "text": "oh",
+      "start_time": 62.56,
+      "end_time": 62.56
+    },
+    {
+      "text": "oh",
+      "start_time": 63.44,
+      "end_time": 63.44
+    },
+    {
+      "text": "oh",
+      "start_time": 63.44,
+      "end_time": 65.44
+    },
+    {
+      "text": "it's",
+      "start_time": 66.08,
+      "end_time": 66.32
+    },
+    {
+      "text": "Christmas",
+      "start_time": 66.32,
+      "end_time": 67.12
+    },
+    {
+      "text": "time",
+      "start_time": 67.12,
+      "end_time": 70.56
+    },
+    {
+      "text": "At",
+      "start_time": 70.56,
+      "end_time": 70.72
+    },
+    {
+      "text": "the",
+      "start_time": 70.72,
+      "end_time": 70.8
+    },
+    {
+      "text": "same",
+      "start_time": 70.8,
+      "end_time": 71.28
+    },
+    {
+      "text": "time",
+      "start_time": 71.28,
+      "end_time": 71.68
+    },
+    {
+      "text": "last",
+      "start_time": 71.68,
+      "end_time": 72.24
+    },
+    {
+      "text": "year",
+      "start_time": 72.24,
+      "end_time": 72.32
+    },
+    {
+      "text": "a",
+      "start_time": 72.32,
+      "end_time": 72.32
+    },
+    {
+      "text": "little",
+      "start_time": 72.32,
+      "end_time": 72.48
+    },
+    {
+      "text": "boy",
+      "start_time": 72.48,
+      "end_time": 72.56
+    },
+    {
+      "text": "made",
+      "start_time": 74.16,
+      "end_time": 74.4
+    },
+    {
+      "text": "a",
+      "start_time": 74.4,
+      "end_time": 74.48
+    },
+    {
+      "text": "wish",
+      "start_time": 74.48,
+      "end_time": 74.88
+    },
+    {
+      "text": "that",
+      "start_time": 74.96,
+      "end_time": 75.28
+    },
+    {
+      "text": "day",
+      "start_time": 75.28,
+      "end_time": 76.0
+    },
+    {
+      "text": "that",
+      "start_time": 76.32,
+      "end_time": 76.56
+    },
+    {
+      "text": "the",
+      "start_time": 76.56,
+      "end_time": 76.72
+    },
+    {
+      "text": "world",
+      "start_time": 76.72,
+      "end_time": 77.44
+    },
+    {
+      "text": "would",
+      "start_time": 77.44,
+      "end_time": 77.52
+    },
+    {
+      "text": "be",
+      "start_time": 77.52,
+      "end_time": 77.76
+    },
+    {
+      "text": "okay",
+      "start_time": 78.0,
+      "end_time": 78.72
+    },
+    {
+      "text": "and",
+      "start_time": 78.72,
+      "end_time": 78.72
+    },
+    {
+      "text": "Santa",
+      "start_time": 78.8,
+      "end_time": 79.04
+    },
+    {
+      "text": "Claus",
+      "start_time": 79.04,
+      "end_time": 79.2
+    },
+    {
+      "text": "would",
+      "start_time": 79.2,
+      "end_time": 80.32
+    },
+    {
+      "text": "hear",
+      "start_time": 80.32,
+      "end_time": 80.56
+    },
+    {
+      "text": "him",
+      "start_time": 80.56,
+      "end_time": 80.64
+    },
+    {
+      "text": "say",
+      "start_time": 80.8,
+      "end_time": 81.36
+    },
+    {
+      "text": "I",
+      "start_time": 81.36,
+      "end_time": 81.52
+    },
+    {
+      "text": "got",
+      "start_time": 81.52,
+      "end_time": 81.76
+    },
+    {
+      "text": "dreams",
+      "start_time": 81.76,
+      "end_time": 82.24
+    },
+    {
+      "text": "and",
+      "start_time": 82.24,
+      "end_time": 82.48
+    },
+    {
+      "text": "I",
+      "start_time": 82.48,
+      "end_time": 83.52
+    },
+    {
+      "text": "got",
+      "start_time": 83.52,
+      "end_time": 83.52
+    },
+    {
+      "text": "love",
+      "start_time": 83.52,
+      "end_time": 84.0
+    },
+    {
+      "text": "I",
+      "start_time": 84.0,
+      "end_time": 84.0
+    },
+    {
+      "text": "got",
+      "start_time": 84.16,
+      "end_time": 84.64
+    },
+    {
+      "text": "my",
+      "start_time": 84.64,
+      "end_time": 84.64
+    },
+    {
+      "text": "feet",
+      "start_time": 84.64,
+      "end_time": 84.96
+    },
+    {
+      "text": "on",
+      "start_time": 84.96,
+      "end_time": 85.28
+    },
+    {
+      "text": "the",
+      "start_time": 85.28,
+      "end_time": 85.44
+    },
+    {
+      "text": "ground",
+      "start_time": 85.68,
+      "end_time": 86.16
+    },
+    {
+      "text": "and",
+      "start_time": 86.16,
+      "end_time": 86.16
+    },
+    {
+      "text": "family",
+      "start_time": 86.16,
+      "end_time": 86.16
+    },
+    {
+      "text": "above",
+      "start_time": 86.72,
+      "end_time": 87.36
+    },
+    {
+      "text": "Can",
+      "start_time": 87.36,
+      "end_time": 87.6
+    },
+    {
+      "text": "you",
+      "start_time": 87.6,
+      "end_time": 87.76
+    },
+    {
+      "text": "send",
+      "start_time": 87.76,
+      "end_time": 87.92
+    },
+    {
+      "text": "some",
+      "start_time": 88.16,
+      "end_time": 88.48
+    },
+    {
+      "text": "happiness",
+      "start_time": 88.48,
+      "end_time": 89.36
+    },
+    {
+      "text": "with",
+      "start_time": 89.36,
+      "end_time": 89.6
+    },
+    {
+      "text": "my",
+      "start_time": 89.68,
+      "end_time": 89.84
+    },
+    {
+      "text": "best",
+      "start_time": 89.84,
+      "end_time": 90.24
+    },
+    {
+      "text": "to",
+      "start_time": 90.24,
+      "end_time": 90.32
+    },
+    {
+      "text": "the",
+      "start_time": 90.4,
+      "end_time": 90.56
+    },
+    {
+      "text": "rest",
+      "start_time": 90.56,
+      "end_time": 90.88
+    },
+    {
+      "text": "of",
+      "start_time": 90.96,
+      "end_time": 91.2
+    },
+    {
+      "text": "the",
+      "start_time": 91.2,
+      "end_time": 91.36
+    },
+    {
+      "text": "people",
+      "start_time": 91.36,
+      "end_time": 91.68
+    },
+    {
+      "text": "of",
+      "start_time": 91.68,
+      "end_time": 91.84
+    },
+    {
+      "text": "the",
+      "start_time": 91.84,
+      "end_time": 92.0
+    },
+    {
+      "text": "East",
+      "start_time": 92.24,
+      "end_time": 92.48
+    },
+    {
+      "text": "and",
+      "start_time": 92.48,
+      "end_time": 92.64
+    },
+    {
+      "text": "the",
+      "start_time": 92.64,
+      "end_time": 92.72
+    },
+    {
+      "text": "West",
+      "start_time": 92.8,
+      "end_time": 93.2
+    },
+    {
+      "text": "and",
+      "start_time": 93.2,
+      "end_time": 93.52
+    },
+    {
+      "text": "maybe",
+      "start_time": 93.52,
+      "end_time": 94.32
+    },
+    {
+      "text": "everyone",
+      "start_time": 94.32,
+      "end_time": 94.32
+    },
+    {
+      "text": "in",
+      "start_time": 94.88,
+      "end_time": 94.88
+    },
+    {
+      "text": "the",
+      "start_time": 94.88,
+      "end_time": 94.96
+    },
+    {
+      "text": "wild",
+      "start_time": 94.96,
+      "end_time": 94.96
+    },
+    {
+      "text": "Give",
+      "start_time": 94.96,
+      "end_time": 96.16
+    },
+    {
+      "text": "my",
+      "start_time": 96.16,
+      "end_time": 96.48
+    },
+    {
+      "text": "grandma",
+      "start_time": 97.2,
+      "end_time": 97.92
+    },
+    {
+      "text": "reason",
+      "start_time": 97.92,
+      "end_time": 98.56
+    },
+    {
+      "text": "to",
+      "start_time": 98.56,
+      "end_time": 98.56
+    },
+    {
+      "text": "smile",
+      "start_time": 98.72,
+      "end_time": 99.44
+    },
+    {
+      "text": "tears",
+      "start_time": 99.68,
+      "end_time": 100.0
+    },
+    {
+      "text": "this",
+      "start_time": 100.0,
+      "end_time": 100.32
+    },
+    {
+      "text": "season",
+      "start_time": 100.32,
+      "end_time": 100.96
+    },
+    {
+      "text": "to",
+      "start_time": 100.96,
+      "end_time": 101.04
+    },
+    {
+      "text": "smile",
+      "start_time": 101.04,
+      "end_time": 101.76
+    },
+    {
+      "text": "It's",
+      "start_time": 102.0,
+      "end_time": 102.16
+    },
+    {
+      "text": "cold",
+      "start_time": 102.16,
+      "end_time": 102.72
+    },
+    {
+      "text": "but",
+      "start_time": 102.72,
+      "end_time": 102.96
+    },
+    {
+      "text": "we'll",
+      "start_time": 102.96,
+      "end_time": 103.2
+    },
+    {
+      "text": "be",
+      "start_time": 103.2,
+      "end_time": 103.36
+    },
+    {
+      "text": "freezing",
+      "start_time": 103.44,
+      "end_time": 104.16
+    },
+    {
+      "text": "smile",
+      "start_time": 104.16,
+      "end_time": 104.32
+    },
+    {
+      "text": "and",
+      "start_time": 105.44,
+      "end_time": 105.44
+    },
+    {
+      "text": "let",
+      "start_time": 105.52,
+      "end_time": 105.52
+    },
+    {
+      "text": "me",
+      "start_time": 105.92,
+      "end_time": 105.92
+    },
+    {
+      "text": "meet",
+      "start_time": 105.92,
+      "end_time": 106.56
+    },
+    {
+      "text": "a",
+      "start_time": 106.56,
+      "end_time": 106.72
+    },
+    {
+      "text": "girl",
+      "start_time": 106.72,
+      "end_time": 107.12
+    },
+    {
+      "text": "one",
+      "start_time": 107.12,
+      "end_time": 107.44
+    },
+    {
+      "text": "day",
+      "start_time": 107.44,
+      "end_time": 107.84
+    },
+    {
+      "text": "that",
+      "start_time": 107.84,
+      "end_time": 108.24
+    },
+    {
+      "text": "wants",
+      "start_time": 108.32,
+      "end_time": 108.72
+    },
+    {
+      "text": "to",
+      "start_time": 108.72,
+      "end_time": 108.8
+    },
+    {
+      "text": "spend",
+      "start_time": 108.8,
+      "end_time": 109.04
+    },
+    {
+      "text": "some",
+      "start_time": 109.12,
+      "end_time": 109.6
+    },
+    {
+      "text": "love",
+      "start_time": 109.6,
+      "end_time": 110.0
+    },
+    {
+      "text": "this",
+      "start_time": 110.0,
+      "end_time": 110.32
+    },
+    {
+      "text": "way",
+      "start_time": 110.32,
+      "end_time": 110.96
+    },
+    {
+      "text": "We",
+      "start_time": 111.28,
+      "end_time": 111.52
+    },
+    {
+      "text": "can",
+      "start_time": 111.52,
+      "end_time": 111.84
+    },
+    {
+      "text": "let",
+      "start_time": 111.84,
+      "end_time": 112.08
+    },
+    {
+      "text": "our",
+      "start_time": 112.08,
+      "end_time": 112.08
+    },
+    {
+      "text": "souls",
+      "start_time": 112.24,
+      "end_time": 112.96
+    },
+    {
+      "text": "run",
+      "start_time": 112.96,
+      "end_time": 113.2
+    },
+    {
+      "text": "free",
+      "start_time": 113.2,
+      "end_time": 113.76
+    },
+    {
+      "text": "and",
+      "start_time": 113.76,
+      "end_time": 114.0
+    },
+    {
+      "text": "she",
+      "start_time": 114.16,
+      "end_time": 114.48
+    },
+    {
+      "text": "can",
+      "start_time": 114.56,
+      "end_time": 114.8
+    },
+    {
+      "text": "open",
+      "start_time": 114.8,
+      "end_time": 115.12
+    },
+    {
+      "text": "some",
+      "start_time": 115.28,
+      "end_time": 115.6
+    },
+    {
+      "text": "happiness",
+      "start_time": 115.6,
+      "end_time": 116.56
+    },
+    {
+      "text": "with",
+      "start_time": 116.56,
+      "end_time": 116.72
+    },
+    {
+      "text": "me",
+      "start_time": 116.72,
+      "end_time": 117.12
+    },
+    {
+      "text": "Shake",
+      "start_time": 118.08,
+      "end_time": 118.24
+    },
+    {
+      "text": "it",
+      "start_time": 118.24,
+      "end_time": 118.24
+    },
+    {
+      "text": "up",
+      "start_time": 118.24,
+      "end_time": 118.24
+    },
+    {
+      "text": "shake",
+      "start_time": 118.24,
+      "end_time": 118.24
+    },
+    {
+      "text": "up",
+      "start_time": 118.24,
+      "end_time": 118.72
+    },
+    {
+      "text": "the",
+      "start_time": 118.72,
+      "end_time": 118.96
+    },
+    {
+      "text": "happiness",
+      "start_time": 118.96,
+      "end_time": 120.08
+    },
+    {
+      "text": "wake",
+      "start_time": 120.08,
+      "end_time": 120.48
+    },
+    {
+      "text": "it",
+      "start_time": 120.48,
+      "end_time": 120.64
+    },
+    {
+      "text": "up",
+      "start_time": 120.8,
+      "end_time": 120.96
+    },
+    {
+      "text": "wake",
+      "start_time": 121.04,
+      "end_time": 121.44
+    },
+    {
+      "text": "up",
+      "start_time": 121.52,
+      "end_time": 121.84
+    },
+    {
+      "text": "the",
+      "start_time": 121.84,
+      "end_time": 121.92
+    },
+    {
+      "text": "happiness",
+      "start_time": 121.92,
+      "end_time": 123.04
+    },
+    {
+      "text": "Come",
+      "start_time": 123.04,
+      "end_time": 123.28
+    },
+    {
+      "text": "on",
+      "start_time": 123.28,
+      "end_time": 123.76
+    },
+    {
+      "text": "y'all",
+      "start_time": 123.76,
+      "end_time": 124.4
+    },
+    {
+      "text": "it's",
+      "start_time": 124.56,
+      "end_time": 124.72
+    },
+    {
+      "text": "Christmas",
+      "start_time": 124.72,
+      "end_time": 125.52
+    },
+    {
+      "text": "time",
+      "start_time": 125.52,
+      "end_time": 125.52
+    },
+    {
+      "text": "Shake",
+      "start_time": 125.6,
+      "end_time": 125.6
+    },
+    {
+      "text": "it",
+      "start_time": 126.56,
+      "end_time": 128.64
+    },
+    {
+      "text": "up",
+      "start_time": 128.64,
+      "end_time": 128.64
+    },
+    {
+      "text": "shake",
+      "start_time": 128.64,
+      "end_time": 128.64
+    },
+    {
+      "text": "up",
+      "start_time": 128.64,
+      "end_time": 128.64
+    },
+    {
+      "text": "the",
+      "start_time": 128.64,
+      "end_time": 128.64
+    },
+    {
+      "text": "happiness",
+      "start_time": 128.64,
+      "end_time": 129.76
+    },
+    {
+      "text": "wake",
+      "start_time": 129.76,
+      "end_time": 130.16
+    },
+    {
+      "text": "it",
+      "start_time": 130.16,
+      "end_time": 130.16
+    },
+    {
+      "text": "up",
+      "start_time": 130.16,
+      "end_time": 130.16
+    },
+    {
+      "text": "wake",
+      "start_time": 130.16,
+      "end_time": 130.16
+    },
+    {
+      "text": "up",
+      "start_time": 130.16,
+      "end_time": 130.16
+    },
+    {
+      "text": "the",
+      "start_time": 130.16,
+      "end_time": 130.16
+    },
+    {
+      "text": "happiness",
+      "start_time": 130.16,
+      "end_time": 130.16
+    },
+    {
+      "text": "Come",
+      "start_time": 130.16,
+      "end_time": 130.16
+    },
+    {
+      "text": "on",
+      "start_time": 130.16,
+      "end_time": 130.16
+    },
+    {
+      "text": "y'all",
+      "start_time": 130.16,
+      "end_time": 130.2
+    },
+    {
+      "text": "it's",
+      "start_time": 130.24,
+      "end_time": 130.28
+    },
+    {
+      "text": "Christmas",
+      "start_time": 130.32,
+      "end_time": 130.36
+    },
+    {
+      "text": "time",
+      "start_time": 130.4,
+      "end_time": 130.44
+    },
+    {
+      "text": "I",
+      "start_time": 130.48,
+      "end_time": 130.52
+    },
+    {
+      "text": "know",
+      "start_time": 130.56,
+      "end_time": 130.56
+    },
+    {
+      "text": "you're",
+      "start_time": 137.6,
+      "end_time": 137.6
+    },
+    {
+      "text": "out",
+      "start_time": 137.6,
+      "end_time": 141.04
+    },
+    {
+      "text": "there",
+      "start_time": 141.56,
+      "end_time": 142.08
+    },
+    {
+      "text": "I",
+      "start_time": 142.6,
+      "end_time": 143.12
+    },
+    {
+      "text": "hear",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "your",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "reindeer",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "I",
+      "start_time": 143.12,
+      "end_time": 143.12
+    },
+    {
+      "text": "see",
+      "start_time": 143.12,
+      "end_time": 144.08
+    },
+    {
+      "text": "the",
+      "start_time": 146.0,
+      "end_time": 146.16
+    },
+    {
+      "text": "snow",
+      "start_time": 146.16,
+      "end_time": 146.48
+    },
+    {
+      "text": "where",
+      "start_time": 146.96,
+      "end_time": 147.04
+    },
+    {
+      "text": "your",
+      "start_time": 148.0,
+      "end_time": 150.96
+    },
+    {
+      "text": "boots",
+      "start_time": 151.04,
+      "end_time": 151.16
+    },
+    {
+      "text": "have",
+      "start_time": 151.28,
+      "end_time": 151.4
+    },
+    {
+      "text": "been",
+      "start_time": 151.52,
+      "end_time": 151.52
+    },
+    {
+      "text": "I'm",
+      "start_time": 151.52,
+      "end_time": 151.52
+    },
+    {
+      "text": "gonna",
+      "start_time": 151.52,
+      "end_time": 151.52
+    },
+    {
+      "text": "show",
+      "start_time": 151.92,
+      "end_time": 152.16
+    },
+    {
+      "text": "them",
+      "start_time": 152.8,
+      "end_time": 152.8
+    },
+    {
+      "text": "something",
+      "start_time": 152.8,
+      "end_time": 153.04
+    },
+    {
+      "text": "we'll",
+      "start_time": 153.04,
+      "end_time": 153.04
+    },
+    {
+      "text": "know",
+      "start_time": 153.04,
+      "end_time": 153.04
+    },
+    {
+      "text": "then",
+      "start_time": 153.2,
+      "end_time": 153.2
+    },
+    {
+      "text": "Then",
+      "start_time": 153.36,
+      "end_time": 153.36
+    },
+    {
+      "text": "love",
+      "start_time": 153.36,
+      "end_time": 153.36
+    },
+    {
+      "text": "will",
+      "start_time": 153.36,
+      "end_time": 153.98
+    },
+    {
+      "text": "grow",
+      "start_time": 154.6,
+      "end_time": 155.22
+    },
+    {
+      "text": "and",
+      "start_time": 155.84,
+      "end_time": 156.08
+    },
+    {
+      "text": "be",
+      "start_time": 156.08,
+      "end_time": 156.16
+    },
+    {
+      "text": "living",
+      "start_time": 156.16,
+      "end_time": 156.16
+    },
+    {
+      "text": "again",
+      "start_time": 157.36,
+      "end_time": 158.92
+    },
+    {
+      "text": "Shake",
+      "start_time": 160.48,
+      "end_time": 162.04
+    },
+    {
+      "text": "it",
+      "start_time": 163.6,
+      "end_time": 163.76
+    },
+    {
+      "text": "up",
+      "start_time": 163.76,
+      "end_time": 164.0
+    },
+    {
+      "text": "shake",
+      "start_time": 164.0,
+      "end_time": 164.22
+    },
+    {
+      "text": "up",
+      "start_time": 164.44,
+      "end_time": 164.66
+    },
+    {
+      "text": "shake",
+      "start_time": 164.88,
+      "end_time": 165.44
+    },
+    {
+      "text": "up",
+      "start_time": 165.44,
+      "end_time": 165.68
+    },
+    {
+      "text": "the",
+      "start_time": 165.68,
+      "end_time": 165.84
+    },
+    {
+      "text": "happiness",
+      "start_time": 165.84,
+      "end_time": 166.96
+    },
+    {
+      "text": "wake",
+      "start_time": 166.96,
+      "end_time": 167.14
+    },
+    {
+      "text": "it",
+      "start_time": 167.32,
+      "end_time": 167.5
+    },
+    {
+      "text": "up",
+      "start_time": 167.68,
+      "end_time": 167.92
+    },
+    {
+      "text": "wake",
+      "start_time": 167.92,
+      "end_time": 168.16
+    },
+    {
+      "text": "up",
+      "start_time": 168.16,
+      "end_time": 168.64
+    },
+    {
+      "text": "the",
+      "start_time": 168.64,
+      "end_time": 168.64
+    },
+    {
+      "text": "happiness",
+      "start_time": 168.64,
+      "end_time": 168.64
+    },
+    {
+      "text": "Come",
+      "start_time": 169.84,
+      "end_time": 169.84
+    },
+    {
+      "text": "on",
+      "start_time": 170.08,
+      "end_time": 170.4
+    },
+    {
+      "text": "y'all",
+      "start_time": 170.72,
+      "end_time": 171.04
+    },
+    {
+      "text": "it's",
+      "start_time": 171.36,
+      "end_time": 171.52
+    },
+    {
+      "text": "Christmas",
+      "start_time": 171.52,
+      "end_time": 172.32
+    },
+    {
+      "text": "time",
+      "start_time": 172.38,
+      "end_time": 172.44
+    },
+    {
+      "text": "Shake",
+      "start_time": 172.5,
+      "end_time": 172.56
+    },
+    {
+      "text": "it",
+      "start_time": 172.56,
+      "end_time": 172.64
+    },
+    {
+      "text": "up",
+      "start_time": 174.64,
+      "end_time": 174.72
+    },
+    {
+      "text": "shake",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "up",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "the",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "happiness",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "wake",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "it",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "up",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "wake",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "up",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "the",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "happiness",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "Come",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "on",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "y'all",
+      "start_time": 174.96,
+      "end_time": 174.96
+    },
+    {
+      "text": "It's",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "Christmas",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "time",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "It's",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "Christmas",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "time",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "Shake",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "it",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "up",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "shake",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "up",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "the",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "happiness",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "Wake",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "it",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "up",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "wake",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "up",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "the",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "happiness",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "Come",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "on",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "yo",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "It's",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "Christmas",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "time",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "ho",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "Shake",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "it",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "up",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "shake",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "up",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "the",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "happiness",
+      "start_time": 182.801,
+      "end_time": 182.801
+    },
+    {
+      "text": "Wake",
+      "start_time": 209.521,
+      "end_time": 209.601
+    },
+    {
+      "text": "it",
+      "start_time": 209.601,
+      "end_time": 209.601
+    },
+    {
+      "text": "up",
+      "start_time": 209.601,
+      "end_time": 209.601
+    },
+    {
+      "text": "wake",
+      "start_time": 211.441,
+      "end_time": 211.441
+    },
+    {
+      "text": "up",
+      "start_time": 211.441,
+      "end_time": 211.681
+    },
+    {
+      "text": "the",
+      "start_time": 211.761,
+      "end_time": 211.841
+    },
+    {
+      "text": "happiness",
+      "start_time": 211.841,
+      "end_time": 213.361
+    },
+    {
+      "text": "Come",
+      "start_time": 213.361,
+      "end_time": 213.361
+    },
+    {
+      "text": "on",
+      "start_time": 213.521,
+      "end_time": 213.521
+    },
+    {
+      "text": "yo",
+      "start_time": 213.841,
+      "end_time": 213.841
+    },
+    {
+      "text": "It's",
+      "start_time": 215.201,
+      "end_time": 215.201
+    },
+    {
+      "text": "Christmas",
+      "start_time": 215.441,
+      "end_time": 215.841
+    },
+    {
+      "text": "time",
+      "start_time": 216.241,
+      "end_time": 216.641
+    },
+    {
+      "text": "ho",
+      "start_time": 217.041,
+      "end_time": 217.441
+    },
+    {
+      "text": "ho",
+      "start_time": 217.841,
+      "end_time": 217.841
+    },
+    {
+      "text": "ho",
+      "start_time": 217.841,
+      "end_time": 220.561
+    },
+    {
+      "text": "ho",
+      "start_time": 222.481,
+      "end_time": 222.481
+    },
+    {
+      "text": "ho",
+      "start_time": 222.481,
+      "end_time": 222.481
+    },
+    {
+      "text": "ho",
+      "start_time": 222.481,
+      "end_time": 222.481
+    },
+    {
+      "text": "It's",
+      "start_time": 226.881,
+      "end_time": 227.121
+    },
+    {
+      "text": "Christmas",
+      "start_time": 227.121,
+      "end_time": 227.921
+    },
+    {
+      "text": "time",
+      "start_time": 227.921,
+      "end_time": 230.481
+    }
+  ]
+}

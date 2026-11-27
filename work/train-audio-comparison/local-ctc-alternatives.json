@@ -1,0 +1,94 @@
+{
+  "WAV2VEC2_ASR_BASE_960H": [
+    {
+      "start_s": 96.46,
+      "end_s": 97.19,
+      "ctc_loglike": {
+        "GIVE MY": -2.364,
+        "GET MY": -12.33
+      }
+    },
+    {
+      "start_s": 99.5,
+      "end_s": 101.89,
+      "ctc_loglike": {
+        "TIS THE SEASON OF SMILE": -40.464,
+        "TIS THE SEASON TO SMILE": -27.914,
+        "TIS THE SEASON THE SMILE": -22.307,
+        "TIS THE SEASON A SMILE": -30.427
+      }
+    },
+    {
+      "start_s": 105.23,
+      "end_s": 106.19,
+      "ctc_loglike": {
+        "AND LET ME": -16.214,
+        "LET ME": -21.384,
+        "AN LET ME": -13.78
+      }
+    },
+    {
+      "start_s": 107.78,
+      "end_s": 109.7,
+      "ctc_loglike": {
+        "THAT WANTS TO SPREAD SOME": -71.694,
+        "THAT WANTS TO SPEND SOME": -74.867,
+        "THAT WANTS TO SPEAK SOME": -76.773
+      }
+    },
+    {
+      "start_s": 102.0,
+      "end_s": 105.23,
+      "ctc_loglike": {
+        "IT'S COLD BUT WE'LL BE FREEZING IN STYLE": -39.804,
+        "IT'S COLD BUT WE WILL BE FREEZING IN STYLE": -65.132
+      }
+    }
+  ],
+  "WAV2VEC2_ASR_LARGE_LV60K_960H": [
+    {
+      "start_s": 96.46,
+      "end_s": 97.19,
+      "ctc_loglike": {
+        "GIVE MY": -8.748,
+        "GET MY": -23.519
+      }
+    },
+    {
+      "start_s": 99.5,
+      "end_s": 101.89,
+      "ctc_loglike": {
+        "TIS THE SEASON OF SMILE": -26.048,
+        "TIS THE SEASON TO SMILE": -11.607,
+        "TIS THE SEASON THE SMILE": -12.773,
+        "TIS THE SEASON A SMILE": -19.985
+      }
+    },
+    {
+      "start_s": 105.23,
+      "end_s": 106.19,
+      "ctc_loglike": {
+        "AND LET ME": -18.961,
+        "LET ME": -23.002,
+        "AN LET ME": -18.579
+      }
+    },
+    {
+      "start_s": 107.78,
+      "end_s": 109.7,
+      "ctc_loglike": {
+        "THAT WANTS TO SPREAD SOME": -72.994,
+        "THAT WANTS TO SPEND SOME": -69.008,
+        "THAT WANTS TO SPEAK SOME": -67.597
+      }
+    },
+    {
+      "start_s": 102.0,
+      "end_s": 105.23,
+      "ctc_loglike": {
+        "IT'S COLD BUT WE'LL BE FREEZING IN STYLE": -2.888,
+        "IT'S COLD BUT WE WILL BE FREEZING IN STYLE": -28.11
+      }
+    }
+  ]
+}

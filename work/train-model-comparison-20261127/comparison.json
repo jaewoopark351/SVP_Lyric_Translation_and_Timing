@@ -1,0 +1,1172 @@
+{
+  "started": "2026-11-27T14:32:55.380808+00:00",
+  "finished": "2026-11-27T14:34:29.140352+00:00",
+  "seconds": 93.759544,
+  "original_word_count": 325,
+  "input_hashes": [
+    "5007d1198894f4b032661c2402d64d1d755571165ed0693edcc12cdcc5ceafd0",
+    "8142193cd6b55ade4f121cbc6a190323d642b3f3f2856707b6ad030f03aa7805",
+    "eb8d1dfa2aec5665a6e5bc30ec484832422ecb088c46f0c16b24dd96b107ff2d"
+  ],
+  "model": "Qwen/Qwen3-ASR-1.7B+ForcedAligner-0.6B",
+  "device": "cuda:0",
+  "provenance": {
+    "method": "QWEN_ASR_REFERENCE_ALIGNMENT",
+    "model_id": "Qwen/Qwen3-ASR-1.7B+ForcedAligner-0.6B",
+    "model_choice": "Qwen/Qwen3-ASR-1.7B+ForcedAligner-0.6B",
+    "model_sha256": "4c34f3f5d6ea04d186afdbc4b4a7d0d7e0129aec6aefef5255543892996de29a",
+    "wav_sha256": "eb8d1dfa2aec5665a6e5bc30ec484832422ecb088c46f0c16b24dd96b107ff2d",
+    "text_sha256": "cec03536511fff17be3867533e54299c2f3afc5f43f3ca267302f92ac8ff0f72",
+    "request_signature": "2efe106bbf3e9fbd1ade44b3d2b4399f42c071980b802629ea189de4a4b3dbb8",
+    "language": "auto",
+    "versions": {
+      "accelerate": "1.12.0",
+      "nagisa": "0.2.11",
+      "qwen-asr": "0.0.6",
+      "soynlp": "0.0.493",
+      "torch": "2.8.0+cu128",
+      "torchaudio": "2.8.0+cu128",
+      "transformers": "4.57.6"
+    },
+    "settings": {
+      "algorithm_version": 2,
+      "asr_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "chunk_frames": 650,
+      "context_frames": 150,
+      "frame_center": 200,
+      "frame_samples": 320,
+      "mms_korean_units": "uroman-edges-exact-source-ctc-character-ranges-v1",
+      "normalization": "ctc-uroman-or-ascii-or-qwen-unicode-v2",
+      "qwen_korean_units": "hangul-syllable-spaces-latin-runs-v1",
+      "qwen_observation_mapping": "exact-units-invalid-spans-unknown-no-interpolation-v2",
+      "receptive_samples": 400,
+      "recognition_decoding": {
+        "max_inference_batch_size": 1,
+        "max_new_tokens": 4096,
+        "timestamps": true
+      },
+      "recognition_mapping": "global_exact_unique_min_edit_v1",
+      "sample_rate": 16000
+    },
+    "audio": {
+      "duration": 241.03,
+      "sample_rate": 44100,
+      "channels": 2,
+      "frames": 10629423,
+      "subtype": "PCM_16",
+      "model_sample_rate": 16000
+    },
+    "device": "cuda:0",
+    "cache_reused": false,
+    "listening": "NOT_RUN",
+    "overall": "NOT_VERIFIED",
+    "word_count": 325,
+    "unsupported_words": 133,
+    "model_components": {
+      "asr": {
+        "model_id": "Qwen/Qwen3-ASR-1.7B",
+        "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+        "weights_sha256": {
+          "model-00001-of-00002.safetensors": "a4cd1f1a04d90b757dc7f7dd26254e69a013b19e80efe590a83c6a3bde8608d6",
+          "model-00002-of-00002.safetensors": "6e0b9d9e09e2e0238e7ef3cc8a484ab387e91b90f1900bedf88bc92d7929ccfc"
+        }
+      },
+      "aligner": {
+        "model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+        "revision": "1c85775dfe71a2a90e6aeea682c6eb9df3d8848b",
+        "weights_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7"
+      }
+    },
+    "alignment_unit": "word",
+    "score_unavailable": true,
+    "recognition": {
+      "asr_model_id": "Qwen/Qwen3-ASR-1.7B",
+      "aligner_model_id": "Qwen/Qwen3-ForcedAligner-0.6B",
+      "recognized_text": "Oh oh oh, shake up the happiness, wake up the happiness, shake up the happiness. It's Christmas time. There's a story that I was told and I wanna tell the world before I get too old and don't remember it. So let's remember it and reassemble it. Oh yeah, once upon a time in a town like this, a little girl made a great big wish to fill the world with happiness and feel Santa magic lit. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Oh oh oh, oh oh oh, it's Christmas time. At the same time last year, a little boy made a wish that day that the world would be okay and Santa Claus would hear him say. I got dreams and I got love, I got my feet on the ground and family above. Can you send some happiness with my best to the rest of the people of the East and the West and maybe everyone in the wild? Give my grandma reason to smile, tears this season to smile. It's cold but we'll be freezing smile and let me meet a girl one day that wants to spend some love this way. We can let our souls run free and she can open some happiness with me. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. I know you're out there. I hear your reindeer. I see the snow where your boots have been. I'm gonna show them something we'll know then. Then love will grow and be living again. Shake it up, shake up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all, it's Christmas time. Shake it up, shake up the happiness, wake it up, wake up the happiness. Come on, y'all.It's Christmas time, ho, ho, ho, ho, ho, ho. It's Christmas time, ho, ho, ho. Shake it up, shake up the happiness. Wake it up, wake up the happiness. Come on, yo! It's Christmas time, ho, ho, ho, ho, ho, ho. Shake it up, shake up the happiness. Wake it up, wake up the happiness. Come on, yo! It's Christmas time, ho, ho, ho, ho, ho, ho. It's Christmas time.",
+      "recognized_language": "English",
+      "recognized_word_count": 428,
+      "recognized_unit_count": 428,
+      "source_word_count": 325,
+      "max_new_tokens": 4096,
+      "max_inference_batch_size": 1,
+      "backend": "transformers",
+      "qwen_asr_version": "0.0.6",
+      "korean_units": null,
+      "timestamp_chunk_seconds": 180,
+      "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\train-model-comparison-20261127\\audio\\attempt-635c7afb59a44656a2023d1a322cc02b\\asr-observations.json",
+      "raw_observations_sha256": "d04331c92ec92314a465e49e5cea71ec8ea8de58b0cc9562531123c8c206866a",
+      "matched_word_count": 192,
+      "unmatched_word_count": 38,
+      "ambiguous_word_count": 65,
+      "invalid_observation_word_count": 30
+    },
+    "korean_units": null,
+    "timestamp_postprocessing": "official-qwen-monotonic-fix; exact-recognition-reference-unknown-only",
+    "raw_observations_path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\train-model-comparison-20261127\\audio\\attempt-635c7afb59a44656a2023d1a322cc02b\\asr-observations.json",
+    "raw_observations_sha256": "d04331c92ec92314a465e49e5cea71ec8ea8de58b0cc9562531123c8c206866a",
+    "placement_policy": "multi_track_flows_v1",
+    "selection_signature": "ba4120caf0236e87c7244dfba09809222ecd5ef9e50885be4b4e873662476ee6",
+    "symbol_chains": "PASS",
+    "source_accounting": "PASS",
+    "observation_consistency": {
+      "policy": "observed-note-consistency-v1",
+      "status": "PASS",
+      "blocking_issues": [],
+      "diagnostics": {
+        "assessed_syllables": 0,
+        "outside_note_count": 0,
+        "unconfirmed_outside_note_count": 0,
+        "confirmed_outside_note_count": 0,
+        "max_outside_note_gap_s": 0.0,
+        "assessed_word_heads": 192,
+        "word_heads_inside_rests": 0,
+        "interior_rest_run_count": 0
+      }
+    },
+    "review_edit_count": 0
+  },
+  "default_job": "f81e4fc4-8f45-4148-a256-9138e723bc40",
+  "default": {
+    "words": 405,
+    "placed": 405,
+    "missing": [],
+    "retained_original": 41,
+    "unknown_notes": 426,
+    "unknown_words": 202,
+    "nearest_chorus": [
+      {
+        "expected": 38.33,
+        "nearest": 38.39,
+        "delta": 0.06
+      },
+      {
+        "expected": 49.28,
+        "nearest": 49.325,
+        "delta": 0.045
+      },
+      {
+        "expected": 117.27,
+        "nearest": 117.335906,
+        "delta": 0.066
+      },
+      {
+        "expected": 128.23,
+        "nearest": 128.275,
+        "delta": 0.045
+      },
+      {
+        "expected": 164.06,
+        "nearest": 164.125,
+        "delta": 0.065
+      },
+      {
+        "expected": 175.01,
+        "nearest": 175.065,
+        "delta": 0.055
+      },
+      {
+        "expected": 196.22,
+        "nearest": 196.285,
+        "delta": 0.065
+      },
+      {
+        "expected": 207.18,
+        "nearest": 207.03,
+        "delta": -0.15
+      }
+    ],
+    "verse": [
+      [
+        115.405,
+        "some",
+        "WORD_START"
+      ],
+      [
+        115.695,
+        "happiness",
+        "WORD_START"
+      ],
+      [
+        115.975,
+        "+",
+        "NEXT_SYLLABLE"
+      ],
+      [
+        116.275,
+        "+",
+        "NEXT_SYLLABLE"
+      ],
+      [
+        116.635,
+        "with",
+        "WORD_START"
+      ],
+      [
+        116.9,
+        "me",
+        "WORD_START"
+      ],
+      [
+        117.15,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.34,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.535,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.715,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.935,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        118.285,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        118.61,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ]
+    ],
+    "secondary": [
+      [
+        117.335906,
+        "Shake",
+        "WORD_START"
+      ],
+      [
+        117.525906,
+        "it",
+        "WORD_START"
+      ],
+      [
+        117.715906,
+        "up",
+        "WORD_START"
+      ],
+      [
+        118.280906,
+        "Shake",
+        "WORD_START"
+      ],
+      [
+        118.620906,
+        "up",
+        "WORD_START"
+      ],
+      [
+        118.950906,
+        "the",
+        "WORD_START"
+      ],
+      [
+        119.195906,
+        "happiness",
+        "WORD_START"
+      ],
+      [
+        119.535906,
+        "+",
+        "NEXT_SYLLABLE"
+      ],
+      [
+        119.760906,
+        "+",
+        "NEXT_SYLLABLE"
+      ]
+    ],
+    "next_nine": [
+      [
+        120.255,
+        "Wake",
+        "WORD_START"
+      ],
+      [
+        120.45,
+        "it",
+        "WORD_START"
+      ],
+      [
+        120.63,
+        "up",
+        "WORD_START"
+      ],
+      [
+        121.155,
+        "Wake",
+        "WORD_START"
+      ],
+      [
+        121.5,
+        "up",
+        "WORD_START"
+      ],
+      [
+        121.845,
+        "the",
+        "WORD_START"
+      ],
+      [
+        122.08,
+        "happiness",
+        "WORD_START"
+      ],
+      [
+        122.42,
+        "+",
+        "NEXT_SYLLABLE"
+      ],
+      [
+        122.64,
+        "+",
+        "NEXT_SYLLABLE"
+      ]
+    ],
+    "tail": [
+      [
+        226.945,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        227.205,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        227.55,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        227.905,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        228.105,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        228.26,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        228.445,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        228.775,
+        "-",
+        "UNASSIGNED_ORIGINAL"
+      ]
+    ]
+  },
+  "qwen": {
+    "words": 325,
+    "placed": 191,
+    "missing": [
+      [
+        6,
+        "a"
+      ],
+      [
+        8,
+        "to"
+      ],
+      [
+        10,
+        "December"
+      ],
+      [
+        10,
+        "it"
+      ],
+      [
+        13,
+        "a"
+      ],
+      [
+        13,
+        "a"
+      ],
+      [
+        15,
+        "full"
+      ],
+      [
+        15,
+        "of"
+      ],
+      [
+        15,
+        "happiness"
+      ],
+      [
+        16,
+        "And"
+      ],
+      [
+        16,
+        "be"
+      ],
+      [
+        16,
+        "Santa's"
+      ],
+      [
+        16,
+        "magic"
+      ],
+      [
+        16,
+        "list"
+      ],
+      [
+        25,
+        "Ho"
+      ],
+      [
+        25,
+        "Ho"
+      ],
+      [
+        25,
+        "Ho"
+      ],
+      [
+        26,
+        "Ho"
+      ],
+      [
+        26,
+        "Ho"
+      ],
+      [
+        26,
+        "Ho"
+      ],
+      [
+        29,
+        "miles"
+      ],
+      [
+        29,
+        "away"
+      ],
+      [
+        30,
+        "A"
+      ],
+      [
+        32,
+        "And"
+      ],
+      [
+        32,
+        "Santa"
+      ],
+      [
+        33,
+        "got"
+      ],
+      [
+        34,
+        "I"
+      ],
+      [
+        34,
+        "my"
+      ],
+      [
+        35,
+        "And"
+      ],
+      [
+        35,
+        "family"
+      ],
+      [
+        39,
+        "every"
+      ],
+      [
+        39,
+        "once"
+      ],
+      [
+        39,
+        "in"
+      ],
+      [
+        39,
+        "a"
+      ],
+      [
+        39,
+        "while"
+      ],
+      [
+        39,
+        "you"
+      ],
+      [
+        40,
+        "Get"
+      ],
+      [
+        40,
+        "a"
+      ],
+      [
+        40,
+        "to"
+      ],
+      [
+        41,
+        "Tis"
+      ],
+      [
+        41,
+        "the"
+      ],
+      [
+        41,
+        "of"
+      ],
+      [
+        42,
+        "in"
+      ],
+      [
+        42,
+        "style"
+      ],
+      [
+        43,
+        "Let"
+      ],
+      [
+        43,
+        "me"
+      ],
+      [
+        44,
+        "spread"
+      ],
+      [
+        45,
+        "our"
+      ],
+      [
+        48,
+        "Shake"
+      ],
+      [
+        48,
+        "it"
+      ],
+      [
+        48,
+        "up"
+      ],
+      [
+        49,
+        "Shake"
+      ],
+      [
+        49,
+        "up"
+      ],
+      [
+        49,
+        "the"
+      ],
+      [
+        49,
+        "happiness"
+      ],
+      [
+        50,
+        "Wake"
+      ],
+      [
+        50,
+        "it"
+      ],
+      [
+        50,
+        "up"
+      ],
+      [
+        51,
+        "Wake"
+      ],
+      [
+        51,
+        "up"
+      ],
+      [
+        51,
+        "the"
+      ],
+      [
+        51,
+        "happiness"
+      ],
+      [
+        52,
+        "Come"
+      ],
+      [
+        52,
+        "on"
+      ],
+      [
+        52,
+        "y'all"
+      ],
+      [
+        53,
+        "It's"
+      ],
+      [
+        53,
+        "Christmas"
+      ],
+      [
+        53,
+        "time"
+      ],
+      [
+        55,
+        "know"
+      ],
+      [
+        55,
+        "you're"
+      ],
+      [
+        56,
+        "hear"
+      ],
+      [
+        56,
+        "your"
+      ],
+      [
+        56,
+        "reindeer"
+      ],
+      [
+        57,
+        "I"
+      ],
+      [
+        57,
+        "snowing"
+      ],
+      [
+        58,
+        "been"
+      ],
+      [
+        59,
+        "I'm"
+      ],
+      [
+        59,
+        "gonna"
+      ],
+      [
+        59,
+        "them"
+      ],
+      [
+        60,
+        "So"
+      ],
+      [
+        60,
+        "they"
+      ],
+      [
+        60,
+        "will"
+      ],
+      [
+        60,
+        "know"
+      ],
+      [
+        60,
+        "then"
+      ],
+      [
+        61,
+        "Then"
+      ],
+      [
+        61,
+        "love"
+      ],
+      [
+        61,
+        "in"
+      ],
+      [
+        62,
+        "Than"
+      ],
+      [
+        62,
+        "to"
+      ],
+      [
+        62,
+        "live"
+      ],
+      [
+        62,
+        "again"
+      ],
+      [
+        64,
+        "Shake"
+      ],
+      [
+        64,
+        "it"
+      ],
+      [
+        64,
+        "up"
+      ],
+      [
+        65,
+        "Shake"
+      ],
+      [
+        65,
+        "up"
+      ],
+      [
+        65,
+        "the"
+      ],
+      [
+        65,
+        "happiness"
+      ],
+      [
+        66,
+        "Wake"
+      ],
+      [
+        66,
+        "it"
+      ],
+      [
+        66,
+        "up"
+      ],
+      [
+        67,
+        "Wake"
+      ],
+      [
+        67,
+        "up"
+      ],
+      [
+        67,
+        "the"
+      ],
+      [
+        67,
+        "happiness"
+      ],
+      [
+        68,
+        "Come"
+      ],
+      [
+        68,
+        "on"
+      ],
+      [
+        68,
+        "y'all"
+      ],
+      [
+        69,
+        "It's"
+      ],
+      [
+        69,
+        "Christmas"
+      ],
+      [
+        69,
+        "time"
+      ],
+      [
+        71,
+        "It's"
+      ],
+      [
+        71,
+        "Christmas"
+      ],
+      [
+        71,
+        "time"
+      ],
+      [
+        73,
+        "Shake"
+      ],
+      [
+        73,
+        "it"
+      ],
+      [
+        73,
+        "up"
+      ],
+      [
+        74,
+        "Shake"
+      ],
+      [
+        74,
+        "up"
+      ],
+      [
+        74,
+        "the"
+      ],
+      [
+        74,
+        "happiness"
+      ],
+      [
+        75,
+        "Wake"
+      ],
+      [
+        75,
+        "it"
+      ],
+      [
+        75,
+        "up"
+      ],
+      [
+        76,
+        "Wake"
+      ],
+      [
+        76,
+        "up"
+      ],
+      [
+        76,
+        "the"
+      ],
+      [
+        76,
+        "happiness"
+      ],
+      [
+        77,
+        "Come"
+      ],
+      [
+        77,
+        "on"
+      ],
+      [
+        77,
+        "y'all"
+      ],
+      [
+        78,
+        "It's"
+      ],
+      [
+        78,
+        "Christmas"
+      ],
+      [
+        78,
+        "time"
+      ]
+    ],
+    "retained_original": 342,
+    "unknown_notes": 629,
+    "unknown_words": 325,
+    "nearest_chorus": [
+      {
+        "expected": 38.33,
+        "nearest": 46.805,
+        "delta": 8.475
+      },
+      {
+        "expected": 49.28,
+        "nearest": 50.28,
+        "delta": 1.0
+      },
+      {
+        "expected": 117.27,
+        "nearest": 50.28,
+        "delta": -66.99
+      },
+      {
+        "expected": 128.23,
+        "nearest": 50.28,
+        "delta": -77.95
+      },
+      {
+        "expected": 164.06,
+        "nearest": 50.28,
+        "delta": -113.78
+      },
+      {
+        "expected": 175.01,
+        "nearest": 50.28,
+        "delta": -124.73
+      },
+      {
+        "expected": 196.22,
+        "nearest": 50.28,
+        "delta": -145.94
+      },
+      {
+        "expected": 207.18,
+        "nearest": 50.28,
+        "delta": -156.9
+      }
+    ],
+    "verse": [
+      [
+        115.405,
+        "some",
+        "WORD_START"
+      ],
+      [
+        115.695,
+        "happiness",
+        "WORD_START"
+      ],
+      [
+        115.975,
+        "+",
+        "NEXT_SYLLABLE"
+      ],
+      [
+        116.275,
+        "+",
+        "NEXT_SYLLABLE"
+      ],
+      [
+        116.635,
+        "with",
+        "WORD_START"
+      ],
+      [
+        116.9,
+        "me",
+        "WORD_START"
+      ],
+      [
+        117.15,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.34,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.535,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.715,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.935,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        118.285,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        118.61,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ]
+    ],
+    "secondary": [
+      [
+        117.335906,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.525906,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        117.715906,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        118.280906,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        118.620906,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        118.950906,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        119.195906,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        119.535906,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        119.760906,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ]
+    ],
+    "next_nine": [
+      [
+        120.255,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        120.45,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        120.63,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        121.155,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        121.5,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        121.845,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        122.08,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        122.42,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        122.64,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ]
+    ],
+    "tail": [
+      [
+        226.945,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        227.205,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        227.55,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        227.905,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        228.105,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        228.26,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        228.445,
+        "la",
+        "UNASSIGNED_ORIGINAL"
+      ],
+      [
+        228.775,
+        "-",
+        "UNASSIGNED_ORIGINAL"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,613 @@
+{
+  "input_sha256": "eb8d1dfa2aec5665a6e5bc30ec484832422ecb088c46f0c16b24dd96b107ff2d",
+  "wave_duration": 241.03,
+  "inference_window": [
+    95.0,
+    109.0
+  ],
+  "method": "Identical unprompted CPU encoder emissions within each model, equal frame crops for all alternatives. Log likelihood sums all valid CTC paths; larger is better. Per-frame denominator fixed across alternatives, target lengths and per-label scores displayed. Viterbi argmax collapse is an independent label diagnostic.",
+  "models": {
+    "WAV2VEC2_ASR_BASE_960H": {
+      "weights_sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+      "measurements": {
+        "season": {
+          "window": [
+            99.5,
+            101.96
+          ],
+          "frame_count": 123,
+          "greedy": "TIS|THE|SEASON|DHE|SMILE|",
+          "alternative_scores": [
+            {
+              "text": "TIS THE SEASON OF SMILE",
+              "target_labels": 23,
+              "loglikelihood": -40.713,
+              "loglikelihood_per_frame": -0.331,
+              "loglikelihood_per_label": -1.7701,
+              "word_observations": [
+                [
+                  "tis",
+                  99.692,
+                  99.933
+                ],
+                [
+                  "the",
+                  100.032,
+                  100.153
+                ],
+                [
+                  "season",
+                  100.293,
+                  100.832
+                ],
+                [
+                  "of",
+                  101.052,
+                  101.093
+                ],
+                [
+                  "smile",
+                  101.192,
+                  101.672
+                ]
+              ]
+            },
+            {
+              "text": "TIS THE SEASON TO SMILE",
+              "target_labels": 23,
+              "loglikelihood": -28.935,
+              "loglikelihood_per_frame": -0.2352,
+              "loglikelihood_per_label": -1.258,
+              "word_observations": [
+                [
+                  "tis",
+                  99.692,
+                  99.933
+                ],
+                [
+                  "the",
+                  100.032,
+                  100.153
+                ],
+                [
+                  "season",
+                  100.293,
+                  100.832
+                ],
+                [
+                  "to",
+                  100.972,
+                  101.073
+                ],
+                [
+                  "smile",
+                  101.192,
+                  101.672
+                ]
+              ]
+            },
+            {
+              "text": "TIS THE SEASON THE SMILE",
+              "target_labels": 24,
+              "loglikelihood": -22.11,
+              "loglikelihood_per_frame": -0.1798,
+              "loglikelihood_per_label": -0.9212,
+              "word_observations": [
+                [
+                  "tis",
+                  99.692,
+                  99.933
+                ],
+                [
+                  "the",
+                  100.032,
+                  100.153
+                ],
+                [
+                  "season",
+                  100.293,
+                  100.832
+                ],
+                [
+                  "the",
+                  100.972,
+                  101.073
+                ],
+                [
+                  "smile",
+                  101.192,
+                  101.672
+                ]
+              ]
+            }
+          ]
+        },
+        "and": {
+          "window": [
+            104.36,
+            106.52
+          ],
+          "frame_count": 108,
+          "greedy": "IN|STLE|AN|LET|ME|MEET",
+          "alternative_scores": [
+            {
+              "text": "IN STYLE LET ME MEET",
+              "target_labels": 20,
+              "loglikelihood": -19.118,
+              "loglikelihood_per_frame": -0.177,
+              "loglikelihood_per_label": -0.9559,
+              "word_observations": [
+                [
+                  "in",
+                  104.433,
+                  104.472
+                ],
+                [
+                  "style",
+                  104.632,
+                  105.192
+                ],
+                [
+                  "let",
+                  105.612,
+                  105.812
+                ],
+                [
+                  "me",
+                  105.912,
+                  106.032
+                ],
+                [
+                  "meet",
+                  106.233,
+                  106.52
+                ]
+              ]
+            },
+            {
+              "text": "IN STYLE AND LET ME MEET",
+              "target_labels": 24,
+              "loglikelihood": -11.987,
+              "loglikelihood_per_frame": -0.111,
+              "loglikelihood_per_label": -0.4994,
+              "word_observations": [
+                [
+                  "in",
+                  104.433,
+                  104.472
+                ],
+                [
+                  "style",
+                  104.632,
+                  105.192
+                ],
+                [
+                  "and",
+                  105.472,
+                  105.552
+                ],
+                [
+                  "let",
+                  105.612,
+                  105.812
+                ],
+                [
+                  "me",
+                  105.912,
+                  106.032
+                ],
+                [
+                  "meet",
+                  106.233,
+                  106.52
+                ]
+              ]
+            },
+            {
+              "text": "IN STYLE AN LET ME MEET",
+              "target_labels": 23,
+              "loglikelihood": -10.223,
+              "loglikelihood_per_frame": -0.0947,
+              "loglikelihood_per_label": -0.4445,
+              "word_observations": [
+                [
+                  "in",
+                  104.433,
+                  104.472
+                ],
+                [
+                  "style",
+                  104.632,
+                  105.192
+                ],
+                [
+                  "an",
+                  105.472,
+                  105.513
+                ],
+                [
+                  "let",
+                  105.612,
+                  105.812
+                ],
+                [
+                  "me",
+                  105.912,
+                  106.032
+                ],
+                [
+                  "meet",
+                  106.233,
+                  106.52
+                ]
+              ]
+            }
+          ]
+        },
+        "word": {
+          "window": [
+            100.94,
+            101.15
+          ],
+          "frame_count": 10,
+          "greedy": "|DHE|",
+          "alternative_scores": [
+            {
+              "text": "OF",
+              "target_labels": 2,
+              "loglikelihood": -28.843,
+              "loglikelihood_per_frame": -2.8843,
+              "loglikelihood_per_label": -14.4213
+            },
+            {
+              "text": "TO",
+              "target_labels": 2,
+              "loglikelihood": -20.094,
+              "loglikelihood_per_frame": -2.0094,
+              "loglikelihood_per_label": -10.0472
+            },
+            {
+              "text": "THE",
+              "target_labels": 3,
+              "loglikelihood": -13.286,
+              "loglikelihood_per_frame": -1.3286,
+              "loglikelihood_per_label": -4.4288
+            }
+          ]
+        },
+        "pickup": {
+          "window": [
+            105.435,
+            105.61
+          ],
+          "frame_count": 8,
+          "greedy": "AN|",
+          "alternative_scores": [
+            {
+              "text": "",
+              "target_labels": 0,
+              "loglikelihood": -9.644,
+              "loglikelihood_per_frame": -1.2056,
+              "loglikelihood_per_label": null
+            },
+            {
+              "text": "AN",
+              "target_labels": 2,
+              "loglikelihood": -3.464,
+              "loglikelihood_per_frame": -0.433,
+              "loglikelihood_per_label": -1.732
+            },
+            {
+              "text": "AND",
+              "target_labels": 3,
+              "loglikelihood": -5.223,
+              "loglikelihood_per_frame": -0.6529,
+              "loglikelihood_per_label": -1.7411
+            }
+          ]
+        }
+      }
+    },
+    "WAV2VEC2_ASR_LARGE_LV60K_960H": {
+      "weights_sha256": "7a88965716fbd598a595209bf45c1210a18a6935cfb0cf53527fc986c5543ac7",
+      "measurements": {
+        "season": {
+          "window": [
+            99.5,
+            101.96
+          ],
+          "frame_count": 123,
+          "greedy": "TIS|THE|SEASON|DE|SMILE|",
+          "alternative_scores": [
+            {
+              "text": "TIS THE SEASON OF SMILE",
+              "target_labels": 23,
+              "loglikelihood": -25.343,
+              "loglikelihood_per_frame": -0.206,
+              "loglikelihood_per_label": -1.1019,
+              "word_observations": [
+                [
+                  "tis",
+                  99.692,
+                  99.933
+                ],
+                [
+                  "the",
+                  100.032,
+                  100.132
+                ],
+                [
+                  "season",
+                  100.293,
+                  100.853
+                ],
+                [
+                  "of",
+                  101.032,
+                  101.093
+                ],
+                [
+                  "smile",
+                  101.172,
+                  101.692
+                ]
+              ]
+            },
+            {
+              "text": "TIS THE SEASON TO SMILE",
+              "target_labels": 23,
+              "loglikelihood": -10.877,
+              "loglikelihood_per_frame": -0.0884,
+              "loglikelihood_per_label": -0.4729,
+              "word_observations": [
+                [
+                  "tis",
+                  99.692,
+                  99.933
+                ],
+                [
+                  "the",
+                  100.032,
+                  100.132
+                ],
+                [
+                  "season",
+                  100.293,
+                  100.853
+                ],
+                [
+                  "to",
+                  100.953,
+                  101.052
+                ],
+                [
+                  "smile",
+                  101.172,
+                  101.692
+                ]
+              ]
+            },
+            {
+              "text": "TIS THE SEASON THE SMILE",
+              "target_labels": 24,
+              "loglikelihood": -19.67,
+              "loglikelihood_per_frame": -0.1599,
+              "loglikelihood_per_label": -0.8196,
+              "word_observations": [
+                [
+                  "tis",
+                  99.692,
+                  99.933
+                ],
+                [
+                  "the",
+                  100.032,
+                  100.132
+                ],
+                [
+                  "season",
+                  100.293,
+                  100.853
+                ],
+                [
+                  "the",
+                  100.953,
+                  101.052
+                ],
+                [
+                  "smile",
+                  101.172,
+                  101.692
+                ]
+              ]
+            }
+          ]
+        },
+        "and": {
+          "window": [
+            104.36,
+            106.52
+          ],
+          "frame_count": 108,
+          "greedy": "IN|STILE|AN|LET|ME|EET",
+          "alternative_scores": [
+            {
+              "text": "IN STYLE LET ME MEET",
+              "target_labels": 20,
+              "loglikelihood": -12.653,
+              "loglikelihood_per_frame": -0.1172,
+              "loglikelihood_per_label": -0.6326,
+              "word_observations": [
+                [
+                  "in",
+                  104.433,
+                  104.492
+                ],
+                [
+                  "style",
+                  104.632,
+                  105.213
+                ],
+                [
+                  "let",
+                  105.632,
+                  105.812
+                ],
+                [
+                  "me",
+                  105.892,
+                  106.052
+                ],
+                [
+                  "meet",
+                  106.233,
+                  106.492
+                ]
+              ]
+            },
+            {
+              "text": "IN STYLE AND LET ME MEET",
+              "target_labels": 24,
+              "loglikelihood": -4.446,
+              "loglikelihood_per_frame": -0.0412,
+              "loglikelihood_per_label": -0.1853,
+              "word_observations": [
+                [
+                  "in",
+                  104.433,
+                  104.492
+                ],
+                [
+                  "style",
+                  104.632,
+                  105.213
+                ],
+                [
+                  "and",
+                  105.472,
+                  105.552
+                ],
+                [
+                  "let",
+                  105.632,
+                  105.812
+                ],
+                [
+                  "me",
+                  105.892,
+                  106.052
+                ],
+                [
+                  "meet",
+                  106.233,
+                  106.492
+                ]
+              ]
+            },
+            {
+              "text": "IN STYLE AN LET ME MEET",
+              "target_labels": 23,
+              "loglikelihood": -4.216,
+              "loglikelihood_per_frame": -0.039,
+              "loglikelihood_per_label": -0.1833,
+              "word_observations": [
+                [
+                  "in",
+                  104.433,
+                  104.492
+                ],
+                [
+                  "style",
+                  104.632,
+                  105.213
+                ],
+                [
+                  "an",
+                  105.472,
+                  105.532
+                ],
+                [
+                  "let",
+                  105.632,
+                  105.812
+                ],
+                [
+                  "me",
+                  105.892,
+                  106.052
+                ],
+                [
+                  "meet",
+                  106.233,
+                  106.492
+                ]
+              ]
+            }
+          ]
+        },
+        "word": {
+          "window": [
+            100.94,
+            101.15
+          ],
+          "frame_count": 10,
+          "greedy": "DE|",
+          "alternative_scores": [
+            {
+              "text": "OF",
+              "target_labels": 2,
+              "loglikelihood": -22.651,
+              "loglikelihood_per_frame": -2.2651,
+              "loglikelihood_per_label": -11.3255
+            },
+            {
+              "text": "TO",
+              "target_labels": 2,
+              "loglikelihood": -11.657,
+              "loglikelihood_per_frame": -1.1657,
+              "loglikelihood_per_label": -5.8283
+            },
+            {
+              "text": "THE",
+              "target_labels": 3,
+              "loglikelihood": -20.449,
+              "loglikelihood_per_frame": -2.0449,
+              "loglikelihood_per_label": -6.8164
+            }
+          ]
+        },
+        "pickup": {
+          "window": [
+            105.435,
+            105.61
+          ],
+          "frame_count": 8,
+          "greedy": "AN|",
+          "alternative_scores": [
+            {
+              "text": "",
+              "target_labels": 0,
+              "loglikelihood": -9.348,
+              "loglikelihood_per_frame": -1.1686,
+              "loglikelihood_per_label": null
+            },
+            {
+              "text": "AN",
+              "target_labels": 2,
+              "loglikelihood": -3.343,
+              "loglikelihood_per_frame": -0.4179,
+              "loglikelihood_per_label": -1.6716
+            },
+            {
+              "text": "AND",
+              "target_labels": 3,
+              "loglikelihood": -3.531,
+              "loglikelihood_per_frame": -0.4414,
+              "loglikelihood_per_label": -1.177
+            }
+          ]
+        }
+      }
+    }
+  }
+}

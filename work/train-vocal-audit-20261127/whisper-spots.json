@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "duration": 241.03,
+    "sample_rate": 44100,
+    "channels": 2,
+    "frames": 10629423,
+    "subtype": "PCM_16",
+    "model_sample_rate": 16000
+  },
+  "windows": [
+    [
+      45,
+      62,
+      "<|0.00|> It's Christmas time<|2.00|><|4.00|> Shake it up, shake up the happiness<|7.00|><|7.00|> Wake it up, wake up the happiness<|10.00|><|10.00|> Come on y'all<|12.00|><|12.00|> It's Christmas time<|15.00|><|15.00|> Ho ho ho<|17.00|>"
+    ],
+    [
+      113,
+      120,
+      "<|0.00|> on spree and she can open some happiness with me. Shake it up, shake up the happiness.<|7.00|>"
+    ],
+    [
+      195,
+      220,
+      "<|0.00|> Ho, ho, ho<|1.06|><|1.06|> Shake it up, shake up the happiness<|3.76|><|3.76|> Wake it up, wake up the happiness<|6.70|><|6.70|> Come on, yo, it's Christmas time<|10.58|><|10.58|> Ho, ho, ho<|12.12|><|12.12|> Shake it up, shake up the happiness<|14.62|><|14.62|> Wake it up, wake up the happiness<|17.52|><|17.52|> Come on, yo, it's Christmas time<|22.52|><|22.52|> Ho, ho, ho<|25.00|>"
+    ],
+    [
+      206,
+      232,
+      "<|0.00|> Shake it up, shake up the happiness Wake it up, wake up the happiness<|6.50|><|6.50|> Come on y'all, it's Christmas time<|12.34|><|12.34|> It's Christmas time<|23.00|>"
+    ]
+  ]
+}
