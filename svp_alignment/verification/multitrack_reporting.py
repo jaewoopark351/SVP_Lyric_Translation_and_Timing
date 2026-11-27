@@ -1,20 +1,6 @@
 """Render lane-local evidence with original global note and TXT identities."""
 
-from .general_reporting import lyric_rows, markdown, note_rows
-
-
-def _evidence(alignment, count):
-    result = [dict(start_reference=None, end_reference=None,
-                   start_basis='ORIGINAL_UNCONFIRMED', end_basis='ORIGINAL_UNCONFIRMED')
-              for _ in range(count)]
-    for index, ids in alignment['assignments'].items():
-        first = alignment['syllables'][ids[0]]
-        last = alignment['syllables'][ids[-1]]
-        word_only = first.get('alignment_unit') == 'word'
-        result[index] = dict(start_reference=first['onset'], end_reference=last['end'],
-                             start_basis='MODEL_WORD_WINDOW_ONLY' if word_only else 'FRESH_CTC_CHARACTER_CANDIDATE',
-                             end_basis='MODEL_WORD_WINDOW_ONLY' if word_only else 'FRESH_CTC_CHARACTER_CANDIDATE')
-    return result
+from .general_reporting import lyric_rows, markdown, note_rows, placement_evidence
 
 
 def build_track_report(before, after, bundle, summary, provenance):
@@ -25,7 +11,7 @@ def build_track_report(before, after, bundle, summary, provenance):
         sources = lane['source_word_indices']
         alignment = lane['alignment']
         local_before, local_after = ([items[index] for index in indices] for items in (before, after))
-        local_rows = note_rows(local_before, local_after, alignment, _evidence(alignment, len(indices)))
+        local_rows = note_rows(local_before, local_after, alignment, placement_evidence(alignment, len(indices)))
         for local, row in enumerate(local_rows):
             global_index = indices[local]
             track = before[global_index]['track_index']

@@ -17,7 +17,9 @@ from filelock import FileLock, Timeout
 from .inference import CHUNK_FRAMES, CONTEXT_FRAMES
 from .models import MODEL_CACHE, ROOT, cached_model, checked_cache, digest_file, get_model_status, model_digest
 from .model_catalog import QWEN_MODEL, HEAVY_MODEL, WORD_OBSERVATION_MODELS
-from .transcript import copy_words, normalize_words, select_model
+from .mms_normalization import MMS_KOREAN_UNITS
+from .observation_window import OBSERVATION_WINDOW_POLICY, canonical_window, validate_window_result
+from .transcript import QWEN_KOREAN_UNITS, copy_words, normalize_words, select_model
 from .waveform import FRAME_CENTER, FRAME_SAMPLES, MODEL_RATE, RECEPTIVE_SAMPLES
 
 
@@ -25,6 +27,9 @@ SETTINGS = {'algorithm_version': 2, 'sample_rate': MODEL_RATE, 'frame_samples': 
             'receptive_samples': RECEPTIVE_SAMPLES, 'frame_center': FRAME_CENTER,
             'chunk_frames': CHUNK_FRAMES, 'context_frames': CONTEXT_FRAMES,
             'normalization': 'ctc-uroman-or-ascii-or-qwen-unicode-v2',
+            'qwen_korean_units': QWEN_KOREAN_UNITS,
+            'asr_korean_units': QWEN_KOREAN_UNITS,
+            'mms_korean_units': MMS_KOREAN_UNITS,
             'qwen_observation_mapping': 'exact-units-invalid-spans-unknown-no-interpolation-v2'}
 
 
@@ -155,6 +160,12 @@ def _validate_result(result, signature, words, model_id=None):
             previous = end
         if actual['start'] != chars[0]['start'] or actual['end'] != chars[-1]['end']:
             raise ValueError('음성 정렬 단어 범위가 문자 범위와 다릅니다.')
+        if actual.get('normalization_units') != expected.get('normalization_units'):
+            raise ValueError('한글 음절의 원문·정규화 문자 대응이 변경됐습니다.')
+        if expected.get('normalization_units') or actual.get('observed_units'):
+            from .mms_normalization import observed_ctc_units
+            if actual.get('observed_units', []) != observed_ctc_units(expected, chars):
+                raise ValueError('한글 음절 관측이 실제 CTC 문자 시각과 다릅니다.')
     return result
 
 
@@ -177,7 +188,8 @@ def _validate_heavy_evidence(result, folder):
         raise ValueError('음성 인식 원시 자료가 저장한 해시와 다릅니다.')
 
 
-def align_words(wav_path, words, workspace, progress=None, cancelled=None, language='auto', model_choice='auto'):
+def align_words(wav_path, words, workspace, progress=None, cancelled=None, language='auto', model_choice='auto',
+                observation_window=None):
     """Return (original-order word/character candidates, input/model provenance).
 
     A separate process owns model tensors and CUDA memory. A cross-process lock
@@ -188,6 +200,7 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
     wav_path = Path(wav_path).resolve(strict=True)
     originals = copy_words(words)
     model_id = select_model(originals, language, model_choice)
+    requested_window = canonical_window(observation_window, model_id)
     normalized = normalize_words(originals, model_id, language)
     folder = _workspace(workspace)
     versions = {'torch': version('torch'), 'torchaudio': version('torchaudio')}
@@ -213,6 +226,8 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
             'settings': settings, 'versions': versions}
     if components is not None:
         base['model_components'] = components
+    if requested_window is not None:
+        base.update(observation_window=requested_window, observation_window_policy=OBSERVATION_WINDOW_POLICY)
     signature = sha256(_json_bytes(base)).hexdigest()
     cached_weights = cached_model(model_id)
     weights_hash = model_digest(cached_weights) if cached_weights is not None else None
@@ -220,6 +235,7 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
     if cache.is_file() and not cache.is_symlink() and weights_hash:
         try:
             result = _validate_result(json.loads(cache.read_text(encoding='utf-8')), signature, normalized, model_id)
+            validate_window_result(result, requested_window)
             if model_id == HEAVY_MODEL:
                 _validate_heavy_evidence(result, folder)
             if result['provenance']['model_sha256'] == weights_hash:
@@ -283,6 +299,7 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
             raise RuntimeError('음성 정렬을 완료하지 못했습니다: ' + str(detail))
         result = _validate_result(json.loads((attempt / 'result.json').read_text(encoding='utf-8')),
                                   signature, normalized, model_id)
+        validate_window_result(result, requested_window)
         if model_id == HEAVY_MODEL:
             _validate_heavy_evidence(result, folder)
         if digest_file(wav_path) != wav_hash:

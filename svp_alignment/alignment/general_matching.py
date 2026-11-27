@@ -24,80 +24,147 @@ def _head_cost(item, note):
 
 
 def _word_heads(by_word, syllables, notes):
-    """Match source-token starts monotonically before assigning whole groups."""
-    width = len(notes) + 1
-    trace = bytearray((len(by_word) + 1) * width)
-    previous = [0.] * width
-    trace[1:width] = bytes([1]) * (width - 1)
-    for row, ids in enumerate(by_word, 1):
-        current = [previous[0] + 3.]
-        trace[row * width] = 2
+    """Choose consecutive heads together with their owned syllable layouts.
+
+    Open states own the preceding word's head; its layout is scored when the
+    next head is chosen. Skipping a token closes that dependency at the raw
+    observation barrier, so later words cannot extend through the skipped one.
+    Closed prefix states allow unused score notes without retaining all paths.
+    """
+    closed = [(0., None)] * (len(notes) + 1)
+    opened = {}
+
+    def finish(word, lead, stop, consecutive):
+        group, _ = _word_group(word, lead, stop, by_word, syllables, notes, consecutive)
+        layout, cost = _syllable_layout(by_word[word], group, syllables, notes)
+        # Continuation fees only break ties inside a chosen word layout. They
+        # are not evidence against observing the word and must not make an
+        # admissible head more expensive than skipping its whole source token.
+        sustain_fee = .12 * sum(not selection for selection in layout)
+        return group[-1] + 1, cost - sustain_fee
+
+    for word, ids in enumerate(by_word):
+        current = {}
         item = syllables[ids[0]]
-        for column, note in enumerate(notes, 1):
-            pair = previous[column - 1] + _head_cost(item, note)
-            skip_note, skip_word = current[-1], previous[column] + 3.
-            best = min(pair, skip_note, skip_word)
-            current.append(best)
-            trace[row * width + column] = 3 if best == pair else 1 if best == skip_note else 2
-        previous = current
+        for lead, note in enumerate(notes):
+            head_cost = _head_cost(item, note)
+            if not math.isfinite(head_cost):
+                continue
+            best_cost, best_path = closed[lead]
+            for previous_lead, (cost, path) in opened.items():
+                if previous_lead >= lead:
+                    continue
+                _, layout_cost = finish(word - 1, previous_lead, lead, True)
+                if cost + layout_cost < best_cost:
+                    best_cost, best_path = cost + layout_cost, path
+            current[lead] = (best_cost + head_cost, (word, lead, best_path))
+
+        # A genuinely compressed word remains eligible even if its syllable
+        # count exceeds the available notes. This allowance prevents unavoidable
+        # compression alone from forcing a skip; layout differences still count.
+        skip_cost = 3. + 1.4 * (len(ids) - 1)
+        following_closed = [(cost + skip_cost, path) for cost, path in closed]
+        for lead, (cost, path) in opened.items():
+            stop, layout_cost = finish(word - 1, lead, len(notes), False)
+            candidate = cost + layout_cost + skip_cost
+            if candidate < following_closed[stop][0]:
+                following_closed[stop] = candidate, path
+        for stop in range(1, len(following_closed)):
+            if following_closed[stop - 1][0] < following_closed[stop][0]:
+                following_closed[stop] = following_closed[stop - 1]
+        closed, opened = following_closed, current
+
+    best_cost, path = closed[-1]
+    for lead, (cost, candidate_path) in opened.items():
+        _, layout_cost = finish(len(by_word) - 1, lead, len(notes), False)
+        if cost + layout_cost < best_cost:
+            best_cost, path = cost + layout_cost, candidate_path
     heads = {}
-    row, column = len(by_word), len(notes)
-    while row or column:
-        direction = trace[row * width + column]
-        if direction == 3:
-            heads[row - 1] = column - 1
-            row -= 1
-            column -= 1
-        elif direction == 1:
-            column -= 1
-        else:
-            row -= 1
+    while path is not None:
+        word, lead, path = path
+        heads[word] = lead
     return dict(sorted(heads.items()))
 
 
+def _score_rest(notes, index):
+    previous, note = notes[index - 1], notes[index]
+    gap = max(0., float(note['start_s']) - float(previous['end_s']))
+    threshold = max(.18, min(.45, (float(previous['end_s']) - float(previous['start_s'])) * .6))
+    return gap > threshold
+
+
+def _rest_attack_candidate(ids, syllables, previous, note):
+    observed = [syllables[index] for index in ids[1:]
+                if syllables[index].get('boundary_basis') in
+                ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION')]
+    if not observed:
+        # Word-only evidence can suggest score-order attacks, always for review.
+        return True
+    return any(item['onset'] >= float(previous['end_s'])
+               and abs(item['onset'] - float(note['start_s'])) <= .55
+               for item in observed)
+
+
+def _note_context(note):
+    return (note.get('track_index'), tuple(note.get('reference_path', ())),
+            tuple(note.get('locator', ())[:-2]))
+
+
+def _word_group(word, lead, stop, by_word, syllables, notes, consecutive):
+    """Reserve one contiguous score run using the same bounds as head scoring."""
+    item = syllables[by_word[word][0]]
+    start, end = item['word_start'], item['word_end']
+    following = syllables[by_word[word + 1][0]] if word + 1 < len(by_word) else None
+    next_start = following['word_start'] if following else None
+    # Only the chosen head of the immediately following observed source token
+    # can replace its noisy model onset as score ownership boundary.
+    has_next = next_start is not None and next_start > start
+    boundary = (float(notes[stop]['start_s']) if consecutive and has_next and stop < len(notes)
+                else next_start if has_next else end)
+    duration_scale = median(max(.02, float(note['end_s']) - float(note['start_s']))
+                            for note in notes[lead:min(stop, lead + 8)])
+    tail_budget = max(.5, min(1.5, 3 * duration_scale))
+    group, rejected, attacks_required = [lead], {}, 1
+    for index in range(lead + 1, stop):
+        onset = float(notes[index]['start_s'])
+        if onset >= boundary:
+            rejected[index] = '다음 원문 토큰 시작 또는 미확인 토큰 경계를 넘어 지속음을 제안하지 않습니다.'
+            break
+        if (consecutive and has_next and onset >= next_start
+                and _note_context(notes[index]) != _note_context(notes[lead])):
+            rejected[index] = '모델 단어 경계를 넘어 제안하는 음표 구간을 다른 트랙·그룹 참조로 확장하지 않습니다.'
+            break
+        if _score_rest(notes, index):
+            attacks_required += 1
+            if (onset > end or attacks_required > len(by_word[word])
+                    or not _rest_attack_candidate(by_word[word], syllables, notes[index - 1], notes[index])):
+                rejected[index] = '악보의 공백 이후에는 앞 발음이 계속된다는 관측이 없어 원문을 유지합니다.'
+                break
+        if onset > end and (not has_next or onset - end > tail_budget):
+            rejected[index] = '문자 관측 종료는 발음 종료가 아니지만, 추가 발음 근거가 없는 긴 꼬리 구간은 보류합니다.'
+            break
+        group.append(index)
+    return group, rejected
+
+
 def _word_groups(by_word, syllables, notes, heads):
-    """Reserve contiguous score runs without treating a CTC end as release."""
+    """Reserve contiguous groups, retaining skipped-token observation barriers."""
     groups, rejected = {}, {}
     ordered = list(heads)
     for position, word in enumerate(ordered):
-        lead = heads[word]
-        stop = heads[ordered[position + 1]] if position + 1 < len(ordered) else len(notes)
-        item = syllables[by_word[word][0]]
-        start, end = item['word_start'], item['word_end']
-        following = syllables[by_word[word + 1][0]] if word + 1 < len(by_word) else None
-        next_start = following['word_start'] if following else None
-        # A skipped/unknown token is a barrier, not permission to paint its
-        # notes with the preceding word's '-'. A terminal token has no following
-        # onset evidence with which to propose an unobserved tail.
-        has_next = next_start is not None and next_start > start
-        boundary = next_start if has_next else end
-        duration_scale = median(max(.02, float(note['end_s']) - float(note['start_s']))
-                                for note in notes[lead:min(stop, lead + 8)])
-        tail_budget = max(.5, min(1.5, 3 * duration_scale))
-        group = [lead]
-        for index in range(lead + 1, stop):
-            note, previous = notes[index], notes[index - 1]
-            onset = float(note['start_s'])
-            if onset >= boundary:
-                rejected[index] = '다음 원문 토큰 시작 또는 미확인 토큰 경계를 넘어 지속음을 제안하지 않습니다.'
-                break
-            gap = max(0., onset - float(previous['end_s']))
-            score_rest = max(.18, min(.45, (float(previous['end_s']) - float(previous['start_s'])) * .6))
-            if gap > score_rest and onset > end:
-                rejected[index] = '악보의 공백 이후에는 앞 발음이 계속된다는 관측이 없어 원문을 유지합니다.'
-                break
-            if onset > end and (not has_next or onset - end > tail_budget):
-                rejected[index] = '문자 관측 종료는 발음 종료가 아니지만, 추가 발음 근거가 없는 긴 꼬리 구간은 보류합니다.'
-                break
-            group.append(index)
+        following = ordered[position + 1] if position + 1 < len(ordered) else None
+        stop = heads[following] if following is not None else len(notes)
+        group, excluded = _word_group(word, heads[word], stop, by_word, syllables, notes,
+                                      following == word + 1)
         groups[word] = group
+        rejected.update(excluded)
     return groups, rejected
 
 
 def _attack_cost(item, note, part, count, position, note_count):
     if part == 0:
         return 0.
-    if item.get('boundary_basis') == 'MODEL_CHARACTER_OBSERVATION':
+    if item.get('boundary_basis') in ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION'):
         return min(4., abs(float(note['start_s']) - item['onset']) / .18)
     # Without character boundaries, use score order only as a candidate prior.
     # No estimated timestamp or probability is manufactured or returned.
@@ -118,24 +185,36 @@ def _syllable_layout(ids, group, syllables, notes):
         for consumed, cost in enumerate(previous):
             if not math.isfinite(cost):
                 continue
-            choices = [(consumed, cost + .12)] if consumed else []
+            # A broad CTC word window is not evidence that a vowel survives a
+            # score rest. A post-rest note needs a new syllable attack candidate.
+            rest = position > 0 and _score_rest(notes, note_index)
+            choices = [(consumed, cost + .12)] if consumed and not rest else []
             for amount in range(1, count - consumed + 1):
                 selection = tuple(ids[consumed:consumed + amount])
-                attack = _attack_cost(syllables[selection[0]], notes[note_index],
-                                      consumed, count, position, len(group))
+                # A compressed fragment still owns every observed syllable.
+                # Ignoring its later onsets lets compression hide genuine
+                # boundary disagreements. Word-only windows remain one shared
+                # constraint and never become invented internal timestamps.
+                attack = sum(_attack_cost(syllables[syllable], notes[note_index],
+                                          consumed + offset, count, position, len(group))
+                             for offset, syllable in enumerate(selection)
+                             if offset == 0 or syllables[syllable].get('boundary_basis') in
+                             ('MODEL_CHARACTER_OBSERVATION', 'MODEL_SYLLABLE_OBSERVATION'))
                 choices.append((consumed + amount, cost + attack + 1.4 * (amount - 1)))
             for target, candidate in choices:
                 if candidate < current[target]:
                     current[target] = candidate
                     trace[(position + 1) * width + target] = consumed
         previous = current
+    if not math.isfinite(previous[count]):
+        return [], math.inf
     layout = [()] * len(group)
     consumed = count
     for position in range(len(group), 0, -1):
         before = trace[position * width + consumed]
         layout[position - 1] = tuple(ids[before:consumed])
         consumed = before
-    return layout
+    return layout, previous[count]
 
 
 def _review_reason(item, note, compressed=False):
@@ -178,7 +257,7 @@ def match_words_to_notes(words, aligned_words, notes, audio_offset=0.0):
             reason = item['reason'] or '단어 시작과 안전하게 대응하는 기존 음표가 없거나 다른 원문 토큰과 충돌합니다.'
         unplaced[word] = reason
     for word, group in groups.items():
-        layout = _syllable_layout(by_word[word], group, syllables, notes)
+        layout, _ = _syllable_layout(by_word[word], group, syllables, notes)
         compressed = any(len(selection) > 1 for selection in layout)
         attacks = {note: list(selection) for note, selection in zip(group, layout) if selection}
         reasons = {note: _review_reason(syllables[ids[0]], notes[note], compressed)
@@ -189,6 +268,15 @@ def match_words_to_notes(words, aligned_words, notes, audio_offset=0.0):
                         for index, note in enumerate(notes))
         ambiguity_reason = ('단어 시작과 비슷한 비용의 다른 음표 후보가 있습니다. '
                             '원문 순서를 유지해 제안했으며 실제 발음 확인이 필요합니다.') if ambiguous else ''
+        following = groups.get(word + 1)
+        if following:
+            observed = syllables[by_word[word + 1][0]]['word_start']
+            if observed is not None and any(float(notes[index]['start_s']) >= observed for index in group):
+                ambiguity_reason += (' 모델의 다음 단어 시작과 선택한 음표 경계가 다릅니다. '
+                                     '음절 압축 비용과 원문 순서로 음표 소유 범위를 제안했으며 실제 발음 확인이 필요합니다.')
+        if any(_score_rest(notes, index) for index in group[1:]):
+            ambiguity_reason += (' 악보의 공백 다음에는 지속음 대신 새 음절 후보를 배치했습니다. '
+                                 '공백 전후의 실제 발음 대응은 확인이 필요합니다.')
         rendered = render_word_group(words, syllables, word, group, attacks,
                                      reason=ambiguity_reason, reasons=reasons)
         assignments.update(rendered['assignments'])

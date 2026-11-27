@@ -185,13 +185,12 @@ class AudioAlignmentTests(unittest.TestCase):
         words = [{'source': 'Hello'}]
         self.assertEqual(LARGE_ENGLISH_MODEL, resolve_model(words))
         self.assertEqual(ENGLISH_MODEL, resolve_model(words, model_choice=ENGLISH_MODEL))
-        self.assertEqual(QWEN_MODEL, resolve_model([{'source': '안녕'}], 'kor'))
+        self.assertEqual(MULTILINGUAL_MODEL, resolve_model([{'source': '안녕'}], 'kor'))
         self.assertEqual(MULTILINGUAL_MODEL, resolve_model([{'source': '안녕'}]))
         self.assertEqual(MULTILINGUAL_MODEL, resolve_model(words, 'mul'))
         with self.assertRaisesRegex(ValueError, '영어 가사'):
             resolve_model(words, 'kor', LARGE_ENGLISH_MODEL)
-        with self.assertRaisesRegex(ValueError, '언어를 명시'):
-            resolve_model([{'source': '안녕'}], 'auto', QWEN_MODEL)
+        self.assertEqual(QWEN_MODEL, resolve_model([{'source': '안녕'}], 'auto', QWEN_MODEL))
         with self.assertRaisesRegex(ValueError, '음성 모델'):
             resolve_model(words, model_choice='cached_counting_stars')
         with self.assertRaisesRegex(ValueError, '지원하지 않는'):

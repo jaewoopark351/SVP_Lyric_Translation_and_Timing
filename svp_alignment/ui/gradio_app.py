@@ -75,7 +75,7 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
                 "트랙·관계·가사 범위를 바꾸면 입력 검사를 다시 실행하세요.")
             with gr.Row():
                 language = gr.Dropdown(
-                    choices=[("자동 · ASCII 가사는 영어", "auto"), ("영어", "eng"),
+                    choices=[("자동 · 한글 감지 / ASCII 영어", "auto"), ("영어", "eng"),
                              ("한국어", "kor"), ("일본어", "jpn"), ("중국어", "zho"),
                              ("프랑스어", "fra"), ("독일어", "deu"), ("스페인어", "spa"),
                              ("다국어 · 기타", "mul")],
@@ -84,9 +84,10 @@ def build_app(manager=None, upload_store=None) -> gr.Blocks:
                     choices=MODEL_CHOICES, value=DEFAULT_MODEL_CHOICE,
                     label="AI 정렬 모델", elem_id="model-choice")
             gr.Markdown(
-                "자동 선택은 영어에 Wav2Vec2 Large, 직접 지정한 지원 언어에 Qwen3 강제 정렬 모델을 사용합니다. "
-                "비영어 가사에서 언어가 자동·기타이면 MMS FA를 사용합니다. "
-                "Qwen3 ASR 1.7B + ForcedAligner 0.6B는 별도로 선택하는 무거운 실험 모델입니다. "
+                "자동 선택은 영어에 Wav2Vec2 Large, 한국어와 한글·영어 혼합 가사에 대형 다국어 MMS CTC 모델을 사용합니다. "
+                "한국어는 한글 음절별 발음 시각을 관측하고 각 음표에 한글 가사를 입력합니다. "
+                "그 외 지원 언어는 직접 지정하면 Qwen3, 기타 언어는 MMS FA를 사용합니다. "
+                "Qwen3 ForcedAligner 0.6B와 ASR 1.7B 조합도 비교용으로 직접 선택할 수 있습니다. "
                 "WAV 인식문과 제공 TXT의 대응을 비교하며 가사는 TXT를 유지합니다. "
                 "AI 모델은 처음 사용할 때 내려받습니다. 모델이나 언어를 바꾸면 입력 검사를 다시 실행하세요. "
                 "Counting Stars 기존 관측 재사용은 새 AI 분석을 실행하지 않는 별도 선택입니다.")

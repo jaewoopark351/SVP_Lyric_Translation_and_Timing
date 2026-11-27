@@ -6,7 +6,7 @@ import json
 import math
 from typing import Any
 
-from ..audio.model_catalog import HEAVY_MODEL, MODEL_CHOICES, QWEN_MODEL, saved_model_choice
+from ..audio.model_catalog import HEAVY_MODEL, MODEL_CHOICES, MULTILINGUAL_MODEL, QWEN_MODEL, saved_model_choice
 from .track_selection import selection_text
 
 MODEL_LABELS = {value: label for label, value in MODEL_CHOICES}
@@ -277,10 +277,27 @@ def review_text(snapshot: dict) -> str:
             "제공 TXT를 최종 가사의 기준으로 유지합니다. ASR 인식문은 정답이 아니며 TXT와 정확히 "
             "대응하지 않거나 반복 위치가 모호한 단어는 UNKNOWN입니다. "
         )
-    if model_id in (QWEN_MODEL, HEAVY_MODEL):
+    if model_id == MULTILINGUAL_MODEL and provenance.get('korean_units'):
+        analysis += (
+            "**한국어는 한글과 정확히 대응하는 로마자 CTC 문자 관측을 음절별로 연결했습니다.** "
+            "원문 한글을 음표에 입력하며, CTC 점수는 발음 정확도의 확률이 아닙니다. "
+            "실제 지속음과 미확정 구간은 원본 보컬을 듣고 확인하세요. "
+        )
+    elif model_id in (QWEN_MODEL, HEAVY_MODEL) and provenance.get('korean_units'):
+        analysis += (
+            "**한국어는 Qwen이 반환한 한글 음절별 관측 시각을 사용합니다.** "
+            "음절 시각을 얻지 못한 구간과 영어의 내부 음절 경계는 단어 범위로 검토하며, "
+            "신뢰도 점수는 생성하지 않습니다. 원본 보컬을 듣고 확인하세요. "
+        )
+    elif model_id in (QWEN_MODEL, HEAVY_MODEL):
         analysis += (
             "**Qwen은 단어 시간 범위만 제공하며 개별 음절·문자 시각과 신뢰도 점수는 제공하지 않습니다.** "
             "단어 범위로 대응한 가사 후보는 UNKNOWN으로 표시합니다. 원본 보컬을 듣고 확인하세요. "
+        )
+    if provenance.get('observation_window'):
+        analysis += (
+            "기존 악보의 보컬 구간을 발음 후보의 검색 범위로 사용했습니다. "
+            "구간 밖의 발음 유무와 실제 가창은 청취 확인이 필요합니다. "
         )
     operation = (
         "**가사 전용 작업 · 원본 음표 시간 고정**\n\n"

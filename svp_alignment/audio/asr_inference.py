@@ -1,15 +1,17 @@
-"""Recognize vocals, observe recognized-word times, and retain raw evidence."""
+"""Own ASR model/device lifetime and delegate immutable evidence publication."""
 
 import gc
-import hashlib
 import importlib
 from importlib.metadata import PackageNotFoundError, version
-import json
 import math
-from pathlib import Path
 
 from .asr_cache import ASR_MODEL
+# Compatibility aliases retain existing callers and mock paths after publication
+# moves to the evidence owner. Model cleanup remains local to this runtime.
+from .asr_observations import _raw_items, _raw_number, _write_observations
+from .korean_aligner import KoreanSyllableAligner
 from .model_catalog import QWEN_MODEL, qwen_language
+from .transcript import QWEN_KOREAN_UNITS
 from .waveform import MODEL_RATE
 
 ASR_MAX_NEW_TOKENS = 4096
@@ -18,36 +20,6 @@ MAX_AUDIO_SECONDS = 300.0
 
 def _field(item, name):
     return item.get(name) if isinstance(item, dict) else getattr(item, name, None)
-
-
-def _raw_number(value):
-    try:
-        number = float(value)
-    except (TypeError, ValueError):
-        return None if value is None else str(value)
-    return number if math.isfinite(number) else repr(number)
-
-
-def _raw_items(items):
-    return [{'text': str(_field(item, 'text') or ''),
-             'start_time': _raw_number(_field(item, 'start_time')),
-             'end_time': _raw_number(_field(item, 'end_time'))} for item in items]
-
-
-def _write_observations(path, items, duration, language, recognized_text, recognized_language):
-    path = Path(path)
-    work_root = Path(__file__).resolve().parents[2] / 'work'
-    if path.resolve() != path.absolute() or not path.resolve().is_relative_to(work_root.resolve()):
-        raise ValueError('Qwen ASR 관측 원시 자료는 프로젝트 work 내부에 저장해야 합니다.')
-    payload = {'source': 'official-qwen-asr-returned-items-before-reference-mapping',
-               'asr_model_id': ASR_MODEL, 'aligner_model_id': QWEN_MODEL,
-               'duration': duration, 'language': language,
-               'recognized_text': recognized_text, 'recognized_language': recognized_language,
-               'items': items}
-    serialized = json.dumps(payload, ensure_ascii=False, allow_nan=False, indent=2).encode('utf-8')
-    with path.open('xb') as output:
-        output.write(serialized)
-    return str(path), hashlib.sha256(serialized).hexdigest()
 
 
 def align_asr(audio, words, model_path, aligner_path, language, duration, progress,
@@ -91,6 +63,8 @@ def align_asr(audio, words, model_path, aligner_path, language, duration, progre
                 forced_aligner_kwargs=model_kwargs.copy(),
                 max_inference_batch_size=1, max_new_tokens=ASR_MAX_NEW_TOKENS,
                 **model_kwargs)
+            if language_name == 'Korean':
+                model.forced_aligner = KoreanSyllableAligner(model.forced_aligner)
             progress('Qwen ASR로 보컬 인식과 발음 시각 관측 · ' + language_name, 0.4)
             with torch.inference_mode():
                 results = model.transcribe(audio=(audio, MODEL_RATE), language=language_name,
@@ -125,9 +99,11 @@ def align_asr(audio, words, model_path, aligner_path, language, duration, progre
 
     metadata = {'asr_model_id': ASR_MODEL, 'aligner_model_id': QWEN_MODEL,
                 'recognized_text': recognized_text, 'recognized_language': recognized_language,
-                'recognized_word_count': len(items), 'source_word_count': len(words),
+                'recognized_word_count': len(items), 'recognized_unit_count': len(items),
+                'source_word_count': len(words),
                 'max_new_tokens': ASR_MAX_NEW_TOKENS, 'max_inference_batch_size': 1,
                 'backend': 'transformers', 'qwen_asr_version': sdk_version,
+                'korean_units': QWEN_KOREAN_UNITS if language_name == 'Korean' else None,
                 'timestamp_chunk_seconds': chunk_seconds}
     if observations_path is not None:
         raw_path, raw_hash = _write_observations(observations_path, items, duration, language_name,

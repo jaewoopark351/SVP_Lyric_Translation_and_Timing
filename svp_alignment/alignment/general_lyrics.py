@@ -1,73 +1,74 @@
-"""Lossless source-token locations and explicitly approximate syllable evidence."""
+"""Observe source syllables without inventing acoustic boundaries."""
 
 import math
-import re
 import unicodedata
 
-# Compatibility exports: callers keep their established import path while text
-# decoding/tokenization and pronunciation estimation have separate owners.
+# Compatibility exports retain existing source-reader and pronunciation APIs.
+# Canonical spelling policy has no dependency on acoustic/model observations.
 from .source_lyrics import parse_words, read_words
+from .pronunciation import (
+    VOWELS, _HANGUL_BLOCK, _LETTER_NAME_INITIALISMS,
+    _latin_letters, _parts, _source_cuts, _hangul_parts, source_syllable_parts,
+)
 
 
-VOWELS = re.compile(r'[aeiouy]+')
+def _normalized_unit_text(text):
+    return ''.join(char for char in unicodedata.normalize('NFKC', text).casefold()
+                   if char.isalnum())
 
 
-def _latin_letters(source):
-    return ''.join(char for char in unicodedata.normalize('NFKD', source).casefold()
-                   if 'a' <= char <= 'z')
-
-
-def _parts(source, original_count=None):
-    spelling = _latin_letters(source)
-    non_latin = any(char.isalpha() and not ('a' <= char.casefold() <= 'z')
-                    for char in source if not unicodedata.combining(char))
-    if not spelling or non_latin:
-        return [(0, max(1, len(spelling)), source)], 'UNSUPPORTED_SYLLABIFICATION'
-    groups = list(VOWELS.finditer(spelling))
-    if len(groups) > 1 and groups[-1].group() == 'e' and groups[-1].end() == len(spelling):
-        # Orthographic fallback, never a pronunciation dictionary. The common
-        # consonant+le ending retains its last vowel candidate.
-        consonant_le = (len(spelling) >= 3 and spelling[-2] == 'l'
-                        and spelling[-3] not in 'aeiouy')
-        if not consonant_le:
-            groups.pop()
-    elif (len(groups) > 1 and groups[-1].group() == 'e'
-          and groups[-1].end() == len(spelling) - 1 and spelling[-1] in 'sd'):
-        e_index = groups[-1].start()
-        preceding = spelling[e_index - 1] if e_index else ''
-        consonant_le = (e_index >= 2 and preceding == 'l' and spelling[e_index - 2] not in 'aeiouy')
-        syllabic_suffix = (preceding in 'sxzcg' or spelling[max(0, e_index - 2):e_index] in ('sh', 'ch')) if spelling[-1] == 's' else preceding in 'td'
-        if not consonant_le and not syllabic_suffix:
-            groups.pop()
-    count = original_count if original_count and original_count > 1 else max(1, len(groups))
-    count = min(count, len(spelling))
-    if count == len(groups) and groups:
-        cuts = [0] + [left.end() + (right.start() - left.end() + 1) // 2
-                      for left, right in zip(groups, groups[1:])] + [len(spelling)]
-    else:
-        cuts = [round(index * len(spelling) / count) for index in range(count + 1)]
-    parts = [(start, stop, spelling[start:stop]) for start, stop in zip(cuts, cuts[1:])]
-    basis = ('ORIGINAL_SVP_PLUS_COUNT' if original_count and original_count > 1 else
-             'ORTHOGRAPHIC_ESTIMATE' if groups else 'NO_VOWEL_ORTHOGRAPHY')
-    return parts, basis
-
-
-def _source_cuts(source, parts):
-    """Map spelling candidates back to exact Python source-string offsets."""
-    positions = []
-    for offset, char in enumerate(source):
-        positions.extend(offset for letter in unicodedata.normalize('NFKD', char).casefold()
-                         if 'a' <= letter <= 'z')
-    cuts = [0]
-    for first, _, _ in parts[1:]:
-        cuts.append(positions[first] if first < len(positions) else len(source))
-    return cuts + [len(source)]
-
-
-def source_syllable_parts(source, original_count=None):
-    """Return canonical spelling candidates and their exact source boundaries."""
-    parts, basis = _parts(source, original_count)
-    return parts, _source_cuts(source, parts), basis
+def _observed_part_windows(source, cuts, span):
+    """Use whole model units only; never subdivide a word unit into timestamps."""
+    units = span.get('observed_units')
+    if not isinstance(units, list) or not units:
+        return {}
+    boundaries, normalized, previous_end = {}, '', span['start']
+    unit_ranges = []
+    for unit in units:
+        if not isinstance(unit, dict) or not isinstance(unit.get('text'), str):
+            return {}
+        text = _normalized_unit_text(unit['text'])
+        start, end = unit.get('start'), unit.get('end')
+        if (not text or any(isinstance(value, bool) or not isinstance(value, (int, float))
+                            or not math.isfinite(value) for value in (start, end))
+                or not span['start'] <= start < end <= span['end'] or start < previous_end):
+            return {}
+        boundaries[len(normalized)] = (start, boundaries.get(len(normalized), (None, None))[1])
+        unit_begin = len(normalized)
+        normalized += text
+        boundaries[len(normalized)] = (None, end)
+        unit_ranges.append((unit_begin, len(normalized), unit))
+        previous_end = end
+    if normalized != _normalized_unit_text(source):
+        return {}
+    windows, offset = {}, 0
+    for part, (first, last) in enumerate(zip(cuts, cuts[1:])):
+        stop = offset + len(_normalized_unit_text(source[first:last]))
+        if (offset not in boundaries or stop not in boundaries
+                or boundaries[offset][0] is None or boundaries[stop][1] is None):
+            return {}
+        onset, release = boundaries[offset][0], boundaries[stop][1]
+        method, probability = 'QWEN', None
+        if span.get('observation_method') == 'CTC':
+            selected_units = [unit for begin, end, unit in unit_ranges if offset <= begin < end <= stop]
+            if not selected_units:
+                return {}
+            first, last = selected_units[0].get('char_start'), selected_units[-1].get('char_end')
+            chars = span.get('chars', [])
+            if (type(first) is not int or type(last) is not int or not 0 <= first < last <= len(chars)):
+                return {}
+            selected = chars[first:last]
+            expected = ''.join(unit.get('normalized', '') for unit in selected_units)
+            if (''.join(char.get('char', '') for char in selected) != expected
+                    or selected[0].get('start') != onset or selected[-1].get('end') != release
+                    or any(isinstance(char.get('p'), bool) or not isinstance(char.get('p'), (int, float))
+                           or not math.isfinite(char['p']) or not 0 <= char['p'] <= 1 for char in selected)):
+                return {}
+            method = 'CTC'
+            probability = round(sum(char['p'] for char in selected) / len(selected), 6)
+        windows[part] = (onset, release, probability, method)
+        offset = stop
+    return windows
 
 
 def _original_count(source, span, notes, offset):
@@ -112,6 +113,8 @@ def syllable_evidence(words, aligned_words, notes=(), audio_offset=0.0):
                  math.isfinite(start) and math.isfinite(end) and 0 <= start < end)
         original_count = _original_count(word['source'], span, notes, audio_offset) if valid else None
         parts, source_cuts, basis = source_syllable_parts(word['source'], original_count)
+        observed_windows = (_observed_part_windows(word['source'], source_cuts, span)
+                            if valid and basis.startswith('HANGUL_') else {})
         chars = span.get('chars', [])
         # Apostrophes and other normalizer labels may be present in CTC output.
         # Only use exact Latin character correspondence for internal boundaries.
@@ -130,16 +133,32 @@ def syllable_evidence(words, aligned_words, notes=(), audio_offset=0.0):
             # syllable boundaries. Share that window as a matching constraint;
             # never interpolate unobserved character/phoneme timestamps.
             character_window = bool(selected) and not word_only
-            onset = (selected[0]['start'] if character_window else start) if valid else None
-            release = (selected[-1]['end'] if character_window else end) if valid else None
+            observed_window = observed_windows.get(part)
+            onset = (observed_window[0] if observed_window else
+                     selected[0]['start'] if character_window else start) if valid else None
+            release = (observed_window[1] if observed_window else
+                       selected[-1]['end'] if character_window else end) if valid else None
             reason = ''
             if not valid:
                 reason = span.get('reason') or 'CTC에서 유효한 발음 구간을 얻지 못했습니다.'
             elif basis in ('UNSUPPORTED_SYLLABIFICATION', 'NO_VOWEL_ORTHOGRAPHY'):
                 reason = '이 토큰의 실제 음절 수·발음을 자동으로 확인할 수 없습니다.'
-            elif len(parts) > 1:
+            elif basis == 'LEXICAL_INITIALISM':
+                reason = '영문 약어의 글자명 음절 후보입니다. 실제 가창 발음·글자명 경계 확인이 필요합니다.'
+            elif basis == 'LEXICAL_REPEAT_ORTHOGRAPHY':
+                reason = '하이픈으로 반복된 원문 조각의 발음 후보입니다. 실제 가창 발음·반복 경계 확인이 필요합니다.'
+            elif basis.startswith('HANGUL_MIXED_SCRIPT_'):
+                reason = '한글과 다른 문자로 된 토큰의 실제 가창 음절·발음 확인이 필요합니다.'
+            elif basis == 'HANGUL_SYLLABLE_BLOCKS' and len(parts) > 1 and not observed_window:
+                reason = '한글 표기상 음절은 확인했지만 개별 음절의 발음 시각은 관측하지 못했습니다.'
+            elif len(parts) > 1 and not observed_window:
                 reason = '여러 음절의 내부 경계는 철자/기존 SVP 추정이며 실제 가창 확인이 필요합니다.'
-            if valid and word_only:
+            if valid and observed_window:
+                detail = ('실제 CTC 문자 관측을 원문 음절의 정규화 범위로 묶은 시각입니다.'
+                          if observed_window[3] == 'CTC' else '모델이 관측한 원문 음절 단위의 시각을 사용합니다.')
+                reason = (reason + ' ' + detail + ' '
+                          '발음 정확도·실제 지속음 종료는 확인되지 않았습니다.').strip()
+            elif valid and word_only:
                 reason = (reason + ' 이 모델은 단어 범위만 제공하며 개별 음절·문자 시각과 '
                           '신뢰도 점수를 제공하지 않습니다. 단어 범위 안의 가사 대응은 UNKNOWN입니다.').strip()
             elif valid and not character_window and len(parts) > 1:
@@ -147,9 +166,13 @@ def syllable_evidence(words, aligned_words, notes=(), audio_offset=0.0):
                           '개별 음절 시각을 보간하지 않습니다.').strip()
             result.append(dict(word=index, line=word['line'], column=word['column'], source=word['source'],
                                part=part, spelling=spelling, onset=onset + audio_offset if valid else None,
-                               end=release + audio_offset if valid else None, p=probability,
-                               alignment_unit='character' if character_window else 'word',
-                               boundary_basis=('MODEL_CHARACTER_OBSERVATION' if character_window
+                               end=release + audio_offset if valid else None,
+                               p=observed_window[2] if observed_window else probability,
+                               observation_method=observed_window[3] if observed_window else '',
+                               alignment_unit=('syllable' if observed_window else
+                                               'character' if character_window else 'word'),
+                               boundary_basis=('MODEL_SYLLABLE_OBSERVATION' if observed_window else
+                                               'MODEL_CHARACTER_OBSERVATION' if character_window
                                                else 'MODEL_WORD_WINDOW'),
                                source_start=source_cuts[part], source_end=source_cuts[part + 1],
                                source_text=word['source'][source_cuts[part]:source_cuts[part + 1]],

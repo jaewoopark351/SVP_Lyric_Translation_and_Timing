@@ -39,8 +39,7 @@ class HeavyModelTests(unittest.TestCase):
         self.assertEqual(HEAVY_MODEL, resolve_model([{'source': 'Hello'}], model_choice=HEAVY_MODEL))
         self.assertIn(HEAVY_MODEL, [value for label, value in MODEL_CHOICES])
         self.assertEqual(HEAVY_MODEL, saved_model_choice({'mode': 'general', 'model_id': HEAVY_MODEL}))
-        with self.assertRaisesRegex(ValueError, '언어를 명시'):
-            resolve_model([{'source': '안녕'}], model_choice=HEAVY_MODEL)
+        self.assertEqual(HEAVY_MODEL, resolve_model([{'source': '안녕'}], model_choice=HEAVY_MODEL))
 
     def test_model_file_fingerprints_preserve_legacy_import_and_multiblock_bytes(self):
         artifact = self.workspace / '모델 가중치.bin'

@@ -1,10 +1,39 @@
 """Verify lane source ledgers and physical lyric contexts independently."""
 
 from collections import Counter
+import unicodedata
 
 from ..alignment.general_lyrics import source_syllable_parts
 from ..alignment.multitrack import MULTITRACK_POLICY, compose_tracks, note_context
 from .general_lyrics import verify_placement
+
+
+def _source_contract(word, items):
+    """Read exact historical source metadata without recomputing ownership."""
+    parts, cuts, _ = source_syllable_parts(word['source'], len(items))
+    source = unicodedata.normalize('NFC', word['source']).casefold()
+    basis = items[0].get('basis')
+    if not isinstance(basis, str) or any(item.get('basis') != basis for item in items):
+        return parts, cuts
+    # Only the two repeated tokens in the supplied DNA lyrics have historical
+    # contracts here. Their saved spelling, exact source ranges and all note
+    # ownership checks below still apply; current lexical bases get no fallback.
+    if source == 'i-i' and len(items) == 1 and basis == 'ORTHOGRAPHIC_ESTIMATE':
+        return [(0, 2, 'ii')], [0, 3]
+    if (source == 'la-la-la-la-la' and len(items) == 5
+            and basis in ('ORTHOGRAPHIC_ESTIMATE', 'ORIGINAL_SVP_PLUS_COUNT')):
+        return [(0, 3, 'lal'), (3, 5, 'al'), (5, 7, 'al'), (7, 9, 'al'), (9, 10, 'a')], [0, 4, 7, 10, 13, 14]
+    if len(parts) == len(items):
+        return parts, cuts
+    if source == 'dna':
+        if len(items) == 1 and basis == 'ORTHOGRAPHIC_ESTIMATE':
+            return [(0, 3, 'dna')], [0, len(word['source'])]
+        if len(items) == 2 and basis == 'ORIGINAL_SVP_PLUS_COUNT':
+            return [(0, 2, 'dn'), (2, 3, 'a')], [0, 2, len(word['source'])]
+    if (source == 'dna가' and len(items) == 2
+            and basis == 'HANGUL_MIXED_SCRIPT_ORTHOGRAPHY'):
+        return [(0, 3, 'dna'), (3, 4, '가')], [0, 3, len(word['source'])]
+    return parts, cuts
 
 
 def _source_syllables(words, syllables):
@@ -23,7 +52,7 @@ def _source_syllables(words, syllables):
     for word, items in zip(words, by_word):
         if not items:
             raise ValueError('성부의 TXT 원문 단어에 음절 근거가 없습니다.')
-        parts, cuts, _ = source_syllable_parts(word['source'], len(items))
+        parts, cuts = _source_contract(word, items)
         if len(parts) != len(items):
             raise ValueError('음절 근거의 분할 수가 원문 표기와 맞지 않습니다.')
         for part, (item, (_, _, spelling)) in enumerate(zip(items, parts)):

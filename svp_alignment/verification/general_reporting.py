@@ -21,6 +21,43 @@ def _times(items, field):
                       and not isinstance(item[field], bool) and math.isfinite(item[field]))
 
 
+def _boundary_basis(candidate):
+    unit = candidate.get('alignment_unit', 'character')
+    if unit == 'word':
+        return 'MODEL_WORD_WINDOW_ONLY'
+    if unit == 'syllable' and candidate.get('boundary_basis') == 'MODEL_SYLLABLE_OBSERVATION':
+        return ('MODEL_CTC_SYLLABLE_OBSERVATION' if candidate.get('observation_method') == 'CTC'
+                else 'MODEL_SYLLABLE_OBSERVATION')
+    return 'FRESH_CTC_CHARACTER_CANDIDATE' if unit == 'character' else 'MODEL_UNIT_UNCONFIRMED'
+
+
+def placement_evidence(alignment, count):
+    """Format observed boundaries identically for single and multiple tracks."""
+    result = [dict(start_reference=None, end_reference=None,
+                   start_basis='ORIGINAL_UNCONFIRMED', end_basis='ORIGINAL_UNCONFIRMED')
+              for _ in range(count)]
+    for index, ids in alignment['assignments'].items():
+        first, last = (alignment['syllables'][ids[position]] for position in (0, -1))
+        result[index] = dict(start_reference=first['onset'], end_reference=last['end'],
+                             start_basis=_boundary_basis(first), end_basis=_boundary_basis(last))
+    return result
+
+
+def _timing_evidence(observation):
+    if observation.get('start_reference') is None and observation.get('end_reference') is None:
+        return 'NO_OBSERVATION'
+    bases = {observation.get(key) for key in ('start_basis', 'end_basis')}
+    if bases == {'MODEL_WORD_WINDOW_ONLY'}:
+        return 'MODEL_WORD_WINDOW_ONLY'
+    if bases == {'MODEL_SYLLABLE_OBSERVATION'}:
+        return 'FRESH_QWEN_SYLLABLE_CANDIDATE'
+    if bases == {'MODEL_CTC_SYLLABLE_OBSERVATION'}:
+        return 'FRESH_CTC_SYLLABLE_CANDIDATE'
+    if bases == {'FRESH_CTC_CHARACTER_CANDIDATE'}:
+        return 'FRESH_CTC_CANDIDATE'
+    return 'MIXED_MODEL_CANDIDATE'
+
+
 def note_rows(before, after, alignment, evidence):
     if len(before) != len(after) or len(before) != len(evidence):
         raise ValueError('음표 비교 자료의 개수가 다릅니다.')
@@ -54,9 +91,7 @@ def note_rows(before, after, alignment, evidence):
             end_error_before_ms=_error(old['end_s'], release), end_error_after_ms=_error(new['end_s'], release),
             duration_change_ms=_error(new['end_s'] - new['start_s'], old['end_s'] - old['start_s']),
             group_id=old.get('group_id', ''), original_note_index=old.get('original_note_index', index),
-            timing_evidence=('NO_OBSERVATION' if attack is None and release is None else
-                             'MODEL_WORD_WINDOW_ONLY' if observation.get('start_basis') == 'MODEL_WORD_WINDOW_ONLY'
-                             else 'FRESH_CTC_CANDIDATE'),
+            timing_evidence=_timing_evidence(observation),
             placement_action=action.get('action', ''), review_status=action.get('review_status', ''),
             word_index=action.get('word_index') if action.get('word_index') is not None else '',
             syllable_ids=' '.join(str(item) for item in action.get('syllable_ids', [])),
@@ -83,8 +118,17 @@ def lyric_rows(words, alignment, notes, model_id=None):
         starts = [item['onset'] for item in candidates if item['onset'] is not None]
         ends = [item['end'] for item in candidates if item['end'] is not None]
         unknown = bool(reasons) or not items
-        word_only = (model_id in (QWEN_MODEL, HEAVY_MODEL)
-                     or any(item.get('alignment_unit') == 'word' for item in candidates))
+        qwen_model = model_id in (QWEN_MODEL, HEAVY_MODEL)
+        units = {item.get('alignment_unit', 'character') for item in candidates}
+        alignment_unit = (next(iter(units)) if len(units) == 1 else 'mixed' if units else
+                          'word' if qwen_model else 'character')
+        ctc_observed = not qwen_model and bool(candidates) and all(
+            item.get('alignment_unit', 'character') == 'character' or
+            (item.get('alignment_unit') == 'syllable' and item.get('observation_method') == 'CTC')
+            for item in candidates)
+        observed_syllables = [item for _, item in items
+                              if item.get('alignment_unit') == 'syllable'
+                              and item.get('boundary_basis') == 'MODEL_SYLLABLE_OBSERVATION']
         available_scores = [item['p'] for _, item in items if item['p'] is not None
                             and item['onset'] is not None and item['end'] is not None]
         actions = [alignment.get('note_actions', {}).get(note, {}) for note in note_ids]
@@ -97,19 +141,28 @@ def lyric_rows(words, alignment, notes, model_id=None):
             note_numbers=' / '.join(str(index + 1) for index in note_ids),
             svp_lyrics=' / '.join(str(notes[index].get('lyrics', '')) for index in note_ids),
             syllables=' / '.join(item['spelling'] for _, item in items),
-            ctc_starts_s=('' if word_only else _times([item for _, item in items], 'onset')),
+            ctc_starts_s=(_times([item for _, item in items], 'onset') if ctc_observed else ''),
             ctc_vowel_candidates_s='',
-            ctc_end_s=('' if word_only else _times([item for _, item in items], 'end')),
-            ctc_p=('' if word_only else ' / '.join(f"{score:.3f}" for score in available_scores)),
+            ctc_end_s=(_times([item for _, item in items], 'end') if ctc_observed else ''),
+            ctc_p=(' / '.join(f"{score:.3f}" for score in available_scores) if ctc_observed else ''),
             mms_onsets_s=(_times([item for _, item in items], 'onset') if model_id == 'MMS_FA' else ''),
             status='UNKNOWN' if unknown else 'ALIGNED', reason=' / '.join(dict.fromkeys(reasons)),
             unknown_start_s=min(starts) if starts and unknown else '',
             unknown_end_s=max(ends) if ends and unknown else '',
             word_index=word_index,
-            model_id=model_id or '', alignment_unit='word' if word_only else 'character',
-            score_available=bool(available_scores) and not word_only,
+            model_id=model_id or '', alignment_unit=alignment_unit,
+            score_available=bool(available_scores) and ctc_observed,
             observed_word_start_s=min(starts) if starts else '',
             observed_word_end_s=max(ends) if ends else '',
+            observed_syllable_starts_s=_times(observed_syllables, 'onset'),
+            observed_syllable_ends_s=_times(observed_syllables, 'end'),
+            observed_syllable_p=(' / '.join(f"{item['p']:.3f}" for item in observed_syllables
+                                          if item.get('observation_method') == 'CTC'
+                                          and item.get('p') is not None) if not qwen_model else ''),
+            observation_method=' / '.join(dict.fromkeys(item.get('observation_method', '')
+                                                         for item in candidates
+                                                         if item.get('observation_method'))),
+            boundary_basis=' / '.join(dict.fromkeys(item.get('boundary_basis', '') for item in candidates)),
             placement_policy=alignment.get('placement_policy', ''),
             placement_state=('UNPLACED' if word_index in alignment['unplaced'] else 'PLACED'),
             review_status=review_status,
@@ -127,7 +180,10 @@ def markdown(rows, lyrics, input_summary, provenance):
     cached = input_summary.get('mode') == 'counting_stars'
     reused = bool(provenance.get('cache_reused')) and not cached
     heavy = provenance.get('model_id') == HEAVY_MODEL
-    word_only = provenance.get('model_id') in (QWEN_MODEL, HEAVY_MODEL)
+    qwen_model = provenance.get('model_id') in (QWEN_MODEL, HEAVY_MODEL)
+    syllable_observations = any(row.get('observed_syllable_starts_s') for row in lyrics)
+    word_only = qwen_model and not syllable_observations
+    heavy_alignment = '음절·단어 정렬' if syllable_observations else '단어 정렬'
     unknown_notes = [row for row in rows if row['assignment'] == 'UNKNOWN']
     unknown_words = [row for row in lyrics if row['status'] == 'UNKNOWN']
     missing = [row for row in lyrics if not row['note_numbers']]
@@ -141,17 +197,28 @@ def markdown(rows, lyrics, input_summary, provenance):
         '- 전체 가창 정렬 판정: `NOT_VERIFIED`.',
         ('- 이 결과는 해당 입력에 대해 저장된 기존 CTC 관측으로 가사를 대응한 자동 후보입니다. '
          if cached else '- 이 결과는 같은 입력·모델·설정의 저장된 음성 관측으로 가사를 대응한 자동 후보입니다. '
-        if reused else '- 이 결과는 WAV의 ASR 인식·인식 문장의 단어 정렬·제공 TXT 대응으로 만든 자동 후보입니다. '
+        if reused else f'- 이 결과는 WAV의 ASR 인식·인식 문장의 {heavy_alignment}·제공 TXT 대응으로 만든 자동 후보입니다. '
         if heavy else '- 이 결과는 선택한 WAV와 TXT로 실행한 음성 강제 정렬의 자동 후보입니다. ') +
-        ('Qwen의 단어 시간 범위는 개별 음절·문자 시각이 아니며 신뢰도 점수는 제공되지 않습니다. '
+        ('Qwen에 한글 음절을 개별 단위로 입력해 모델이 반환한 음절 시각을 후보로 사용합니다. '
+         '영어 등 단어 범위만 반환된 부분의 내부 음절 시각은 만들지 않으며 신뢰도 점수는 제공되지 않습니다. '
+         '음절 후보도 실제 가창을 확인한 결과가 아닙니다.' if qwen_model and syllable_observations else
+         'Qwen의 단어 시간 범위는 개별 음절·문자 시각이 아니며 신뢰도 점수는 제공되지 않습니다. '
          '단어 범위만 가사 대응에 사용하고 해당 후보는 UNKNOWN으로 검토합니다.' if word_only else
+         '로마자 CTC 문자 관측을 원문 한글 음절에 정확히 대응시켜 음절 경계 후보로 사용합니다. '
+         'CTC 모델 점수는 대응한 문자들의 관측 점수이며 실제 가창 정확도의 확률이 아닙니다. '
+         '원문과 로마자 문자 범위를 정확히 연결할 수 없는 구간의 음절 시각은 만들지 않습니다.'
+         if syllable_observations else
          'CTC 문자 시각과 모델 점수는 실제 음표 공격점·음절 수·가창 발음의 확인 결과가 아닙니다.'),
         ('- 기존 Counting Stars 관측 재사용: `RUN`. 새 CTC 강제 정렬: `NOT_RUN`. '
          if cached else '- 같은 입력·모델·설정의 저장 관측 재사용: `RUN`. 새 추론: `NOT_RUN`. '
-         if reused else '- 새 ASR 1.7B 인식 + ForcedAligner 0.6B 단어 정렬: `RUN` (두 모델·입력·원시 인식 해시는 아래 이력 참조). '
+         if reused else f'- 새 ASR 1.7B 인식 + ForcedAligner 0.6B {heavy_alignment}: `RUN` (두 모델·입력·원시 인식 해시는 아래 이력 참조). '
          if heavy else '- 새 음성 강제 정렬: `RUN` (모델·입력 해시·설정은 아래 이력 참조). ') +
         '전체 WAV 청취 검증: `NOT_RUN`. 독립적인 파형/피치 경계 검증: `NOT_RUN`.',
         '- Synthesizer V Studio Pro 실제 열기: `NOT_RUN`. 보컬 합성·발음 재생: `NOT_RUN`.',
+        *(['- 검색 범위는 원본 악보의 보컬 구간과 여유 구간으로 제한했습니다. '
+           '원본 WAV 전체 정보·해시는 유지하며 실제 적용 샘플·시각 오프셋은 아래 이력에 기록합니다. '
+           '악보 범위는 발음 시각의 증명이 아니며, 제외 구간의 발음 유무·전체 청취는 `NOT_RUN`입니다.']
+          if provenance.get('observation_window') else []),
         f'- 음표 {len(rows)}개, UNKNOWN 음표 {len(unknown_notes)}개. '
         + (f"TXT 원문 {input_summary['word_count']}단어의 성부별 대응 {len(lyrics)}건 중 "
            if 'selection' in input_summary else f'TXT {len(lyrics)}단어 중 ')
@@ -166,12 +233,17 @@ def markdown(rows, lyrics, input_summary, provenance):
         '- TXT의 대소문자·철자·위치·반복은 단어 인덱스로 연결합니다. 원문 전체를 복원할 수 없는 '
         '단어는 미배치로 남깁니다. 음표가 부족해도 음표를 추가하거나 멜로디를 분할하지 않습니다.',
         *(['- ASR 1.7B는 제공 TXT를 정답 문장으로 입력하지 않고 WAV를 인식합니다. '
-           'ForcedAligner 0.6B는 인식 문장의 단어 시간을 추정합니다. 제공 TXT가 최종 가사의 기준이며 '
+           + ('ForcedAligner 0.6B는 인식 문장의 한글 음절과 단어 시간을 추정합니다. ' if syllable_observations else
+              'ForcedAligner 0.6B는 인식 문장의 단어 시간을 추정합니다. ') + '제공 TXT가 최종 가사의 기준이며 '
            '인식문으로 교체하지 않습니다. 원문과의 단조·정확 대응이 없거나 반복 대응이 모호한 '
            '단어는 UNKNOWN으로 남깁니다. ASR 인식문과 모델 시각은 실제 가창의 정답이 아닙니다.'] if heavy else []),
         '- 영어 음절 수는 철자의 모음군과 기존 SVP의 `+` 표기를 보조 근거로 추정합니다. '
         '다음 음절은 `+`, 한 음절의 지속 후보는 `-`로 기록합니다. 여러 음절을 한 음표에 압축하면 '
         '원문 부분문자열을 사용하고, 내부 경계·압축·멜리스마는 청취 확인 전 UNKNOWN입니다.',
+        *([('- 한글은 원문의 음절 경계와 모델이 직접 반환한 각 단위의 시각을 연결합니다. '
+            if qwen_model else '- 한글은 원문의 음절과 로마자 CTC 문자 범위의 정확한 대응을 검사해 시각을 연결합니다. ') +
+           '관측 단위가 음절과 정확히 대응하지 않으면 단어 범위만 사용하거나 UNKNOWN으로 남기며 '
+           '음절 사이의 시각을 보간하지 않습니다.'] if syllable_observations else []),
         ('- ALIGNED와 UNKNOWN 모두 원본 음표 시각을 유지합니다. WAV의 발음 시각은 가사와 음표를 '
          '대응하는 관측 자료이며, 음표의 위치나 길이에 적용하지 않습니다. '
          'ALIGNED는 자동 대응 상태이며 가창 검증 PASS가 아닙니다.'
@@ -188,7 +260,12 @@ def markdown(rows, lyrics, input_summary, provenance):
         '```json', json.dumps(dict(inputs=input_summary, analysis=provenance), ensure_ascii=False,
                               indent=2, default=str).replace('```', "'''"), '```',
         '', '## 100 ms 이상 기준점 오차', '',
-        ('관측된 단어 범위와의 차이이며 음절 경계 오차나 발음 정확도의 측정이 아닙니다.' if word_only else
+        ('모델이 반환한 한글 음절 또는 단어 기준점과의 차이이며 독립적인 발음 정확도 측정이 아닙니다. '
+         '양수는 음표가 후보보다 늦음을 뜻합니다.' if qwen_model and syllable_observations else
+         '관측된 단어 범위와의 차이이며 음절 경계 오차나 발음 정확도의 측정이 아닙니다.' if word_only else
+         '로마자 CTC 문자 관측을 원문 음절에 묶은 기준점과의 차이이며 독립적인 발음 정확도 측정이 아닙니다. '
+         '양수는 음표가 후보보다 늦음을 뜻합니다. 종료 기준은 대응한 마지막 CTC 문자의 종료 후보입니다.'
+         if syllable_observations else
          '모델 문자 기준점과의 차이이며 독립적인 발음 정확도 측정이 아닙니다. '
          '양수는 음표가 후보보다 늦음을 뜻합니다. 종료 기준은 CTC가 제공한 문자 종료 후보입니다.'), '',
         ('| 음표 | 고정된 원본 시작 오차 ms | 고정된 원본 종료 오차 ms | 상태 |' if lyrics_only else

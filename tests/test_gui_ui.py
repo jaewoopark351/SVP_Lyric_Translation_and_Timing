@@ -154,6 +154,24 @@ class GuiUiDisplayTests(unittest.TestCase):
                 self.assertNotIn("단어 시간 범위만 제공", review_text(snapshot))
 
 
+    def test_korean_observations_are_described_without_claiming_word_only_or_confidence(self):
+        for model_id in ('Qwen/Qwen3-ForcedAligner-0.6B',
+                         'Qwen/Qwen3-ASR-1.7B+ForcedAligner-0.6B'):
+            snapshot = {
+                'status': 'REVIEW_READY',
+                'input_summary': {'operation': 'lyrics_only', 'mode': 'general',
+                                  'model_choice': 'auto', 'model_id': model_id},
+                'summary': {'provenance': {'model_id': model_id,
+                                           'korean_units': 'hangul-syllable-spaces-latin-runs-v1'}},
+                'comparison_rows': [], 'lyric_rows': [],
+            }
+            text = review_text(snapshot)
+            self.assertIn('한글 음절별 관측 시각', text)
+            self.assertIn('신뢰도 점수는 생성하지 않습니다', text)
+            self.assertNotIn('단어 시간 범위만 제공', text)
+            self.assertIn('원본 음표 시간 고정', text)
+
+
 class GuiUiCallbackTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

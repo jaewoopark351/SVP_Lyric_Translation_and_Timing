@@ -8,8 +8,10 @@ from .jobs.song_inputs import inspect_song
 from .project import read_project
 from .alignment.general_lyrics import read_words
 from .alignment.general_matching import match_words_to_notes
+from .alignment.score_window import score_observation_window
 from .alignment.review_edits import restore_alignment, apply_review_edit, PLACEMENT_POLICY
-from .verification.general_reporting import note_rows, lyric_rows, markdown
+from .audio.model_catalog import MULTILINGUAL_MODEL, korean_lyrics
+from .verification.general_reporting import note_rows, lyric_rows, markdown, placement_evidence
 from .verification.general_lyrics import verify_placement
 from .verification.lyrics_only import verify_lyrics_only
 from .verification.preservation import file_hash
@@ -17,17 +19,7 @@ from .verification.preservation import file_hash
 
 def _finish(document, summary, alignment, provenance, edits=()):
     before = document.target_notes()
-    evidence = [dict(start_reference=None, end_reference=None,
-                     start_basis='ORIGINAL_UNCONFIRMED', end_basis='ORIGINAL_UNCONFIRMED')
-                for _ in before]
-    for index, ids in alignment['assignments'].items():
-        candidate = alignment['syllables'][ids[0]]
-        last_candidate = alignment['syllables'][ids[-1]]
-        evidence[index] = dict(start_reference=candidate['onset'], end_reference=last_candidate['end'],
-                               start_basis=('MODEL_WORD_WINDOW_ONLY' if candidate.get('alignment_unit') == 'word'
-                                            else 'FRESH_CTC_CHARACTER_CANDIDATE'),
-                               end_basis=('MODEL_WORD_WINDOW_ONLY' if last_candidate.get('alignment_unit') == 'word'
-                                          else 'FRESH_CTC_CHARACTER_CANDIDATE'))
+    evidence = placement_evidence(alignment, len(before))
     changes = {before[index]['locator']: {'lyrics': text}
                for index, text in alignment['lyric_fields'].items()}
     updated = document.apply(changes)
@@ -75,11 +67,17 @@ def prepare_song(paths, summary, workspace, progress=None, cancelled=None):
     before = (document.target_notes(track_indices=summary['selection']['track_indices'])
               if 'selection' in summary else document.target_notes())
     words = read_words(paths[1])
+    observation_options = {}
+    if current['model_id'] == MULTILINGUAL_MODEL and korean_lyrics(words):
+        window = score_observation_window(current.get('target_groups'),
+                                          current.get('audio_offset'), current.get('duration'))
+        if window is not None:
+            observation_options['observation_window'] = window
     aligned, provenance = align_words(
         paths[2], words, workspace,
         progress=lambda label, fraction: checkpoint(label, 0.05 + 0.7 * fraction),
         cancelled=cancelled, language=summary.get('language', 'auto'),
-        model_choice=summary['model_choice'])
+        model_choice=summary['model_choice'], **observation_options)
     if provenance.get('model_id') != summary['model_id']:
         raise ValueError('실행된 AI 모델이 검사한 선택 모델과 다릅니다.')
     checkpoint('발음 관측과 연속된 기존 음표 대응', 0.78)

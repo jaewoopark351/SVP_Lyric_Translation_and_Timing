@@ -1,5 +1,7 @@
 """Render one owned source-token group as coherent Synthesizer V lyrics."""
 
+import unicodedata
+
 
 def render_word_group(words, syllables, word_index, note_indices, attacks,
                       review_status='AUTO_CANDIDATE', reason='', reasons=None):
@@ -15,8 +17,12 @@ def render_word_group(words, syllables, word_index, note_indices, attacks,
     if review_status not in ('AUTO_CANDIDATE', 'NEEDS_REVIEW', 'USER_CONFIRMED'):
         raise ValueError('가사 검토 상태가 유효하지 않습니다.')
     compressed = any(len(ids) > 1 for ids in attacks.values())
-    representation = 'TEXT_FRAGMENTS' if compressed else 'WORD_PLUS'
     source = words[word_index]['source']
+    # Korean notes carry their exact written syllables. The English '+' chain
+    # relies on a voice dictionary and cannot establish Korean syllabification.
+    hangul = any('\uac00' <= char <= '\ud7a3' for char in unicodedata.normalize('NFC', source))
+    fragments = compressed or hangul
+    representation = 'TEXT_FRAGMENTS' if fragments else 'WORD_PLUS'
     assignments, continuations, fields, actions, unknown = {}, {}, {}, {}, {}
     owner = None
     for note in group:
@@ -27,10 +33,10 @@ def render_word_group(words, syllables, word_index, note_indices, attacks,
             source_start, source_end = first['source_start'], last['source_end']
             fragment = source[source_start:source_end]
             head = note == group[0]
-            action = 'WORD_START' if head else 'TEXT_FRAGMENT' if compressed else 'NEXT_SYLLABLE'
-            text = fragment if compressed else source if head else '+'
+            action = 'WORD_START' if head else 'TEXT_FRAGMENT' if fragments else 'NEXT_SYLLABLE'
+            text = fragment if fragments else source if head else '+'
             owner = note
-            action_owner = note if head or compressed else group[0]
+            action_owner = note if head or fragments else group[0]
             local_reason = (reasons or {}).get(note, '')
         else:
             ids = [assignments[owner][-1]]

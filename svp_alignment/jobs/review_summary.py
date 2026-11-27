@@ -4,6 +4,9 @@ from svp_alignment.verification.placement_quality import summarize_quality
 
 
 def summarize_review(job, prepared, rows, lyrics):
+    provenance = getattr(prepared, 'provenance', {})
+    fresh = (job.input_summary.get('mode') == 'general'
+             and not provenance.get('cache_reused'))
     summary = {
         'note_count': len(rows), 'word_count': len(lyrics),
         'unknown_notes': sum(row['assignment'] == 'UNKNOWN' for row in rows),
@@ -13,9 +16,9 @@ def summarize_review(job, prepared, rows, lyrics):
         'lyrics_only_preservation': 'PASS', 'timing': 'UNCHANGED',
         'model_choice': job.input_summary['model_choice'],
         'model_id': job.input_summary['model_id'],
-        'analysis': 'FRESH' if job.input_summary.get('mode') == 'general' else 'CACHED',
-        'fresh_analysis': 'COMPLETED' if job.input_summary.get('mode') == 'general' else 'NOT_RUN',
-        'provenance': getattr(prepared, 'provenance', {}),
+        'analysis': 'FRESH' if fresh else 'CACHED',
+        'fresh_analysis': 'COMPLETED' if fresh else 'NOT_RUN',
+        'provenance': provenance,
         'placement_policy': job.input_summary.get('placement_policy', ''),
         'draft_revision': job.draft_revision,
         **summarize_quality(rows, lyrics),
