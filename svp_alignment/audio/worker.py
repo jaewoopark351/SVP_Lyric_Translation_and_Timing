@@ -44,10 +44,11 @@ def main(request_path):
         repeat_plan, performed = None, None
         if request['model_id'] == HEAVY_MODEL:
             from .asr_inference import align_asr
+            options = {'performance_mode': request['performance_mode']} if 'performance_mode' in request else {}
             words, device, recognition = align_asr(
                 audio, request['words'], model_path['asr'], model_path['aligner'],
                 request['language'], metadata['duration'], progress,
-                observations_path=folder / 'asr-observations.json')
+                observations_path=folder / 'asr-observations.json', **options)
         elif request['model_id'] == QWEN_MODEL:
             from .qwen_inference import align_qwen
             words, device = align_qwen(audio, request['words'], model_path, request['language'],
@@ -70,7 +71,8 @@ def main(request_path):
         if digest_file(request['wav_path']) != request['wav_sha256']:
             raise ValueError('음성 계산 중 WAV가 변경됐습니다.')
         provenance = {
-            'method': ('QWEN_ASR_REFERENCE_ALIGNMENT' if request['model_id'] == HEAVY_MODEL else
+            'method': ('QWEN_ASR_PERFORMANCE_TRANSCRIPTION' if request.get('performance_mode') else
+                       'QWEN_ASR_REFERENCE_ALIGNMENT' if request['model_id'] == HEAVY_MODEL else
                        'QWEN_FORCED_ALIGNMENT' if request['model_id'] == QWEN_MODEL else 'CTC_FORCED_ALIGNMENT'),
             'model_id': request['model_id'], 'model_choice': request.get('model_choice', request['model_id']),
             'model_sha256': model_hash, 'wav_sha256': request['wav_sha256'],
@@ -86,10 +88,11 @@ def main(request_path):
             from .heavy_bundle import component_specs
             provenance.update(model_components=component_specs(), alignment_unit='word',
                               score_unavailable=True, recognition=recognition,
-                              korean_units=(request['settings'].get('asr_korean_units')
-                                            if qwen_language(request['words'], request['language']) == 'Korean'
-                                            else None),
-                              timestamp_postprocessing='official-qwen-monotonic-fix; exact-recognition-reference-unknown-only',
+                              korean_units=recognition.get('korean_units'),
+                              timestamp_postprocessing=(
+                                  None if request.get('performance_mode') == 'text' else
+                                  'official-qwen-monotonic-fix' if request.get('performance_mode') else
+                                  'official-qwen-monotonic-fix; exact-recognition-reference-unknown-only'),
                               raw_observations_path=str(folder / 'asr-observations.json'),
                               raw_observations_sha256=digest_file(folder / 'asr-observations.json'))
         elif request['model_id'] == QWEN_MODEL:

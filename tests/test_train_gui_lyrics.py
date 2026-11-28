@@ -10,19 +10,15 @@ editing a fresh Qwen candidate, whose accepted text supplies all repetitions.
 """
 
 import asyncio
-from contextlib import ExitStack
 from hashlib import sha256
 import os
 from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
-from uuid import uuid4
 
 import gradio as gr
 from fastapi import FastAPI
-from fastapi.encoders import jsonable_encoder
-from gradio.state_holder import SessionState
 from starlette.testclient import TestClient
 
 from svp_alignment.audio.model_catalog import HEAVY_MODEL, LARGE_ENGLISH_MODEL
@@ -32,6 +28,7 @@ from svp_alignment.project import read_project
 from svp_alignment.ui.gradio_app import build_app
 from svp_alignment.verification.lyrics_only import verify_lyrics_only
 from svp_alignment.verification.preservation import file_hash
+from tests.gradio_session import GradioSession
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,56 +49,6 @@ TRACKS = [0, 2]
 CHORUS_HEADS = (106, 138, 336, 372, 460, 488, 538, 571)
 
 
-class GradioSession:
-    """Send multipart files and dispatch events selected by the live component wiring."""
-
-    def __init__(self, client, screen):
-        self.client = client
-        self.screen = screen
-        self.hash = uuid4().hex
-        self.state = SessionState(screen)
-        config = screen.config
-        self.ids = {c['props'].get('elem_id'): c['id'] for c in config['components']}
-        self.values = {c['id']: c['props'].get('value') for c in config['components']}
-        self.events = {(component, kind): event for event in config['dependencies']
-                       for component, kind in event['targets']}
-
-    def get(self, component):
-        return self.values[self.ids[component]]
-
-    def set(self, component, value):
-        self.values[self.ids[component]] = value
-
-    def trigger(self, component, kind='click'):
-        event = self.events[self.ids[component], kind]
-
-        async def dispatch():
-            values = [self.values[i] for i in event['inputs']]
-            return await self.screen.process_api(event['id'], values, state=self.state,
-                                                 request=gr.Request(session_hash=self.hash),
-                                                 session_hash=self.hash)
-
-        result = self.client.portal.call(dispatch)
-        for key, value in zip(event['outputs'], jsonable_encoder(result['data']), strict=True):
-            if isinstance(value, dict) and value.get('__type__') == 'update':
-                if 'value' in value:
-                    self.values[key] = value['value']
-            else:
-                self.values[key] = value
-
-    def upload(self, paths):
-        with ExitStack() as streams:
-            files = [('files', (p.name, streams.enter_context(p.open('rb')),
-                                'application/octet-stream')) for p in paths]
-            response = self.client.post('/gradio_api/upload', files=files)
-        response.raise_for_status()
-        for source, uploaded in zip(paths, response.json(), strict=True):
-            component = source.suffix[1:] + '-upload'
-            self.set(component, {'path': uploaded, 'orig_name': source.name,
-                                 'meta': {'_type': 'gradio.FileData'}})
-            self.trigger(component, 'upload')
-
-
 @unittest.skipUnless(os.environ.get('TRAIN_GUI_INTEGRATION') == '1',
                      'Set TRAIN_GUI_INTEGRATION=1 to run against the real Train files and cached model')
 class TrainGuiLyricsTests(unittest.TestCase):
@@ -118,12 +65,12 @@ class TrainGuiLyricsTests(unittest.TestCase):
             self.skipTest('Unavailable Train inputs: ' + ', '.join(missing))
         if not cached_model(LARGE_ENGLISH_MODEL):
             self.skipTest('No cached English Large model')
+        if not cached_model(HEAVY_MODEL):
+            self.skipTest('No cached Qwen ASR and forced aligner for full-WAV/TXT comparison')
         modes = ['direct_txt', 'edit_original']
         if os.environ.get('TRAIN_GUI_QWEN') == '1':
             if not performance_txt:
                 self.skipTest('Set TRAIN_CORRECTED_TXT to the full performance TXT for the Qwen case')
-            if not cached_model(HEAVY_MODEL):
-                self.skipTest('No cached Qwen ASR and forced aligner for TRAIN_GUI_QWEN')
             modes.append('edit_asr')
 
         def verify_sources():

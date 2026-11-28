@@ -68,8 +68,11 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
                           file_count="single", type="filepath", elem_id="txt-upload")
             wav = gr.File(label="원본 보컬 WAV · 드래그하거나 클릭", file_types=[".wav"],
                           file_count="single", type="filepath", elem_id="wav-upload")
-            gr.Markdown('영어 기본 모델의 순차 분할에서는 WAV에서 더 부른 후렴을 찾아 '
-                        '같은 TXT 구절을 반복 배치합니다. 반영된 행과 시각은 결과 검토에 표시됩니다.')
+            gr.Markdown('**기존 음표에 가사 넣기**를 누르면 Qwen ASR로 보컬 WAV를 인식해 원본 TXT와 대조합니다. '
+                        '음원에 대응하는 행은 TXT의 표기대로 배치하고, 제외한 행은 결과에 표시합니다. '
+                        '자동 대조가 어려운 언어이거나 반복 위치가 모호하면 아래 **전곡 가사 검토**에서 '
+                        '이번 음원에 맞게 가사를 수정·확정하세요. 영어 기본 모델의 순차 분할은 WAV에서 '
+                        '더 부른 후렴의 반복 배치도 지원합니다.')
             with gr.Accordion('가사가 빠졌거나 반복이 다를 때 · 전곡 가사 검토', open=False):
                 gr.Markdown('원본 TXT를 불러와 단어나 반복을 고친 뒤 확정하세요. '
                             '음원에서 전곡 가사 후보를 만들 때는 Qwen ASR 모델을 사용합니다.')

@@ -188,10 +188,17 @@ class HeavyModelTests(unittest.TestCase):
             with patch.object(heavy_bundle, 'component_specs', return_value=changed_components):
                 _, changed_revision = alignment.align_words(self.wav, ['hello'], self.workspace, model_choice=HEAVY_MODEL)
             self.assertFalse(changed_revision['cache_reused'])
-        self.assertEqual(3, len(requested))
+            for mode in ('timed', 'text'):
+                alignment.align_words(self.wav, ['hello'], self.workspace,
+                                      model_choice=HEAVY_MODEL, performance_mode=mode)
+        self.assertEqual(5, len(requested))
         self.assertEqual(requested[0]['signature'], requested[1]['signature'])
         self.assertNotEqual(requested[1]['signature'], requested[2]['signature'])
         self.assertEqual(4096, requested[0]['settings']['recognition_decoding']['max_new_tokens'])
+        self.assertEqual(['timed', 'text'], [r['performance_mode'] for r in requested[-2:]])
+        self.assertEqual(3, len({requested[i]['signature'] for i in (0, 3, 4)}))
+        self.assertTrue(requested[-2]['settings']['recognition_decoding']['timestamps'])
+        self.assertFalse(requested[-1]['settings']['recognition_decoding']['timestamps'])
 
 
 if __name__ == '__main__':

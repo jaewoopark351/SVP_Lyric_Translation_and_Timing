@@ -3,7 +3,7 @@
 from copy import deepcopy
 
 from .alignment.general_lyrics import read_words
-from .alignment.performed_lyrics import performed_words
+from .alignment.performed_lyrics import replay_performance
 from .alignment.multitrack import MULTITRACK_POLICY
 from .alignment.track_review import apply_track_review, restore_tracks
 from .alignment.track_selection import normalize_selection, performance_selection
@@ -23,8 +23,8 @@ def _proposed_notes(notes, alignment):
 
 def finish_tracks(document, summary, alignment, provenance, edits=()):
     repeats = provenance.get('stanza_repeats')
-    words = performed_words(read_words(summary['paths'][1]), repeats, summary['duration'])
-    selection = performance_selection(document, summary, words, repeats)
+    words = replay_performance(read_words(summary['paths'][1]), summary, provenance)
+    selection = performance_selection(document, summary, words, repeats, provenance.get('performed_sections'))
     before = document.target_notes(track_indices=selection['track_indices'])
     # Validate ownership and all physical targets before proposing any write.
     verify_tracks(words, alignment, _proposed_notes(before, alignment), selection)
@@ -68,8 +68,8 @@ def restore_selected_song(paths, summary, context, edit=None):
     normalize_selection(document, words, summary['selection'], audio_offset=summary.get('audio_offset', 0.0),
                         input_hashes=hashes)
     repeats = context['provenance'].get('stanza_repeats')
-    words = performed_words(words, repeats, summary['duration'])
-    selection = performance_selection(document, summary, words, repeats)
+    words = replay_performance(words, summary, context['provenance'])
+    selection = performance_selection(document, summary, words, repeats, context['provenance'].get('performed_sections'))
     notes = document.target_notes(track_indices=selection['track_indices'])
     if (context.get('note_locators') != [list(note['locator']) for note in notes]
             or context.get('note_references') != [list(note['reference_path']) for note in notes]):

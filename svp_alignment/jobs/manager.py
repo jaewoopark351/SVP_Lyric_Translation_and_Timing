@@ -91,7 +91,7 @@ class JobManager:
         if (check_operation and bound.get('mode') == 'general'
                 and bound.get('placement_policy') != current.get('placement_policy')):
             raise ValueError('가사 배치 정책이 변경됐습니다. 파일을 다시 올리고 입력을 새로 검사하세요.')
-        keys = ('paths', 'input_hashes', 'evidence_hashes', 'group_id', 'selection')
+        keys = ('paths', 'input_hashes', 'evidence_hashes', 'group_id', 'selection', 'compare_performance')
         if (any(bound.get(key) != current.get(key) for key in keys)
                 or bound.get('mode', 'counting_stars') != current.get('mode', 'counting_stars')
                 or bound.get('language', 'auto') != current.get('language', 'auto')):
@@ -105,6 +105,7 @@ class JobManager:
                    if 'selection' in job.input_summary else {})
         current = inspect_job_inputs(tuple(Path(path) for path in paths),
                                      language=job.input_summary.get('language', 'auto'),
+                                     compare_performance=job.input_summary.get('compare_performance', False),
                                      model_choice=saved_model_choice(
                                          job.input_summary, job.summary.get('provenance')), **options)
         self._same_inputs(job.input_summary, current, check_operation=not allow_legacy)
@@ -149,7 +150,7 @@ class JobManager:
         from .song_inputs import discover_song_tracks
         return discover_song_tracks(self._input_path(svp))
 
-    def inspect(self, svp, txt, wav, language='auto', model_choice='auto', selection=None):
+    def inspect(self, svp, txt, wav, language='auto', model_choice='auto', selection=None, *, compare_performance=False):
         if language not in ('auto', 'eng', 'kor', 'jpn', 'zho', 'fra', 'deu', 'spa', 'mul'):
             raise ValueError('지원하는 가사 언어를 선택하세요.')
         if model_choice not in {value for _, value in MODEL_CHOICES}:
@@ -163,7 +164,8 @@ class JobManager:
             paths = tuple(self._input_path(value) for value in (svp, txt, wav))
             job.input_summary = {'paths': [str(path) for path in paths]}
             options = {'selection': selection} if selection is not None else {}
-            summary = inspect_job_inputs(paths, language=language, model_choice=model_choice, **options)
+            summary = inspect_job_inputs(paths, language=language, model_choice=model_choice,
+                                         compare_performance=compare_performance, **options)
             self._cancelled(job)
             with job.lock:
                 self._cancelled(job)

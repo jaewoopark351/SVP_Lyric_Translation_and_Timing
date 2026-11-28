@@ -159,6 +159,33 @@ class ASRRuntimeTests(unittest.TestCase):
         self.assertEqual(16000, transcription.call_args.kwargs['audio'][1])
         self.assertTrue(transcription.call_args.kwargs['return_time_stamps'])
 
+    def test_long_performance_transcript_uses_sdk_chunks_and_retains_timed_units(self):
+        modules, _, _, transcribe, mapper, _ = self.fake_modules()
+        with patch.dict('sys.modules', modules):
+            _, _, meta = asr_inference.align_asr(
+                b'waveform', self.words, 'asr', 'aligner', 'eng', 620.0, Mock(), performance_mode='timed')
+        self.assertTrue(transcribe.call_args.kwargs['return_time_stamps'])
+        self.assertEqual(180, meta['timestamp_chunk_seconds'])
+        self.assertEqual(1, meta['recognized_unit_count'])
+        mapper.assert_called_once_with(self.words, [], 620.0)
+
+    def test_text_only_performance_detects_language_and_publishes_transcript_without_timestamps(self):
+        modules, _, loader, transcribe, _, result = self.fake_modules()
+        result.time_stamps = None
+        result.text, result.language = 'Merhaba', 'Turkish'
+        raw = self.workspace / 'asr-observations.json'
+        with patch.dict('sys.modules', modules):
+            _, _, meta = asr_inference.align_asr(
+                b'waveform', self.words, 'asr', 'aligner', 'mul', 620.0, Mock(), raw, performance_mode='text')
+        self.assertIsNone(loader.call_args.kwargs['forced_aligner'])
+        self.assertIsNone(transcribe.call_args.kwargs['language'])
+        self.assertFalse(transcribe.call_args.kwargs['return_time_stamps'])
+        evidence = json.loads(raw.read_text(encoding='utf-8'))
+        self.assertEqual(('Merhaba', 'Turkish', []),
+                         (evidence['recognized_text'], evidence['recognized_language'], evidence['items']))
+        self.assertIsNone(evidence['aligner_model_id'])
+        self.assertIsNone(meta['timestamp_chunk_seconds'])
+
     def test_gpu_oom_retries_cpu_without_overwriting_or_losing_raw_observations(self):
         modules, torch, loader, transcription, mapper, result = self.fake_modules(gpu=True)
         transcription.side_effect = [torch.cuda.OutOfMemoryError('memory'), [result]]

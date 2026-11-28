@@ -23,7 +23,7 @@ from svp_alignment.jobs.manager import JobManager
 from svp_alignment.jobs.uploads import UploadStore
 from svp_alignment.profiles.counting_stars import ROOT, SOURCE_HASHES, default_input_paths
 from svp_alignment.ui.gradio_app import build_app
-from tests.test_general_jobs import deterministic_alignment, synthetic_project
+from tests.test_general_jobs import deterministic_alignment, recognize_cat_dog, synthetic_project
 
 
 def file_hash(path):
@@ -43,7 +43,7 @@ class GuiUploadTransportTests(unittest.TestCase):
         self.assertTrue(workspace.is_relative_to(base))
         sources = tuple(workspace / name for name in ('별빛.svp', '별빛.txt', '별빛.wav'))
         sources[0].write_bytes(json.dumps(synthetic_project(), ensure_ascii=False).encode('utf-8') + b'\0')
-        sources[1].write_text('cat dog\n', encoding='utf-8')
+        sources[1].write_text('cat\nmissing verse\ndog\n', encoding='utf-8')
         with wave.open(str(sources[2]), 'wb') as audio:
             audio.setnchannels(1)
             audio.setsampwidth(2)
@@ -87,12 +87,16 @@ class GuiUploadTransportTests(unittest.TestCase):
                                                [*payloads, False, False, 100, 'eng', 'auto', 'all', None])
                 job_id = state[screen.fns[events['inspect_inputs']].outputs[0]._id]
                 self.assertTrue(job_id, inspected['data'][3])
+                self.assertTrue(manager.snapshot(job_id)['input_summary']['compare_performance'])
                 bound = [None, None, *payloads, False, False, 100, 'eng', 'auto', 'all', None]
-                with patch('svp_alignment.audio.alignment.align_words', side_effect=deterministic_alignment):
+                with patch('svp_alignment.audio.lyrics_recognition.recognize_lyrics', side_effect=recognize_cat_dog), \
+                     patch('svp_alignment.audio.alignment.align_words', side_effect=deterministic_alignment):
                     executed = client.portal.call(event, 'run', bound)
                 review = manager.snapshot(job_id)
                 self.assertEqual('REVIEW_READY', review['status'], executed['data'][3])
                 self.assertTrue(review['summary']['quality_known'])
+                self.assertIn('2단어 선택 · 2단어 제외', executed['data'][5])
+                self.assertIn('원본 TXT 행 2', executed['data'][5])
                 note_index, row = next((index, row) for index, row in enumerate(review['comparison_rows'])
                                        if row['placement_action'] == 'WORD_START' and not row['symbol_risk'])
                 revision = review['summary']['draft_revision']
@@ -194,6 +198,7 @@ class GuiUploadTransportTests(unittest.TestCase):
                 self.assertEqual('READY', snapshot['status'])
                 self.assertEqual('lyrics_only', snapshot['input_summary']['operation'])
                 self.assertEqual('cached_counting_stars', snapshot['input_summary']['model_choice'])
+                self.assertNotIn('compare_performance', snapshot['input_summary'])
                 self.assertEqual(715, snapshot['input_summary']['note_count'])
                 self.assertEqual(job_id, manager.current_session_job(session_id))
                 self.assertEqual([gr.skip()] * 3, inspected['data'][14:17])

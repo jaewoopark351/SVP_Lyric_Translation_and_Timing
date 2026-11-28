@@ -4,11 +4,12 @@ import json
 from pathlib import Path
 
 from ..alignment.general_lyrics import read_words
-from ..alignment.performed_lyrics import performed_words
+from ..alignment.performed_lyrics import replay_performance
 from ..alignment.multitrack import MULTITRACK_POLICY
 from ..alignment.track_review import restore_tracks
 from ..alignment.track_selection import normalize_selection, performance_selection
 from ..alignment.review_edits import restore_alignment
+from ..audio.asr_observations import read_recognition_evidence
 from ..project import read_project
 from ..profiles.counting_stars import UNPLACED
 from .general_lyrics import verify_placement
@@ -38,8 +39,7 @@ def result_observation_assessment(summary, context):
         notes = document.target_notes(track_indices=selection['track_indices'])
     else:
         alignment = restore_alignment(context['alignment'])
-        words = performed_words(read_words(paths[1]), context.get('provenance', {}).get('stanza_repeats'),
-                                summary['duration'])
+        words = replay_performance(read_words(paths[1]), summary, context.get('provenance', {}))
         if alignment['words'] != words:
             raise ValueError('발음 관측 검사의 원문이 현재 TXT와 다릅니다.')
         notes = document.target_notes()
@@ -103,9 +103,10 @@ def validate_job_result(summary, project, suffix, *, prepared=None, context=None
             for index, (old, new) in enumerate(zip(before, after)):
                 if new.get('lyrics', '') != alignment['lyric_fields'].get(index, old.get('lyrics', '')):
                     raise ValueError('다중 트랙 결과의 원문 유지 또는 가사 변경 기록과 저장된 음표가 다릅니다.')
-            repeats = context.get('provenance', {}).get('stanza_repeats')
-            words = performed_words(words, repeats, summary['duration'])
-            verify_tracks(words, alignment, after, performance_selection(document, summary, words, repeats))
+            provenance = context.get('provenance', {})
+            words = replay_performance(words, summary, provenance)
+            verify_tracks(words, alignment, after, performance_selection(
+                document, summary, words, provenance.get('stanza_repeats'), provenance.get('performed_sections')))
     if for_publication:
         if summary.get('mode') == 'general' and summary.get('operation') == 'lyrics_only':
             _verify_reviewed_source(summary)
@@ -125,6 +126,20 @@ def validate_job_result(summary, project, suffix, *, prepared=None, context=None
                 raise ValueError('저장할 결과와 최신 발음 관측 진단이 다릅니다.')
             if result_path is None or getattr(prepared, 'mode', None) != 'general':
                 raise ValueError('저장할 최신 검토 보고서와 계산 결과가 필요합니다.')
+            if summary.get('compare_performance'):
+                sections = context['provenance']['performed_sections']
+                if provenance.get('performed_sections') != sections:
+                    raise ValueError('저장할 가창 구간과 검토한 가창 구간이 다릅니다.')
+                evidence = sections['raw_evidence']
+                path = Path(evidence['path'])
+                workspace = (Path(result_path).parent.parent / 'performance-comparison').resolve()
+                mismatch = '가창 구간을 선택한 WAV 인식 기록이 저장된 근거와 다릅니다.'
+                try:
+                    raw, verified = read_recognition_evidence(path, evidence['sha256'], workspace)
+                except ValueError as error:
+                    raise ValueError(mismatch) from error
+                if path != Path(verified['path']) or raw['recognized_text'] != sections['recognized_text']:
+                    raise ValueError(mismatch)
             report_path = Path(result_path).with_name(prepared.names[3])
             if report_path.read_text(encoding='utf-8') != prepared.report:
                 raise ValueError('저장된 검토 보고서가 이 작업의 최신 보고서와 다릅니다.')

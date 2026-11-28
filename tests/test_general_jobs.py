@@ -15,6 +15,8 @@ from svp_alignment.profiles.counting_stars import SOURCE_HASHES
 from svp_alignment.project import BLICK_PER_QUARTER as Q, read_project
 from svp_alignment.verification.lyrics_only import verify_lyrics_only
 from svp_alignment.audio.transcript import select_model
+from svp_alignment.audio.model_catalog import HEAVY_MODEL
+from svp_alignment.verification.preservation import file_hash
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -71,6 +73,20 @@ def deterministic_alignment(wav_path, words, workspace, progress=None, cancelled
                    'audio': {'duration': 4.0, 'sample_rate': 16000, 'channels': 1}}
 
 
+def recognize_cat_dog(wav_path, words, workspace, **options):
+    """Match the two synthetic vocal attacks used in the Gradio transport tests."""
+    text = 'cat dog'
+    units = [dict(text='cat', start_time=.52, end_time=.9),
+             dict(text='dog', start_time=2.02, end_time=2.7)]
+    raw = Path(workspace) / 'audio' / 'attempt-test' / 'asr-observations.json'
+    raw.parent.mkdir(parents=True)
+    raw.write_text(json.dumps(dict(recognized_text=text, items=units, duration=4.0)), encoding='utf-8')
+    return dict(recognized_text=text, recognized_units=units, recognized_language='English',
+                duration_s=4.0, raw_evidence=dict(path=str(raw), sha256=file_hash(raw)),
+                provenance=dict(model_id=HEAVY_MODEL, wav_sha256=file_hash(wav_path)),
+                issues=[], timing_issues=[])
+
+
 class GeneralJobTests(unittest.TestCase):
     def setUp(self):
         base = ROOT / 'work' / 'gui-validation'
@@ -118,6 +134,7 @@ class GeneralJobTests(unittest.TestCase):
     def test_non_profile_song_inspection_accepts_arbitrary_notes_and_tempo(self):
         ready = self.ready()
         summary = ready['input_summary']
+        self.assertNotIn('compare_performance', summary)
         self.assertEqual(summary['note_count'], 2)
         self.assertEqual(summary['word_count'], 2)
         self.assertEqual(summary['tempo'], synthetic_project()['time']['tempo'])

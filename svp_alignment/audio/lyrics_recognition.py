@@ -1,11 +1,11 @@
 """Prepare editable full-WAV recognition evidence using the existing worker."""
 
 from copy import deepcopy
-import json
 import math
 from pathlib import Path
 
 from .alignment import align_words
+from .asr_observations import read_recognition_evidence
 from .asr_reference import _observations
 from .model_catalog import HEAVY_MODEL, qwen_language
 from .models import ROOT, digest_file
@@ -29,43 +29,37 @@ def _workspace(value):
     return resolved
 
 
-def _raw_evidence(provenance, workspace):
-    path = Path(provenance.get('raw_observations_path', ''))
-    resolved = path.resolve(strict=True)
-    if (path.absolute() != resolved or path.is_symlink()
-            or resolved.name != 'asr-observations.json'
-            or resolved.parent.parent != workspace / 'audio'
-            or not resolved.parent.name.startswith('attempt-')
-            or not resolved.is_file()):
-        raise ValueError('전곡 인식 원시 자료는 해당 작업의 audio/attempt 폴더에 있어야 합니다.')
-    digest = digest_file(resolved)
-    if digest != provenance.get('raw_observations_sha256'):
-        raise ValueError('전곡 인식 원시 자료의 해시가 관측 이력과 다릅니다.')
-    raw = json.loads(resolved.read_text(encoding='utf-8'))
-    return raw, dict(path=str(resolved), sha256=digest)
-
-
 def recognize_lyrics(wav_path, reference_words, workspace, *, language='auto',
-                     progress=None, cancelled=None):
+                     progress=None, cancelled=None, performance_comparison=False):
     """Return unaccepted recognized text and raw units, never accepted lyrics.
 
     ``auto`` retains the worker's reference-based ASCII/Hangul language choice.
-    The existing worker needs at least one reference token; other supported
-    languages must be selected explicitly. It processes the full WAV and owns
-    model resources, cancellation and cache reuse. SDK chunk offsets are already
-    in the raw units and are never reapplied here.
+    For performance comparison the SDK chunks the full WAV. For a language
+    outside the timestamp aligner's supported set it returns a transcript
+    using automatic language detection. SDK chunk offsets are already present
+    in timed units. The worker owns model resources, cancellation and caching.
     """
     _checkpoint(cancelled)
     words = copy_words(reference_words)
-    qwen_language(words, language)  # Validate before launching an expensive worker.
+    performance_mode = 'timed' if performance_comparison else None
+    try:
+        qwen_language(words, language)
+    except ValueError:
+        if not performance_comparison:
+            raise
+        # Line selection needs a transcript, including for scripts outside the
+        # timestamp aligner's language set. Let the ASR detect the language.
+        performance_mode = 'text'
     workspace = _workspace(workspace)
     wav = Path(wav_path).resolve(strict=True)
-    _, provenance = align_words(wav, words, workspace, language=language,
-                                model_choice=HEAVY_MODEL, progress=progress, cancelled=cancelled)
+    options = {'performance_mode': performance_mode} if performance_mode else {}
+    _, provenance = align_words(wav, words, workspace, language=language, model_choice=HEAVY_MODEL,
+                                progress=progress, cancelled=cancelled, **options)
     _checkpoint(cancelled)
     if provenance.get('model_id') != HEAVY_MODEL or digest_file(wav) != provenance.get('wav_sha256'):
         raise ValueError('가사 인식 모델 또는 원본 WAV 해시가 요청과 다릅니다.')
-    raw, evidence = _raw_evidence(provenance, workspace)
+    raw, evidence = read_recognition_evidence(provenance.get('raw_observations_path', ''),
+                                              provenance.get('raw_observations_sha256'), workspace)
     recognition = provenance.get('recognition') or {}
     text, units = raw.get('recognized_text'), raw.get('items')
     duration = raw.get('duration')
@@ -85,7 +79,7 @@ def recognize_lyrics(wav_path, reference_words, workspace, *, language='auto',
     normalized_units = ''.join(''.join(c for c in clean_qwen_token(unit['text']) if c.isalnum())
                                for unit in units)
     issues = []
-    if normalized_text != normalized_units:
+    if performance_mode != 'text' and normalized_text != normalized_units:
         issues.append('RECOGNIZED_TEXT_AND_UNIT_PATH_DIFFER')
     if not normalized_text:
         issues.append('EMPTY_RECOGNITION')

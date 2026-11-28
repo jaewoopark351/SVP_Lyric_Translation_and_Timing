@@ -227,8 +227,9 @@ class LyricsPreparationTests(unittest.TestCase):
     def test_normal_job_preserves_source_and_saves_reviewed_text_lineage(self):
         self.accepted()
         effective = self.store.resolve('browser', self.paths)
-        ready = self.manager.inspect(*effective)
+        ready = self.manager.inspect(*effective, compare_performance=True)
         self.assertEqual('READY', ready['status'], ready.get('error'))
+        self.assertNotIn('compare_performance', ready['input_summary'])
         self.assertEqual(2, ready['input_summary']['word_count'])
         self.assertEqual(1, ready['input_summary']['lyrics_review']['original_word_count'])
         with patch('svp_alignment.audio.alignment.align_words', side_effect=deterministic_alignment):

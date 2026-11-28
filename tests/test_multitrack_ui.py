@@ -30,7 +30,7 @@ from svp_alignment.ui.presentation import review_text
 from svp_alignment.ui.track_callbacks import make_track_callbacks
 from svp_alignment.ui.track_selection import canonical_selection, control_selection, saved_controls
 from svp_alignment.ui.upload_callbacks import resolve_uploaded_svp
-from tests.test_general_jobs import deterministic_alignment, synthetic_project
+from tests.test_general_jobs import deterministic_alignment, recognize_cat_dog, synthetic_project
 
 
 def multitrack_project():
@@ -228,7 +228,8 @@ class MultiTrackUiTransportTests(unittest.TestCase):
                 self.assertEqual('READY', manager.snapshot(job_id)['status'], checked['data'][3])
                 self.assertEqual([0, 2], manager.snapshot(job_id)['input_summary']['selection']['track_indices'])
                 bound = [None, None, *payloads, False, False, 100, 'eng', 'auto', 'all', selection]
-                with patch('svp_alignment.audio.alignment.align_words', side_effect=deterministic_alignment):
+                with patch('svp_alignment.audio.lyrics_recognition.recognize_lyrics', side_effect=recognize_cat_dog), \
+                     patch('svp_alignment.audio.alignment.align_words', side_effect=deterministic_alignment):
                     executed = client.portal.call(event, 'run', bound)
                 self.assertEqual('REVIEW_READY', manager.snapshot(job_id)['status'], executed['data'][3])
                 self.assertEqual(4, len(manager.snapshot(job_id)['comparison_rows']))

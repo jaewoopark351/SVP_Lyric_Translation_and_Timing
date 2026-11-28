@@ -8,7 +8,7 @@ from svp_alignment.verification.preservation import file_hash
 from svp_alignment.audio.model_catalog import MODEL_CHOICES
 
 
-def inspect_job_inputs(paths, language='auto', model_choice='auto', selection=None):
+def inspect_job_inputs(paths, language='auto', model_choice='auto', selection=None, *, compare_performance=False):
     paths = tuple(Path(value) for value in paths)
     if model_choice not in {value for _, value in MODEL_CHOICES}:
         raise ValueError('지원하는 AI 정렬 모델을 선택하세요.')
@@ -43,6 +43,8 @@ def inspect_job_inputs(paths, language='auto', model_choice='auto', selection=No
         summary['evidence_hashes']['lyrics_review'] = review['manifest_sha256']
         summary['evidence_hashes']['lyrics_preparation'] = review['preparation_evidence']['sha256']
         summary['warnings'].append('원본 TXT를 보존하고, 앱에서 검토·확정한 전곡 가사를 배치 기준으로 사용합니다. 가창 검증은 별도입니다.')
+    elif compare_performance:
+        summary['compare_performance'] = True
     return summary
 
 

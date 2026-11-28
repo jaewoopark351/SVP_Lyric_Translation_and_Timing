@@ -279,16 +279,21 @@ def review_text(snapshot: dict) -> str:
     information = snapshot.get("input_summary", {})
     multiple_tracks = bool(information.get("selection"))
     source_words = summary.get("source_word_count", information.get("word_count", len(lyrics)))
-    word_counts = (
-        f"TXT 원문 {source_words}단어 · 성부별 대응 {len(lyrics)}건 · "
-        f"성부별 UNKNOWN {unknown_words}건 · 성부별 미배치 {missing}건\n\n"
-        if multiple_tracks else
-        f"TXT {len(lyrics)}단어 · UNKNOWN 단어 {unknown_words}개 · 미배치 {missing}단어\n\n"
-    )
     provenance = summary.get("provenance") or {}
-    if not multiple_tracks and provenance.get('stanza_repeats'):
-        word_counts = (f"TXT 원문 {source_words}단어 · 반복 포함 {len(lyrics)}단어 · "
-                       f"UNKNOWN 단어 {unknown_words}개 · 미배치 {missing}단어\n\n")
+    sections = provenance.get("performed_sections")
+    if sections:
+        from ..verification.observation_reporting import performed_section_message
+        word_counts = performed_section_message(sections) + " · "
+    elif multiple_tracks or provenance.get('stanza_repeats'):
+        word_counts = f"TXT 원문 {source_words}단어 · "
+    else:
+        word_counts = ""
+    if multiple_tracks:
+        word_counts += (f"성부별 대응 {len(lyrics)}건 · 성부별 UNKNOWN {unknown_words}건 · "
+                        f"성부별 미배치 {missing}건\n\n")
+    else:
+        label = "반복 포함" if provenance.get('stanza_repeats') else "배치 대상" if sections else "TXT"
+        word_counts += f"{label} {len(lyrics)}단어 · UNKNOWN 단어 {unknown_words}개 · 미배치 {missing}단어\n\n"
     model_id = (snapshot.get("input_summary", {}).get("model_id")
                 or provenance.get("model_id"))
     general = snapshot.get("input_summary", {}).get("mode") == "general"

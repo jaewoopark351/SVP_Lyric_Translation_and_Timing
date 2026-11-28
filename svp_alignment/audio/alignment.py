@@ -207,7 +207,7 @@ def _performed_result(result, normalized, signature, model_id, repeat_text):
 
 
 def align_words(wav_path, words, workspace, progress=None, cancelled=None, language='auto', model_choice='auto',
-                observation_window=None, repeat_text=None):
+                observation_window=None, repeat_text=None, *, performance_mode=None):
     """Return (original-order word/character candidates, input/model provenance).
 
     A separate process owns model tensors and CUDA memory. A cross-process lock
@@ -217,7 +217,9 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
     _checkpoint(cancelled)
     wav_path = Path(wav_path).resolve(strict=True)
     originals = copy_words(words)
-    model_id = select_model(originals, language, model_choice)
+    if performance_mode is not None and (model_choice != HEAVY_MODEL or performance_mode not in ('timed', 'text')):
+        raise ValueError('가창 구간 대조에 사용할 음원 인식 설정이 올바르지 않습니다.')
+    model_id = HEAVY_MODEL if performance_mode == 'text' else select_model(originals, language, model_choice)
     requested_window = canonical_window(observation_window, model_id)
     normalized = normalize_words(originals, model_id, language)
     folder = _workspace(workspace)
@@ -238,10 +240,12 @@ def align_words(wav_path, words, workspace, progress=None, cancelled=None, langu
         components = component_specs()
         settings = {**SETTINGS, 'recognition_mapping': RECOGNITION_POLICY,
                     'recognition_decoding': {'max_new_tokens': ASR_MAX_NEW_TOKENS,
-                                             'max_inference_batch_size': 1, 'timestamps': True}}
+                                             'max_inference_batch_size': 1, 'timestamps': performance_mode != 'text'}}
     base = {'wav_sha256': wav_hash, 'text_sha256': text_hash, 'words': normalized,
             'model_id': model_id, 'model_choice': model_choice, 'language': language,
             'settings': settings, 'versions': versions}
+    if performance_mode:
+        base['performance_mode'] = performance_mode
     if repeat_text is not None:
         from ..alignment.source_lyrics import parse_words
         if (model_id not in ENGLISH_MODELS or requested_window or not isinstance(repeat_text, str)

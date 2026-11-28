@@ -142,13 +142,20 @@ def normalize_selection(document, words, selection=None, *, audio_offset=0.0,
     return result
 
 
-def performance_selection(document, summary, words, repeat_plan):
+def performance_selection(document, summary, words, repeat_plan, sections=None):
     """Keep the inspected source contract and derive a lane for its sung occurrences."""
     selection = summary['selection']
-    if repeat_plan is None:
+    if repeat_plan is None and not (sections and sections['excluded_lines']):
         return selection
-    if selection['mode'] != 'sequence' or not allows_observed_repeats(summary.get('lyrics_review')):
+    if repeat_plan and (selection['mode'] != 'sequence' or not allows_observed_repeats(summary.get('lyrics_review'))):
         raise ValueError('확정 가사 또는 별도 성부 범위에 후렴 반복을 추가할 수 없습니다.')
+    ranges = {}
+    if selection['mode'] == 'independent':
+        for track, (first, last) in selection['ranges'].items():
+            selected = [word['line'] for word in words if first <= word['line'] <= last]
+            if not selected:
+                raise ValueError('선택한 독립 성부의 TXT 범위에 WAV에서 확인된 가사가 없습니다. 성부 범위를 확인하세요.')
+            ranges[track] = [selected[0], selected[-1]]
     return normalize_selection(
-        document, words, dict(mode='sequence', track_indices=selection['track_indices']),
+        document, words, dict(mode=selection['mode'], track_indices=selection['track_indices'], ranges=ranges),
         audio_offset=summary['audio_offset'], input_hashes=summary['input_hashes'])

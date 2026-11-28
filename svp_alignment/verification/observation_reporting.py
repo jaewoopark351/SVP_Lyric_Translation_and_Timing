@@ -62,6 +62,14 @@ def repeat_message(provenance):
     return f'WAV에서 후렴 반복 {len(copies)}회를 추가로 찾아 배치했습니다. {ranges}.'
 
 
+def performed_section_message(sections):
+    text = (f"원본 TXT {sections['original_word_count']}단어 중 음원 대조로 "
+            f"{sections['selected_word_count']}단어 선택 · {sections['excluded_word_count']}단어 제외")
+    if sections['excluded_lines']:
+        text += " (원본 TXT 행 " + ", ".join(map(str, sections['excluded_lines'])) + ")"
+    return text
+
+
 def recovery_markdown_lines(provenance):
     recovery = provenance.get('score_recovery')
     if not recovery:

@@ -78,6 +78,17 @@ class LyricsRecognitionTests(unittest.TestCase):
                 recognize_lyrics(self.wav, [dict(source='你好')], self.workspace)
             worker.assert_not_called()
 
+    def test_performance_comparison_can_use_text_only_recognition_for_other_scripts(self):
+        self.raw.update(recognized_text='你好', items=[])
+        self.provenance['recognition']['recognized_text'] = '你好'
+        with patch('svp_alignment.audio.lyrics_recognition.align_words', side_effect=self.worker) as worker:
+            result = recognize_lyrics(self.wav, [{'source': '你好'}], self.workspace,
+                                      language='mul', performance_comparison=True)
+        self.assertEqual('text', worker.call_args.kwargs['performance_mode'])
+        self.assertEqual('你好', result['recognized_text'])
+        self.assertEqual([], result['recognized_units'])
+        self.assertEqual([], result['issues'])
+
     def test_cancel_before_launch_and_worker_cancellation_propagate(self):
         with patch('svp_alignment.audio.lyrics_recognition.align_words') as worker:
             with self.assertRaises(InterruptedError):

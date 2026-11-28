@@ -97,7 +97,8 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
         try:
             paths = resolve_inputs(svp, txt, wav, request) if resolve_inputs is not None else (svp, txt, wav)
             options = {"selection": selection} if selection is not None else {}
-            snapshot = manager.inspect(*paths, language=language, model_choice=model_choice, **options)
+            snapshot = manager.inspect(*paths, language=language, model_choice=model_choice,
+                                       compare_performance=True, **options)
             if not manager.bind_session(identity, snapshot["job_id"], expected_revision=revision):
                 return skipped()
             return render(snapshot, input_signature(svp, txt, wav, language, model_choice, selection), unknown_only, large_only, threshold, quality_filter=quality_filter)

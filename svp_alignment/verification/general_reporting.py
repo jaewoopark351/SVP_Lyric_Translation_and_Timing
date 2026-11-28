@@ -210,7 +210,7 @@ def _lyrics_review_lines(review):
 
 
 def markdown(rows, lyrics, input_summary, provenance):
-    from .observation_reporting import markdown_lines, recovery_markdown_lines, repeat_message
+    from .observation_reporting import markdown_lines, performed_section_message, recovery_markdown_lines, repeat_message
     lyrics_only = input_summary.get('operation') == 'lyrics_only'
     cached = input_summary.get('mode') == 'counting_stars'
     reused = bool(provenance.get('cache_reused')) and not cached
@@ -254,6 +254,8 @@ def markdown(rows, lyrics, input_summary, provenance):
            '원본 WAV 전체 정보·해시는 유지하며 실제 적용 샘플·시각 오프셋은 아래 이력에 기록합니다. '
            '악보 범위는 발음 시각의 증명이 아니며, 제외 구간의 발음 유무·전체 청취는 `NOT_RUN`입니다.']
           if provenance.get('observation_window') else []),
+        *(['- ' + performed_section_message(provenance['performed_sections'])]
+          if provenance.get('performed_sections') else []),
         f'- 음표 {len(rows)}개, UNKNOWN 음표 {len(unknown_notes)}개. '
         + (f"TXT 원문 {input_summary['word_count']}단어를 WAV 반복에 맞춘 {len(lyrics)}건 중 "
            if provenance.get('stanza_repeats') else
