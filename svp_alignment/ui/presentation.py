@@ -56,6 +56,7 @@ REVIEW_STATES = {"REVIEW_READY", "COMPLETED"}
 STATUS_LABELS = {
     "CREATED": "작업 생성", "VALIDATING": "입력 검사 중", "READY": "실행 준비 완료",
     "RUNNING": "기존 음표에 가사 대응 중", "REVIEW_READY": "검토 가능 · 아직 저장 전",
+    "LYRICS_REVIEW_REQUIRED": "전곡 가사를 확인해 주세요",
     "EXPORTING": "새 결과 저장 중", "COMPLETED": "새 결과 저장 완료",
     "CANCEL_REQUESTED": "취소 요청됨 · 현재 단계 종료 대기", "CANCELLED": "취소됨",
     "FAILED": "작업 실패",
@@ -180,7 +181,11 @@ def status_text(snapshot: dict) -> str:
                    or "가사·음원 대응을 확인해야 하는 검토용 초안입니다. 전체 가창 판정: NOT_VERIFIED.")
         text += "\n\n" + fenced(message)
     if snapshot.get("error"):
-        text += "\n\n오류 사유:\n\n" + fenced(snapshot["error"])
+        heading = "가사 검토 사유" if status == "LYRICS_REVIEW_REQUIRED" else "오류 사유"
+        text += f"\n\n{heading}:\n\n" + fenced(snapshot["error"])
+    if status == "LYRICS_REVIEW_REQUIRED":
+        text += ("\n\n1번 **전곡 가사 검토**에서 보관된 TXT를 확인하세요. 가사와 반복을 확인한 뒤 "
+                 "**검토한 전곡 가사 확정 → 입력 검사 → 기존 음표에 가사 넣기**를 누르세요.")
     return text
 
 

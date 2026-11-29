@@ -28,9 +28,12 @@ class LyricsPreparationStore:
     def _inputs(paths):
         return LyricsPreparationArtifacts.input_fingerprints(paths)
 
-    def reset(self, session_id):
+    def reset(self, session_id, *, current=None):
         with self._lock:
+            if current is not None and not current():
+                return False
             self._sessions.pop(session_id, None)
+            return True
 
     @staticmethod
     def _matches(state, token, browser_view, event_number=None):

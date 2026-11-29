@@ -108,6 +108,8 @@ class GuiUploadTests(unittest.TestCase):
 
     def test_recovery_requires_valid_manifest_and_matching_file(self):
         saved = Path(self.store.save(self.txt, "txt"))
+        self.assertTrue(self.store.managed(saved, "txt", expected_sha256=hashlib.sha256(self.original).hexdigest()))
+        self.assertFalse(self.store.managed(saved, "txt", expected_sha256="0" * 64))
         self.assertFalse(self.store.managed(saved, "wav"))
         self.assertFalse(self.store.managed(self.txt, "txt"))
         self.assertFalse(self.store.managed("../outside.txt", "txt"))

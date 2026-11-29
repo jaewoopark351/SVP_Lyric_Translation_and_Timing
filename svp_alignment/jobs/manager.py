@@ -12,9 +12,10 @@ from .artifacts import ArtifactStore
 from .processing import inspect_job_inputs, prepare_job
 from .preview import create_clip
 from .sessions import SessionRegistry
-from .state import JobState
+from .state import JobState, LEGACY_LYRICS_MISMATCH, LYRICS_REVIEW_STAGE
 from svp_alignment.audio.model_catalog import MODEL_CHOICES, saved_model_choice
 from svp_alignment.alignment.general_matching import PLACEMENT_POLICY
+from svp_alignment.alignment.lyrics_review_required import LyricsReviewRequired
 from svp_alignment.alignment.multitrack import MULTITRACK_POLICY
 from .review_summary import summarize_review
 from svp_alignment.verification.job_result import result_observation_assessment
@@ -22,6 +23,7 @@ from svp_alignment.verification.placement_quality import summarize_quality
 
 
 REVIEW_STATUSES = frozenset({'REVIEW_READY', 'EXPORTING', 'COMPLETED'})
+INSPECTED_STATUSES = REVIEW_STATUSES | {'READY', 'LYRICS_REVIEW_REQUIRED'}
 ACTIVE_STATUSES = frozenset({'VALIDATING', 'RUNNING', 'EXPORTING', 'CANCEL_REQUESTED'})
 
 
@@ -209,6 +211,13 @@ class JobManager:
                 stage = ('검토용 초안 준비 · 가사·음원 대응 확인 필요' if job.summary.get('export_warning')
                          else '검토 준비 완료 · UNKNOWN 확인 필요')
                 self._save(job, status='REVIEW_READY', stage=stage, progress=1.0)
+        except LyricsReviewRequired as review:
+            with job.lock:
+                if job.cancel_event.is_set():
+                    self._failure(job, InterruptedError('작업이 취소됐습니다.'))
+                else:
+                    self._save(job, status='LYRICS_REVIEW_REQUIRED', stage=LYRICS_REVIEW_STAGE,
+                               error=str(review))
         except Exception as error:
             self._failure(job, error)
         return self.snapshot(job_id)
@@ -225,7 +234,7 @@ class JobManager:
     def _cancel_current(self, job_id):
         job = self._job(job_id)
         with job.lock:
-            if job.status in ('COMPLETED', 'FAILED', 'CANCELLED'):
+            if job.status in ('COMPLETED', 'FAILED', 'CANCELLED', 'LYRICS_REVIEW_REQUIRED'):
                 return self.snapshot(job_id)
             job.cancel_event.set()
             if job.status in ACTIVE_STATUSES:
@@ -355,6 +364,23 @@ class JobManager:
         job.prepared = prepared
         job.comparison_rows, job.lyric_rows, job.report = rows, lyrics, report
 
+    def _is_legacy_lyrics_review(self, job):
+        """Recognize the former pre-placement outcome without rewriting its manifest."""
+        if (job.status != 'FAILED' or job.error != LEGACY_LYRICS_MISMATCH
+                or job.input_summary.get('compare_performance') is not True
+                or job.input_summary.get('operation') != 'lyrics_only'
+                or job.input_summary.get('mode') != 'general'
+                or job.artifact_hashes or job.review_context_hash or job.draft_revision
+                or any(self.store.job_folder(job.job_id).glob('draft*'))
+                or self.store.result_folder(job.job_id).exists()):
+            return False
+        try:
+            self._revalidate(job)
+        except Exception:
+            # An unreadable input or unavailable inspector leaves the recorded failure intact.
+            return False
+        return True
+
     def snapshot(self, job_id):
         job = self._job(job_id)
         with job.lock:
@@ -378,6 +404,8 @@ class JobManager:
                                   if row['assignment'] == 'UNKNOWN'] if review else []),
                 'report': job.report if review else '',
             }
+            if self._is_legacy_lyrics_review(job):
+                snapshot.update(status='LYRICS_REVIEW_REQUIRED', stage=LYRICS_REVIEW_STAGE)
             return deepcopy(snapshot)
 
     def recover(self, job_id):
@@ -391,8 +419,8 @@ class JobManager:
         if existing is not None:
             with self.store.revision_lock(job_id), existing.lock:
                 persisted = JobState.from_manifest(self.store.load_manifest(job_id))
-                if (existing.status in ('READY', *REVIEW_STATUSES)
-                        and persisted.status in ('READY', *REVIEW_STATUSES)
+                if (existing.status in INSPECTED_STATUSES
+                        and persisted.status in INSPECTED_STATUSES
                         and (persisted.draft_revision != existing.draft_revision
                              or persisted.status != existing.status)):
                     rows, lyrics, report = (self.store.read_review(
@@ -427,12 +455,13 @@ class JobManager:
     def preview(self, job_id, start, end):
         job = self._job(job_id)
         with job.lock:
-            if job.status not in ('READY', *REVIEW_STATUSES):
+            if job.status in INSPECTED_STATUSES:
+                self._revalidate(job, allow_legacy=(job.input_summary.get('operation') != 'lyrics_only'
+                                                  or 'model_choice' not in job.input_summary
+                                                  or (job.input_summary.get('mode') == 'general'
+                                                      and job.input_summary.get('placement_policy') not in (PLACEMENT_POLICY, MULTITRACK_POLICY))))
+            elif not self._is_legacy_lyrics_review(job):
                 raise ValueError('검사된 작업의 원본 WAV만 미리 들을 수 있습니다.')
-            self._revalidate(job, allow_legacy=(job.input_summary.get('operation') != 'lyrics_only'
-                                              or 'model_choice' not in job.input_summary
-                                              or (job.input_summary.get('mode') == 'general'
-                                                  and job.input_summary.get('placement_policy') not in (PLACEMENT_POLICY, MULTITRACK_POLICY))))
             return create_clip(job.input_summary['paths'][2],
                                self.store.preview_folder(job_id),
                                start, end, float(job.input_summary['duration']))

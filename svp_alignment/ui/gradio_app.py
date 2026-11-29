@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from functools import partial
+
 import gradio as gr
 
 from ..audio.model_catalog import DEFAULT_MODEL_CHOICE, MODEL_CHOICES
@@ -13,10 +15,10 @@ from ..profiles.counting_stars import ROOT
 from .callbacks import make_callbacks
 from .presentation import LYRIC_COLUMNS, NOTE_COLUMNS, QUALITY_FILTERS, table_data
 from .upload_callbacks import make_upload_callbacks, resolve_uploaded_inputs
-from .upload_callbacks import resolve_uploaded_svp
+from .upload_callbacks import resolve_uploaded_svp, restore_review_inputs
 from .track_callbacks import empty_track_controls, make_track_callbacks, update_track_visibility
 from .track_selection import RANGE_HEADERS, TRACK_MODES
-from .lyrics_preparation_callbacks import EDITOR_EVENT_JS, make_lyrics_preparation_callbacks
+from .lyrics_preparation_callbacks import EDITOR_EVENT_JS, job_lyrics_review_panel, make_lyrics_preparation_callbacks
 
 
 def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Blocks:
@@ -29,15 +31,17 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
     def originals(svp, txt, wav, request):
         return resolve_uploaded_inputs(upload_store, selections, svp, txt, wav, request)
 
-    def reset_inputs(identity):
-        selections.reset(identity)
-        preparation.reset(identity)
+    def reset_inputs(identity, *, current):
+        selections.reset(identity, current=current)
+        return preparation.reset(identity, current=current)
 
     callbacks = make_callbacks(
         manager,
         resolve_inputs=lambda svp, txt, wav, request: preparation.resolve(
             request.session_hash, originals(svp, txt, wav, request)),
-        reset_inputs=reset_inputs,
+        reset_inputs_if_current=reset_inputs,
+        show_lyrics_review=partial(job_lyrics_review_panel, preparation, originals,
+                                   partial(restore_review_inputs, upload_store, selections)),
     )
     lyrics_callbacks = make_lyrics_preparation_callbacks(
         manager, preparation, originals, callbacks['reset_view'], callbacks['skip_view'])
@@ -53,6 +57,7 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
         job_state = gr.State(None)
         signature_state = gr.State(None)
         correction_state = gr.State(None)
+        lyrics_review_job = gr.State(None)
         gr.Markdown("# SVP 기존 음표에 가사 넣기\n음표는 그대로 유지하고 가사만 입력")
         gr.Markdown(
             "원본 SVP·TXT·보컬 WAV를 아래에 드래그하거나 클릭해서 선택하세요. "
@@ -61,7 +66,7 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
             "음표의 시작·길이·음높이·개수·순서와 나머지 프로젝트 설정은 유지하고 가사만 변경합니다. "
             "원본 파일은 읽기 전용이며 번역·보컬 합성은 별도 작업입니다."
         )
-        with gr.Accordion("1. 원본 파일과 입력 검사", open=True):
+        with gr.Accordion("1. 원본 파일과 입력 검사", open=True, elem_id="source-inputs") as source_inputs:
             svp = gr.File(label="원본 SVP · 드래그하거나 클릭", file_types=[".svp"],
                           file_count="single", type="filepath", elem_id="svp-upload")
             txt = gr.File(label="가사 TXT · 드래그하거나 클릭", file_types=[".txt"],
@@ -73,7 +78,8 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
                         '자동 대조가 어려운 언어이거나 반복 위치가 모호하면 아래 **전곡 가사 검토**에서 '
                         '이번 음원에 맞게 가사를 수정·확정하세요. 영어 기본 모델의 순차 분할은 WAV에서 '
                         '더 부른 후렴의 반복 배치도 지원합니다.')
-            with gr.Accordion('가사가 빠졌거나 반복이 다를 때 · 전곡 가사 검토', open=False):
+            with gr.Accordion('가사가 빠졌거나 반복이 다를 때 · 전곡 가사 검토', open=False,
+                              elem_id='lyrics-review') as lyrics_review:
                 gr.Markdown('원본 TXT를 불러와 단어나 반복을 고친 뒤 확정하세요. '
                             '음원에서 전곡 가사 후보를 만들 때는 Qwen ASR 모델을 사용합니다.')
                 # Browser input events carry the version that was visible when
@@ -148,7 +154,8 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
                 "이전 배치 방식의 작업은 다시 입력 검사하고, 기존 Counting Stars 관측 재사용 작업은 이전 결과를 검토할 수 있습니다. "
                 "모델 선택 기록이 없는 이전 작업은 파일을 다시 올리고 입력 검사를 실행하세요. "
                 "이전 타이밍 수정 작업은 표시를 확인하고, 가사 전용 결과가 필요하면 입력 검사를 다시 실행하세요. "
-                "업로드 칸은 비워 두며 새 입력 검사를 하려면 세 파일을 다시 올리세요. "
+                "전곡 가사 확인을 기다리는 작업은 업로드 칸이 비어 있어도 보관된 세 파일을 사용합니다. "
+                "가사를 확인·확정한 뒤 그대로 입력 검사를 실행하세요. 다른 곡을 시작할 때는 세 파일을 새로 올리세요. "
                 "서버 재시작으로 중단된 작업은 완료로 표시하지 않습니다."
             )
         gr.Markdown("## 2. 결과 검토")
@@ -224,6 +231,7 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
                    audio, *paths, language, model]
         track_outputs = [tracks, track_mode, track_ranges, track_info, selection]
         preparation_outputs = [preparation_token, candidate_text, candidate_info, candidate_confirmed, preparation_status]
+        result_outputs = [*outputs, source_inputs, lyrics_review, *preparation_outputs, lyrics_review_job]
         serial = dict(concurrency_id="svp-alignment", concurrency_limit=1, api_visibility="private")
         for kind, component in zip(("svp", "txt", "wav"), paths):
             component.upload(upload_callbacks[f"upload_{kind}"], inputs=component,
@@ -252,19 +260,18 @@ def build_app(manager=None, upload_store=None, lyrics_preparation=None) -> gr.Bl
         accept_lyrics.click(lyrics_callbacks['accept'],
                             inputs=[preparation_token, candidate_text, candidate_confirmed, *paths],
                             outputs=[*preparation_outputs, *outputs], js=EDITOR_EVENT_JS, **serial)
-        candidate_text.input(lyrics_callbacks['edit'], inputs=[preparation_token, candidate_text],
+        candidate_text.input(lyrics_callbacks['edit'], inputs=[preparation_token, candidate_text, lyrics_review_job],
                              outputs=[candidate_confirmed, preparation_status, *outputs],
                              js=EDITOR_EVENT_JS, trigger_mode='always_last', queue=False,
                              api_visibility='private', show_progress='hidden')
         original_lyrics.click(lyrics_callbacks['original'], outputs=[*preparation_outputs, *outputs],
                               queue=False, api_visibility='private', show_progress='hidden')
-        run_button.click(callbacks["run"], inputs=bound_inputs, outputs=outputs, **serial)
+        run_button.click(callbacks["run"], inputs=bound_inputs, outputs=result_outputs, **serial)
         cancel_button.click(callbacks["cancel"], inputs=bound_inputs, outputs=outputs,
                             queue=False, api_visibility="private", show_progress="hidden")
         export_button.click(callbacks["export"], inputs=bound_inputs, outputs=outputs, **serial)
-        recover_button.click(callbacks["recover"], inputs=[saved_job_id, *filters, quality_filter], outputs=outputs, **serial).then(
-            lyrics_callbacks['empty_view'], outputs=preparation_outputs, queue=False,
-            api_visibility='private', show_progress='hidden')
+        recover_button.click(callbacks["recover"], inputs=[saved_job_id, *filters, quality_filter],
+                             outputs=result_outputs, **serial)
         for component in [*filters, quality_filter]:
             component.change(callbacks["filter"], inputs=bound_inputs, outputs=[notes, lyrics],
                              queue=False, api_visibility="private", show_progress="hidden")

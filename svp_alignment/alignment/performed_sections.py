@@ -7,6 +7,8 @@ from unicodedata import normalize
 
 from .lyrics_reconciliation import MAX_COMPARISON_CELLS, MAX_NORMALIZED_CHARACTERS, _path
 
+MAX_ORDERED_EDIT_RATIO = .25
+
 
 def _line_edits(line, observed, costs, *, leading_insertions=False):
     starts = list(range(len(costs)))
@@ -238,7 +240,11 @@ def select_performed_sections(original_text, recognized_text, *, allow_extra_rec
 def _select_ordered_lines(original_text, raw, lines, numbers, recognized_text, heard, ranges):
     spans, forward = _align_lines(lines, heard)
     cost = forward[-1][-1]
-    if not spans or cost > .25 * len(heard):
+    if cost > MAX_ORDERED_EDIT_RATIO * len(heard):
+        return _review(f'WAV 인식문 {len(heard)}자와 TXT를 순서대로 대조한 편집 비용은 {cost}입니다. '
+                       f'문자 차이 비율 {cost / len(heard):.1%}가 자동 대조 기준 '
+                       f'{MAX_ORDERED_EDIT_RATIO:.0%}를 넘었습니다.')
+    if not spans:
         return _review('WAV 인식문과 TXT의 가사 순서나 내용 차이가 커서 부른 구간을 확정하기 어렵습니다.')
     if (len(spans) == 1 and len(lines) > 1 and len(heard) < 7
             and not (all(line == heard for line in lines) and len(heard) >= 3)):

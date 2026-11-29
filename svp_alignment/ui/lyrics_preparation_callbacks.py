@@ -8,6 +8,7 @@ from .lyrics_preparation_presentation import candidate_description
 
 
 PREPARATION_OUTPUT_COUNT = 5
+REVIEW_PANEL_OUTPUT_COUNT = 3 + PREPARATION_OUTPUT_COUNT
 # Number the two browser actions at dispatch. Both can be in flight while
 # copying/validating the reviewed text; arrival order does not express intent.
 EDITOR_EVENT_JS = """(...args) => {
@@ -28,6 +29,34 @@ def _editor_event(token):
 
 def empty_preparation_view():
     return None, '', '원본 TXT 또는 음원 후보를 선택하세요.', False, '현재 배치 기준: 업로드한 원본 TXT'
+
+
+def original_preparation_view(evidence):
+    return (evidence['id'], evidence['original_text'],
+            '원본 TXT를 불러왔습니다. 보컬과 대조해 가사와 반복을 확인하고 필요한 부분을 수정하세요.',
+            False, '가사 검토 중 · 배치 기준은 원본 TXT')
+
+
+def job_lyrics_review_panel(store, resolve_originals, restore_inputs, snapshot, paths, request, current,
+                           *, recovering=False):
+    """Open the existing editor for an undecided performance while keeping its job bound."""
+    if snapshot.get('status') != 'LYRICS_REVIEW_REQUIRED':
+        if recovering:
+            return (gr.skip(), gr.update(open=False)) + empty_preparation_view() + (None,)
+        return (gr.skip(),) * REVIEW_PANEL_OUTPUT_COUNT
+    identity = browser_session(request)
+    waiting_job = None
+    try:
+        if not any(paths):
+            restore_inputs(identity, snapshot, current=current)
+        evidence = store.prepare(identity, lambda: resolve_originals(*paths, request), from_txt=True,
+                                 cancelled=lambda: not current())
+        editor = original_preparation_view(evidence)
+        waiting_job = snapshot['job_id']
+    except Exception as error:
+        editor = (None, '', fenced(error), False,
+                  '가사를 불러오지 못했습니다. 입력 파일을 확인한 뒤 원본 TXT를 다시 불러오세요.')
+    return (gr.update(open=True), gr.update(open=True)) + editor + (waiting_job,)
 
 
 def make_lyrics_preparation_callbacks(manager, store, resolve_originals, reset_view, skip_view):
@@ -52,14 +81,12 @@ def make_lyrics_preparation_callbacks(manager, store, resolve_originals, reset_v
             if manager.session_revision(identity) != revision:
                 return skipped()
             if from_txt:
-                text = evidence['original_text']
-                information = '업로드한 가사를 불러왔습니다. 수정한 뒤 전곡 가사를 확정하세요.'
+                editor = original_preparation_view(evidence)
             else:
                 candidate = evidence['reconciliation']
-                text = candidate['candidate_text']
-                information = candidate_description(candidate)
-            return (evidence['id'], text, information, False,
-                    '가사 검토 중 · 배치 기준은 원본 TXT') + reset_view('가사를 검토하고 확정한 뒤 입력 검사를 실행하세요.')
+                editor = (evidence['id'], candidate['candidate_text'], candidate_description(candidate), False,
+                          '가사 검토 중 · 배치 기준은 원본 TXT')
+            return editor + reset_view('가사를 검토하고 확정한 뒤 입력 검사를 실행하세요.')
         except Exception as error:
             if manager.session_revision(identity) != revision:
                 return skipped()
@@ -94,15 +121,24 @@ def make_lyrics_preparation_callbacks(manager, store, resolve_originals, reset_v
                 return skipped()
             return (gr.skip(), gr.skip(), gr.skip(), gr.skip(), fenced(error)) + skip_view()
 
-    def edit(token, text, request: gr.Request):
+    def edit(token, text, request: gr.Request, waiting_job=None):
         identity = browser_session(request)
         token, event_number = _editor_event(token)
+        revision = manager.session_revision(identity)
+
+        def preview_is_current():
+            return (bool(waiting_job) and manager.session_revision(identity) == revision
+                    and manager.current_session_job(identity) == waiting_job)
+
+        keep_preview = preview_is_current()
         changed = store.edit(identity, token, text, browser_view=True, event_number=event_number,
-                             commit_if_current=lambda: manager.invalidate_session(identity))
-        if not changed or not store.current_view(identity, token, event_number):
+                             commit_if_current=(preview_is_current if keep_preview else
+                                                lambda: manager.invalidate_session(identity, expected_revision=revision)))
+        if (not changed or not store.current_view(identity, token, event_number)
+                or (keep_preview and not preview_is_current())):
             return (gr.skip(), gr.skip()) + skip_view()
-        return (False, '가사 편집 중 · 검토 후 다시 확정하세요. 현재 배치 기준: 원본 TXT') + reset_view(
-            '가사 후보를 편집했습니다. 검토·확정한 뒤 입력 검사를 실행하세요.')
+        view = skip_view() if keep_preview else reset_view('가사 후보를 편집했습니다. 검토·확정한 뒤 입력 검사를 실행하세요.')
+        return (False, '가사 편집 중 · 검토 후 다시 확정하세요. 현재 배치 기준: 원본 TXT') + view
 
     def original(request: gr.Request):
         identity = browser_session(request)

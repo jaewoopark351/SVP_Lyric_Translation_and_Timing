@@ -119,7 +119,7 @@ class UploadStore:
             raise
         return str(target / filename)
 
-    def managed(self, path, kind):
+    def managed(self, path, kind, *, expected_sha256=None):
         """Check a persisted file and its provenance before restoring a GUI input."""
         try:
             extension = self._extension(kind)
@@ -148,6 +148,9 @@ class UploadStore:
                     or metadata.get("size") != candidate.stat().st_size
                     or metadata.get("source_sha256") != metadata.get("copied_sha256")):
                 return False
-            return _digest(candidate) == metadata.get("copied_sha256")
+            copied_hash = metadata.get("copied_sha256")
+            if expected_sha256 is not None and copied_hash != expected_sha256:
+                return False
+            return _digest(candidate) == copied_hash
         except (OSError, RuntimeError, TypeError, ValueError):
             return False

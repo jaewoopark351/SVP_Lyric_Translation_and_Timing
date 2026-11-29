@@ -3,24 +3,20 @@
 from contextlib import ExitStack
 from uuid import uuid4
 
-import gradio as gr
-from fastapi.encoders import jsonable_encoder
-from gradio.state_holder import SessionState
-
 
 class GradioSession:
     """Send multipart files and dispatch events selected by the live component wiring."""
 
     def __init__(self, client, screen):
         self.client = client
-        self.screen = screen
         self.hash = uuid4().hex
-        self.state = SessionState(screen)
         config = screen.config
         self.ids = {c['props'].get('elem_id'): c['id'] for c in config['components']}
         self.values = {c['id']: c['props'].get('value') for c in config['components']}
-        self.events = {(component, kind): event for event in config['dependencies']
-                       for component, kind in event['targets']}
+        self.events = {}
+        for event in config['dependencies']:
+            for target in event['targets']:
+                self.events.setdefault(tuple(target), []).append(event)
 
     def get(self, component):
         return self.values[self.ids[component]]
@@ -29,21 +25,31 @@ class GradioSession:
         self.values[self.ids[component]] = value
 
     def trigger(self, component, kind='click'):
-        event = self.events[self.ids[component], kind]
+        return self._trigger(self.ids[component], kind)
 
-        async def dispatch():
-            values = [self.values[i] for i in event['inputs']]
-            return await self.screen.process_api(event['id'], values, state=self.state,
-                                                 request=gr.Request(session_hash=self.hash),
-                                                 session_hash=self.hash)
+    def _trigger(self, component, kind):
+        updates = {}
+        for event in self.events[component, kind]:
+            updates.update(self._dispatch(event))
+        return updates
 
-        result = self.client.portal.call(dispatch)
-        for key, value in zip(event['outputs'], jsonable_encoder(result['data']), strict=True):
+    def _dispatch(self, event):
+        response = self.client.post('/gradio_api/run/' + event['api_name'], json={
+            'fn_index': event['id'], 'session_hash': self.hash,
+            'data': [self.values[i] for i in event['inputs']],
+        })
+        response.raise_for_status()
+        result = response.json()
+        updates = dict(zip(event['outputs'], result['data'], strict=True))
+        for key, value in updates.items():
             if isinstance(value, dict) and value.get('__type__') == 'update':
                 if 'value' in value:
                     self.values[key] = value['value']
             else:
                 self.values[key] = value
+        for component in result['changed_state_ids']:
+            self._trigger(component, 'change')
+        return updates
 
     def upload(self, paths):
         with ExitStack() as streams:

@@ -70,6 +70,12 @@ class PerformedSectionTests(unittest.TestCase):
                 self.assert_review(source, heard)
         self.assert_review('Walk home\nSo\nFly high', 'so')
 
+    def test_mismatch_reason_reports_edit_cost_against_normalized_recognition(self):
+        result = select_performed_sections('가나다라', '가 나! 마 바')
+        self.assertEqual('REVIEW_REQUIRED', result['status'])
+        for detail in ('인식문 4자', '비용은 2', '50.0%', '25%'):
+            self.assertIn(detail, result['reason'])
+
     def test_ambiguous_spelling_and_out_of_order_content_require_review(self):
         self.assert_review('푸른 숲 속으로\n푸른숲 속으로\n나비를 따라', '푸른 숲속으로 나비를 따라')
         self.assert_review('Sunlit water\nWinding river', 'winding river sunlit water')

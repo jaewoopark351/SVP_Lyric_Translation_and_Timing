@@ -91,9 +91,9 @@ class GuiUiDisplayTests(unittest.TestCase):
                         and any(target[0] == components["model-choice"]._id for target in event.targets)]
         self.assertEqual(1, len(model_events))
         self.assertFalse(model_events[0].queue)
-        # The screen owns job/input identifiers and a small revision-bound correction selection.
+        # The review editor keeps the waiting job ID so edits can preserve its WAV preview.
         states = [component for component in app.blocks.values() if isinstance(component, gr.State)]
-        self.assertEqual(3, len(states))
+        self.assertEqual(4, len(states))
         self.assertTrue(all(component.value is None for component in states))
         view_token = components["preparation-token"]
         self.assertIsInstance(view_token, gr.Textbox)

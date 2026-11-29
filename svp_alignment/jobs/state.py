@@ -7,8 +7,15 @@ from typing import Any
 
 STATUSES = frozenset({
     'CREATED', 'VALIDATING', 'READY', 'RUNNING', 'REVIEW_READY', 'EXPORTING',
-    'COMPLETED', 'FAILED', 'CANCEL_REQUESTED', 'CANCELLED',
+    'COMPLETED', 'FAILED', 'CANCEL_REQUESTED', 'CANCELLED', 'LYRICS_REVIEW_REQUIRED',
 })
+
+
+LYRICS_REVIEW_STAGE = '전곡 가사 확인 대기'
+LEGACY_LYRICS_MISMATCH = (
+    'WAV 인식문과 TXT의 가사 순서나 내용 차이가 커서 부른 구간을 확정하기 어렵습니다. '
+    '1번의 전곡 가사 검토에서 실제 부른 가사를 확인·확정한 뒤 입력 검사를 다시 실행하세요.'
+)
 
 
 @dataclass

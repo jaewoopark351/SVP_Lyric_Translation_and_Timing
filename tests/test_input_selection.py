@@ -36,6 +36,33 @@ class InputSelectionTests(unittest.TestCase):
             self.assertEqual([True, True, True], [future.result(timeout=5) for future in futures])
         self.assertEqual(self.stored, self.registry.resolve(self.session, self.sources))
 
+    def test_recovered_inputs_resolve_with_empty_controls_until_replaced_or_cleared(self):
+        stale = self.ready()
+        self.registry.restore(self.session, self.stored, current=lambda: True)
+        self.assertEqual(self.stored, self.registry.resolve(self.session, (None, None, None)))
+        self.assertEqual(self.stored[0], self.registry.resolve_one(self.session, 'svp', None))
+        self.assertFalse(self.registry.bind(self.session, 'svp', stale[0], 'obsolete.svp'))
+        with self.assertRaises(ValueError):
+            self.registry.resolve(self.session, self.sources)
+        with self.assertRaises(ValueError):
+            self.registry.resolve('another-session', (None, None, None))
+        self.registry.clear(self.session, 'txt')
+        with self.assertRaisesRegex(ValueError, 'SVP 파일을 업로드'):
+            self.registry.resolve(self.session, (None, None, None))
+        self.registry.restore(self.session, self.stored, current=lambda: True)
+        token = self.registry.begin(self.session, 'txt', 'new.txt')
+        self.registry.bind(self.session, 'txt', token, 'copied/new.txt')
+        with self.assertRaisesRegex(ValueError, 'SVP 파일을 업로드'):
+            self.registry.resolve(self.session, (None, 'new.txt', None))
+        self.assertEqual('copied/new.txt', self.registry.resolve_one(self.session, 'txt', 'new.txt'))
+
+    def test_superseded_recovery_preserves_newer_selections(self):
+        self.ready()
+        with self.assertRaises(InterruptedError):
+            self.registry.restore(self.session, self.stored, current=lambda: False)
+        self.registry.reset(self.session, current=lambda: False)
+        self.assertEqual(self.stored, self.registry.resolve(self.session, self.sources))
+
     def test_late_save_cannot_replace_a_newer_selection(self):
         old_started, finish_old = Event(), Event()
         def old_upload():

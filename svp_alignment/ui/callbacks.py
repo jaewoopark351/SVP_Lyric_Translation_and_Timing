@@ -8,6 +8,7 @@ import json
 import gradio as gr
 
 from ..audio.model_catalog import DEFAULT_MODEL_CHOICE, saved_model_choice
+from .lyrics_preparation_callbacks import REVIEW_PANEL_OUTPUT_COUNT
 from .track_selection import canonical_selection
 from .presentation import (
     LYRIC_COLUMNS, NOTE_COLUMNS, REVIEW_STATES, filtered_lyrics, filtered_notes,
@@ -28,7 +29,8 @@ def input_signature(svp, txt, wav, language="auto", model_choice=DEFAULT_MODEL_C
     return sha256(json.dumps(values, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
 
 
-def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
+def make_callbacks(manager, resolve_inputs=None, reset_inputs=None, *, reset_inputs_if_current=None,
+                   show_lyrics_review=None) -> dict:
     """The manager owns all mutable session/job state; closures only format events."""
 
     def session_id(request):
@@ -77,6 +79,16 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
     def current(identity, revision, job_id):
         return manager.session_revision(identity) == revision and manager.current_session_job(identity) == job_id
 
+    def job_result(view, snapshot=None, paths=(None, None, None), request=None, valid=None, *, recovering=False):
+        panel = (gr.skip(),) * REVIEW_PANEL_OUTPUT_COUNT if show_lyrics_review is not None else ()
+        if valid is not None and not valid():
+            return skipped() + panel
+        if show_lyrics_review is not None and snapshot is not None:
+            panel = show_lyrics_review(snapshot, paths, request, valid, recovering=recovering)
+            if not valid():
+                return skipped() + (gr.skip(),) * REVIEW_PANEL_OUTPUT_COUNT
+        return view + panel
+
     def checked_job(job_id, signature, svp, txt, wav, request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, selection=None):
         identity = session_id(request)
         if not job_id or signature != input_signature(svp, txt, wav, language, model_choice, selection):
@@ -110,12 +122,17 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
         try:
             identity, revision = checked_job(job_id, signature, svp, txt, wav, request, language, model_choice, selection)
         except ValueError as exc:
-            return error(str(exc))
+            return job_result(error(str(exc)))
+
+        def valid():
+            return current(identity, revision, job_id)
+
         try:
             snapshot = manager.run(job_id, progress=lambda label, fraction: progress(fraction, desc=label))
-            return render(snapshot, signature, unknown_only, large_only, threshold, quality_filter=quality_filter) if current(identity, revision, job_id) else skipped()
+            view = render(snapshot, signature, unknown_only, large_only, threshold, quality_filter=quality_filter)
+            return job_result(view, snapshot, (svp, txt, wav), request, valid)
         except Exception as exc:
-            return error(str(exc)) if current(identity, revision, job_id) else skipped()
+            return job_result(error(str(exc)), valid=valid)
 
     def cancel(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
                request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):
@@ -140,20 +157,33 @@ def make_callbacks(manager, resolve_inputs=None, reset_inputs=None) -> dict:
 
     def recover(saved_job_id, unknown_only, large_only, threshold, request: gr.Request, quality_filter="all"):
         identity = session_id(request)
-        manager.invalidate_session(identity)
         revision = manager.session_revision(identity)
-        if reset_inputs is not None:
+        if not manager.invalidate_session(identity, expected_revision=revision):
+            return job_result(skipped())
+        revision += 1
+
+        def still_recovering():
+            return manager.session_revision(identity) == revision
+
+        if reset_inputs_if_current is not None:
+            if not reset_inputs_if_current(identity, current=still_recovering):
+                return job_result(skipped())
+        elif reset_inputs is not None:
             reset_inputs(identity)
         try:
             snapshot = manager.recover(str(saved_job_id or "").strip())
             if not manager.bind_session(identity, snapshot["job_id"], expected_revision=revision):
-                return skipped()
+                return job_result(skipped())
             choice = saved_model_choice(snapshot.get("input_summary", {}), snapshot.get("summary", {}).get("provenance"))
             signature = input_signature(None, None, None, snapshot.get("input_summary", {}).get("language", "auto"),
                                         choice, snapshot.get("input_summary", {}).get("selection"))
-            return render(snapshot, signature, unknown_only, large_only, threshold, restore_paths=True, quality_filter=quality_filter)
+            view = render(snapshot, signature, unknown_only, large_only, threshold, restore_paths=True, quality_filter=quality_filter)
+            if show_lyrics_review is None:
+                return view
+            return job_result(view, snapshot, request=request, valid=lambda: current(identity, revision, snapshot["job_id"]),
+                              recovering=True)
         except Exception as exc:
-            return error(str(exc)) if manager.session_revision(identity) == revision else skipped()
+            return job_result(error(str(exc)), {}, request=request, valid=still_recovering, recovering=True)
 
     def filter_rows(job_id, signature, svp, txt, wav, unknown_only, large_only, threshold,
                     request: gr.Request, language="auto", model_choice=DEFAULT_MODEL_CHOICE, quality_filter="all", selection=None):

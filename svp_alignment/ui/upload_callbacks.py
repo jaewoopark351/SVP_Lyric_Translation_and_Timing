@@ -4,7 +4,8 @@ from pathlib import Path
 
 import gradio as gr
 
-KINDS = ("svp", "txt", "wav")
+from ..jobs.input_selection import INPUT_KINDS as KINDS
+
 LABELS = {"svp": "SVP", "txt": "TXT", "wav": "WAV"}
 
 
@@ -29,6 +30,19 @@ def resolve_uploaded_svp(store, selections, svp, request):
     if not store.managed(path, "svp"):
         raise ValueError("보관한 SVP가 없거나 변경됐습니다. SVP를 다시 업로드하세요.")
     return path
+
+
+def restore_review_inputs(store, selections, identity, snapshot, *, current):
+    """Recover only the three managed uploads inspected for this lyric review."""
+    summary = snapshot.get("input_summary", {})
+    paths, hashes = summary.get("paths"), summary.get("input_hashes")
+    if (snapshot.get("status") != "LYRICS_REVIEW_REQUIRED" or not summary.get("compare_performance")
+            or not isinstance(paths, (list, tuple)) or len(paths) != len(KINDS)
+            or not isinstance(hashes, (list, tuple)) or len(hashes) != len(KINDS)
+            or not all(isinstance(digest, str) and store.managed(path, kind, expected_sha256=digest)
+                       for path, kind, digest in zip(paths, KINDS, hashes))):
+        raise ValueError("검사 당시의 보관 파일을 확인할 수 없습니다. 원본 세 파일을 다시 업로드하세요.")
+    selections.restore(identity, paths, current=current)
 
 
 def make_upload_callbacks(manager, store, selections, reset_view, skip_view, reset_tracks=None,
