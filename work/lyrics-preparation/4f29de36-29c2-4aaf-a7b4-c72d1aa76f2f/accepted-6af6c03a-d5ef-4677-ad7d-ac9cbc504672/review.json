@@ -1,0 +1,31 @@
+{
+  "schema": "reviewed-lyrics-v1",
+  "preparation_id": "4f29de36-29c2-4aaf-a7b4-c72d1aa76f2f",
+  "original_inputs": [
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\uploads\\92989e00-c331-4e2f-a845-7701725cbabc\\트리니티 자경단 - Starlight Connect MV 여자 커버.svp",
+      "sha256": "412cc3ce111c67281afced859c8b1938d7aba80823ef73d80a1f389cedd93821"
+    },
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\uploads\\040905ef-7d55-4fc3-b1c7-d08ca28a0912\\트리니티 자경단 - Starlight Connect 가사.txt",
+      "sha256": "1d92e8a457318528d870e56582c3babf551e0e1dba5b0b418c798d15909adc94"
+    },
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\uploads\\6a6fe83d-3fae-46fa-aa71-22a42e212bc7\\1_트리니티 자경단 - Starlight Connect MV_(Vocals).wav",
+      "sha256": "3b6c3a466f7004adbf60886b913a8f71fe4a0c14d62e91c75945fab7fe259748"
+    }
+  ],
+  "original_word_count": 156,
+  "accepted_word_count": 156,
+  "accepted_sha256": "1d92e8a457318528d870e56582c3babf551e0e1dba5b0b418c798d15909adc94",
+  "candidate_edited": false,
+  "confirmation": "explicit-text-review",
+  "confirmed": true,
+  "confirmed_at": "2026-11-29T14:01:03.439065+00:00",
+  "source": "uploaded TXT + explicit text review",
+  "preparation_evidence": {
+    "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\lyrics-preparation\\4f29de36-29c2-4aaf-a7b4-c72d1aa76f2f\\preparation.json",
+    "sha256": "eef4adf3075658010cf403bc0e099890bbf67f4c9013c3cc3d449e93abf38819"
+  },
+  "overall": "NOT_VERIFIED"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "a322c2d9-e872-433c-b7a3-76825c80e328",
+  "original_inputs": [
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\uploads\\1b1aa9c6-d971-4502-9fd8-21d7ab0eb92b\\트리니티 자경단 - Starlight Connect MV 여자 커버.svp",
+      "sha256": "412cc3ce111c67281afced859c8b1938d7aba80823ef73d80a1f389cedd93821"
+    },
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\uploads\\79f916fb-7c31-4ddf-93b6-8f8adf8aab91\\트리니티 자경단 - Starlight Connect 가사.txt",
+      "sha256": "1d92e8a457318528d870e56582c3babf551e0e1dba5b0b418c798d15909adc94"
+    },
+    {
+      "path": "C:\\Vtuber_Souorce_Code\\SVP_Lyric_Translation_and_Timing\\work\\uploads\\925c4002-2425-4f0e-8425-9e3b5c6d6efc\\1_트리니티 자경단 - Starlight Connect MV_(Vocals).wav",
+      "sha256": "3b6c3a466f7004adbf60886b913a8f71fe4a0c14d62e91c75945fab7fe259748"
+    }
+  ],
+  "source": "uploaded_txt",
+  "original_text": "수줍게 접어놓은\r\n작은 별빛 한 조각이\r\n주머니 속에서 따뜻하게 빛나고 있어\r\n\r\n한참을 고민하고\r\n말을 삼킨 채로 네 주변에 서서\r\n웃어넘겼던 망설임들에\r\n빛을 더해\r\n\r\n꿈만 같았던\r\n날들에\r\n마법을\r\n걸어볼 거야\r\n너를 향해 빛나는\r\n유성우처럼\r\n\r\n별들이 지나간 흔적을 따라서\r\n너와 발을 맞추며 걸어 가\r\n마법이 없어도 느낄 수 있어\r\n\r\n너와 함께한 이 모든 것들이\r\n별빛으로 물드는 것 같아\r\n한 발자국만 더\r\n조금만 더\r\n가까워지길 기도해\r\n\r\n눈이 부시게 빛이 나는 널 향해서\r\n서툴러도 반짝이는 별처럼 달려가고파\r\n\r\n입가에 맴도는 말 전부 꺼내기엔 겁이 나지만\r\n삼킨 말들도 언젠가는 닿을 테니까\r\n\r\n텅 빈 백지에\r\n우리의\r\n진심을\r\n그려볼 거야\r\n내 서툰 마음을\r\n눈치챌 수 있게\r\n\r\n별들이 지나간 흔적을 따라서\r\n새롭게 피어날 내일을 향해 가\r\n서툴고 헤맨다 해도 괜찮아\r\n\r\n너와 함께 걷는 이 모든 길들이\r\n가장 눈부시게 빛날거야\r\n한 발자국만 더\r\n조금만 더\r\n가까워지길 기도해\r\n\r\n별들이 지나간 흔적을 따라서\r\n너와 내 걸음이 하나가 되어\r\n지금 이 순간이 영원하기를\r\n\r\n못 다한 말까지 전부 모아 담아\r\n전하고 싶어 저 유성처럼\r\n다정한 마법을\r\n걸어 줄래\r\n우리들만의 비밀이야\r\n",
+  "status": "REVIEW_REQUIRED",
+  "overall": "NOT_VERIFIED"
+}
